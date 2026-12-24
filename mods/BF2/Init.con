@@ -1,0 +1,9 @@
+game.setCustomGameName BF2
+game.addModPath Mods/BF2/
+game.addModPath Mods/BF1942/
+
+game.customGameFlushArchives 0
+game.setCustomGameVersion 1.0
+game.setCustomGameUrl "http://www.bfmods.com/"
+game.setCustomGameInfo "Mod created by Sting and a few other devs responsible for SuperDC. Mod rebuilt by Apache Thunder"
+menu.setIntroMoviePath BF2 Mods/BF2/Movies/Intro.bik
