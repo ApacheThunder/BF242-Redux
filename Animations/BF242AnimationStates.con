@@ -1,0 +1,3129 @@
+rem
+rem *** Windsock Object from BF2 ***
+rem
+
+AnimationStateMachine.createState wind_cone_idle
+AnimationStateMachine.addAnimation Animations/wind_cone_idle.baf 1 1
+AnimationStateMachine.setMorphFactor 3.0
+
+AnimationStateMachine.createState cloth_line_idle
+AnimationStateMachine.addAnimation Animations/cloth_line_idle.baf 1 1
+AnimationStateMachine.setMorphFactor 3.0
+
+AnimationStateMachine.set3pAnimationSpeed wind_cone_idle 0.4
+AnimationStateMachine.set3pAnimationSpeed cloth_line_idle 0.2
+
+
+rem Passenger On TankR
+AnimationStateMachine.createState Lb_PassengerOnTankR
+AnimationStateMachine.addAnimation animations/Vehicle/KneeingTankrider_lowerR.baf 1 1
+AnimationStateMachine.setMorphFactor 5.0
+AnimationStateMachine.setSpeed 0 0 0
+AnimationStateMachine.setFlag c_AsmHideWeapon
+
+rem Passenger On Tank
+AnimationStateMachine.createState Lb_PassengerOnTank
+AnimationStateMachine.addAnimation animations/Vehicle/3PSitHanomagPassLower.baf 1 1
+AnimationStateMachine.setMorphFactor 5.0
+AnimationStateMachine.setSpeed 0 0 0
+AnimationStateMachine.setFlag c_AsmHideWeapon
+
+rem Lb_LowTripodGunner
+AnimationStateMachine.createState Lb_LowTripodGunner
+AnimationStateMachine.addAnimation Animations/Lie/LowerBody/3PLieBreathLower.baf 1 c_AsmLooping
+AnimationStateMachine.addTransitionOne c_PIYaw  -1 -0.01 Lb_LowTripodGunnerLieStrafeLeft
+AnimationStateMachine.addTransitionOne c_PIYaw  0.01 1 Lb_LowTripodGunnerLieStrafeRight
+AnimationStateMachine.returnToState Lb_LowTripodGunner
+AnimationStateMachine.setSpeed 1.0 1.0 1.0
+AnimationStateMachine.setMorphFactor 2.0
+AnimationStateMachine.setFlag c_AsmHideWeapon
+AnimationStateMachine.setFlag c_AsmLockFreeLook
+
+rem --- Strafe ------
+AnimationStateMachine.createState Lb_LowTripodGunnerLieStrafeLeft
+AnimationStateMachine.setSoundTrigger c_SstCrawlMove
+AnimationStateMachine.addAnimation Animations/Lie/LowerBody/3PLieTurnLeftLower.baf 2 c_AsmLooping
+
+AnimationStateMachine.addTransitionOne c_PIYaw  -1 -0.01 Lb_LowTripodGunnerLieStrafeLeft
+AnimationStateMachine.addTransitionOne c_PIYaw  0.01 1 Lb_LowTripodGunnerLieStrafeRight
+
+AnimationStateMachine.returnToState Lb_LowTripodGunner
+AnimationStateMachine.setSpeed 1.0 1.0 1.0
+AnimationStateMachine.setCameraShakeUpDown 0 0.04 5.0
+AnimationStateMachine.setCameraShakeFadeIn 0 0.3
+AnimationStateMachine.setFlag c_AsmHideWeapon
+AnimationStateMachine.setFlag c_AsmLockFreeLook
+
+
+AnimationStateMachine.createState Lb_LowTripodGunnerLieStrafeRight
+AnimationStateMachine.setSoundTrigger c_SstCrawlMove
+AnimationStateMachine.addAnimation Animations/Lie/LowerBody/3PLieTurnRightLower.baf 2 c_AsmLooping
+
+AnimationStateMachine.addTransitionOne c_PIYaw  -1 -0.01 Lb_LowTripodGunnerLieStrafeLeft
+AnimationStateMachine.addTransitionOne c_PIYaw  0.01 1 Lb_LowTripodGunnerLieStrafeRight
+
+AnimationStateMachine.returnToState Lb_LowTripodGunner
+AnimationStateMachine.setSpeed 1.0 1.0 1.0
+AnimationStateMachine.setCameraShakeUpDown 0 0.04 5.0
+AnimationStateMachine.setCameraShakeFadeIn 0 0.3
+AnimationStateMachine.setFlag c_AsmHideWeapon
+AnimationStateMachine.setFlag c_AsmLockFreeLook
+
+rem Ub_LowTripodGunner
+AnimationStateMachine.createState Ub_LowTripodGunner
+AnimationStateMachine.addAnimation animations/Lie/3p/Bar1918/3PLieBreathUpperBar1918.baf 1 1
+AnimationStateMachine.returnToState Ub_LowTripodGunner
+AnimationStateMachine.setMorphFactor 5.0
+AnimationStateMachine.setSpeed 0 0 0
+AnimationStateMachine.setFlag c_AsmHideWeapon
+AnimationStateMachine.setFlag c_AsmLockFreeLook
+
+rem Lb_CrouchTripodGunner
+AnimationStateMachine.createState Lb_CrouchTripodGunner
+AnimationStateMachine.addAnimation animations/Crouch/LowerBody/3PCrouchBreathLower.baf 1 1
+AnimationStateMachine.setMorphFactor 5.0
+AnimationStateMachine.setSpeed 0 0 0
+AnimationStateMachine.setFlag c_AsmHideWeapon
+AnimationStateMachine.setFlag c_AsmLockFreeLook
+
+rem *************** Parachute and Fall animationstates ******** ******************
+
+
+rem *** Soldier hang in Rocketeering Lower body Idle
+AnimationStateMachine.createState Lb_RocketeeringIdle
+AnimationStateMachine.addAnimation animations/3P_NoWeapon/3PParachuteGlideLower.baf 1 c_AsmLooping
+AnimationStateMachine.setSpeed 1.0 0.5 0
+AnimationStateMachine.setMorphFactor 1.0
+
+rem *** Soldier hang in Rocketeering Lower body and hit ground.
+AnimationStateMachine.createState Lb_RocketeeringHitGround
+AnimationStateMachine.addAnimation animations/3P_NoWeapon/3PParachuteGroundLower.baf 1 c_AsmPlayOnce
+AnimationStateMachine.setSpeed 0 0 0
+AnimationStateMachine.setMorphFactor 10.0
+AnimationStateMachine.addTransitionWhenDone Lb_Stand
+AnimationStateMachine.setSoundTrigger c_SstParachuteLand
+
+AnimationStateMachine.createState Ub_RocketeeringHitGround
+AnimationStateMachine.addAnimation animations/3P_NoWeapon/3PParachuteGroundUpper.baf 1 c_AsmPlayOnce
+AnimationStateMachine.setSpeed 0 0 0
+AnimationStateMachine.setMorphFactor 10.0
+AnimationStateMachine.addTransitionWhenDone Ub_StandAim
+AnimationStateMachine.setSoundTrigger c_SstParachuteLand
+
+rem *****************************************************************
+rem *** M4
+rem *****************************************************************
+rem **********M4 1st Person Animation Tweaks
+AnimationStateMachine.set1pAnimationSpeed Ub_StandM4 0.20
+AnimationStateMachine.set1pAnimationSpeed Ub_TurnM4 0.70
+AnimationStateMachine.set1pAnimationSpeed Ub_StandAimM4 0.37
+AnimationStateMachine.set1pAnimationSpeed Ub_WalkForwardM4 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_WalkBackwardM4 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_RunForwardM4 1.49
+AnimationStateMachine.set1pAnimationSpeed Ub_RunBackwardM4 1.46
+AnimationStateMachine.set1pAnimationSpeed Ub_StrafeLeftM4 1.47
+AnimationStateMachine.set1pAnimationSpeed Ub_StrafeRightM4 1.45
+AnimationStateMachine.set1pAnimationSpeed Ub_StandJumpM4 0.40
+AnimationStateMachine.set1pAnimationSpeed Ub_RunJumpM4 1.20
+AnimationStateMachine.set1pAnimationSpeed Ub_FireM4 3.77
+AnimationStateMachine.set1pAnimationSpeed Ub_FireEndM4 1.04
+AnimationStateMachine.set1pAnimationSpeed Ub_LieFireM4 3.77
+AnimationStateMachine.set1pAnimationSpeed Ub_LieFireEndM4 1.04
+AnimationStateMachine.set1pAnimationSpeed Ub_IdleM41 0.20
+AnimationStateMachine.set1pAnimationSpeed Ub_IdleM42 0.51
+AnimationStateMachine.set1pAnimationSpeed Ub_IdleM43 0.41
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdleM41 0.20
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdleM42 0.71
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdleM43 0.41
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchM4 0.44
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchTurnM4 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchForwardM4 0.95
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchBackwardM4 0.95
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchStrafeLeftM4 0.95
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchStrafeRightM4 0.95
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchToLieM4 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieToCrouchM4 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieToStandM4 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieM4 0.44
+AnimationStateMachine.set1pAnimationSpeed Ub_LieForwardM4 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieBackwardM4 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieTurnLeftM4 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieTurnRightM4 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieStrafeLeftM4 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieStrafeRightM4 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_RunStandToLieM4 1.50
+AnimationStateMachine.set1pAnimationSpeed Ub_StandReloadM4 0.28
+AnimationStateMachine.set1pAnimationSpeed Ub_LieReloadM4 0.28
+AnimationStateMachine.set1pAnimationSpeed Ub_StandRaiseWeaponM4 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchRaiseWeaponM4 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieRaiseWeaponM4 1.00
+
+rem *****M4 3rd Person Animation Tweaks
+AnimationStateMachine.set3pAnimationSpeed Ub_StandM4 0.60
+AnimationStateMachine.set3pAnimationSpeed Ub_TurnM4 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_StandAimM4 0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_WalkForwardM4 1.0
+AnimationStateMachine.set3pAnimationSpeed Ub_WalkBackwardM4 -1.0
+AnimationStateMachine.set3pAnimationSpeed Ub_RunForwardM4 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_RunBackwardM4 -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_StrafeLeftM4 1.30
+AnimationStateMachine.set3pAnimationSpeed Ub_StrafeRightM4 1.30
+AnimationStateMachine.set3pAnimationSpeed Ub_StandJumpM4 1.10
+AnimationStateMachine.set3pAnimationSpeed Ub_RunJumpM4 1.22
+AnimationStateMachine.set3pAnimationSpeed Ub_FireM4 5.00
+AnimationStateMachine.set3pAnimationSpeed Ub_FireEndM4 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieFireM4 5.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieFireEndM4 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_IdleM41 0.50
+AnimationStateMachine.set3pAnimationSpeed Ub_IdleM42 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_IdleM43 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdleM41 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdleM42 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdleM43 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchM4 0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchTurnM4 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchForwardM4 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchBackwardM4 -1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchStrafeLeftM4 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchStrafeRightM4 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchToLieM4 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_LieToCrouchM4 -2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieToStandM4 -3.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieM4 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieForwardM4 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieBackwardM4 -0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_LieTurnLeftM4 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieTurnRightM4 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieStrafeLeftM4 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieStrafeRightM4 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_RunStandToLieM4 1.40
+AnimationStateMachine.set3pAnimationSpeed Ub_StandReloadM4 0.53 
+AnimationStateMachine.set3pAnimationSpeed Ub_LieReloadM4 0.55
+AnimationStateMachine.set3pAnimationSpeed Ub_StandRaiseWeaponM4 -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchRaiseWeaponM4 -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_LieRaiseWeaponM4 -1.60
+
+rem *****M4 Misc Animation Tweaks
+AnimationStateMachine.set3pAnimationSpeed WeaponReloadM4 0.28
+
+rem ****M4 
+
+AnimationStateMachine.setactiveState Ub_FireM4
+AnimationStateMachine.setCameraShakeRoll 0 0.25 800.0
+AnimationStateMachine.setCameraShakePitch 0 0.10 900.0
+AnimationStateMachine.setCameraShakeYaw 0 0.10 700.0
+AnimationStateMachine.setCameraShakeLeftRight 0 0.01 2000
+AnimationStateMachine.setCameraShakeInOut 0 0.01 2000
+
+AnimationStateMachine.setactiveState Ub_LieFireM4
+AnimationStateMachine.setCameraShakeRoll 0 0.25 800.0
+AnimationStateMachine.setCameraShakePitch 0 0.10 900.0
+AnimationStateMachine.setCameraShakeYaw 0 0.10 700.0
+AnimationStateMachine.setCameraShakeLeftRight 0 0.01 2000
+AnimationStateMachine.setCameraShakeInOut 0 0.01 2000
+
+
+rem *****************************************************************
+rem ***    AT4
+rem *****************************************************************
+rem *****AT4 1st Person Animation Tweaks
+AnimationStateMachine.set1pAnimationSpeed Ub_StandAT4 0.20
+AnimationStateMachine.set1pAnimationSpeed Ub_TurnAT4 0.70
+AnimationStateMachine.set1pAnimationSpeed Ub_StandAimAT4 0.38
+AnimationStateMachine.set1pAnimationSpeed Ub_WalkForwardAT4 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_WalkBackwardAT4 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_RunForwardAT4 0.65
+AnimationStateMachine.set1pAnimationSpeed Ub_RunBackwardAT4 0.74
+AnimationStateMachine.set1pAnimationSpeed Ub_StrafeLeftAT4 0.76
+AnimationStateMachine.set1pAnimationSpeed Ub_StrafeRightAT4 0.79
+AnimationStateMachine.set1pAnimationSpeed Ub_StandJumpAT4 0.40
+AnimationStateMachine.set1pAnimationSpeed Ub_RunJumpAT4 0.52
+AnimationStateMachine.set1pAnimationSpeed Ub_FireAT4 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieFireAT4 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_IdleAT41 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_IdleAT42 0.67
+AnimationStateMachine.set1pAnimationSpeed Ub_IdleAT43 0.67
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdleAT41 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdleAT42 0.67
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdleAT43 0.67
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchAT4 0.38
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchTurnAT4 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchForwardAT4 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchBackwardAT4 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchStrafeLeftAT4 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchStrafeRightAT4 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchToLieAT4 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieToCrouchAT4 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieToStandAT4 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieAT4 0.27
+AnimationStateMachine.set1pAnimationSpeed Ub_LieForwardAT4 0.46
+AnimationStateMachine.set1pAnimationSpeed Ub_LieBackwardAT4 0.44
+AnimationStateMachine.set1pAnimationSpeed Ub_LieTurnLeftAT4 0.70
+AnimationStateMachine.set1pAnimationSpeed Ub_LieTurnRightAT4 0.70
+AnimationStateMachine.set1pAnimationSpeed Ub_LieStrafeLeftAT4 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieStrafeRightAT4 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_RunStandToLieAT4 1.50
+AnimationStateMachine.set1pAnimationSpeed Ub_StandReloadAT4 0.18
+AnimationStateMachine.set1pAnimationSpeed Ub_LieReloadAT4 0.18
+AnimationStateMachine.set1pAnimationSpeed Ub_StandRaiseWeaponAT4 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchRaiseWeaponAT4 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieRaiseWeaponAT4 1.00
+
+rem *****AT4 3rd Person Animation Tweaks
+
+AnimationStateMachine.set3pAnimationSpeed Ub_StandAT4 0.60
+AnimationStateMachine.set3pAnimationSpeed Ub_TurnAT4 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_StandAimAT4 0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_WalkForwardAT4 1.0
+AnimationStateMachine.set3pAnimationSpeed Ub_WalkBackwardAT4 -1.0
+AnimationStateMachine.set3pAnimationSpeed Ub_RunForwardAT4 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_RunBackwardAT4 -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_StrafeLeftAT4 1.30
+AnimationStateMachine.set3pAnimationSpeed Ub_StrafeRightAT4 1.30
+AnimationStateMachine.set3pAnimationSpeed Ub_StandJumpAT4 1.10
+AnimationStateMachine.set3pAnimationSpeed Ub_RunJumpAT4 1.22
+AnimationStateMachine.set3pAnimationSpeed Ub_FireAT4 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieFireAT4 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_IdleAT41 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_IdleAT42 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_IdleAT43 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdleAT41 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdleAT42 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdleAT43 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchAT4 0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchTurnAT4 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchForwardAT4 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchBackwardAT4 -1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchStrafeLeftAT4 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchStrafeRightAT4 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchToLieAT4 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_LieToCrouchAT4 -2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieToStandAT4 -3.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieAT4 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieForwardAT4 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieBackwardAT4 -0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_LieTurnLeftAT4 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieTurnRightAT4 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieStrafeLeftAT4 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieStrafeRightAT4 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_RunStandToLieAT4 1.40
+AnimationStateMachine.set3pAnimationSpeed Ub_StandReloadAT4 0.35
+AnimationStateMachine.set3pAnimationSpeed Ub_LieReloadAT4 0.30
+AnimationStateMachine.set3pAnimationSpeed Ub_StandRaiseWeaponAT4 -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchRaiseWeaponAT4 -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_LieRaiseWeaponAT4 -1.60
+
+rem *****AT4 Misc Animation Tweaks
+
+AnimationStateMachine.set3pAnimationSpeed WeaponReloadAT4 0.18
+AnimationStateMachine.set3pAnimationSpeed WeaponFireAT4 1.00
+
+rem *****************************************************************
+rem *****RPG18 1st Person Animation Tweaks
+rem *****************************************************************
+AnimationStateMachine.set1pAnimationSpeed Ub_StandRPG18 0.25
+AnimationStateMachine.set1pAnimationSpeed Ub_TurnRPG18 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_StandAimRPG18 0.30
+AnimationStateMachine.set1pAnimationSpeed Ub_WalkForwardRPG18 0.30
+AnimationStateMachine.set1pAnimationSpeed Ub_WalkBackwardRPG18 0.30
+AnimationStateMachine.set1pAnimationSpeed Ub_RunForwardRPG18 0.74
+AnimationStateMachine.set1pAnimationSpeed Ub_RunBackwardRPG18 0.74
+AnimationStateMachine.set1pAnimationSpeed Ub_StrafeLeftRPG18 0.74
+AnimationStateMachine.set1pAnimationSpeed Ub_StrafeRightRPG18 0.74
+AnimationStateMachine.set1pAnimationSpeed Ub_StandJumpRPG18 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_RunJumpRPG18 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_FireRPG18 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieFireRPG18 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_IdleRPG181 0.89
+AnimationStateMachine.set1pAnimationSpeed Ub_IdleRPG182 0.59
+AnimationStateMachine.set1pAnimationSpeed Ub_IdleRPG183 0.39
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdleRPG181 0.89
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdleRPG182 0.59
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdleRPG183 0.39
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchRPG18 0.30
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchTurnRPG18 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchForwardRPG18 0.33
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchBackwardRPG18 0.33
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchStrafeLeftRPG18 0.33
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchStrafeRightRPG18 0.33
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchToLieRPG18 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieToCrouchRPG18 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieToStandRPG18 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieRPG18 0.30
+AnimationStateMachine.set1pAnimationSpeed Ub_LieForwardRPG18 0.38
+AnimationStateMachine.set1pAnimationSpeed Ub_LieBackwardRPG18 0.38
+AnimationStateMachine.set1pAnimationSpeed Ub_LieTurnLeftRPG18 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieTurnRightRPG18 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieStrafeLeftRPG18 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieStrafeRightRPG18 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_RunStandToLieRPG18 1.50
+AnimationStateMachine.set1pAnimationSpeed Ub_StandReloadRPG18 0.18
+AnimationStateMachine.set1pAnimationSpeed Ub_LieReloadRPG18 0.18
+AnimationStateMachine.set1pAnimationSpeed Ub_StandRaiseWeaponRPG18 1.27
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchRaiseWeaponRPG18 1.27
+AnimationStateMachine.set1pAnimationSpeed Ub_LieRaiseWeaponRPG18 1.27
+
+rem --*****RPG18 3rd Person Animation Tweaks-----
+
+AnimationStateMachine.set3pAnimationSpeed Ub_StandRPG18 0.60
+AnimationStateMachine.set3pAnimationSpeed Ub_TurnRPG18 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_StandAimRPG18 0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_WalkForwardRPG18 1.0
+AnimationStateMachine.set3pAnimationSpeed Ub_WalkBackwardRPG18 -1.0
+AnimationStateMachine.set3pAnimationSpeed Ub_RunForwardRPG18 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_RunBackwardRPG18 -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_StrafeLeftRPG18 1.30
+AnimationStateMachine.set3pAnimationSpeed Ub_StrafeRightRPG18 1.30
+AnimationStateMachine.set3pAnimationSpeed Ub_StandJumpRPG18 1.10
+AnimationStateMachine.set3pAnimationSpeed Ub_RunJumpRPG18 1.22
+AnimationStateMachine.set3pAnimationSpeed Ub_FireRPG18 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieFireRPG18 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_IdleRPG181 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_IdleRPG182 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_IdleRPG183 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdleRPG181 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdleRPG182 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdleRPG183 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchRPG18 0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchTurnRPG18 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchForwardRPG18 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchBackwardRPG18 -1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchStrafeLeftRPG18 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchStrafeRightRPG18 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchToLieRPG18 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_LieToCrouchRPG18 -2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieToStandRPG18 -3.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieRPG18 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieForwardRPG18 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieBackwardRPG18 -0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_LieTurnLeftRPG18 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieTurnRightRPG18 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieStrafeLeftRPG18 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieStrafeRightRPG18 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_RunStandToLieRPG18 1.40
+AnimationStateMachine.set3pAnimationSpeed Ub_StandReloadRPG18 0.35
+AnimationStateMachine.set3pAnimationSpeed Ub_LieReloadRPG18 0.30
+AnimationStateMachine.set3pAnimationSpeed Ub_StandRaiseWeaponRPG18 -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchRaiseWeaponRPG18 -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_LieRaiseWeaponRPG18 -1.60
+
+rem *****RPG18 Misc Animation Tweaks
+
+AnimationStateMachine.set3pAnimationSpeed WeaponReloadRPG18 0.18
+AnimationStateMachine.set3pAnimationSpeed WeaponFireRPG18 1.00
+
+
+
+
+rem *****************************************************************
+rem *** m25sniper
+rem *****************************************************************
+rem *****M25Sniper 1st Person Animation Tweaks
+
+AnimationStateMachine.set1pAnimationSpeed Ub_StandM25Sniper 0.20
+AnimationStateMachine.set1pAnimationSpeed Ub_TurnM25Sniper 0.70
+AnimationStateMachine.set1pAnimationSpeed Ub_StandAimM25Sniper 0.33
+AnimationStateMachine.set1pAnimationSpeed Ub_WalkForwardM25Sniper 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_WalkBackwardM25Sniper 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_RunForwardM25Sniper 1.40
+AnimationStateMachine.set1pAnimationSpeed Ub_RunBackwardM25Sniper 1.36
+AnimationStateMachine.set1pAnimationSpeed Ub_StrafeLeftM25Sniper 1.40
+AnimationStateMachine.set1pAnimationSpeed Ub_StrafeRightM25Sniper 1.35
+AnimationStateMachine.set1pAnimationSpeed Ub_StandJumpM25Sniper 0.40
+AnimationStateMachine.set1pAnimationSpeed Ub_RunJumpM25Sniper 1.20
+AnimationStateMachine.set1pAnimationSpeed Ub_FireM25Sniper 10.00
+AnimationStateMachine.set1pAnimationSpeed Ub_FireEndM25Sniper 1.40
+AnimationStateMachine.set1pAnimationSpeed Ub_LieFireM25Sniper 10.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieFireEndM25Sniper 1.40
+AnimationStateMachine.set1pAnimationSpeed Ub_IdleM25Sniper1 0.52
+AnimationStateMachine.set1pAnimationSpeed Ub_IdleM25Sniper2 0.39
+AnimationStateMachine.set1pAnimationSpeed Ub_IdleM25Sniper3 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdleM25Sniper1 0.52
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdleM25Sniper2 0.39
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdleM25Sniper3 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchM25Sniper 0.33
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchTurnM25Sniper 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchForwardM25Sniper 0.86
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchBackwardM25Sniper 0.86
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchStrafeLeftM25Sniper 0.86
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchStrafeRightM25Sniper 0.86
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchToLieM25Sniper 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieToCrouchM25Sniper 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieToStandM25Sniper 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieM25Sniper 0.20
+AnimationStateMachine.set1pAnimationSpeed Ub_LieForwardM25Sniper 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieBackwardM25Sniper 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieTurnLeftM25Sniper 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieTurnRightM25Sniper 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieStrafeLeftM25Sniper 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieStrafeRightM25Sniper 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_RunStandToLieM25Sniper 1.50
+AnimationStateMachine.set1pAnimationSpeed Ub_StandReloadM25Sniper 0.21
+AnimationStateMachine.set1pAnimationSpeed Ub_LieReloadM25Sniper 0.21
+AnimationStateMachine.set1pAnimationSpeed Ub_StandRaiseWeaponM25Sniper 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchRaiseWeaponM25Sniper 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieRaiseWeaponM25Sniper 1.00
+
+rem *****M25Sniper 3rd Person Animation Tweaking
+AnimationStateMachine.set3pAnimationSpeed Ub_StandM25Sniper 0.60
+AnimationStateMachine.set3pAnimationSpeed Ub_TurnM25Sniper 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_StandAimM25Sniper 0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_WalkForwardM25Sniper 1.0
+AnimationStateMachine.set3pAnimationSpeed Ub_WalkBackwardM25Sniper -1.0
+AnimationStateMachine.set3pAnimationSpeed Ub_RunForwardM25Sniper 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_RunBackwardM25Sniper -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_StrafeLeftM25Sniper 1.30
+AnimationStateMachine.set3pAnimationSpeed Ub_StrafeRightM25Sniper 1.30
+AnimationStateMachine.set3pAnimationSpeed Ub_StandJumpM25Sniper 1.10
+AnimationStateMachine.set3pAnimationSpeed Ub_RunJumpM25Sniper 1.22
+AnimationStateMachine.set3pAnimationSpeed Ub_FireM25Sniper 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_FireEndM25Sniper 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieFireM25Sniper 5.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieFireEndM25Sniper 2.14
+AnimationStateMachine.set3pAnimationSpeed Ub_IdleM25Sniper1 0.50
+AnimationStateMachine.set3pAnimationSpeed Ub_IdleM25Sniper2 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_IdleM25Sniper3 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdleM25Sniper1 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdleM25Sniper2 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdleM25Sniper3 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchM25Sniper 0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchTurnM25Sniper 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchForwardM25Sniper 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchBackwardM25Sniper -1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchStrafeLeftM25Sniper 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchStrafeRightM25Sniper 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchToLieM25Sniper 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_LieToCrouchM25Sniper -2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieToStandM25Sniper -3.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieM25Sniper 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieForwardM25Sniper 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieBackwardM25Sniper -0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_LieTurnLeftM25Sniper 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieTurnRightM25Sniper 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieStrafeLeftM25Sniper 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieStrafeRightM25Sniper 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_RunStandToLieM25Sniper 1.40
+AnimationStateMachine.set3pAnimationSpeed Ub_StandReloadM25Sniper 0.47
+AnimationStateMachine.set3pAnimationSpeed Ub_LieReloadM25Sniper 0.53
+AnimationStateMachine.set3pAnimationSpeed Ub_StandRaiseWeaponM25Sniper -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchRaiseWeaponM25Sniper -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_LieRaiseWeaponM25Sniper -1.60
+
+rem *****M25Sniper Misc. Animation Tweaks
+AnimationStateMachine.set3pAnimationSpeed WeaponReloadM25Sniper 0.21
+
+AnimationStateMachine.setActiveState Ub_FireM25Sniper 
+AnimationStateMachine.setCameraShakePitch 0 2.0 10
+AnimationStateMachine.setCameraShakeFadeOut 0 4.0
+AnimationStateMachine.setCameraShakePitch 1 0.1 1.0
+AnimationStateMachine.setCameraShakeYaw 1 -0.03 2.3
+
+AnimationStateMachine.setActiveState Ub_LieFireM25Sniper 
+AnimationStateMachine.setCameraShakePitch 0 2.0 10
+AnimationStateMachine.setCameraShakeFadeOut 0 4.0
+AnimationStateMachine.setCameraShakePitch 1 0.1 1.0
+AnimationStateMachine.setCameraShakeYaw 1 -0.03 2.3
+
+rem *****************************************************************
+rem ***  tabuk
+rem *****************************************************************
+rem *****TabukSniper 1st Person Animation Tweaks
+
+AnimationStateMachine.set1pAnimationSpeed Ub_StandTabukSniper 0.20
+AnimationStateMachine.set1pAnimationSpeed Ub_TurnTabukSniper 0.70
+AnimationStateMachine.set1pAnimationSpeed Ub_StandAimTabukSniper 0.33
+AnimationStateMachine.set1pAnimationSpeed Ub_WalkForwardTabukSniper 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_WalkBackwardTabukSniper 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_RunForwardTabukSniper 1.40
+AnimationStateMachine.set1pAnimationSpeed Ub_RunBackwardTabukSniper 1.36
+AnimationStateMachine.set1pAnimationSpeed Ub_StrafeLeftTabukSniper 1.40
+AnimationStateMachine.set1pAnimationSpeed Ub_StrafeRightTabukSniper 1.35
+AnimationStateMachine.set1pAnimationSpeed Ub_StandJumpTabukSniper 0.40
+AnimationStateMachine.set1pAnimationSpeed Ub_RunJumpTabukSniper 1.20
+AnimationStateMachine.set1pAnimationSpeed Ub_FireTabukSniper 10.00
+AnimationStateMachine.set1pAnimationSpeed Ub_FireEndTabukSniper 1.40
+AnimationStateMachine.set1pAnimationSpeed Ub_LieFireTabukSniper 10.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieFireEndTabukSniper 1.40
+AnimationStateMachine.set1pAnimationSpeed Ub_IdleTabukSniper1 0.52
+AnimationStateMachine.set1pAnimationSpeed Ub_IdleTabukSniper2 0.39
+AnimationStateMachine.set1pAnimationSpeed Ub_IdleTabukSniper3 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdleTabukSniper1 0.52
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdleTabukSniper2 0.39
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdleTabukSniper3 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchTabukSniper 0.33
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchTurnTabukSniper 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchForwardTabukSniper 0.86
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchBackwardTabukSniper 0.86
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchStrafeLeftTabukSniper 0.86
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchStrafeRightTabukSniper 0.86
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchToLieTabukSniper 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieToCrouchTabukSniper 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieToStandTabukSniper 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieTabukSniper 0.20
+AnimationStateMachine.set1pAnimationSpeed Ub_LieForwardTabukSniper 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieBackwardTabukSniper 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieTurnLeftTabukSniper 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieTurnRightTabukSniper 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieStrafeLeftTabukSniper 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieStrafeRightTabukSniper 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_RunStandToLieTabukSniper 1.50
+AnimationStateMachine.set1pAnimationSpeed Ub_StandReloadTabukSniper 0.21
+AnimationStateMachine.set1pAnimationSpeed Ub_LieReloadTabukSniper 0.21
+AnimationStateMachine.set1pAnimationSpeed Ub_StandRaiseWeaponTabukSniper 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchRaiseWeaponTabukSniper 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieRaiseWeaponTabukSniper 1.00
+
+rem *****TabukSniper 3rd Person Animation Tweaking
+AnimationStateMachine.set3pAnimationSpeed Ub_StandTabukSniper 0.60
+AnimationStateMachine.set3pAnimationSpeed Ub_TurnTabukSniper 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_StandAimTabukSniper 0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_WalkForwardTabukSniper 1.0
+AnimationStateMachine.set3pAnimationSpeed Ub_WalkBackwardTabukSniper -1.0
+AnimationStateMachine.set3pAnimationSpeed Ub_RunForwardTabukSniper 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_RunBackwardTabukSniper -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_StrafeLeftTabukSniper 1.30
+AnimationStateMachine.set3pAnimationSpeed Ub_StrafeRightTabukSniper 1.30
+AnimationStateMachine.set3pAnimationSpeed Ub_StandJumpTabukSniper 1.10
+AnimationStateMachine.set3pAnimationSpeed Ub_RunJumpTabukSniper 1.22
+AnimationStateMachine.set3pAnimationSpeed Ub_FireTabukSniper 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_FireEndTabukSniper 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieFireTabukSniper 5.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieFireEndTabukSniper 2.14
+AnimationStateMachine.set3pAnimationSpeed Ub_IdleTabukSniper1 0.50
+AnimationStateMachine.set3pAnimationSpeed Ub_IdleTabukSniper2 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_IdleTabukSniper3 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdleTabukSniper1 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdleTabukSniper2 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdleTabukSniper3 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchTabukSniper 0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchTurnTabukSniper 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchForwardTabukSniper 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchBackwardTabukSniper -1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchStrafeLeftTabukSniper 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchStrafeRightTabukSniper 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchToLieTabukSniper 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_LieToCrouchTabukSniper -2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieToStandTabukSniper -3.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieTabukSniper 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieForwardTabukSniper 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieBackwardTabukSniper -0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_LieTurnLeftTabukSniper 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieTurnRightTabukSniper 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieStrafeLeftTabukSniper 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieStrafeRightTabukSniper 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_RunStandToLieTabukSniper 1.40
+AnimationStateMachine.set3pAnimationSpeed Ub_StandReloadTabukSniper 0.47
+AnimationStateMachine.set3pAnimationSpeed Ub_LieReloadTabukSniper 0.53
+AnimationStateMachine.set3pAnimationSpeed Ub_StandRaiseWeaponTabukSniper -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchRaiseWeaponTabukSniper -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_LieRaiseWeaponTabukSniper -1.60
+
+rem *****TabukSniper Misc. Animation Tweaks
+AnimationStateMachine.set3pAnimationSpeed WeaponReloadTabukSniper 0.21
+
+AnimationStateMachine.setActiveState Ub_FireTabukSniper 
+AnimationStateMachine.setCameraShakePitch 0 2.0 10
+AnimationStateMachine.setCameraShakeFadeOut 0 4.0
+AnimationStateMachine.setCameraShakePitch 1 0.1 1.0
+AnimationStateMachine.setCameraShakeYaw 1 -0.03 2.3
+
+AnimationStateMachine.setActiveState Ub_LieFireTabukSniper 
+AnimationStateMachine.setCameraShakePitch 0 2.0 10
+AnimationStateMachine.setCameraShakeFadeOut 0 4.0
+AnimationStateMachine.setCameraShakePitch 1 0.1 1.0
+AnimationStateMachine.setCameraShakeYaw 1 -0.03 2.3
+
+rem *****************************************************************
+rem *** m14
+rem *****************************************************************
+rem *****M14 1st Person Animation Tweaks
+AnimationStateMachine.set1pAnimationSpeed Ub_StandM14 0.20
+AnimationStateMachine.set1pAnimationSpeed Ub_TurnM14 0.70
+AnimationStateMachine.set1pAnimationSpeed Ub_StandAimM14 0.33
+AnimationStateMachine.set1pAnimationSpeed Ub_WalkForwardM14 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_WalkBackwardM14 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_RunForwardM14 1.40
+AnimationStateMachine.set1pAnimationSpeed Ub_RunBackwardM14 1.36
+AnimationStateMachine.set1pAnimationSpeed Ub_StrafeLeftM14 1.40
+AnimationStateMachine.set1pAnimationSpeed Ub_StrafeRightM14 1.35
+AnimationStateMachine.set1pAnimationSpeed Ub_StandJumpM14 0.40
+AnimationStateMachine.set1pAnimationSpeed Ub_RunJumpM14 1.20
+AnimationStateMachine.set1pAnimationSpeed Ub_FireM14 10.00
+AnimationStateMachine.set1pAnimationSpeed Ub_FireEndM14 1.40
+AnimationStateMachine.set1pAnimationSpeed Ub_LieFireM14 10.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieFireEndM14 1.40
+AnimationStateMachine.set1pAnimationSpeed Ub_IdleM141 0.52
+AnimationStateMachine.set1pAnimationSpeed Ub_IdleM142 0.39
+AnimationStateMachine.set1pAnimationSpeed Ub_IdleM143 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdleM141 0.52
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdleM142 0.39
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdleM143 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchM14 0.33
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchTurnM14 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchForwardM14 0.86
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchBackwardM14 0.86
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchStrafeLeftM14 0.86
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchStrafeRightM14 0.86
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchToLieM14 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieToCrouchM14 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieToStandM14 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieM14 0.20
+AnimationStateMachine.set1pAnimationSpeed Ub_LieForwardM14 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieBackwardM14 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieTurnLeftM14 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieTurnRightM14 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieStrafeLeftM14 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieStrafeRightM14 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_RunStandToLieM14 1.50
+AnimationStateMachine.set1pAnimationSpeed Ub_StandReloadM14 0.21
+AnimationStateMachine.set1pAnimationSpeed Ub_LieReloadM14 0.21
+AnimationStateMachine.set1pAnimationSpeed Ub_StandRaiseWeaponM14 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchRaiseWeaponM14 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieRaiseWeaponM14 1.00
+
+rem *****M14 3rd Person Animation Tweaking
+AnimationStateMachine.set3pAnimationSpeed Ub_StandM14 0.60
+AnimationStateMachine.set3pAnimationSpeed Ub_TurnM14 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_StandAimM14 0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_WalkForwardM14 1.0
+AnimationStateMachine.set3pAnimationSpeed Ub_WalkBackwardM14 -1.0
+AnimationStateMachine.set3pAnimationSpeed Ub_RunForwardM14 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_RunBackwardM14 -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_StrafeLeftM14 1.30
+AnimationStateMachine.set3pAnimationSpeed Ub_StrafeRightM14 1.30
+AnimationStateMachine.set3pAnimationSpeed Ub_StandJumpM14 1.10
+AnimationStateMachine.set3pAnimationSpeed Ub_RunJumpM14 1.22
+AnimationStateMachine.set3pAnimationSpeed Ub_FireM14 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_FireEndM14 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieFireM14 5.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieFireEndM14 2.14
+AnimationStateMachine.set3pAnimationSpeed Ub_IdleM141 0.50
+AnimationStateMachine.set3pAnimationSpeed Ub_IdleM142 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_IdleM143 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdleM141 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdleM142 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdleM143 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchM14 0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchTurnM14 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchForwardM14 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchBackwardM14 -1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchStrafeLeftM14 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchStrafeRightM14 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchToLieM14 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_LieToCrouchM14 -2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieToStandM14 -3.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieM14 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieForwardM14 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieBackwardM14 -0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_LieTurnLeftM14 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieTurnRightM14 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieStrafeLeftM14 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieStrafeRightM14 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_RunStandToLieM14 1.40
+AnimationStateMachine.set3pAnimationSpeed Ub_StandReloadM14 0.47
+AnimationStateMachine.set3pAnimationSpeed Ub_LieReloadM14 0.53
+AnimationStateMachine.set3pAnimationSpeed Ub_StandRaiseWeaponM14 -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchRaiseWeaponM14 -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_LieRaiseWeaponM14 -1.60
+
+rem *****M14 Misc. Animation Tweaks
+AnimationStateMachine.set3pAnimationSpeed WeaponReloadM14 0.21
+
+AnimationStateMachine.setActiveState Ub_FireM14 
+AnimationStateMachine.setCameraShakePitch 0 2.0 10
+AnimationStateMachine.setCameraShakeFadeOut 0 4.0
+AnimationStateMachine.setCameraShakePitch 1 0.1 1.0
+AnimationStateMachine.setCameraShakeYaw 1 -0.03 2.3
+
+AnimationStateMachine.setActiveState Ub_LieFireM14 
+AnimationStateMachine.setCameraShakePitch 0 2.0 10
+AnimationStateMachine.setCameraShakeFadeOut 0 4.0
+AnimationStateMachine.setCameraShakePitch 1 0.1 1.0
+AnimationStateMachine.setCameraShakeYaw 1 -0.03 2.3
+
+rem *****************************************************************
+rem *** dragunov
+rem *****************************************************************
+rem *****Dragunov 1st Person Animation Tweaks
+
+AnimationStateMachine.set1pAnimationSpeed Ub_StandDragunov 0.20
+AnimationStateMachine.set1pAnimationSpeed Ub_TurnDragunov 0.70
+AnimationStateMachine.set1pAnimationSpeed Ub_StandAimDragunov 0.33
+AnimationStateMachine.set1pAnimationSpeed Ub_WalkForwardDragunov 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_WalkBackwardDragunov 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_RunForwardDragunov 1.40
+AnimationStateMachine.set1pAnimationSpeed Ub_RunBackwardDragunov 1.36
+AnimationStateMachine.set1pAnimationSpeed Ub_StrafeLeftDragunov 1.40
+AnimationStateMachine.set1pAnimationSpeed Ub_StrafeRightDragunov 1.35
+AnimationStateMachine.set1pAnimationSpeed Ub_StandJumpDragunov 0.40
+AnimationStateMachine.set1pAnimationSpeed Ub_RunJumpDragunov 1.20
+AnimationStateMachine.set1pAnimationSpeed Ub_FireDragunov 10.00
+AnimationStateMachine.set1pAnimationSpeed Ub_FireEndDragunov 1.40
+AnimationStateMachine.set1pAnimationSpeed Ub_LieFireDragunov 10.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieFireEndDragunov 1.40
+AnimationStateMachine.set1pAnimationSpeed Ub_IdleDragunov1 0.52
+AnimationStateMachine.set1pAnimationSpeed Ub_IdleDragunov2 0.39
+AnimationStateMachine.set1pAnimationSpeed Ub_IdleDragunov3 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdleDragunov1 0.52
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdleDragunov2 0.39
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdleDragunov3 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchDragunov 0.33
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchTurnDragunov 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchForwardDragunov 0.86
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchBackwardDragunov 0.86
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchStrafeLeftDragunov 0.86
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchStrafeRightDragunov 0.86
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchToLieDragunov 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieToCrouchDragunov 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieToStandDragunov 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieDragunov 0.20
+AnimationStateMachine.set1pAnimationSpeed Ub_LieForwardDragunov 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieBackwardDragunov 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieTurnLeftDragunov 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieTurnRightDragunov 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieStrafeLeftDragunov 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieStrafeRightDragunov 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_RunStandToLieDragunov 1.50
+AnimationStateMachine.set1pAnimationSpeed Ub_StandReloadDragunov 0.21
+AnimationStateMachine.set1pAnimationSpeed Ub_LieReloadDragunov 0.21
+AnimationStateMachine.set1pAnimationSpeed Ub_StandRaiseWeaponDragunov 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchRaiseWeaponDragunov 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieRaiseWeaponDragunov 1.00
+
+rem *****Dragunov 3rd Person Animation Tweaking
+AnimationStateMachine.set3pAnimationSpeed Ub_StandDragunov 0.60
+AnimationStateMachine.set3pAnimationSpeed Ub_TurnDragunov 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_StandAimDragunov 0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_WalkForwardDragunov 1.0
+AnimationStateMachine.set3pAnimationSpeed Ub_WalkBackwardDragunov -1.0
+AnimationStateMachine.set3pAnimationSpeed Ub_RunForwardDragunov 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_RunBackwardDragunov -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_StrafeLeftDragunov 1.30
+AnimationStateMachine.set3pAnimationSpeed Ub_StrafeRightDragunov 1.30
+AnimationStateMachine.set3pAnimationSpeed Ub_StandJumpDragunov 1.10
+AnimationStateMachine.set3pAnimationSpeed Ub_RunJumpDragunov 1.22
+AnimationStateMachine.set3pAnimationSpeed Ub_FireDragunov 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_FireEndDragunov 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieFireDragunov 5.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieFireEndDragunov 2.14
+AnimationStateMachine.set3pAnimationSpeed Ub_IdleDragunov1 0.50
+AnimationStateMachine.set3pAnimationSpeed Ub_IdleDragunov2 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_IdleDragunov3 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdleDragunov1 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdleDragunov2 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdleDragunov3 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchDragunov 0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchTurnDragunov 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchForwardDragunov 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchBackwardDragunov -1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchStrafeLeftDragunov 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchStrafeRightDragunov 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchToLieDragunov 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_LieToCrouchDragunov -2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieToStandDragunov -3.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieDragunov 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieForwardDragunov 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieBackwardDragunov -0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_LieTurnLeftDragunov 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieTurnRightDragunov 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieStrafeLeftDragunov 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieStrafeRightDragunov 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_RunStandToLieDragunov 1.40
+AnimationStateMachine.set3pAnimationSpeed Ub_StandReloadDragunov 0.47
+AnimationStateMachine.set3pAnimationSpeed Ub_LieReloadDragunov 0.53
+AnimationStateMachine.set3pAnimationSpeed Ub_StandRaiseWeaponDragunov -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchRaiseWeaponDragunov -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_LieRaiseWeaponDragunov -1.60
+
+rem *****Dragunov Misc. Animation Tweaks
+AnimationStateMachine.set3pAnimationSpeed WeaponReloadDragunov 0.21
+
+AnimationStateMachine.setActiveState Ub_FireDragunov 
+AnimationStateMachine.setCameraShakePitch 0 2.0 10
+AnimationStateMachine.setCameraShakeFadeOut 0 4.0
+AnimationStateMachine.setCameraShakePitch 1 0.1 1.0
+AnimationStateMachine.setCameraShakeYaw 1 -0.03 2.3
+
+AnimationStateMachine.setActiveState Ub_LieFireDragunov 
+AnimationStateMachine.setCameraShakePitch 0 2.0 10
+AnimationStateMachine.setCameraShakeFadeOut 0 4.0
+AnimationStateMachine.setCameraShakePitch 1 0.1 1.0
+AnimationStateMachine.setCameraShakeYaw 1 -0.03 2.3
+
+rem *****************************************************************
+rem *** ak74
+rem *****************************************************************
+rem *****AK74 1st Person Animation Tweaks
+
+AnimationStateMachine.set1pAnimationSpeed Ub_StandAK74 0.20
+AnimationStateMachine.set1pAnimationSpeed Ub_TurnAK74 0.70
+AnimationStateMachine.set1pAnimationSpeed Ub_StandAimAK74 0.33
+AnimationStateMachine.set1pAnimationSpeed Ub_WalkForwardAK74 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_WalkBackwardAK74 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_RunForwardAK74 1.40
+AnimationStateMachine.set1pAnimationSpeed Ub_RunBackwardAK74 1.36
+AnimationStateMachine.set1pAnimationSpeed Ub_StrafeLeftAK74 1.40
+AnimationStateMachine.set1pAnimationSpeed Ub_StrafeRightAK74 1.35
+AnimationStateMachine.set1pAnimationSpeed Ub_StandJumpAK74 0.40
+AnimationStateMachine.set1pAnimationSpeed Ub_RunJumpAK74 1.20
+AnimationStateMachine.set1pAnimationSpeed Ub_FireAK74 10.00
+AnimationStateMachine.set1pAnimationSpeed Ub_FireEndAK74 1.40
+AnimationStateMachine.set1pAnimationSpeed Ub_LieFireAK74 10.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieFireEndAK74 1.40
+AnimationStateMachine.set1pAnimationSpeed Ub_IdleAK741 0.52
+AnimationStateMachine.set1pAnimationSpeed Ub_IdleAK742 0.39
+AnimationStateMachine.set1pAnimationSpeed Ub_IdleAK743 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdleAK741 0.52
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdleAK742 0.39
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdleAK743 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchAK74 0.33
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchTurnAK74 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchForwardAK74 0.86
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchBackwardAK74 0.86
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchStrafeLeftAK74 0.86
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchStrafeRightAK74 0.86
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchToLieAK74 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieToCrouchAK74 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieToStandAK74 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieAK74 0.20
+AnimationStateMachine.set1pAnimationSpeed Ub_LieForwardAK74 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieBackwardAK74 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieTurnLeftAK74 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieTurnRightAK74 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieStrafeLeftAK74 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieStrafeRightAK74 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_RunStandToLieAK74 1.50
+AnimationStateMachine.set1pAnimationSpeed Ub_StandReloadAK74 0.21
+AnimationStateMachine.set1pAnimationSpeed Ub_LieReloadAK74 0.21
+AnimationStateMachine.set1pAnimationSpeed Ub_StandRaiseWeaponAK74 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchRaiseWeaponAK74 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieRaiseWeaponAK74 1.00
+
+rem *****AK74 3rd Person Animation Tweaking
+AnimationStateMachine.set3pAnimationSpeed Ub_StandAK74 0.60
+AnimationStateMachine.set3pAnimationSpeed Ub_TurnAK74 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_StandAimAK74 0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_WalkForwardAK74 1.0
+AnimationStateMachine.set3pAnimationSpeed Ub_WalkBackwardAK74 -1.0
+AnimationStateMachine.set3pAnimationSpeed Ub_RunForwardAK74 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_RunBackwardAK74 -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_StrafeLeftAK74 1.30
+AnimationStateMachine.set3pAnimationSpeed Ub_StrafeRightAK74 1.30
+AnimationStateMachine.set3pAnimationSpeed Ub_StandJumpAK74 1.10
+AnimationStateMachine.set3pAnimationSpeed Ub_RunJumpAK74 1.22
+AnimationStateMachine.set3pAnimationSpeed Ub_FireAK74 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_FireEndAK74 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieFireAK74 5.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieFireEndAK74 2.14
+AnimationStateMachine.set3pAnimationSpeed Ub_IdleAK741 0.50
+AnimationStateMachine.set3pAnimationSpeed Ub_IdleAK742 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_IdleAK743 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdleAK741 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdleAK742 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdleAK743 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchAK74 0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchTurnAK74 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchForwardAK74 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchBackwardAK74 -1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchStrafeLeftAK74 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchStrafeRightAK74 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchToLieAK74 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_LieToCrouchAK74 -2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieToStandAK74 -3.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieAK74 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieForwardAK74 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieBackwardAK74 -0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_LieTurnLeftAK74 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieTurnRightAK74 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieStrafeLeftAK74 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieStrafeRightAK74 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_RunStandToLieAK74 1.40
+AnimationStateMachine.set3pAnimationSpeed Ub_StandReloadAK74 0.47
+AnimationStateMachine.set3pAnimationSpeed Ub_LieReloadAK74 0.53
+AnimationStateMachine.set3pAnimationSpeed Ub_StandRaiseWeaponAK74 -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchRaiseWeaponAK74 -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_LieRaiseWeaponAK74 -1.60
+
+rem *****AK74 Misc. Animation Tweaks
+AnimationStateMachine.set3pAnimationSpeed WeaponReloadAK74 0.21
+
+AnimationStateMachine.setactiveState Ub_FireAK74
+AnimationStateMachine.setCameraShakeRoll 0 0.5 800.0
+AnimationStateMachine.setCameraShakePitch 0 0.25 900.0
+AnimationStateMachine.setCameraShakeYaw 0 0.25 700.0
+AnimationStateMachine.setCameraShakeLeftRight 0 0.01 2000
+AnimationStateMachine.setCameraShakeInOut 0 0.05 2000
+
+AnimationStateMachine.setactiveState Ub_LieFireAK74
+AnimationStateMachine.setCameraShakeRoll 0 0.5 800.0
+AnimationStateMachine.setCameraShakePitch 0 0.25 900.0
+AnimationStateMachine.setCameraShakeYaw 0 0.25 700.0
+AnimationStateMachine.setCameraShakeLeftRight 0 0.01 2000
+AnimationStateMachine.setCameraShakeInOut 0 0.05 2000
+
+rem *****************************************************************
+rem *** ak74wscope
+rem *****************************************************************
+rem *****AK74_Scoped 1st Person Animation Tweaks
+
+AnimationStateMachine.set1pAnimationSpeed Ub_StandAK74_Scoped 0.20
+AnimationStateMachine.set1pAnimationSpeed Ub_TurnAK74_Scoped 0.70
+AnimationStateMachine.set1pAnimationSpeed Ub_StandAimAK74_Scoped 0.33
+AnimationStateMachine.set1pAnimationSpeed Ub_WalkForwardAK74_Scoped 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_WalkBackwardAK74_Scoped 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_RunForwardAK74_Scoped 1.40
+AnimationStateMachine.set1pAnimationSpeed Ub_RunBackwardAK74_Scoped 1.36
+AnimationStateMachine.set1pAnimationSpeed Ub_StrafeLeftAK74_Scoped 1.40
+AnimationStateMachine.set1pAnimationSpeed Ub_StrafeRightAK74_Scoped 1.35
+AnimationStateMachine.set1pAnimationSpeed Ub_StandJumpAK74_Scoped 0.40
+AnimationStateMachine.set1pAnimationSpeed Ub_RunJumpAK74_Scoped 1.20
+AnimationStateMachine.set1pAnimationSpeed Ub_FireAK74_Scoped 10.00
+AnimationStateMachine.set1pAnimationSpeed Ub_FireEndAK74_Scoped 1.40
+AnimationStateMachine.set1pAnimationSpeed Ub_LieFireAK74_Scoped 10.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieFireEndAK74_Scoped 1.40
+AnimationStateMachine.set1pAnimationSpeed Ub_IdleAK74_Scoped1 0.52
+AnimationStateMachine.set1pAnimationSpeed Ub_IdleAK74_Scoped2 0.39
+AnimationStateMachine.set1pAnimationSpeed Ub_IdleAK74_Scoped3 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdleAK74_Scoped1 0.52
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdleAK74_Scoped2 0.39
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdleAK74_Scoped3 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchAK74_Scoped 0.33
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchTurnAK74_Scoped 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchForwardAK74_Scoped 0.86
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchBackwardAK74_Scoped 0.86
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchStrafeLeftAK74_Scoped 0.86
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchStrafeRightAK74_Scoped 0.86
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchToLieAK74_Scoped 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieToCrouchAK74_Scoped 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieToStandAK74_Scoped 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieAK74_Scoped 0.20
+AnimationStateMachine.set1pAnimationSpeed Ub_LieForwardAK74_Scoped 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieBackwardAK74_Scoped 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieTurnLeftAK74_Scoped 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieTurnRightAK74_Scoped 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieStrafeLeftAK74_Scoped 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieStrafeRightAK74_Scoped 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_RunStandToLieAK74_Scoped 1.50
+AnimationStateMachine.set1pAnimationSpeed Ub_StandReloadAK74_Scoped 0.21
+AnimationStateMachine.set1pAnimationSpeed Ub_LieReloadAK74_Scoped 0.21
+AnimationStateMachine.set1pAnimationSpeed Ub_StandRaiseWeaponAK74_Scoped 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchRaiseWeaponAK74_Scoped 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieRaiseWeaponAK74_Scoped 1.00
+
+rem *****AK74_Scoped 3rd Person Animation Tweaking
+AnimationStateMachine.set3pAnimationSpeed Ub_StandAK74_Scoped 0.60
+AnimationStateMachine.set3pAnimationSpeed Ub_TurnAK74_Scoped 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_StandAimAK74_Scoped 0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_WalkForwardAK74_Scoped 1.0
+AnimationStateMachine.set3pAnimationSpeed Ub_WalkBackwardAK74_Scoped -1.0
+AnimationStateMachine.set3pAnimationSpeed Ub_RunForwardAK74_Scoped 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_RunBackwardAK74_Scoped -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_StrafeLeftAK74_Scoped 1.30
+AnimationStateMachine.set3pAnimationSpeed Ub_StrafeRightAK74_Scoped 1.30
+AnimationStateMachine.set3pAnimationSpeed Ub_StandJumpAK74_Scoped 1.10
+AnimationStateMachine.set3pAnimationSpeed Ub_RunJumpAK74_Scoped 1.22
+AnimationStateMachine.set3pAnimationSpeed Ub_FireAK74_Scoped 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_FireEndAK74_Scoped 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieFireAK74_Scoped 5.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieFireEndAK74_Scoped 2.14
+AnimationStateMachine.set3pAnimationSpeed Ub_IdleAK74_Scoped1 0.50
+AnimationStateMachine.set3pAnimationSpeed Ub_IdleAK74_Scoped2 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_IdleAK74_Scoped3 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdleAK74_Scoped1 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdleAK74_Scoped2 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdleAK74_Scoped3 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchAK74_Scoped 0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchTurnAK74_Scoped 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchForwardAK74_Scoped 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchBackwardAK74_Scoped -1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchStrafeLeftAK74_Scoped 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchStrafeRightAK74_Scoped 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchToLieAK74_Scoped 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_LieToCrouchAK74_Scoped -2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieToStandAK74_Scoped -3.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieAK74_Scoped 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieForwardAK74_Scoped 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieBackwardAK74_Scoped -0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_LieTurnLeftAK74_Scoped 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieTurnRightAK74_Scoped 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieStrafeLeftAK74_Scoped 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieStrafeRightAK74_Scoped 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_RunStandToLieAK74_Scoped 1.40
+AnimationStateMachine.set3pAnimationSpeed Ub_StandReloadAK74_Scoped 0.47
+AnimationStateMachine.set3pAnimationSpeed Ub_LieReloadAK74_Scoped 0.53
+AnimationStateMachine.set3pAnimationSpeed Ub_StandRaiseWeaponAK74_Scoped -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchRaiseWeaponAK74_Scoped -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_LieRaiseWeaponAK74_Scoped -1.60
+
+rem *****AK74_Scoped Misc. Animation Tweaks
+AnimationStateMachine.set3pAnimationSpeed WeaponReloadAK74_Scoped 0.21
+
+AnimationStateMachine.setactiveState Ub_FireAK74_Scoped
+AnimationStateMachine.setCameraShakeRoll 0 0.5 800.0
+AnimationStateMachine.setCameraShakePitch 0 0.25 900.0
+AnimationStateMachine.setCameraShakeYaw 0 0.25 700.0
+AnimationStateMachine.setCameraShakeLeftRight 0 0.01 2000
+AnimationStateMachine.setCameraShakeInOut 0 0.05 2000
+
+AnimationStateMachine.setactiveState Ub_LieFireAK74_Scoped
+AnimationStateMachine.setCameraShakeRoll 0 0.5 800.0
+AnimationStateMachine.setCameraShakePitch 0 0.25 900.0
+AnimationStateMachine.setCameraShakeYaw 0 0.25 700.0
+AnimationStateMachine.setCameraShakeLeftRight 0 0.01 2000
+AnimationStateMachine.setCameraShakeInOut 0 0.05 2000
+
+rem *****************************************************************
+rem *** RPK
+rem *****************************************************************
+rem *****RPK 1st Person Animation Tweaks
+
+AnimationStateMachine.set1pAnimationSpeed Ub_StandRPK 0.20
+AnimationStateMachine.set1pAnimationSpeed Ub_TurnRPK 0.70
+AnimationStateMachine.set1pAnimationSpeed Ub_StandAimRPK 0.33
+AnimationStateMachine.set1pAnimationSpeed Ub_WalkForwardRPK 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_WalkBackwardRPK 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_RunForwardRPK 1.40
+AnimationStateMachine.set1pAnimationSpeed Ub_RunBackwardRPK 1.36
+AnimationStateMachine.set1pAnimationSpeed Ub_StrafeLeftRPK 1.40
+AnimationStateMachine.set1pAnimationSpeed Ub_StrafeRightRPK 1.35
+AnimationStateMachine.set1pAnimationSpeed Ub_StandJumpRPK 0.40
+AnimationStateMachine.set1pAnimationSpeed Ub_RunJumpRPK 1.20
+AnimationStateMachine.set1pAnimationSpeed Ub_FireRPK 10.00
+AnimationStateMachine.set1pAnimationSpeed Ub_FireEndRPK 1.40
+AnimationStateMachine.set1pAnimationSpeed Ub_LieFireRPK 10.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieFireEndRPK 1.40
+AnimationStateMachine.set1pAnimationSpeed Ub_IdleRPK1 0.52
+AnimationStateMachine.set1pAnimationSpeed Ub_IdleRPK2 0.39
+AnimationStateMachine.set1pAnimationSpeed Ub_IdleRPK3 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdleRPK1 0.52
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdleRPK2 0.39
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdleRPK3 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchRPK 0.33
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchTurnRPK 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchForwardRPK 0.86
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchBackwardRPK 0.86
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchStrafeLeftRPK 0.86
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchStrafeRightRPK 0.86
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchToLieRPK 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieToCrouchRPK 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieToStandRPK 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieRPK 0.20
+AnimationStateMachine.set1pAnimationSpeed Ub_LieForwardRPK 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieBackwardRPK 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieTurnLeftRPK 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieTurnRightRPK 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieStrafeLeftRPK 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieStrafeRightRPK 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_RunStandToLieRPK 1.50
+AnimationStateMachine.set1pAnimationSpeed Ub_StandReloadRPK 0.15
+AnimationStateMachine.set1pAnimationSpeed Ub_LieReloadRPK 0.15
+AnimationStateMachine.set1pAnimationSpeed Ub_StandRaiseWeaponRPK 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchRaiseWeaponRPK 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieRaiseWeaponRPK 1.00
+
+rem *****RPK 3rd Person Animation Tweaking
+AnimationStateMachine.set3pAnimationSpeed Ub_StandRPK 0.60
+AnimationStateMachine.set3pAnimationSpeed Ub_TurnRPK 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_StandAimRPK 0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_WalkForwardRPK 1.0
+AnimationStateMachine.set3pAnimationSpeed Ub_WalkBackwardRPK -1.0
+AnimationStateMachine.set3pAnimationSpeed Ub_RunForwardRPK 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_RunBackwardRPK -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_StrafeLeftRPK 1.30
+AnimationStateMachine.set3pAnimationSpeed Ub_StrafeRightRPK 1.30
+AnimationStateMachine.set3pAnimationSpeed Ub_StandJumpRPK 1.10
+AnimationStateMachine.set3pAnimationSpeed Ub_RunJumpRPK 1.22
+AnimationStateMachine.set3pAnimationSpeed Ub_FireRPK 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_FireEndRPK 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieFireRPK 5.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieFireEndRPK 2.14
+AnimationStateMachine.set3pAnimationSpeed Ub_IdleRPK1 0.50
+AnimationStateMachine.set3pAnimationSpeed Ub_IdleRPK2 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_IdleRPK3 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdleRPK1 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdleRPK2 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdleRPK3 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchRPK 0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchTurnRPK 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchForwardRPK 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchBackwardRPK -1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchStrafeLeftRPK 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchStrafeRightRPK 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchToLieRPK 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_LieToCrouchRPK -2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieToStandRPK -3.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieRPK 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieForwardRPK 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieBackwardRPK -0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_LieTurnLeftRPK 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieTurnRightRPK 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieStrafeLeftRPK 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieStrafeRightRPK 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_RunStandToLieRPK 1.40
+AnimationStateMachine.set3pAnimationSpeed Ub_StandReloadRPK 0.352
+AnimationStateMachine.set3pAnimationSpeed Ub_LieReloadRPK 0.397
+AnimationStateMachine.set3pAnimationSpeed Ub_StandRaiseWeaponRPK -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchRaiseWeaponRPK -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_LieRaiseWeaponRPK -1.60
+
+rem *****RPK Misc. Animation Tweaks
+AnimationStateMachine.set3pAnimationSpeed WeaponReloadRPK 0.1575
+
+
+rem *****************************************************************
+rem *** rpk74
+rem *****************************************************************
+rem *****RPK74 1st Person Animation Tweaks
+
+AnimationStateMachine.set1pAnimationSpeed Ub_StandRPK74 0.20
+AnimationStateMachine.set1pAnimationSpeed Ub_TurnRPK74 0.70
+AnimationStateMachine.set1pAnimationSpeed Ub_StandAimRPK74 0.33
+AnimationStateMachine.set1pAnimationSpeed Ub_WalkForwardRPK74 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_WalkBackwardRPK74 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_RunForwardRPK74 1.40
+AnimationStateMachine.set1pAnimationSpeed Ub_RunBackwardRPK74 1.36
+AnimationStateMachine.set1pAnimationSpeed Ub_StrafeLeftRPK74 1.40
+AnimationStateMachine.set1pAnimationSpeed Ub_StrafeRightRPK74 1.35
+AnimationStateMachine.set1pAnimationSpeed Ub_StandJumpRPK74 0.40
+AnimationStateMachine.set1pAnimationSpeed Ub_RunJumpRPK74 1.20
+AnimationStateMachine.set1pAnimationSpeed Ub_FireRPK74 10.00
+AnimationStateMachine.set1pAnimationSpeed Ub_FireEndRPK74 1.40
+AnimationStateMachine.set1pAnimationSpeed Ub_LieFireRPK74 10.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieFireEndRPK74 1.40
+AnimationStateMachine.set1pAnimationSpeed Ub_IdleRPK741 0.52
+AnimationStateMachine.set1pAnimationSpeed Ub_IdleRPK742 0.39
+AnimationStateMachine.set1pAnimationSpeed Ub_IdleRPK743 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdleRPK741 0.52
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdleRPK742 0.39
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdleRPK743 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchRPK74 0.33
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchTurnRPK74 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchForwardRPK74 0.86
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchBackwardRPK74 0.86
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchStrafeLeftRPK74 0.86
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchStrafeRightRPK74 0.86
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchToLieRPK74 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieToCrouchRPK74 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieToStandRPK74 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieRPK74 0.20
+AnimationStateMachine.set1pAnimationSpeed Ub_LieForwardRPK74 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieBackwardRPK74 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieTurnLeftRPK74 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieTurnRightRPK74 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieStrafeLeftRPK74 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieStrafeRightRPK74 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_RunStandToLieRPK74 1.50
+AnimationStateMachine.set1pAnimationSpeed Ub_StandReloadRPK74 0.21
+AnimationStateMachine.set1pAnimationSpeed Ub_LieReloadRPK74 0.21
+AnimationStateMachine.set1pAnimationSpeed Ub_StandRaiseWeaponRPK74 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchRaiseWeaponRPK74 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieRaiseWeaponRPK74 1.00
+
+rem *****RPK74 3rd Person Animation Tweaking
+AnimationStateMachine.set3pAnimationSpeed Ub_StandRPK74 0.60
+AnimationStateMachine.set3pAnimationSpeed Ub_TurnRPK74 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_StandAimRPK74 0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_WalkForwardRPK74 1.0
+AnimationStateMachine.set3pAnimationSpeed Ub_WalkBackwardRPK74 -1.0
+AnimationStateMachine.set3pAnimationSpeed Ub_RunForwardRPK74 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_RunBackwardRPK74 -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_StrafeLeftRPK74 1.30
+AnimationStateMachine.set3pAnimationSpeed Ub_StrafeRightRPK74 1.30
+AnimationStateMachine.set3pAnimationSpeed Ub_StandJumpRPK74 1.10
+AnimationStateMachine.set3pAnimationSpeed Ub_RunJumpRPK74 1.22
+AnimationStateMachine.set3pAnimationSpeed Ub_FireRPK74 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_FireEndRPK74 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieFireRPK74 5.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieFireEndRPK74 2.14
+AnimationStateMachine.set3pAnimationSpeed Ub_IdleRPK741 0.50
+AnimationStateMachine.set3pAnimationSpeed Ub_IdleRPK742 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_IdleRPK743 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdleRPK741 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdleRPK742 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdleRPK743 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchRPK74 0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchTurnRPK74 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchForwardRPK74 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchBackwardRPK74 -1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchStrafeLeftRPK74 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchStrafeRightRPK74 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchToLieRPK74 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_LieToCrouchRPK74 -2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieToStandRPK74 -3.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieRPK74 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieForwardRPK74 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieBackwardRPK74 -0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_LieTurnLeftRPK74 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieTurnRightRPK74 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieStrafeLeftRPK74 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieStrafeRightRPK74 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_RunStandToLieRPK74 1.40
+AnimationStateMachine.set3pAnimationSpeed Ub_StandReloadRPK74 0.47
+AnimationStateMachine.set3pAnimationSpeed Ub_LieReloadRPK74 0.53
+AnimationStateMachine.set3pAnimationSpeed Ub_StandRaiseWeaponRPK74 -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchRaiseWeaponRPK74 -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_LieRaiseWeaponRPK74 -1.60
+
+rem *****RPK74 Misc. Animation Tweaks
+AnimationStateMachine.set3pAnimationSpeed WeaponReloadRPK74 0.21
+
+
+rem *****************************************************************
+rem *** LSW
+rem *****************************************************************
+rem **********LSW 1st Person Animation Tweaks
+AnimationStateMachine.set1pAnimationSpeed Ub_StandLSW 0.20
+AnimationStateMachine.set1pAnimationSpeed Ub_TurnLSW 0.70
+AnimationStateMachine.set1pAnimationSpeed Ub_StandAimLSW 0.37
+AnimationStateMachine.set1pAnimationSpeed Ub_WalkForwardLSW 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_WalkBackwardLSW 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_RunForwardLSW 1.49
+AnimationStateMachine.set1pAnimationSpeed Ub_RunBackwardLSW 1.46
+AnimationStateMachine.set1pAnimationSpeed Ub_StrafeLeftLSW 1.47
+AnimationStateMachine.set1pAnimationSpeed Ub_StrafeRightLSW 1.45
+AnimationStateMachine.set1pAnimationSpeed Ub_StandJumpLSW 0.40
+AnimationStateMachine.set1pAnimationSpeed Ub_RunJumpLSW 1.20
+AnimationStateMachine.set1pAnimationSpeed Ub_FireLSW 3.77
+AnimationStateMachine.set1pAnimationSpeed Ub_FireEndLSW 1.04
+AnimationStateMachine.set1pAnimationSpeed Ub_LieFireLSW 3.77
+AnimationStateMachine.set1pAnimationSpeed Ub_LieFireEndLSW 1.04
+AnimationStateMachine.set1pAnimationSpeed Ub_IdleLSW1 0.20
+AnimationStateMachine.set1pAnimationSpeed Ub_IdleLSW2 0.51
+AnimationStateMachine.set1pAnimationSpeed Ub_IdleLSW3 0.41
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdleLSW1 0.20
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdleLSW2 0.71
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdleLSW3 0.41
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchLSW 0.44
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchTurnLSW 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchForwardLSW 0.95
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchBackwardLSW 0.95
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchStrafeLeftLSW 0.95
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchStrafeRightLSW 0.95
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchToLieLSW 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieToCrouchLSW 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieToStandLSW 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieLSW 0.44
+AnimationStateMachine.set1pAnimationSpeed Ub_LieForwardLSW 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieBackwardLSW 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieTurnLeftLSW 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieTurnRightLSW 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieStrafeLeftLSW 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieStrafeRightLSW 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_RunStandToLieLSW 1.50
+AnimationStateMachine.set1pAnimationSpeed Ub_StandReloadLSW 0.35
+AnimationStateMachine.set1pAnimationSpeed Ub_LieReloadLSW 0.28
+AnimationStateMachine.set1pAnimationSpeed Ub_StandRaiseWeaponLSW 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchRaiseWeaponLSW 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieRaiseWeaponLSW 1.00
+
+rem *****LSW 3rd Person Animation Tweaks
+AnimationStateMachine.set3pAnimationSpeed Ub_StandLSW 0.60
+AnimationStateMachine.set3pAnimationSpeed Ub_TurnLSW 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_StandAimLSW 0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_WalkForwardLSW 1.0
+AnimationStateMachine.set3pAnimationSpeed Ub_WalkBackwardLSW -1.0
+AnimationStateMachine.set3pAnimationSpeed Ub_RunForwardLSW 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_RunBackwardLSW -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_StrafeLeftLSW 1.30
+AnimationStateMachine.set3pAnimationSpeed Ub_StrafeRightLSW 1.30
+AnimationStateMachine.set3pAnimationSpeed Ub_StandJumpLSW 1.10
+AnimationStateMachine.set3pAnimationSpeed Ub_RunJumpLSW 1.22
+AnimationStateMachine.set3pAnimationSpeed Ub_FireLSW 5.00
+AnimationStateMachine.set3pAnimationSpeed Ub_FireEndLSW 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieFireLSW 5.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieFireEndLSW 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_IdleLSW1 0.50
+AnimationStateMachine.set3pAnimationSpeed Ub_IdleLSW2 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_IdleLSW3 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdleLSW1 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdleLSW2 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdleLSW3 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchLSW 0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchTurnLSW 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchForwardLSW 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchBackwardLSW -1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchStrafeLeftLSW 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchStrafeRightLSW 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchToLieLSW 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_LieToCrouchLSW -2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieToStandLSW -3.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieLSW 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieForwardLSW 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieBackwardLSW -0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_LieTurnLeftLSW 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieTurnRightLSW 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieStrafeLeftLSW 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieStrafeRightLSW 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_RunStandToLieLSW 1.40
+AnimationStateMachine.set3pAnimationSpeed Ub_StandReloadLSW 0.53
+AnimationStateMachine.set3pAnimationSpeed Ub_LieReloadLSW 0.55
+AnimationStateMachine.set3pAnimationSpeed Ub_StandRaiseWeaponLSW -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchRaiseWeaponLSW -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_LieRaiseWeaponLSW -1.60
+
+rem *****LSW Misc Animation Tweaks
+AnimationStateMachine.set3pAnimationSpeed WeaponReloadLSW 0.28
+
+
+rem *****************************************************************
+rem *** SA80
+rem *****************************************************************
+rem **********l85a1 1st Person Animation Tweaks
+AnimationStateMachine.set1pAnimationSpeed Ub_Standl85a1 0.20
+AnimationStateMachine.set1pAnimationSpeed Ub_Turnl85a1 0.70
+AnimationStateMachine.set1pAnimationSpeed Ub_StandAiml85a1 0.37
+AnimationStateMachine.set1pAnimationSpeed Ub_WalkForwardl85a1 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_WalkBackwardl85a1 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_RunForwardl85a1 1.49
+AnimationStateMachine.set1pAnimationSpeed Ub_RunBackwardl85a1 1.46
+AnimationStateMachine.set1pAnimationSpeed Ub_StrafeLeftl85a1 1.47
+AnimationStateMachine.set1pAnimationSpeed Ub_StrafeRightl85a1 1.45
+AnimationStateMachine.set1pAnimationSpeed Ub_StandJumpl85a1 0.40
+AnimationStateMachine.set1pAnimationSpeed Ub_RunJumpl85a1 1.20
+AnimationStateMachine.set1pAnimationSpeed Ub_Firel85a1 3.77
+AnimationStateMachine.set1pAnimationSpeed Ub_FireEndl85a1 1.04
+AnimationStateMachine.set1pAnimationSpeed Ub_LieFirel85a1 3.77
+AnimationStateMachine.set1pAnimationSpeed Ub_LieFireEndl85a1 1.04
+AnimationStateMachine.set1pAnimationSpeed Ub_Idlel85a11 0.20
+AnimationStateMachine.set1pAnimationSpeed Ub_Idlel85a12 0.51
+AnimationStateMachine.set1pAnimationSpeed Ub_Idlel85a13 0.41
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdlel85a11 0.20
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdlel85a12 0.71
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdlel85a13 0.41
+AnimationStateMachine.set1pAnimationSpeed Ub_Crouchl85a1 0.44
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchTurnl85a1 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchForwardl85a1 0.95
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchBackwardl85a1 0.95
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchStrafeLeftl85a1 0.95
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchStrafeRightl85a1 0.95
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchToLiel85a1 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieToCrouchl85a1 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieToStandl85a1 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_Liel85a1 0.44
+AnimationStateMachine.set1pAnimationSpeed Ub_LieForwardl85a1 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieBackwardl85a1 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieTurnLeftl85a1 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieTurnRightl85a1 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieStrafeLeftl85a1 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieStrafeRightl85a1 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_RunStandToLiel85a1 1.50
+AnimationStateMachine.set1pAnimationSpeed Ub_StandReloadl85a1 0.35
+AnimationStateMachine.set1pAnimationSpeed Ub_LieReloadl85a1 0.28
+AnimationStateMachine.set1pAnimationSpeed Ub_StandRaiseWeaponl85a1 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchRaiseWeaponl85a1 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieRaiseWeaponl85a1 1.00
+
+rem *****l85a1 3rd Person Animation Tweaks
+AnimationStateMachine.set3pAnimationSpeed Ub_Standl85a1 0.60
+AnimationStateMachine.set3pAnimationSpeed Ub_Turnl85a1 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_StandAiml85a1 0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_WalkForwardl85a1 1.0
+AnimationStateMachine.set3pAnimationSpeed Ub_WalkBackwardl85a1 -1.0
+AnimationStateMachine.set3pAnimationSpeed Ub_RunForwardl85a1 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_RunBackwardl85a1 -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_StrafeLeftl85a1 1.30
+AnimationStateMachine.set3pAnimationSpeed Ub_StrafeRightl85a1 1.30
+AnimationStateMachine.set3pAnimationSpeed Ub_StandJumpl85a1 1.10
+AnimationStateMachine.set3pAnimationSpeed Ub_RunJumpl85a1 1.22
+AnimationStateMachine.set3pAnimationSpeed Ub_Firel85a1 5.00
+AnimationStateMachine.set3pAnimationSpeed Ub_FireEndl85a1 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieFirel85a1 5.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieFireEndl85a1 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_Idlel85a11 0.50
+AnimationStateMachine.set3pAnimationSpeed Ub_Idlel85a12 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_Idlel85a13 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdlel85a11 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdlel85a12 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdlel85a13 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_Crouchl85a1 0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchTurnl85a1 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchForwardl85a1 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchBackwardl85a1 -1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchStrafeLeftl85a1 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchStrafeRightl85a1 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchToLiel85a1 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_LieToCrouchl85a1 -2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieToStandl85a1 -3.00
+AnimationStateMachine.set3pAnimationSpeed Ub_Liel85a1 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieForwardl85a1 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieBackwardl85a1 -0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_LieTurnLeftl85a1 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieTurnRightl85a1 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieStrafeLeftl85a1 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieStrafeRightl85a1 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_RunStandToLiel85a1 1.40
+AnimationStateMachine.set3pAnimationSpeed Ub_StandReloadl85a1 0.53
+AnimationStateMachine.set3pAnimationSpeed Ub_LieReloadl85a1 0.55
+AnimationStateMachine.set3pAnimationSpeed Ub_StandRaiseWeaponl85a1 -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchRaiseWeaponl85a1 -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_LieRaiseWeaponl85a1 -1.60
+
+rem *****l85a1 Misc Animation Tweaks
+AnimationStateMachine.set3pAnimationSpeed WeaponReloadl85a1 0.28
+
+rem sa80
+
+
+rem *****************************************************************
+rem *** L96
+rem *****************************************************************
+rem *****l96 1st Person Animation Tweaks
+
+AnimationStateMachine.set1pAnimationSpeed Ub_Standl96Sniper 0.29
+AnimationStateMachine.set1pAnimationSpeed Ub_Standl96 0.29
+AnimationStateMachine.set1pAnimationSpeed Ub_Turnl96Sniper 0.70
+AnimationStateMachine.set1pAnimationSpeed Ub_Turnl96 0.70
+AnimationStateMachine.set1pAnimationSpeed Ub_StandAiml96Sniper 0.36
+AnimationStateMachine.set1pAnimationSpeed Ub_StandAiml96 0.36
+AnimationStateMachine.set1pAnimationSpeed Ub_WalkForwardl96Sniper 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_WalkForwardl96 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_WalkBackwardl96Sniper 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_WalkBackwardl96 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_RunForwardl96Sniper 1.41
+AnimationStateMachine.set1pAnimationSpeed Ub_RunForwardl96 1.54
+AnimationStateMachine.set1pAnimationSpeed Ub_RunBackwardl96Sniper 1.54
+AnimationStateMachine.set1pAnimationSpeed Ub_RunBackwardl96 1.54
+AnimationStateMachine.set1pAnimationSpeed Ub_StrafeLeftl96Sniper 1.54
+AnimationStateMachine.set1pAnimationSpeed Ub_StrafeLeftl96 1.54
+AnimationStateMachine.set1pAnimationSpeed Ub_StrafeRightl96Sniper 1.54
+AnimationStateMachine.set1pAnimationSpeed Ub_StrafeRightl96 1.54
+AnimationStateMachine.set1pAnimationSpeed Ub_StandJumpl96Sniper 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_StandJumpl96 0.40
+AnimationStateMachine.set1pAnimationSpeed Ub_RunJumpl96Sniper 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_RunJumpl96 1.20
+AnimationStateMachine.set1pAnimationSpeed Ub_Firel96Sniper 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_Firel96 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieFirel96Sniper 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieFirel96 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_Idlel961 0.48
+AnimationStateMachine.set1pAnimationSpeed Ub_Idlel962 0.75
+AnimationStateMachine.set1pAnimationSpeed Ub_Idlel963 0.76
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdlel961 0.48
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdlel962 0.75
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdlel963 0.76
+AnimationStateMachine.set1pAnimationSpeed Ub_Crouchl96Sniper 0.36
+AnimationStateMachine.set1pAnimationSpeed Ub_Crouchl96 0.36
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchTurnl96Sniper 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchTurnl96 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchForwardl96Sniper 0.83
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchForwardl96 0.83
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchBackwardl96Sniper 0.83
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchBackwardl96 0.83
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchStrafeLeftl96Sniper 0.83
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchStrafeLeftl96 0.83
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchStrafeRightl96Sniper 0.83
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchStrafeRightl96 0.83
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchToLiel96 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieToCrouchl96 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieToStandl96 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_Liel96Sniper 0.36
+AnimationStateMachine.set1pAnimationSpeed Ub_Liel96 0.36
+AnimationStateMachine.set1pAnimationSpeed Ub_LieForwardl96Sniper 0.79
+AnimationStateMachine.set1pAnimationSpeed Ub_LieForwardl96 0.79
+AnimationStateMachine.set1pAnimationSpeed Ub_LieBackwardl96Sniper 0.79
+AnimationStateMachine.set1pAnimationSpeed Ub_LieBackwardl96 0.79
+AnimationStateMachine.set1pAnimationSpeed Ub_LieTurnLeftl96Sniper 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieTurnLeftl96 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieTurnRightl96Sniper 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieTurnRightl96 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieStrafeLeftl96Sniper 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieStrafeLeftl96 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieStrafeRightl96Sniper 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieStrafeRightl96 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_RunStandToLiel96 1.50
+AnimationStateMachine.set1pAnimationSpeed Ub_StandReloadl96Sniper 0.40
+AnimationStateMachine.set1pAnimationSpeed Ub_StandReloadl96 0.40
+AnimationStateMachine.set1pAnimationSpeed Ub_LieReloadl96Sniper 0.40
+AnimationStateMachine.set1pAnimationSpeed Ub_LieReloadl96 0.40
+AnimationStateMachine.set1pAnimationSpeed Ub_StandRaiseWeaponl96Sniper 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_StandRaiseWeaponl96 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchRaiseWeaponl96Sniper 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchRaiseWeaponl96 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieRaiseWeaponl96Sniper 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieRaiseWeaponl96 1.00
+
+rem *****l96 3rd Person Animation Tweaks
+
+AnimationStateMachine.set3pAnimationSpeed Ub_Standl96Sniper 0.60
+AnimationStateMachine.set3pAnimationSpeed Ub_Standl96 0.60
+AnimationStateMachine.set3pAnimationSpeed Ub_Turnl96Sniper 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_Turnl96 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_StandAiml96Sniper 0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_StandAiml96 0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_WalkForwardl96Sniper 1.0
+AnimationStateMachine.set3pAnimationSpeed Ub_WalkForwardl96 1.0
+AnimationStateMachine.set3pAnimationSpeed Ub_WalkBackwardl96Sniper -1.0
+AnimationStateMachine.set3pAnimationSpeed Ub_WalkBackwardl96 -1.0
+AnimationStateMachine.set3pAnimationSpeed Ub_RunForwardl96Sniper 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_RunForwardl96 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_RunBackwardl96Sniper -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_RunBackwardl96 -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_StrafeLeftl96Sniper 1.30
+AnimationStateMachine.set3pAnimationSpeed Ub_StrafeLeftl96 1.30
+AnimationStateMachine.set3pAnimationSpeed Ub_StrafeRightl96Sniper 1.30
+AnimationStateMachine.set3pAnimationSpeed Ub_StrafeRightl96 1.30
+AnimationStateMachine.set3pAnimationSpeed Ub_StandJumpl96Sniper 1.10
+AnimationStateMachine.set3pAnimationSpeed Ub_StandJumpl96 1.10
+AnimationStateMachine.set3pAnimationSpeed Ub_RunJumpl96Sniper 1.22
+AnimationStateMachine.set3pAnimationSpeed Ub_RunJumpl96 1.22
+AnimationStateMachine.set3pAnimationSpeed Ub_Firel96Sniper 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_Firel96 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieFirel96Sniper 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieFirel96 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_Idlel961 0.50
+AnimationStateMachine.set3pAnimationSpeed Ub_Idlel962 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_Idlel963 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdlel961 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdlel962 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdlel963 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_Crouchl96Sniper 0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_Crouchl96 0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchTurnl96Sniper 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchTurnl96 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchForwardl96Sniper 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchForwardl96 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchBackwardl96Sniper 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchBackwardl96 -1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchStrafeLeftl96Sniper 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchStrafeLeftl96 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchStrafeRightl96Sniper 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchStrafeRightl96 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchToLiel96 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchToLiel96Sniper 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_LieToCrouchl96 -2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieToCrouchl96Sniper -2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieToStandl96 -3.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieToStandl96Sniper -3.00
+AnimationStateMachine.set3pAnimationSpeed Ub_Liel96Sniper 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_Liel96 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieForwardl96Sniper 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieForwardl96 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieBackwardl96Sniper -0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_LieBackwardl96 -0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_LieTurnLeftl96Sniper 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieTurnLeftl96 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieTurnRightl96Sniper 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieTurnRightl96 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieStrafeLeftl96Sniper 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieStrafeLeftl96 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieStrafeRightl96Sniper 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieStrafeRightl96 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_RunStandToLiel96 1.40
+AnimationStateMachine.set3pAnimationSpeed Ub_StandReloadl96Sniper 0.52
+AnimationStateMachine.set3pAnimationSpeed Ub_StandReloadl96 0.52
+AnimationStateMachine.set3pAnimationSpeed Ub_LieReloadl96Sniper 0.52
+AnimationStateMachine.set3pAnimationSpeed Ub_LieReloadl96 0.52
+AnimationStateMachine.set3pAnimationSpeed Ub_StandRaiseWeaponl96Sniper -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_StandRaiseWeaponl96 -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchRaiseWeaponl96Sniper -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchRaiseWeaponl96 -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_LieRaiseWeaponl96Sniper -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_LieRaiseWeaponl96 -1.60
+
+rem *****l96 Misc. Animation Tweaks
+
+AnimationStateMachine.set3pAnimationSpeed WeaponReloadl96 0.40
+AnimationStateMachine.set3pAnimationSpeed WeaponReloadl96Sniper 0.40
+
+rem *****l96 Additional Tweaks
+AnimationStateMachine.setActiveState WeaponReloadl96
+AnimationStateMachine.copyState2 l96Sniper l96
+
+rem l96 - Trigger reload after fire
+rem AnimationStateMachine.setActiveState Ub_Firel96Sniper
+rem AnimationStateMachine.addTransitionWhenDone Ub_StandReloadl96Sniper
+rem AnimationStateMachine.setActiveState Ub_Firel96
+rem AnimationStateMachine.addTransitionWhenDone Ub_StandReloadl96
+rem AnimationStateMachine.setActiveState Ub_LieFirel96Sniper
+rem AnimationStateMachine.addTransitionWhenDone Ub_LieReloadl96Sniper
+rem AnimationStateMachine.setActiveState Ub_LieFirel96
+rem AnimationStateMachine.addTransitionWhenDone Ub_LieReloadl96
+
+rem *****l96 Normal shots
+
+AnimationStateMachine.setactiveState Ub_Firel96
+AnimationStateMachine.setCameraShakeRoll 0 0.25 800.0
+AnimationStateMachine.setCameraShakePitch 0 0.5 900.0
+AnimationStateMachine.setCameraShakeYaw 0 0.10 700.0
+AnimationStateMachine.setCameraShakeLeftRight 0 0.03 4000
+AnimationStateMachine.setCameraShakeInOut 0 3 3000
+AnimationStateMachine.setCameraShakeUpDown 0 0.08 3500
+AnimationStateMachine.setCameraShakeFadeOut 0 8
+
+AnimationStateMachine.setactiveState Ub_LieFirel96
+AnimationStateMachine.setCameraShakeRoll 0 0.25 800.0
+AnimationStateMachine.setCameraShakePitch 0 0.5 900.0
+AnimationStateMachine.setCameraShakeYaw 0 0.10 700.0
+AnimationStateMachine.setCameraShakeLeftRight 0 0.03 4000
+AnimationStateMachine.setCameraShakeInOut 0 3 3000
+AnimationStateMachine.setCameraShakeUpDown 0 0.08 3500
+AnimationStateMachine.setCameraShakeFadeOut 0 8
+
+rem *****l96 sniper shots
+
+AnimationStateMachine.setActiveState Ub_Firel96Sniper
+AnimationStateMachine.setCameraShakeRoll 0 0.25 800.0
+AnimationStateMachine.setCameraShakePitch 0 0.5 900.0
+AnimationStateMachine.setCameraShakeYaw 0 0.10 700.0
+AnimationStateMachine.setCameraShakeLeftRight 0 0.03 500
+AnimationStateMachine.setCameraShakeInOut 0 3 500
+AnimationStateMachine.setCameraShakeUpDown 0 0.08 500
+AnimationStateMachine.setCameraShakeFadeOut 0 2
+
+AnimationStateMachine.setActiveState Ub_LieFirel96Sniper
+AnimationStateMachine.setCameraShakePitch 0 2.0 10
+AnimationStateMachine.setCameraShakeFadeOut 0 4.0
+AnimationStateMachine.setCameraShakePitch 1 0.1 1.0
+AnimationStateMachine.setCameraShakeYaw 1 -0.03 2.3
+
+AnimationStateMachine.setActiveState Ub_StandAiml96Sniper
+AnimationStateMachine.clearAllIdles
+AnimationStateMachine.setCameraShakePitch 0 0.25 1.5
+AnimationStateMachine.setCameraShakeYaw 0 0.2 0.5
+AnimationStateMachine.setCameraShakeMinFactor 0 0.075
+AnimationStateMachine.setCameraShakeFadeOut 0 0.25
+
+AnimationStateMachine.setActiveState Ub_Crouchl96Sniper
+AnimationStateMachine.clearAllIdles
+AnimationStateMachine.setCameraShakePitch 0 0.20 1.5
+AnimationStateMachine.setCameraShakeYaw 0 0.15 0.5
+AnimationStateMachine.setCameraShakeMinFactor 0 0.075
+AnimationStateMachine.setCameraShakeFadeOut 0 0.25
+
+AnimationStateMachine.setActiveState Ub_Liel96Sniper
+AnimationStateMachine.clearAllIdles
+AnimationStateMachine.setCameraShakePitch 0 0.15 1.5
+AnimationStateMachine.setCameraShakeYaw 0 0.10 0.5
+AnimationStateMachine.setCameraShakeMinFactor 0 0.075
+AnimationStateMachine.setCameraShakeFadeOut 0 0.25
+
+
+rem *****************************************************************
+rem *** M72 LAW
+rem *****************************************************************
+rem *** M72 *** 1st Person Animation Tweaks ***
+AnimationStateMachine.set1pAnimationSpeed Ub_TurnM72 0.70
+AnimationStateMachine.set1pAnimationSpeed Ub_StandAimM72 0.38
+AnimationStateMachine.set1pAnimationSpeed Ub_WalkForwardM72 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_WalkBackwardM72 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_RunForwardM72 0.65
+AnimationStateMachine.set1pAnimationSpeed Ub_RunBackwardM72 0.74
+AnimationStateMachine.set1pAnimationSpeed Ub_StrafeLeftM72 0.76
+AnimationStateMachine.set1pAnimationSpeed Ub_StrafeRightM72 0.79
+AnimationStateMachine.set1pAnimationSpeed Ub_StandJumpM72 0.40
+AnimationStateMachine.set1pAnimationSpeed Ub_RunJumpM72 0.52
+AnimationStateMachine.set1pAnimationSpeed Ub_FireM72 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_LieFireM72 0.50
+rem AnimationStateMachine.set1pAnimationSpeed Ub_FireM72 1.00
+rem AnimationStateMachine.set1pAnimationSpeed Ub_LieFireM72 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_IdleM721 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_IdleM722 0.67
+AnimationStateMachine.set1pAnimationSpeed Ub_IdleM723 0.67
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdleM721 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdleM722 0.67
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdleM723 0.67
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchM72 0.38
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchTurnM72 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchForwardM72 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchBackwardM72 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchStrafeLeftM72 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchStrafeRightM72 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchToLieM72 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieToCrouchM72 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieToStandM72 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieM72 0.27
+AnimationStateMachine.set1pAnimationSpeed Ub_LieForwardM72 0.46
+AnimationStateMachine.set1pAnimationSpeed Ub_LieBackwardM72 0.44
+AnimationStateMachine.set1pAnimationSpeed Ub_LieTurnLeftM72 0.70
+AnimationStateMachine.set1pAnimationSpeed Ub_LieTurnRightM72 0.70
+AnimationStateMachine.set1pAnimationSpeed Ub_LieStrafeLeftM72 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieStrafeRightM72 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_RunStandToLieM72 1.50
+rem *** Reload animation same as raise(deploy) animation ***
+AnimationStateMachine.set1pAnimationSpeed Ub_StandReloadM72 0.35
+AnimationStateMachine.set1pAnimationSpeed Ub_LieReloadM72 0.35
+rem AnimationStateMachine.set1pAnimationSpeed Ub_StandReloadM72 0.18
+rem AnimationStateMachine.set1pAnimationSpeed Ub_LieReloadM72 0.18
+AnimationStateMachine.set1pAnimationSpeed Ub_StandRaiseWeaponM72 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchRaiseWeaponM72 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieRaiseWeaponM72 1.00
+
+rem *** M72 *** 3rd Person Animation Tweaks ***
+
+AnimationStateMachine.set3pAnimationSpeed Ub_StandM72 0.60
+AnimationStateMachine.set3pAnimationSpeed Ub_TurnM72 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_StandAimM72 0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_WalkForwardM72 1.0
+AnimationStateMachine.set3pAnimationSpeed Ub_WalkBackwardM72 -1.0
+AnimationStateMachine.set3pAnimationSpeed Ub_RunForwardM72 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_RunBackwardM72 -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_StrafeLeftM72 1.30
+AnimationStateMachine.set3pAnimationSpeed Ub_StrafeRightM72 1.30
+AnimationStateMachine.set3pAnimationSpeed Ub_StandJumpM72 1.10
+AnimationStateMachine.set3pAnimationSpeed Ub_RunJumpM72 1.22
+AnimationStateMachine.set3pAnimationSpeed Ub_FireM72 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieFireM72 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_IdleM721 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_IdleM722 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_IdleM723 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdleM721 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdleM722 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdleM723 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchM72 0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchTurnM72 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchForwardM72 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchBackwardM72 -1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchStrafeLeftM72 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchStrafeRightM72 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchToLieM72 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_LieToCrouchM72 -2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieToStandM72 -3.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieM72 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieForwardM72 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieBackwardM72 -0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_LieTurnLeftM72 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieTurnRightM72 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieStrafeLeftM72 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieStrafeRightM72 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_RunStandToLieM72 1.40
+rem AnimationStateMachine.set3pAnimationSpeed Ub_StandReloadM72 0.35
+rem AnimationStateMachine.set3pAnimationSpeed Ub_LieReloadM72 0.30
+AnimationStateMachine.set3pAnimationSpeed Ub_StandReloadM72 -0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_LieReloadM72 -0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_StandRaiseWeaponM72 -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchRaiseWeaponM72 -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_LieRaiseWeaponM72 -1.60
+
+
+rem *****************************************************************
+rem *** M40
+rem *****************************************************************
+
+AnimationStateMachine.set1pAnimationSpeed Ub_Standm40Sniper 0.1
+AnimationStateMachine.set1pAnimationSpeed Ub_Standm40 0.1
+AnimationStateMachine.set1pAnimationSpeed Ub_Turnm40Sniper 0.70
+AnimationStateMachine.set1pAnimationSpeed Ub_Turnm40 0.70
+AnimationStateMachine.set1pAnimationSpeed Ub_StandAimm40Sniper 0.1
+AnimationStateMachine.set1pAnimationSpeed Ub_StandAimm40 0.1
+AnimationStateMachine.set1pAnimationSpeed Ub_WalkForwardm40Sniper 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_WalkForwardm40 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_WalkBackwardm40Sniper 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_WalkBackwardm40 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_RunForwardm40Sniper 1.41
+AnimationStateMachine.set1pAnimationSpeed Ub_RunForwardm40 1.54
+AnimationStateMachine.set1pAnimationSpeed Ub_RunBackwardm40Sniper 1.54
+AnimationStateMachine.set1pAnimationSpeed Ub_RunBackwardm40 1.54
+AnimationStateMachine.set1pAnimationSpeed Ub_StrafeLeftm40Sniper 1.54
+AnimationStateMachine.set1pAnimationSpeed Ub_StrafeLeftm40 1.54
+AnimationStateMachine.set1pAnimationSpeed Ub_StrafeRightm40Sniper 1.54
+AnimationStateMachine.set1pAnimationSpeed Ub_StrafeRightm40 1.54
+AnimationStateMachine.set1pAnimationSpeed Ub_StandJumpm40Sniper 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_StandJumpm40 0.40
+AnimationStateMachine.set1pAnimationSpeed Ub_RunJumpm40Sniper 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_RunJumpm40 1.20
+AnimationStateMachine.set1pAnimationSpeed Ub_Firem40Sniper 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_Firem40 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieFirem40Sniper 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieFirem40 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_Idlem401 0.48
+AnimationStateMachine.set1pAnimationSpeed Ub_Idlem402 0.75
+AnimationStateMachine.set1pAnimationSpeed Ub_Idlem403 0.76
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdlem401 0.48
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdlem402 0.75
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdlem403 0.76
+AnimationStateMachine.set1pAnimationSpeed Ub_Crouchm40Sniper 0.36
+AnimationStateMachine.set1pAnimationSpeed Ub_Crouchm40 0.36
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchTurnm40Sniper 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchTurnm40 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchForwardm40Sniper 0.83
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchForwardm40 0.83
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchBackwardm40Sniper 0.83
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchBackwardm40 0.83
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchStrafeLeftm40Sniper 0.83
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchStrafeLeftm40 0.83
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchStrafeRightm40Sniper 0.83
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchStrafeRightm40 0.83
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchToLiem40 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieToCrouchm40 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieToStandm40 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_Liem40Sniper 0.36
+AnimationStateMachine.set1pAnimationSpeed Ub_Liem40 0.36
+AnimationStateMachine.set1pAnimationSpeed Ub_LieForwardm40Sniper 0.79
+AnimationStateMachine.set1pAnimationSpeed Ub_LieForwardm40 0.79
+AnimationStateMachine.set1pAnimationSpeed Ub_LieBackwardm40Sniper 0.79
+AnimationStateMachine.set1pAnimationSpeed Ub_LieBackwardm40 0.79
+AnimationStateMachine.set1pAnimationSpeed Ub_LieTurnLeftm40Sniper 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieTurnLeftm40 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieTurnRightm40Sniper 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieTurnRightm40 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieStrafeLeftm40Sniper 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieStrafeLeftm40 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieStrafeRightm40Sniper 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieStrafeRightm40 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_RunStandToLiem40 1.50
+AnimationStateMachine.set1pAnimationSpeed Ub_StandReloadm40Sniper 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_StandReloadm40 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieReloadm40Sniper 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieReloadm40 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_StandRaiseWeaponm40Sniper 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_StandRaiseWeaponm40 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchRaiseWeaponm40Sniper 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchRaiseWeaponm40 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieRaiseWeaponm40Sniper 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieRaiseWeaponm40 1.00
+
+
+rem ----M40 3p animations------------------------------
+AnimationStateMachine.set3pAnimationSpeed Ub_Standm40Sniper 0.60
+AnimationStateMachine.set3pAnimationSpeed Ub_Standm40 0.60
+AnimationStateMachine.set3pAnimationSpeed Ub_Turnm40Sniper 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_Turnm40 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_StandAimm40Sniper 0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_StandAimm40 0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_WalkForwardm40Sniper 1.0
+AnimationStateMachine.set3pAnimationSpeed Ub_WalkForwardm40 1.0
+AnimationStateMachine.set3pAnimationSpeed Ub_WalkBackwardm40Sniper -1.0
+AnimationStateMachine.set3pAnimationSpeed Ub_WalkBackwardm40 -1.0
+AnimationStateMachine.set3pAnimationSpeed Ub_RunForwardm40Sniper 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_RunForwardm40 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_RunBackwardm40Sniper -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_RunBackwardm40 -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_StrafeLeftm40Sniper 1.30
+AnimationStateMachine.set3pAnimationSpeed Ub_StrafeLeftm40 1.30
+AnimationStateMachine.set3pAnimationSpeed Ub_StrafeRightm40Sniper 1.30
+AnimationStateMachine.set3pAnimationSpeed Ub_StrafeRightm40 1.30
+AnimationStateMachine.set3pAnimationSpeed Ub_StandJumpm40Sniper 1.10
+AnimationStateMachine.set3pAnimationSpeed Ub_StandJumpm40 1.10
+AnimationStateMachine.set3pAnimationSpeed Ub_RunJumpm40Sniper 1.22
+AnimationStateMachine.set3pAnimationSpeed Ub_RunJumpm40 1.22
+AnimationStateMachine.set3pAnimationSpeed Ub_Firem40Sniper 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_Firem40 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieFirem40Sniper 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieFirem40 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_Idlem401 0.50
+AnimationStateMachine.set3pAnimationSpeed Ub_Idlem402 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_Idlem403 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdlem401 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdlem402 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdlem403 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_Crouchm40Sniper 0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_Crouchm40 0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchTurnm40Sniper 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchTurnm40 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchForwardm40Sniper 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchForwardm40 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchBackwardm40Sniper 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchBackwardm40 -1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchStrafeLeftm40Sniper 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchStrafeLeftm40 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchStrafeRightm40Sniper 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchStrafeRightm40 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchToLiem40 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchToLiem40Sniper 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_LieToCrouchm40 -2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieToCrouchm40Sniper -2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieToStandm40 -3.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieToStandm40Sniper -3.00
+AnimationStateMachine.set3pAnimationSpeed Ub_Liem40Sniper 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_Liem40 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieForwardm40Sniper 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieForwardm40 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieBackwardm40Sniper -0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_LieBackwardm40 -0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_LieTurnLeftm40Sniper 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieTurnLeftm40 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieTurnRightm40Sniper 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieTurnRightm40 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieStrafeLeftm40Sniper 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieStrafeLeftm40 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieStrafeRightm40Sniper 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieStrafeRightm40 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_RunStandToLiem40 1.40
+AnimationStateMachine.set3pAnimationSpeed Ub_StandReloadm40Sniper 0.52
+AnimationStateMachine.set3pAnimationSpeed Ub_StandReloadm40 0.52
+AnimationStateMachine.set3pAnimationSpeed Ub_LieReloadm40Sniper 0.52
+AnimationStateMachine.set3pAnimationSpeed Ub_LieReloadm40 0.52
+AnimationStateMachine.set3pAnimationSpeed Ub_StandRaiseWeaponm40Sniper -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_StandRaiseWeaponm40 -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchRaiseWeaponm40Sniper -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchRaiseWeaponm40 -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_LieRaiseWeaponm40Sniper -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_LieRaiseWeaponm40 -1.60
+rem ------------ m40 shots------------------------------
+
+AnimationStateMachine.setActiveState Ub_FireM40Sniper
+AnimationStateMachine.setCameraShakePitch 0 2.0 10
+AnimationStateMachine.setCameraShakeFadeOut 0 4.0
+AnimationStateMachine.setCameraShakePitch 1 0.1 1.0
+AnimationStateMachine.setCameraShakeYaw 1 -0.03 2.3
+
+AnimationStateMachine.setActiveState Ub_LieFireM40Sniper
+AnimationStateMachine.setCameraShakePitch 0 2.0 10
+AnimationStateMachine.setCameraShakeFadeOut 0 4.0
+AnimationStateMachine.setCameraShakePitch 1 0.1 1.0
+AnimationStateMachine.setCameraShakeYaw 1 -0.03 2.3
+
+AnimationStateMachine.setActiveState Ub_StandAimM40Sniper
+AnimationStateMachine.clearAllIdles
+AnimationStateMachine.setCameraShakePitch 0 0.25 1.5
+AnimationStateMachine.setCameraShakeYaw 0 0.2 0.5
+AnimationStateMachine.setCameraShakeMinFactor 0 0.075
+AnimationStateMachine.setCameraShakeFadeOut 0 0.25
+
+AnimationStateMachine.setActiveState Ub_CrouchM40Sniper
+AnimationStateMachine.clearAllIdles
+AnimationStateMachine.setCameraShakePitch 0 0.20 1.5
+AnimationStateMachine.setCameraShakeYaw 0 0.15 0.5
+AnimationStateMachine.setCameraShakeMinFactor 0 0.075
+AnimationStateMachine.setCameraShakeFadeOut 0 0.25
+
+AnimationStateMachine.setActiveState Ub_LieM40Sniper
+AnimationStateMachine.clearAllIdles
+AnimationStateMachine.setCameraShakePitch 0 0.15 1.5
+AnimationStateMachine.setCameraShakeYaw 0 0.10 0.5
+AnimationStateMachine.setCameraShakeMinFactor 0 0.075
+AnimationStateMachine.setCameraShakeFadeOut 0 0.25
+
+AnimationStateMachine.setActiveState Ub_FireM40
+AnimationStateMachine.setCameraShakePitch 0 2.0 10
+AnimationStateMachine.setCameraShakeFadeOut 0 4.0
+AnimationStateMachine.setCameraShakePitch 1 0.1 1.0
+AnimationStateMachine.setCameraShakeYaw 1 -0.03 2.3
+
+AnimationStateMachine.setActiveState Ub_LieFireM40
+AnimationStateMachine.setCameraShakePitch 0 2.0 10
+AnimationStateMachine.setCameraShakeFadeOut 0 4.0
+AnimationStateMachine.setCameraShakePitch 1 0.1 1.0
+AnimationStateMachine.setCameraShakeYaw 1 -0.03 2.3
+
+AnimationStateMachine.setActiveState Ub_StandAimM40
+AnimationStateMachine.clearAllIdles
+AnimationStateMachine.setCameraShakePitch 0 0.25 1.5
+AnimationStateMachine.setCameraShakeYaw 0 0.2 0.5
+AnimationStateMachine.setCameraShakeMinFactor 0 0.075
+AnimationStateMachine.setCameraShakeFadeOut 0 0.25
+
+AnimationStateMachine.setActiveState Ub_CrouchM40
+AnimationStateMachine.clearAllIdles
+AnimationStateMachine.setCameraShakePitch 0 0.20 1.5
+AnimationStateMachine.setCameraShakeYaw 0 0.15 0.5
+AnimationStateMachine.setCameraShakeMinFactor 0 0.075
+AnimationStateMachine.setCameraShakeFadeOut 0 0.25
+
+AnimationStateMachine.setActiveState Ub_LieM40
+AnimationStateMachine.clearAllIdles
+AnimationStateMachine.setCameraShakePitch 0 0.15 1.5
+AnimationStateMachine.setCameraShakeYaw 0 0.10 0.5
+AnimationStateMachine.setCameraShakeMinFactor 0 0.075
+AnimationStateMachine.setCameraShakeFadeOut 0 0.25
+
+
+
+rem *****************************************************************
+rem *** BizonSMG ***
+rem *****************************************************************
+AnimationStateMachine.set1pAnimationSpeed Ub_StandBizonSMG 0.1
+AnimationStateMachine.set1pAnimationSpeed Ub_TurnBizonSMG 0.70
+AnimationStateMachine.set1pAnimationSpeed Ub_StandAimBizonSMG 0.1
+AnimationStateMachine.set1pAnimationSpeed Ub_WalkForwardBizonSMG 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_WalkBackwardBizonSMG 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_RunForwardBizonSMG 1.49
+AnimationStateMachine.set1pAnimationSpeed Ub_RunBackwardBizonSMG 1.46
+AnimationStateMachine.set1pAnimationSpeed Ub_StrafeLeftBizonSMG 1.47
+AnimationStateMachine.set1pAnimationSpeed Ub_StrafeRightBizonSMG 1.45
+AnimationStateMachine.set1pAnimationSpeed Ub_StandJumpBizonSMG 0.40
+AnimationStateMachine.set1pAnimationSpeed Ub_RunJumpBizonSMG 1.20
+AnimationStateMachine.set1pAnimationSpeed Ub_FireBizonSMG 3.77
+AnimationStateMachine.set1pAnimationSpeed Ub_FireEndBizonSMG 1.04
+AnimationStateMachine.set1pAnimationSpeed Ub_LieFireBizonSMG 3.77
+AnimationStateMachine.set1pAnimationSpeed Ub_LieFireEndBizonSMG 1.04
+AnimationStateMachine.set1pAnimationSpeed Ub_IdleBizonSMG1 0.20
+AnimationStateMachine.set1pAnimationSpeed Ub_IdleBizonSMG2 0.71
+AnimationStateMachine.set1pAnimationSpeed Ub_IdleBizonSMG3 0.41
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdleBizonSMG1 0.20
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdleBizonSMG2 0.71
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdleBizonSMG3 0.41
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchBizonSMG 0.44
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchTurnBizonSMG 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchForwardBizonSMG 0.95
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchBackwardBizonSMG 0.95
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchStrafeLeftBizonSMG 0.95
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchStrafeRightBizonSMG 0.95
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchToLieBizonSMG 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieToCrouchBizonSMG 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieToStandBizonSMG 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieBizonSMG 0.44
+AnimationStateMachine.set1pAnimationSpeed Ub_LieForwardBizonSMG 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieBackwardBizonSMG 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieTurnLeftBizonSMG 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieTurnRightBizonSMG 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieStrafeLeftBizonSMG 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieStrafeRightBizonSMG 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_RunStandToLieBizonSMG 1.50
+AnimationStateMachine.set1pAnimationSpeed Ub_StandReloadBizonSMG 0.28
+AnimationStateMachine.set1pAnimationSpeed Ub_LieReloadBizonSMG 0.28
+AnimationStateMachine.set1pAnimationSpeed Ub_StandRaiseWeaponBizonSMG 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchRaiseWeaponBizonSMG 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieRaiseWeaponBizonSMG 1.00
+
+
+rem ***3p Animations ***
+AnimationStateMachine.set3pAnimationSpeed Ub_StandBizonSMG 0.60
+AnimationStateMachine.set3pAnimationSpeed Ub_TurnBizonSMG 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_StandAimBizonSMG 0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_WalkForwardBizonSMG 1.0
+AnimationStateMachine.set3pAnimationSpeed Ub_WalkBackwardBizonSMG -1.0
+AnimationStateMachine.set3pAnimationSpeed Ub_RunForwardBizonSMG 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_RunBackwardBizonSMG -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_StrafeLeftBizonSMG 1.30
+AnimationStateMachine.set3pAnimationSpeed Ub_StrafeRightBizonSMG 1.30
+AnimationStateMachine.set3pAnimationSpeed Ub_StandJumpBizonSMG 1.10
+AnimationStateMachine.set3pAnimationSpeed Ub_RunJumpBizonSMG 1.22
+AnimationStateMachine.set3pAnimationSpeed Ub_FireBizonSMG 5.00
+AnimationStateMachine.set3pAnimationSpeed Ub_FireEndBizonSMG 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieFireBizonSMG 5.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieFireEndBizonSMG 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_IdleBizonSMG1 0.50
+AnimationStateMachine.set3pAnimationSpeed Ub_IdleBizonSMG2 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_IdleBizonSMG3 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdleBizonSMG1 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdleBizonSMG2 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdleBizonSMG3 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchBizonSMG 0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchTurnBizonSMG 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchForwardBizonSMG 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchBackwardBizonSMG -1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchStrafeLeftBizonSMG 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchStrafeRightBizonSMG 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchToLieBizonSMG 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_LieToCrouchBizonSMG -2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieToStandBizonSMG -3.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieBizonSMG 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieForwardBizonSMG 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieBackwardBizonSMG -0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_LieTurnLeftBizonSMG 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieTurnRightBizonSMG 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieStrafeLeftBizonSMG 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieStrafeRightBizonSMG 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_RunStandToLieBizonSMG 1.40
+AnimationStateMachine.set3pAnimationSpeed Ub_StandReloadBizonSMG 0.53
+AnimationStateMachine.set3pAnimationSpeed Ub_LieReloadBizonSMG 0.55
+AnimationStateMachine.set3pAnimationSpeed Ub_StandRaiseWeaponBizonSMG -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchRaiseWeaponBizonSMG -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_LieRaiseWeaponBizonSMG -1.60
+
+rem *** MISC ANIMATIONS***
+AnimationStateMachine.set3pAnimationSpeed WeaponReloadBizonSMG 0.28
+
+AnimationStateMachine.setactiveState Ub_FireBizonSMG
+AnimationStateMachine.setCameraShakeRoll 0 0.5 800.0
+AnimationStateMachine.setCameraShakePitch 0 0.25 900.0
+AnimationStateMachine.setCameraShakeYaw 0 0.25 700.0
+AnimationStateMachine.setCameraShakeLeftRight 0 0.01 2000
+AnimationStateMachine.setCameraShakeInOut 0 0.05 2000
+
+AnimationStateMachine.setactiveState Ub_LieFireBizonSMG
+AnimationStateMachine.setCameraShakeRoll 0 0.5 800.0
+AnimationStateMachine.setCameraShakePitch 0 0.25 900.0
+AnimationStateMachine.setCameraShakeYaw 0 0.25 700.0
+AnimationStateMachine.setCameraShakeLeftRight 0 0.01 2000
+AnimationStateMachine.setCameraShakeInOut 0 0.05 2000
+
+
+rem *****************************************************************
+rem *** OC-14 GROZA ***
+rem *****************************************************************
+AnimationStateMachine.set1pAnimationSpeed Ub_StandOC-14Groza-1 0.20
+AnimationStateMachine.set1pAnimationSpeed Ub_TurnOC-14Groza-1 0.70
+AnimationStateMachine.set1pAnimationSpeed Ub_StandAimOC-14Groza-1 0.33
+AnimationStateMachine.set1pAnimationSpeed Ub_WalkForwardOC-14Groza-1 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_WalkBackwardOC-14Groza-1 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_RunForwardOC-14Groza-1 1.40
+AnimationStateMachine.set1pAnimationSpeed Ub_RunBackwardOC-14Groza-1 1.36
+AnimationStateMachine.set1pAnimationSpeed Ub_StrafeLeftOC-14Groza-1 1.40
+AnimationStateMachine.set1pAnimationSpeed Ub_StrafeRightOC-14Groza-1 1.35
+AnimationStateMachine.set1pAnimationSpeed Ub_StandJumpOC-14Groza-1 0.40
+AnimationStateMachine.set1pAnimationSpeed Ub_RunJumpOC-14Groza-1 1.20
+AnimationStateMachine.set1pAnimationSpeed Ub_FireOC-14Groza-1 10.00
+AnimationStateMachine.set1pAnimationSpeed Ub_FireEndOC-14Groza-1 1.40
+AnimationStateMachine.set1pAnimationSpeed Ub_LieFireOC-14Groza-1 10.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieFireEndOC-14Groza-1 1.40
+AnimationStateMachine.set1pAnimationSpeed Ub_IdleOC-14Groza-11 0.52
+AnimationStateMachine.set1pAnimationSpeed Ub_IdleOC-14Groza-12 0.39
+AnimationStateMachine.set1pAnimationSpeed Ub_IdleOC-14Groza-13 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdleOC-14Groza-11 0.52
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdleOC-14Groza-12 0.39
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdleOC-14Groza-13 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchOC-14Groza-1 0.33
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchTurnOC-14Groza-1 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchForwardOC-14Groza-1 0.86
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchBackwardOC-14Groza-1 0.86
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchStrafeLeftOC-14Groza-1 0.86
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchStrafeRightOC-14Groza-1 0.86
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchToLieOC-14Groza-1 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieToCrouchOC-14Groza-1 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieToStandOC-14Groza-1 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieOC-14Groza-1 0.20
+AnimationStateMachine.set1pAnimationSpeed Ub_LieForwardOC-14Groza-1 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieBackwardOC-14Groza-1 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieTurnLeftOC-14Groza-1 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieTurnRightOC-14Groza-1 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieStrafeLeftOC-14Groza-1 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieStrafeRightOC-14Groza-1 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_RunStandToLieOC-14Groza-1 1.50
+AnimationStateMachine.set1pAnimationSpeed Ub_StandReloadOC-14Groza-1 0.21
+AnimationStateMachine.set1pAnimationSpeed Ub_LieReloadOC-14Groza-1 0.21
+AnimationStateMachine.set1pAnimationSpeed Ub_StandRaiseWeaponOC-14Groza-1 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchRaiseWeaponOC-14Groza-1 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieRaiseWeaponOC-14Groza-1 1.00
+
+rem *** 3p animations ***
+AnimationStateMachine.set3pAnimationSpeed Ub_StandOC-14Groza-1 0.60
+AnimationStateMachine.set3pAnimationSpeed Ub_TurnOC-14Groza-1 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_StandAimOC-14Groza-1 0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_WalkForwardOC-14Groza-1 1.0
+AnimationStateMachine.set3pAnimationSpeed Ub_WalkBackwardOC-14Groza-1 -1.0
+AnimationStateMachine.set3pAnimationSpeed Ub_RunForwardOC-14Groza-1 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_RunBackwardOC-14Groza-1 -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_StrafeLeftOC-14Groza-1 1.30
+AnimationStateMachine.set3pAnimationSpeed Ub_StrafeRightOC-14Groza-1 1.30
+AnimationStateMachine.set3pAnimationSpeed Ub_StandJumpOC-14Groza-1 1.10
+AnimationStateMachine.set3pAnimationSpeed Ub_RunJumpOC-14Groza-1 1.22
+AnimationStateMachine.set3pAnimationSpeed Ub_FireOC-14Groza-1 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_FireEndOC-14Groza-1 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieFireOC-14Groza-1 5.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieFireEndOC-14Groza-1 2.14
+AnimationStateMachine.set3pAnimationSpeed Ub_IdleOC-14Groza-11 0.50
+AnimationStateMachine.set3pAnimationSpeed Ub_IdleOC-14Groza-12 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_IdleOC-14Groza-13 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdleOC-14Groza-11 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdleOC-14Groza-12 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdleOC-14Groza-13 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchOC-14Groza-1 0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchTurnOC-14Groza-1 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchForwardOC-14Groza-1 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchBackwardOC-14Groza-1 -1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchStrafeLeftOC-14Groza-1 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchStrafeRightOC-14Groza-1 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchToLieOC-14Groza-1 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_LieToCrouchOC-14Groza-1 -2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieToStandOC-14Groza-1 -3.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieOC-14Groza-1 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieForwardOC-14Groza-1 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieBackwardOC-14Groza-1 -0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_LieTurnLeftOC-14Groza-1 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieTurnRightOC-14Groza-1 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieStrafeLeftOC-14Groza-1 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieStrafeRightOC-14Groza-1 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_RunStandToLieOC-14Groza-1 1.40
+AnimationStateMachine.set3pAnimationSpeed Ub_StandReloadOC-14Groza-1 0.47
+AnimationStateMachine.set3pAnimationSpeed Ub_LieReloadOC-14Groza-1 0.53
+AnimationStateMachine.set3pAnimationSpeed Ub_StandRaiseWeaponOC-14Groza-1 -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchRaiseWeaponOC-14Groza-1 -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_LieRaiseWeaponOC-14Groza-1 -1.60
+
+rem *** Misc Animations ***
+AnimationStateMachine.set3pAnimationSpeed WeaponReloadOC-14Groza-1 0.21
+
+rem *** camera shakes ***
+AnimationStateMachine.setactiveState Ub_FireOC-14Groza-1
+AnimationStateMachine.setCameraShakeRoll 0 0.25 800.0
+AnimationStateMachine.setCameraShakePitch 0 0.10 900.0
+AnimationStateMachine.setCameraShakeYaw 0 0.10 700.0
+AnimationStateMachine.setCameraShakeLeftRight 0 0.01 2000
+AnimationStateMachine.setCameraShakeInOut 0 0.01 2000
+
+AnimationStateMachine.setactiveState Ub_LieFireOC-14Groza-1
+AnimationStateMachine.setCameraShakeRoll 0 0.25 800.0
+AnimationStateMachine.setCameraShakePitch 0 0.10 900.0
+AnimationStateMachine.setCameraShakeYaw 0 0.10 700.0
+AnimationStateMachine.setCameraShakeLeftRight 0 0.01 2000
+AnimationStateMachine.setCameraShakeInOut 0 0.01 2000
+
+rem *****************************************************************
+rem *** AK74M ***
+rem *****************************************************************
+AnimationStateMachine.set1pAnimationSpeed Ub_StandAK74M 0.1
+AnimationStateMachine.set1pAnimationSpeed Ub_TurnAK74M 0.70
+AnimationStateMachine.set1pAnimationSpeed Ub_StandAimAK74M 0.1
+AnimationStateMachine.set1pAnimationSpeed Ub_WalkForwardAK74M 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_WalkBackwardAK74M 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_RunForwardAK74M 1.49
+AnimationStateMachine.set1pAnimationSpeed Ub_RunBackwardAK74M 1.46
+AnimationStateMachine.set1pAnimationSpeed Ub_StrafeLeftAK74M 1.47
+AnimationStateMachine.set1pAnimationSpeed Ub_StrafeRightAK74M 1.45
+AnimationStateMachine.set1pAnimationSpeed Ub_StandJumpAK74M 0.40
+AnimationStateMachine.set1pAnimationSpeed Ub_RunJumpAK74M 1.20
+AnimationStateMachine.set1pAnimationSpeed Ub_FireAK74M 3.77
+AnimationStateMachine.set1pAnimationSpeed Ub_FireEndAK74M 1.04
+AnimationStateMachine.set1pAnimationSpeed Ub_LieFireAK74M 3.77
+AnimationStateMachine.set1pAnimationSpeed Ub_LieFireEndAK74M 1.04
+AnimationStateMachine.set1pAnimationSpeed Ub_IdleAK74M1 0.20
+AnimationStateMachine.set1pAnimationSpeed Ub_IdleAK74M2 0.71
+AnimationStateMachine.set1pAnimationSpeed Ub_IdleAK74M3 0.41
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdleAK74M1 0.20
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdleAK74M2 0.71
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdleAK74M3 0.41
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchAK74M 0.44
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchTurnAK74M 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchForwardAK74M 0.95
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchBackwardAK74M 0.95
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchStrafeLeftAK74M 0.95
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchStrafeRightAK74M 0.95
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchToLieAK74M 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieToCrouchAK74M 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieToStandAK74M 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieAK74M 0.44
+AnimationStateMachine.set1pAnimationSpeed Ub_LieForwardAK74M 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieBackwardAK74M 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieTurnLeftAK74M 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieTurnRightAK74M 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieStrafeLeftAK74M 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieStrafeRightAK74M 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_RunStandToLieAK74M 1.50
+AnimationStateMachine.set1pAnimationSpeed Ub_StandReloadAK74M 0.28
+AnimationStateMachine.set1pAnimationSpeed Ub_LieReloadAK74M 0.28
+AnimationStateMachine.set1pAnimationSpeed Ub_StandRaiseWeaponAK74M 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchRaiseWeaponAK74M 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieRaiseWeaponAK74M 1.00
+
+
+rem ***3p Animations ***
+AnimationStateMachine.set3pAnimationSpeed Ub_StandAK74M 0.60
+AnimationStateMachine.set3pAnimationSpeed Ub_TurnAK74M 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_StandAimAK74M 0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_WalkForwardAK74M 1.0
+AnimationStateMachine.set3pAnimationSpeed Ub_WalkBackwardAK74M -1.0
+AnimationStateMachine.set3pAnimationSpeed Ub_RunForwardAK74M 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_RunBackwardAK74M -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_StrafeLeftAK74M 1.30
+AnimationStateMachine.set3pAnimationSpeed Ub_StrafeRightAK74M 1.30
+AnimationStateMachine.set3pAnimationSpeed Ub_StandJumpAK74M 1.10
+AnimationStateMachine.set3pAnimationSpeed Ub_RunJumpAK74M 1.22
+AnimationStateMachine.set3pAnimationSpeed Ub_FireAK74M 5.00
+AnimationStateMachine.set3pAnimationSpeed Ub_FireEndAK74M 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieFireAK74M 5.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieFireEndAK74M 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_IdleAK74M1 0.50
+AnimationStateMachine.set3pAnimationSpeed Ub_IdleAK74M2 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_IdleAK74M3 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdleAK74M1 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdleAK74M2 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdleAK74M3 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchAK74M 0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchTurnAK74M 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchForwardAK74M 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchBackwardAK74M -1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchStrafeLeftAK74M 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchStrafeRightAK74M 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchToLieAK74M 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_LieToCrouchAK74M -2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieToStandAK74M -3.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieAK74M 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieForwardAK74M 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieBackwardAK74M -0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_LieTurnLeftAK74M 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieTurnRightAK74M 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieStrafeLeftAK74M 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieStrafeRightAK74M 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_RunStandToLieAK74M 1.40
+AnimationStateMachine.set3pAnimationSpeed Ub_StandReloadAK74M 0.53
+AnimationStateMachine.set3pAnimationSpeed Ub_LieReloadAK74M 0.55
+AnimationStateMachine.set3pAnimationSpeed Ub_StandRaiseWeaponAK74M -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchRaiseWeaponAK74M -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_LieRaiseWeaponAK74M -1.60
+
+rem *** MISC ANIMATIONS***
+AnimationStateMachine.set3pAnimationSpeed WeaponReloadAK74M 0.28
+
+AnimationStateMachine.setactiveState Ub_FireAK74M
+AnimationStateMachine.setCameraShakeRoll 0 0.5 800.0
+AnimationStateMachine.setCameraShakePitch 0 0.25 900.0
+AnimationStateMachine.setCameraShakeYaw 0 0.25 700.0
+AnimationStateMachine.setCameraShakeLeftRight 0 0.01 2000
+AnimationStateMachine.setCameraShakeInOut 0 0.05 2000
+
+AnimationStateMachine.setactiveState Ub_LieFireAK74M
+AnimationStateMachine.setCameraShakeRoll 0 0.5 800.0
+AnimationStateMachine.setCameraShakePitch 0 0.25 900.0
+AnimationStateMachine.setCameraShakeYaw 0 0.25 700.0
+AnimationStateMachine.setCameraShakeLeftRight 0 0.01 2000
+AnimationStateMachine.setCameraShakeInOut 0 0.05 2000
+
+
+rem *****************************************************************
+rem *** AK74MGP30 ***
+rem *****************************************************************
+AnimationStateMachine.set1pAnimationSpeed Ub_StandAK74MGP30 0.1
+AnimationStateMachine.set1pAnimationSpeed Ub_TurnAK74MGP30 0.70
+AnimationStateMachine.set1pAnimationSpeed Ub_StandAimAK74MGP30 0.1
+AnimationStateMachine.set1pAnimationSpeed Ub_WalkForwardAK74MGP30 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_WalkBackwardAK74MGP30 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_RunForwardAK74MGP30 1.49
+AnimationStateMachine.set1pAnimationSpeed Ub_RunBackwardAK74MGP30 1.46
+AnimationStateMachine.set1pAnimationSpeed Ub_StrafeLeftAK74MGP30 1.47
+AnimationStateMachine.set1pAnimationSpeed Ub_StrafeRightAK74MGP30 1.45
+AnimationStateMachine.set1pAnimationSpeed Ub_StandJumpAK74MGP30 0.40
+AnimationStateMachine.set1pAnimationSpeed Ub_RunJumpAK74MGP30 1.20
+AnimationStateMachine.set1pAnimationSpeed Ub_FireAK74MGP30 3.77
+AnimationStateMachine.set1pAnimationSpeed Ub_FireEndAK74MGP30 1.04
+AnimationStateMachine.set1pAnimationSpeed Ub_LieFireAK74MGP30 3.77
+AnimationStateMachine.set1pAnimationSpeed Ub_LieFireEndAK74MGP30 1.04
+AnimationStateMachine.set1pAnimationSpeed Ub_IdleAK74MGP301 0.20
+AnimationStateMachine.set1pAnimationSpeed Ub_IdleAK74MGP302 0.71
+AnimationStateMachine.set1pAnimationSpeed Ub_IdleAK74MGP303 0.41
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdleAK74MGP301 0.20
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdleAK74MGP302 0.71
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdleAK74MGP303 0.41
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchAK74MGP30 0.44
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchTurnAK74MGP30 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchForwardAK74MGP30 0.95
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchBackwardAK74MGP30 0.95
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchStrafeLeftAK74MGP30 0.95
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchStrafeRightAK74MGP30 0.95
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchToLieAK74MGP30 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieToCrouchAK74MGP30 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieToStandAK74MGP30 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieAK74MGP30 0.44
+AnimationStateMachine.set1pAnimationSpeed Ub_LieForwardAK74MGP30 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieBackwardAK74MGP30 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieTurnLeftAK74MGP30 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieTurnRightAK74MGP30 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieStrafeLeftAK74MGP30 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieStrafeRightAK74MGP30 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_RunStandToLieAK74MGP30 1.50
+AnimationStateMachine.set1pAnimationSpeed Ub_StandReloadAK74MGP30 0.28
+AnimationStateMachine.set1pAnimationSpeed Ub_LieReloadAK74MGP30 0.28
+AnimationStateMachine.set1pAnimationSpeed Ub_StandRaiseWeaponAK74MGP30 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchRaiseWeaponAK74MGP30 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieRaiseWeaponAK74MGP30 1.00
+
+
+rem ***3p Animations ***
+AnimationStateMachine.set3pAnimationSpeed Ub_StandAK74MGP30 0.60
+AnimationStateMachine.set3pAnimationSpeed Ub_TurnAK74MGP30 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_StandAimAK74MGP30 0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_WalkForwardAK74MGP30 1.0
+AnimationStateMachine.set3pAnimationSpeed Ub_WalkBackwardAK74MGP30 -1.0
+AnimationStateMachine.set3pAnimationSpeed Ub_RunForwardAK74MGP30 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_RunBackwardAK74MGP30 -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_StrafeLeftAK74MGP30 1.30
+AnimationStateMachine.set3pAnimationSpeed Ub_StrafeRightAK74MGP30 1.30
+AnimationStateMachine.set3pAnimationSpeed Ub_StandJumpAK74MGP30 1.10
+AnimationStateMachine.set3pAnimationSpeed Ub_RunJumpAK74MGP30 1.22
+AnimationStateMachine.set3pAnimationSpeed Ub_FireAK74MGP30 5.00
+AnimationStateMachine.set3pAnimationSpeed Ub_FireEndAK74MGP30 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieFireAK74MGP30 5.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieFireEndAK74MGP30 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_IdleAK74MGP301 0.50
+AnimationStateMachine.set3pAnimationSpeed Ub_IdleAK74MGP302 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_IdleAK74MGP303 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdleAK74MGP301 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdleAK74MGP302 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdleAK74MGP303 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchAK74MGP30 0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchTurnAK74MGP30 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchForwardAK74MGP30 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchBackwardAK74MGP30 -1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchStrafeLeftAK74MGP30 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchStrafeRightAK74MGP30 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchToLieAK74MGP30 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_LieToCrouchAK74MGP30 -2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieToStandAK74MGP30 -3.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieAK74MGP30 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieForwardAK74MGP30 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieBackwardAK74MGP30 -0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_LieTurnLeftAK74MGP30 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieTurnRightAK74MGP30 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieStrafeLeftAK74MGP30 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieStrafeRightAK74MGP30 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_RunStandToLieAK74MGP30 1.40
+AnimationStateMachine.set3pAnimationSpeed Ub_StandReloadAK74MGP30 0.53
+AnimationStateMachine.set3pAnimationSpeed Ub_LieReloadAK74MGP30 0.55
+AnimationStateMachine.set3pAnimationSpeed Ub_StandRaiseWeaponAK74MGP30 -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchRaiseWeaponAK74MGP30 -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_LieRaiseWeaponAK74MGP30 -1.60
+
+rem *** MISC ANIMATIONS***
+AnimationStateMachine.set3pAnimationSpeed WeaponReloadAK74MGP30 0.28
+
+AnimationStateMachine.setactiveState Ub_FireAK74MGP30
+AnimationStateMachine.setCameraShakeRoll 0 0.5 800.0
+AnimationStateMachine.setCameraShakePitch 0 0.25 900.0
+AnimationStateMachine.setCameraShakeYaw 0 0.25 700.0
+AnimationStateMachine.setCameraShakeLeftRight 0 0.01 2000
+AnimationStateMachine.setCameraShakeInOut 0 0.05 2000
+
+AnimationStateMachine.setactiveState Ub_LieFireAK74MGP30
+AnimationStateMachine.setCameraShakeRoll 0 0.5 800.0
+AnimationStateMachine.setCameraShakePitch 0 0.25 900.0
+AnimationStateMachine.setCameraShakeYaw 0 0.25 700.0
+AnimationStateMachine.setCameraShakeLeftRight 0 0.01 2000
+AnimationStateMachine.setCameraShakeInOut 0 0.05 2000
+
+
+rem *****************************************************************
+rem *** AK101 ***
+rem *****************************************************************
+AnimationStateMachine.set1pAnimationSpeed Ub_StandAK101 0.1
+AnimationStateMachine.set1pAnimationSpeed Ub_TurnAK101 0.70
+AnimationStateMachine.set1pAnimationSpeed Ub_StandAimAK101 0.1
+AnimationStateMachine.set1pAnimationSpeed Ub_WalkForwardAK101 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_WalkBackwardAK101 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_RunForwardAK101 1.49
+AnimationStateMachine.set1pAnimationSpeed Ub_RunBackwardAK101 1.46
+AnimationStateMachine.set1pAnimationSpeed Ub_StrafeLeftAK101 1.47
+AnimationStateMachine.set1pAnimationSpeed Ub_StrafeRightAK101 1.45
+AnimationStateMachine.set1pAnimationSpeed Ub_StandJumpAK101 0.40
+AnimationStateMachine.set1pAnimationSpeed Ub_RunJumpAK101 1.20
+AnimationStateMachine.set1pAnimationSpeed Ub_FireAK101 3.77
+AnimationStateMachine.set1pAnimationSpeed Ub_FireEndAK101 1.04
+AnimationStateMachine.set1pAnimationSpeed Ub_LieFireAK101 3.77
+AnimationStateMachine.set1pAnimationSpeed Ub_LieFireEndAK101 1.04
+AnimationStateMachine.set1pAnimationSpeed Ub_IdleAK1011 0.20
+AnimationStateMachine.set1pAnimationSpeed Ub_IdleAK1012 0.71
+AnimationStateMachine.set1pAnimationSpeed Ub_IdleAK1013 0.41
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdleAK1011 0.20
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdleAK1012 0.71
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdleAK1013 0.41
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchAK101 0.44
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchTurnAK101 0.50
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchForwardAK101 0.95
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchBackwardAK101 0.95
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchStrafeLeftAK101 0.95
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchStrafeRightAK101 0.95
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchToLieAK101 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieToCrouchAK101 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieToStandAK101 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieAK101 0.44
+AnimationStateMachine.set1pAnimationSpeed Ub_LieForwardAK101 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieBackwardAK101 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieTurnLeftAK101 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieTurnRightAK101 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieStrafeLeftAK101 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieStrafeRightAK101 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_RunStandToLieAK101 1.50
+AnimationStateMachine.set1pAnimationSpeed Ub_StandReloadAK101 0.28
+AnimationStateMachine.set1pAnimationSpeed Ub_LieReloadAK101 0.28
+AnimationStateMachine.set1pAnimationSpeed Ub_StandRaiseWeaponAK101 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchRaiseWeaponAK101 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieRaiseWeaponAK101 1.00
+
+
+rem ***3p Animations ***
+AnimationStateMachine.set3pAnimationSpeed Ub_StandAK101 0.60
+AnimationStateMachine.set3pAnimationSpeed Ub_TurnAK101 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_StandAimAK101 0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_WalkForwardAK101 1.0
+AnimationStateMachine.set3pAnimationSpeed Ub_WalkBackwardAK101 -1.0
+AnimationStateMachine.set3pAnimationSpeed Ub_RunForwardAK101 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_RunBackwardAK101 -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_StrafeLeftAK101 1.30
+AnimationStateMachine.set3pAnimationSpeed Ub_StrafeRightAK101 1.30
+AnimationStateMachine.set3pAnimationSpeed Ub_StandJumpAK101 1.10
+AnimationStateMachine.set3pAnimationSpeed Ub_RunJumpAK101 1.22
+AnimationStateMachine.set3pAnimationSpeed Ub_FireAK101 5.00
+AnimationStateMachine.set3pAnimationSpeed Ub_FireEndAK101 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieFireAK101 5.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieFireEndAK101 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_IdleAK1011 0.50
+AnimationStateMachine.set3pAnimationSpeed Ub_IdleAK1012 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_IdleAK1013 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdleAK1011 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdleAK1012 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdleAK1013 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchAK101 0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchTurnAK101 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchForwardAK101 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchBackwardAK101 -1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchStrafeLeftAK101 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchStrafeRightAK101 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchToLieAK101 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_LieToCrouchAK101 -2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieToStandAK101 -3.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieAK101 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieForwardAK101 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieBackwardAK101 -0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_LieTurnLeftAK101 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieTurnRightAK101 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieStrafeLeftAK101 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieStrafeRightAK101 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_RunStandToLieAK101 1.40
+AnimationStateMachine.set3pAnimationSpeed Ub_StandReloadAK101 0.53
+AnimationStateMachine.set3pAnimationSpeed Ub_LieReloadAK101 0.55
+AnimationStateMachine.set3pAnimationSpeed Ub_StandRaiseWeaponAK101 -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchRaiseWeaponAK101 -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_LieRaiseWeaponAK101 -1.60
+
+rem *** MISC ANIMATIONS***
+AnimationStateMachine.set3pAnimationSpeed WeaponReloadAK101 0.28
+
+AnimationStateMachine.setactiveState Ub_FireAK101
+AnimationStateMachine.setCameraShakeRoll 0 0.5 800.0
+AnimationStateMachine.setCameraShakePitch 0 0.25 900.0
+AnimationStateMachine.setCameraShakeYaw 0 0.25 700.0
+AnimationStateMachine.setCameraShakeLeftRight 0 0.01 2000
+AnimationStateMachine.setCameraShakeInOut 0 0.05 2000
+
+AnimationStateMachine.setactiveState Ub_LieFireAK101
+AnimationStateMachine.setCameraShakeRoll 0 0.5 800.0
+AnimationStateMachine.setCameraShakePitch 0 0.25 900.0
+AnimationStateMachine.setCameraShakeYaw 0 0.25 700.0
+AnimationStateMachine.setCameraShakeLeftRight 0 0.01 2000
+AnimationStateMachine.setCameraShakeInOut 0 0.05 2000
+
+
+rem *****************************************************************
+rem *****AmmokitAxis 1st Person Animation Tweaks
+rem *****************************************************************
+AnimationStateMachine.set1pAnimationSpeed Ub_StandAmmokitAxis 0.25
+AnimationStateMachine.set1pAnimationSpeed Ub_TurnAmmokitAxis 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_StandAimAmmokitAxis 0.30
+AnimationStateMachine.set1pAnimationSpeed Ub_WalkForwardAmmokitAxis 0.30
+AnimationStateMachine.set1pAnimationSpeed Ub_WalkBackwardAmmokitAxis 0.30
+AnimationStateMachine.set1pAnimationSpeed Ub_RunForwardAmmokitAxis 0.74
+AnimationStateMachine.set1pAnimationSpeed Ub_RunBackwardAmmokitAxis 0.74
+AnimationStateMachine.set1pAnimationSpeed Ub_StrafeLeftAmmokitAxis 0.74
+AnimationStateMachine.set1pAnimationSpeed Ub_StrafeRightAmmokitAxis 0.74
+AnimationStateMachine.set1pAnimationSpeed Ub_StandJumpAmmokitAxis 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_RunJumpAmmokitAxis 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_FireAmmokitAxis 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieFireAmmokitAxis 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_IdleAmmokitAxis1 0.89
+AnimationStateMachine.set1pAnimationSpeed Ub_IdleAmmokitAxis2 0.59
+AnimationStateMachine.set1pAnimationSpeed Ub_IdleAmmokitAxis3 0.39
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdleAmmokitAxis1 0.89
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdleAmmokitAxis2 0.59
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdleAmmokitAxis3 0.39
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchAmmokitAxis 0.30
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchTurnAmmokitAxis 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchForwardAmmokitAxis 0.33
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchBackwardAmmokitAxis 0.33
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchStrafeLeftAmmokitAxis 0.33
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchStrafeRightAmmokitAxis 0.33
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchToLieAmmokitAxis 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieToCrouchAmmokitAxis 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieToStandAmmokitAxis 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieAmmokitAxis 0.30
+AnimationStateMachine.set1pAnimationSpeed Ub_LieForwardAmmokitAxis 0.38
+AnimationStateMachine.set1pAnimationSpeed Ub_LieBackwardAmmokitAxis 0.38
+AnimationStateMachine.set1pAnimationSpeed Ub_LieTurnLeftAmmokitAxis 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieTurnRightAmmokitAxis 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieStrafeLeftAmmokitAxis 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieStrafeRightAmmokitAxis 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_RunStandToLieAmmokitAxis 1.50
+AnimationStateMachine.set1pAnimationSpeed Ub_StandReloadAmmokitAxis 0.18
+AnimationStateMachine.set1pAnimationSpeed Ub_LieReloadAmmokitAxis 0.18
+AnimationStateMachine.set1pAnimationSpeed Ub_StandRaiseWeaponAmmokitAxis 1.27
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchRaiseWeaponAmmokitAxis 1.27
+AnimationStateMachine.set1pAnimationSpeed Ub_LieRaiseWeaponAmmokitAxis 1.27
+
+rem --*****AmmokitAxis 3rd Person Animation Tweaks-----
+
+AnimationStateMachine.set3pAnimationSpeed Ub_StandAmmokitAxis 0.60
+AnimationStateMachine.set3pAnimationSpeed Ub_TurnAmmokitAxis 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_StandAimAmmokitAxis 0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_WalkForwardAmmokitAxis 1.0
+AnimationStateMachine.set3pAnimationSpeed Ub_WalkBackwardAmmokitAxis -1.0
+AnimationStateMachine.set3pAnimationSpeed Ub_RunForwardAmmokitAxis 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_RunBackwardAmmokitAxis -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_StrafeLeftAmmokitAxis 1.30
+AnimationStateMachine.set3pAnimationSpeed Ub_StrafeRightAmmokitAxis 1.30
+AnimationStateMachine.set3pAnimationSpeed Ub_StandJumpAmmokitAxis 1.10
+AnimationStateMachine.set3pAnimationSpeed Ub_RunJumpAmmokitAxis 1.22
+AnimationStateMachine.set3pAnimationSpeed Ub_FireAmmokitAxis 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieFireAmmokitAxis 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_IdleAmmokitAxis1 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_IdleAmmokitAxis2 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_IdleAmmokitAxis3 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdleAmmokitAxis1 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdleAmmokitAxis2 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdleAmmokitAxis3 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchAmmokitAxis 0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchTurnAmmokitAxis 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchForwardAmmokitAxis 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchBackwardAmmokitAxis -1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchStrafeLeftAmmokitAxis 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchStrafeRightAmmokitAxis 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchToLieAmmokitAxis 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_LieToCrouchAmmokitAxis -2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieToStandAmmokitAxis -3.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieAmmokitAxis 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieForwardAmmokitAxis 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieBackwardAmmokitAxis -0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_LieTurnLeftAmmokitAxis 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieTurnRightAmmokitAxis 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieStrafeLeftAmmokitAxis 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieStrafeRightAmmokitAxis 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_RunStandToLieAmmokitAxis 1.40
+AnimationStateMachine.set3pAnimationSpeed Ub_StandReloadAmmokitAxis 0.35
+AnimationStateMachine.set3pAnimationSpeed Ub_LieReloadAmmokitAxis 0.30
+AnimationStateMachine.set3pAnimationSpeed Ub_StandRaiseWeaponAmmokitAxis -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchRaiseWeaponAmmokitAxis -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_LieRaiseWeaponAmmokitAxis -1.60
+
+rem *****AmmokitAxis Misc Animation Tweaks
+
+AnimationStateMachine.set3pAnimationSpeed WeaponReloadAmmokitAxis 0.18
+AnimationStateMachine.set3pAnimationSpeed WeaponFireAmmokitAxis 1.00
+
+AnimationStateMachine.setActiveState Ub_StandAimAmmokitAxis
+AnimationStateMachine.clearAllIdles
+AnimationStateMachine.setCameraShakePitch 0 0.5 1.5
+AnimationStateMachine.setCameraShakeYaw 0 0.35 0.5
+AnimationStateMachine.setCameraShakeMinFactor 0 0.15
+AnimationStateMachine.setCameraShakeFadeOut 0 0.25
+
+AnimationStateMachine.setActiveState Ub_StandAmmokitAxis
+AnimationStateMachine.clearAllIdles
+AnimationStateMachine.setCameraShakePitch 0 0.5 1.5
+AnimationStateMachine.setCameraShakeYaw 0 0.35 0.5
+AnimationStateMachine.setCameraShakeMinFactor 0 0.15
+AnimationStateMachine.setCameraShakeFadeOut 0 0.25
+
+rem *****************************************************************
+rem RG-6
+rem *****************************************************************
+rem *** 1pAnimationsTweaking.con ***
+AnimationStateMachine.set1pAnimationSpeed Ub_StandRG-6 0.25
+AnimationStateMachine.set1pAnimationSpeed Ub_TurnRG-6 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_StandAimRG-6 0.30
+AnimationStateMachine.set1pAnimationSpeed Ub_WalkForwardRG-6 0.30
+AnimationStateMachine.set1pAnimationSpeed Ub_WalkBackwardRG-6 0.30
+AnimationStateMachine.set1pAnimationSpeed Ub_RunForwardRG-6 0.74
+AnimationStateMachine.set1pAnimationSpeed Ub_RunBackwardRG-6 0.74
+AnimationStateMachine.set1pAnimationSpeed Ub_StrafeLeftRG-6 0.74
+AnimationStateMachine.set1pAnimationSpeed Ub_StrafeRightRG-6 0.74
+AnimationStateMachine.set1pAnimationSpeed Ub_StandJumpRG-6 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_RunJumpRG-6 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_FireRG-6 10.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieFireRG-6 10.00
+AnimationStateMachine.set1pAnimationSpeed Ub_IdleRG-61 0.89
+AnimationStateMachine.set1pAnimationSpeed Ub_IdleRG-62 0.59
+AnimationStateMachine.set1pAnimationSpeed Ub_IdleRG-63 0.39
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdleRG-61 0.89
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdleRG-62 0.59
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchIdleRG-63 0.39
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchRG-6 0.30
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchTurnRG-6 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchForwardRG-6 0.33
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchBackwardRG-6 0.33
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchStrafeLeftRG-6 0.33
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchStrafeRightRG-6 0.33
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchToLieRG-6 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieToCrouchRG-6 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieToStandRG-6 0.60
+AnimationStateMachine.set1pAnimationSpeed Ub_LieRG-6 0.30
+AnimationStateMachine.set1pAnimationSpeed Ub_LieForwardRG-6 0.38
+AnimationStateMachine.set1pAnimationSpeed Ub_LieBackwardRG-6 0.38
+AnimationStateMachine.set1pAnimationSpeed Ub_LieTurnLeftRG-6 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieTurnRightRG-6 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieStrafeLeftRG-6 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_LieStrafeRightRG-6 1.00
+AnimationStateMachine.set1pAnimationSpeed Ub_RunStandToLieRG-6 1.50
+rem AnimationStateMachine.set1pAnimationSpeed Ub_StandReloadRG-6 0.18
+AnimationStateMachine.set1pAnimationSpeed Ub_StandReloadRG-6 0.14
+rem AnimationStateMachine.set1pAnimationSpeed Ub_LieReloadRG-6 0.18
+AnimationStateMachine.set1pAnimationSpeed Ub_LieReloadRG-6 0.14
+AnimationStateMachine.set1pAnimationSpeed Ub_StandRaiseWeaponRG-6 1.27
+AnimationStateMachine.set1pAnimationSpeed Ub_CrouchRaiseWeaponRG-6 1.27
+AnimationStateMachine.set1pAnimationSpeed Ub_LieRaiseWeaponRG-6 1.27
+
+rem *** 3pAnimationsTweaking.con ***
+AnimationStateMachine.set3pAnimationSpeed Ub_StandRG-6 0.60
+AnimationStateMachine.set3pAnimationSpeed Ub_TurnRG-6 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_StandAimRG-6 0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_WalkForwardRG-6 1.0
+AnimationStateMachine.set3pAnimationSpeed Ub_WalkBackwardRG-6 -1.0
+AnimationStateMachine.set3pAnimationSpeed Ub_RunForwardRG-6 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_RunBackwardRG-6 -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_StrafeLeftRG-6 1.30
+AnimationStateMachine.set3pAnimationSpeed Ub_StrafeRightRG-6 1.30
+AnimationStateMachine.set3pAnimationSpeed Ub_StandJumpRG-6 1.10
+AnimationStateMachine.set3pAnimationSpeed Ub_RunJumpRG-6 1.22
+rem AnimationStateMachine.set3pAnimationSpeed Ub_FireRG-6 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_FireRG-6 3.00
+rem AnimationStateMachine.set3pAnimationSpeed Ub_LieFireRG-6 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieFireRG-6 3.00
+AnimationStateMachine.set3pAnimationSpeed Ub_IdleRG-61 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_IdleRG-62 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_IdleRG-63 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdleRG-61 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdleRG-62 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchIdleRG-63 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchRG-6 0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchTurnRG-6 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchForwardRG-6 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchBackwardRG-6 -1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchStrafeLeftRG-6 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchStrafeRightRG-6 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchToLieRG-6 1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_LieToCrouchRG-6 -2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieToStandRG-6 -3.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieRG-6 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieForwardRG-6 1.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieBackwardRG-6 -0.80
+AnimationStateMachine.set3pAnimationSpeed Ub_LieTurnLeftRG-6 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieTurnRightRG-6 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieStrafeLeftRG-6 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_LieStrafeRightRG-6 2.00
+AnimationStateMachine.set3pAnimationSpeed Ub_RunStandToLieRG-6 1.40
+rem AnimationStateMachine.set3pAnimationSpeed Ub_StandReloadRG-6 0.35
+AnimationStateMachine.set3pAnimationSpeed Ub_StandReloadRG-6 0.30
+rem AnimationStateMachine.set3pAnimationSpeed Ub_LieReloadRG-6 0.40
+AnimationStateMachine.set3pAnimationSpeed Ub_LieReloadRG-6 0.35
+AnimationStateMachine.set3pAnimationSpeed Ub_StandRaiseWeaponRG-6 -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_CrouchRaiseWeaponRG-6 -1.60
+AnimationStateMachine.set3pAnimationSpeed Ub_LieRaiseWeaponRG-6 -1.60
+
+rem *** AnimationStatesCameraShakes.con ***
+AnimationStateMachine.setactiveState Ub_FireRG-6
+beginrem
+AnimationStateMachine.setCameraShakeRoll 0 0.5 800.0
+AnimationStateMachine.setCameraShakePitch 0 0.25 900.0
+AnimationStateMachine.setCameraShakeYaw 0 0.5 100.0
+AnimationStateMachine.setCameraShakeUpDown 0 1 500
+AnimationStateMachine.setCameraShakeInOut 0 0.4 8
+AnimationStateMachine.setCameraShakeLeftRight 0 0.8 100
+AnimationStateMachine.setCameraShakeFadeOut 0 3
+endrem
+AnimationStateMachine.setCameraShakePitch 0 2.0 10
+AnimationStateMachine.setCameraShakeFadeOut 0 4.0
+AnimationStateMachine.setCameraShakePitch 1 0.1 1.0
+AnimationStateMachine.setCameraShakeYaw 1 -0.03 2.3
+
+AnimationStateMachine.setactiveState Ub_LieFireRG-6
+beginrem
+AnimationStateMachine.setCameraShakeRoll 0 0.5 800.0
+AnimationStateMachine.setCameraShakePitch 0 0.25 900.0
+AnimationStateMachine.setCameraShakeYaw 0 0.5 100.0
+AnimationStateMachine.setCameraShakeUpDown 0 1 500
+AnimationStateMachine.setCameraShakeInOut 0 0.4 8
+AnimationStateMachine.setCameraShakeLeftRight 0 0.8 100
+AnimationStateMachine.setCameraShakeFadeOut 0 3
+endrem
+AnimationStateMachine.setCameraShakePitch 0 2.0 10
+AnimationStateMachine.setCameraShakeFadeOut 0 4.0
+AnimationStateMachine.setCameraShakePitch 1 0.1 1.0
+AnimationStateMachine.setCameraShakeYaw 1 -0.03 2.3
+
+rem *** MiscAnimationsTweaking.con ***
+rem AnimationStateMachine.set3pAnimationSpeed WeaponReloadRG-6 0.18
+AnimationStateMachine.set3pAnimationSpeed WeaponReloadRG-6 0.14
+
+
+rem ------- PKM SWAY ---------------------
+rem sway somewhat less when aiming 
+AnimationStateMachine.setActiveState Ub_StandAimPKM
+AnimationStateMachine.clearAllIdles
+AnimationStateMachine.setCameraShakePitch 0 2 1.5
+AnimationStateMachine.setCameraShakeYaw 0 1.5 0.75
+AnimationStateMachine.setCameraShakeMinFactor 0 0.25
+AnimationStateMachine.setCameraShakeFadeOut 0 0.5
+
+AnimationStateMachine.setActiveState Ub_StandPKM
+AnimationStateMachine.clearAllIdles
+AnimationStateMachine.setCameraShakePitch 0 2.5 1.5
+AnimationStateMachine.setCameraShakeYaw 0 2 0.75
+AnimationStateMachine.setCameraShakeMinFactor 0 0.25
+AnimationStateMachine.setCameraShakeFadeOut 0 0.5
+
+AnimationStateMachine.setActiveState Ub_CrouchPKM
+AnimationStateMachine.clearAllIdles
+AnimationStateMachine.setCameraShakePitch 0 1.0 1.5
+AnimationStateMachine.setCameraShakeYaw 0 0.75 0.75
+AnimationStateMachine.setCameraShakeMinFactor 0 0.25
+AnimationStateMachine.setCameraShakeFadeOut 0 0.5
+
+rem ------- M249 SWAY ---------------------
+rem sway somewhat less when aiming 
+AnimationStateMachine.setActiveState Ub_StandAimM249
+AnimationStateMachine.clearAllIdles
+AnimationStateMachine.setCameraShakePitch 0 1.5 1.5
+AnimationStateMachine.setCameraShakeYaw 0 1.0 0.75
+AnimationStateMachine.setCameraShakeMinFactor 0 0.25
+AnimationStateMachine.setCameraShakeFadeOut 0 0.5
+
+AnimationStateMachine.setActiveState Ub_StandM249
+AnimationStateMachine.clearAllIdles
+AnimationStateMachine.setCameraShakePitch 0 2.0 1.5
+AnimationStateMachine.setCameraShakeYaw 0 1.5 0.75
+AnimationStateMachine.setCameraShakeMinFactor 0 0.25
+AnimationStateMachine.setCameraShakeFadeOut 0 0.5
+
+AnimationStateMachine.setActiveState Ub_CrouchM249
+AnimationStateMachine.clearAllIdles
+AnimationStateMachine.setCameraShakePitch 0 1.0 1.5
+AnimationStateMachine.setCameraShakeYaw 0 0.75 0.75
+AnimationStateMachine.setCameraShakeMinFactor 0 0.25
+AnimationStateMachine.setCameraShakeFadeOut 0 0.5
+
+rem ------- RPK SWAY ---------------------
+rem sway somewhat less when aiming 
+AnimationStateMachine.setActiveState Ub_StandAimRPK
+AnimationStateMachine.clearAllIdles
+AnimationStateMachine.setCameraShakePitch 0 1.5 1.5
+AnimationStateMachine.setCameraShakeYaw 0 1.0 0.75
+AnimationStateMachine.setCameraShakeMinFactor 0 0.25
+AnimationStateMachine.setCameraShakeFadeOut 0 0.5
+
+AnimationStateMachine.setActiveState Ub_StandRPK
+AnimationStateMachine.clearAllIdles
+AnimationStateMachine.setCameraShakePitch 0 2.0 1.5
+AnimationStateMachine.setCameraShakeYaw 0 1.5 0.75
+AnimationStateMachine.setCameraShakeMinFactor 0 0.25
+AnimationStateMachine.setCameraShakeFadeOut 0 0.5
+
+AnimationStateMachine.setActiveState Ub_CrouchRPK
+AnimationStateMachine.clearAllIdles
+AnimationStateMachine.setCameraShakePitch 0 1.0 1.5
+AnimationStateMachine.setCameraShakeYaw 0 0.75 0.75
+AnimationStateMachine.setCameraShakeMinFactor 0 0.25
+AnimationStateMachine.setCameraShakeFadeOut 0 0.5
+
+rem ---------- RPG18 -----------------------------------------------------------
+
+AnimationStateMachine.setActiveState Ub_StandAimRPG18
+AnimationStateMachine.clearAllIdles
+AnimationStateMachine.setCameraShakePitch 0 0.5 1.5
+AnimationStateMachine.setCameraShakeYaw 0 0.35 0.5
+AnimationStateMachine.setCameraShakeMinFactor 0 0.15
+AnimationStateMachine.setCameraShakeFadeOut 0 0.25
+
+AnimationStateMachine.setActiveState Ub_StandRPG18
+AnimationStateMachine.clearAllIdles
+AnimationStateMachine.setCameraShakePitch 0 0.5 1.5
+AnimationStateMachine.setCameraShakeYaw 0 0.35 0.5
+AnimationStateMachine.setCameraShakeMinFactor 0 0.15
+AnimationStateMachine.setCameraShakeFadeOut 0 0.25
+
+rem -------------------AT4sway-------------------------
+AnimationStateMachine.setActiveState Ub_StandAimAT4
+AnimationStateMachine.clearAllIdles
+AnimationStateMachine.setCameraShakePitch 0 0.75 1.5
+AnimationStateMachine.setCameraShakeYaw 0 0.5 0.75
+AnimationStateMachine.setCameraShakeMinFactor 0 0.25
+AnimationStateMachine.setCameraShakeFadeOut 0 0.5
+
+AnimationStateMachine.setActiveState Ub_StandAT4
+AnimationStateMachine.clearAllIdles
+AnimationStateMachine.setCameraShakePitch 0 1.5 1.5
+AnimationStateMachine.setCameraShakeYaw 0 0.5 0.75
+AnimationStateMachine.setCameraShakeMinFactor 0 0.25
+AnimationStateMachine.setCameraShakeFadeOut 0 0.5
+
+
+rem -------------------M25sniper-------------------------
+rem ------- M25 SWAY ---------------------
+rem sway somewhat less when aiming 
+AnimationStateMachine.setActiveState Ub_StandAimM25Sniper
+AnimationStateMachine.clearAllIdles
+AnimationStateMachine.setCameraShakePitch 0 0.5 1.5
+AnimationStateMachine.setCameraShakeYaw 0 0.35 0.5
+AnimationStateMachine.setCameraShakeMinFactor 0 0.15
+AnimationStateMachine.setCameraShakeFadeOut 0 0.25
+
+AnimationStateMachine.setActiveState Ub_StandM25Sniper
+AnimationStateMachine.clearAllIdles
+AnimationStateMachine.setCameraShakePitch 0 0.5 1.5
+AnimationStateMachine.setCameraShakeYaw 0 0.35 0.5
+AnimationStateMachine.setCameraShakeMinFactor 0 0.15
+AnimationStateMachine.setCameraShakeFadeOut 0 0.25
+
+rem ---------tabuk------------------
+rem ------- Tabuk SWAY ---------------------
+rem sway somewhat less when aiming 
+AnimationStateMachine.setActiveState Ub_StandAimTabukSniper
+AnimationStateMachine.clearAllIdles
+AnimationStateMachine.setCameraShakePitch 0 0.5 1.5
+AnimationStateMachine.setCameraShakeYaw 0 0.35 0.5
+AnimationStateMachine.setCameraShakeMinFactor 0 0.15
+AnimationStateMachine.setCameraShakeFadeOut 0 0.25
+
+AnimationStateMachine.setActiveState Ub_StandTabukSniper
+AnimationStateMachine.clearAllIdles
+AnimationStateMachine.setCameraShakePitch 0 0.5 1.5
+AnimationStateMachine.setCameraShakeYaw 0 0.35 0.5
+AnimationStateMachine.setCameraShakeMinFactor 0 0.15
+AnimationStateMachine.setCameraShakeFadeOut 0 0.25
+
+rem ------- Dragunov SWAY ---------------------
+rem sway somewhat less when aiming 
+AnimationStateMachine.setActiveState Ub_StandAimDragunov
+AnimationStateMachine.clearAllIdles
+AnimationStateMachine.setCameraShakePitch 0 0.5 1.5
+AnimationStateMachine.setCameraShakeYaw 0 0.35 0.5
+AnimationStateMachine.setCameraShakeMinFactor 0 0.15
+AnimationStateMachine.setCameraShakeFadeOut 0 0.25
+
+AnimationStateMachine.setActiveState Ub_StandDragunov
+AnimationStateMachine.clearAllIdles
+AnimationStateMachine.setCameraShakePitch 0 0.5 1.5
+AnimationStateMachine.setCameraShakeYaw 0 0.35 0.5
+AnimationStateMachine.setCameraShakeMinFactor 0 0.15
+AnimationStateMachine.setCameraShakeFadeOut 0 0.25
+
+
+rem ------- M14 SWAY ---------------------
+rem sway somewhat less when aiming 
+AnimationStateMachine.setActiveState Ub_StandAimM14
+AnimationStateMachine.clearAllIdles
+AnimationStateMachine.setCameraShakePitch 0 0.5 1.5
+AnimationStateMachine.setCameraShakeYaw 0 0.25 0.5
+AnimationStateMachine.setCameraShakeMinFactor 0 0.15
+AnimationStateMachine.setCameraShakeFadeOut 0 0.25
+
+AnimationStateMachine.setActiveState Ub_StandM14
+AnimationStateMachine.clearAllIdles
+AnimationStateMachine.setCameraShakePitch 0 0.5 1.5
+AnimationStateMachine.setCameraShakeYaw 0 0.35 0.5
+AnimationStateMachine.setCameraShakeMinFactor 0 0.15
+AnimationStateMachine.setCameraShakeFadeOut 0 0.25
+
+rem ------- RPK74 SWAY ---------------------
+rem sway somewhat less when aiming 
+AnimationStateMachine.setActiveState Ub_StandAimRPK74
+AnimationStateMachine.clearAllIdles
+AnimationStateMachine.setCameraShakePitch 0 1.0 1.0
+AnimationStateMachine.setCameraShakeYaw 0 0.75 0.5
+AnimationStateMachine.setCameraShakeMinFactor 0 0.25
+AnimationStateMachine.setCameraShakeFadeOut 0 0.5
+
+AnimationStateMachine.setActiveState Ub_StandRPK74
+AnimationStateMachine.clearAllIdles
+AnimationStateMachine.setCameraShakePitch 0 1.0 1.5
+AnimationStateMachine.setCameraShakeYaw 0 0.75 0.75
+AnimationStateMachine.setCameraShakeMinFactor 0 0.25
+AnimationStateMachine.setCameraShakeFadeOut 0 0.5
+
+rem ------- M16 SWAY ---------------------
+rem sway somewhat less when aiming 
+AnimationStateMachine.setActiveState Ub_StandAimM16
+AnimationStateMachine.clearAllIdles
+AnimationStateMachine.setCameraShakePitch 0 1.0 1.0
+AnimationStateMachine.setCameraShakeYaw 0 0.75 0.5
+AnimationStateMachine.setCameraShakeMinFactor 0 0.25
+AnimationStateMachine.setCameraShakeFadeOut 0 0.5
+
+AnimationStateMachine.setActiveState Ub_StandM16
+AnimationStateMachine.clearAllIdles
+AnimationStateMachine.setCameraShakePitch 0 1.0 1.5
+AnimationStateMachine.setCameraShakeYaw 0 0.75 0.75
+AnimationStateMachine.setCameraShakeMinFactor 0 0.25
+AnimationStateMachine.setCameraShakeFadeOut 0 0.5
+
+rem ------- M203 SWAY ---------------------
+rem sway somewhat less when aiming 
+AnimationStateMachine.setActiveState Ub_StandAimM203
+AnimationStateMachine.clearAllIdles
+AnimationStateMachine.setCameraShakePitch 0 0.5 1.5
+AnimationStateMachine.setCameraShakeYaw 0 0.35 0.5
+AnimationStateMachine.setCameraShakeMinFactor 0 0.15
+AnimationStateMachine.setCameraShakeFadeOut 0 0.25
+
+AnimationStateMachine.setActiveState Ub_StandM203
+AnimationStateMachine.clearAllIdles
+AnimationStateMachine.setCameraShakePitch 0 0.5 1.5
+AnimationStateMachine.setCameraShakeYaw 0 0.35 0.5
+AnimationStateMachine.setCameraShakeMinFactor 0 0.15
+AnimationStateMachine.setCameraShakeFadeOut 0 0.25
+
+
+rem ------- AK47 SWAY ---------------------
+rem sway somewhat less when aiming 
+AnimationStateMachine.setActiveState Ub_StandAimAK47
+AnimationStateMachine.clearAllIdles
+AnimationStateMachine.setCameraShakePitch 0 1.0 1.0
+AnimationStateMachine.setCameraShakeYaw 0 0.75 0.5
+AnimationStateMachine.setCameraShakeMinFactor 0 0.25
+AnimationStateMachine.setCameraShakeFadeOut 0 0.5
+
+AnimationStateMachine.setActiveState Ub_StandAK47
+AnimationStateMachine.clearAllIdles
+AnimationStateMachine.setCameraShakePitch 0 1.0 1.5
+AnimationStateMachine.setCameraShakeYaw 0 0.75 0.75
+AnimationStateMachine.setCameraShakeMinFactor 0 0.25
+AnimationStateMachine.setCameraShakeFadeOut 0 0.5
+
+rem ------- AK47GP25 SWAY ---------------------
+rem sway somewhat less when aiming 
+AnimationStateMachine.setActiveState Ub_StandAimAK47GP25
+AnimationStateMachine.clearAllIdles
+AnimationStateMachine.setCameraShakePitch 0 0.5 1.5
+AnimationStateMachine.setCameraShakeYaw 0 0.35 0.5
+AnimationStateMachine.setCameraShakeMinFactor 0 0.15
+AnimationStateMachine.setCameraShakeFadeOut 0 0.25
+
+AnimationStateMachine.setActiveState Ub_StandAK47GP25
+AnimationStateMachine.clearAllIdles
+AnimationStateMachine.setCameraShakePitch 0 0.5 1.5
+AnimationStateMachine.setCameraShakeYaw 0 0.35 0.5
+AnimationStateMachine.setCameraShakeMinFactor 0 0.15
+AnimationStateMachine.setCameraShakeFadeOut 0 0.25
+
+
+rem ------- M16A2 SWAY ---------------------
+rem sway somewhat less when aiming 
+AnimationStateMachine.setActiveState Ub_StandAimM16A2
+AnimationStateMachine.clearAllIdles
+AnimationStateMachine.setCameraShakePitch 0 0.5 1.5
+AnimationStateMachine.setCameraShakeYaw 0 0.35 0.5
+AnimationStateMachine.setCameraShakeMinFactor 0 0.15
+AnimationStateMachine.setCameraShakeFadeOut 0 0.25
+
+AnimationStateMachine.setActiveState Ub_StandM16A2
+AnimationStateMachine.clearAllIdles
+AnimationStateMachine.setCameraShakePitch 0 0.5 1.5
+AnimationStateMachine.setCameraShakeYaw 0 0.35 0.5
+AnimationStateMachine.setCameraShakeMinFactor 0 0.15
+AnimationStateMachine.setCameraShakeFadeOut 0 0.25
+
+rem ------- AK74 SWAY ---------------------
+rem sway somewhat less when aiming 
+AnimationStateMachine.setActiveState Ub_StandAimAK74
+AnimationStateMachine.clearAllIdles
+AnimationStateMachine.setCameraShakePitch 0 0.5 1.5
+AnimationStateMachine.setCameraShakeYaw 0 0.35 0.5
+AnimationStateMachine.setCameraShakeMinFactor 0 0.15
+AnimationStateMachine.setCameraShakeFadeOut 0 0.25
+
+AnimationStateMachine.setActiveState Ub_StandAK74
+AnimationStateMachine.clearAllIdles
+AnimationStateMachine.setCameraShakePitch 0 0.5 1.5
+AnimationStateMachine.setCameraShakeYaw 0 0.35 0.5
+AnimationStateMachine.setCameraShakeMinFactor 0 0.15
+AnimationStateMachine.setCameraShakeFadeOut 0 0.25
+
+
+rem ------- AK74_Scoped SWAY ---------------------
+rem sway somewhat less when aiming 
+AnimationStateMachine.setActiveState Ub_StandAimAK74_Scoped
+AnimationStateMachine.clearAllIdles
+AnimationStateMachine.setCameraShakePitch 0 0.5 1.5
+AnimationStateMachine.setCameraShakeYaw 0 0.35 0.5
+AnimationStateMachine.setCameraShakeMinFactor 0 0.15
+AnimationStateMachine.setCameraShakeFadeOut 0 0.25
+
+AnimationStateMachine.setActiveState Ub_StandAK74_Scoped
+AnimationStateMachine.clearAllIdles
+AnimationStateMachine.setCameraShakePitch 0 0.5 1.5
+AnimationStateMachine.setCameraShakeYaw 0 0.35 0.5
+AnimationStateMachine.setCameraShakeMinFactor 0 0.15
+AnimationStateMachine.setCameraShakeFadeOut 0 0.25
+
+
+rem ------- VSS SWAY ---------------------
+rem sway somewhat less when aiming 
+AnimationStateMachine.setActiveState Ub_StandAimVSS
+AnimationStateMachine.clearAllIdles
+AnimationStateMachine.setCameraShakePitch 0 0.5 1.5
+AnimationStateMachine.setCameraShakeYaw 0 0.35 0.5
+AnimationStateMachine.setCameraShakeMinFactor 0 0.15
+AnimationStateMachine.setCameraShakeFadeOut 0 0.25
+
+AnimationStateMachine.setActiveState Ub_StandVSS
+AnimationStateMachine.clearAllIdles
+AnimationStateMachine.setCameraShakePitch 0 0.5 1.5
+AnimationStateMachine.setCameraShakeYaw 0 0.35 0.5
+AnimationStateMachine.setCameraShakeMinFactor 0 0.15
+AnimationStateMachine.setCameraShakeFadeOut 0 0.25

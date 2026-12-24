@@ -1,0 +1,7 @@
+rem *** Flags on the flagpole ***
+
+AnimationStateMachine.createState Flag_Idle
+AnimationStateMachine.addAnimation Animations/Flags/flag_idle.baf 1 c_AsmLooping
+AnimationStateMachine.setMorphFactor 3.0
+
+AnimationStateMachine.set3pAnimationSpeed Flag_Idle 0.05
