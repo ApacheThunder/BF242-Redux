@@ -1,0 +1,32 @@
+subshader "mine_entrance_bf2_Material0" "StandardMesh/Default"
+{
+	lighting false;
+	lightingSpecular false;
+	materialDiffuse 0.588 0.588 0.588;
+	texture "texture/industry_obj_01_de";
+}
+
+subshader "mine_entrance_bf2_Material1" "StandardMesh/Default"
+{
+	lighting false;
+	lightingSpecular false;
+	materialDiffuse 0.588 0.588 0.588;
+	texture "texture/common_01_de";
+}
+
+subshader "mine_entrance_bf2_Material2" "StandardMesh/Default"
+{
+	lighting false;
+	lightingSpecular false;
+	materialDiffuse 0.588 0.588 0.588;
+	texture "texture/industry_01_de";
+}
+
+subshader "mine_entrance_bf2_Material3" "StandardMesh/Default"
+{
+	lighting false;
+	lightingSpecular false;
+	materialDiffuse 0.588 0.588 0.588;
+	texture "texture/industry_02_de";
+}
+

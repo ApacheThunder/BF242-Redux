@@ -1,0 +1,8 @@
+[CubeMap]
+PositiveX = Texture/Levels/RoadRage/env_PositiveX.dds
+NegativeX = Texture/Levels/RoadRage/env_NegativeX.dds
+PositiveY = Texture/Levels/RoadRage/env_PositiveY.dds
+NegativeY = Texture/Levels/RoadRage/env_NegativeY.dds
+PositiveZ = Texture/Levels/RoadRage/env_PositiveZ.dds
+NegativeZ = Texture/Levels/RoadRage/env_NegativeZ.dds
+

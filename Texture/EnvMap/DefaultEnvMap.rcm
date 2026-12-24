@@ -1,0 +1,8 @@
+[CubeMap]
+PositiveX = Texture/EnvMap/env_PositiveX.dds
+NegativeX = Texture/EnvMap/env_NegativeX.dds
+PositiveY = Texture/EnvMap/env_PositiveY.dds
+NegativeY = Texture/EnvMap/env_NegativeY.dds
+PositiveZ = Texture/EnvMap/env_PositiveZ.dds
+NegativeZ = Texture/EnvMap/env_NegativeZ.dds
+

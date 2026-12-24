@@ -1,0 +1,7 @@
+subshader "fence_dest_bf2_Material1" "StandardMesh/Default"
+{
+	lighting true;
+	lightingSpecular false;
+	materialDiffuse 0.5 0.5 0.5;
+	texture "texture/fence_c";
+}

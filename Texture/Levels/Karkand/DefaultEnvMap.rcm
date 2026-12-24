@@ -1,0 +1,8 @@
+[CubeMap]
+PositiveX = Texture/Levels/Karkand/env_PositiveX.dds
+NegativeX = Texture/Levels/Karkand/env_NegativeX.dds
+PositiveY = Texture/Levels/Karkand/env_PositiveY.dds
+NegativeY = Texture/Levels/Karkand/env_NegativeY.dds
+PositiveZ = Texture/Levels/Karkand/env_PositiveZ.dds
+NegativeZ = Texture/Levels/Karkand/env_NegativeZ.dds
+

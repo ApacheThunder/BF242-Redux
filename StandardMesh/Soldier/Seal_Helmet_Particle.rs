@@ -1,0 +1,9 @@
+subshader "Seal_Helmet_Particle_Material0" "StandardMesh/Default"
+{
+	lighting true;
+	lightingSpecular false;
+	materialDiffuse 1.0 1.0 1.0;
+	twosided true;
+	texture "texture/soldier/seal_helmet";
+}
+

@@ -1,0 +1,32 @@
+subshader "ch_house_05_v2_bf2_Material0" "StandardMesh/Default"
+{
+	lighting false;
+	lightingSpecular false;
+	materialDiffuse 0.588 0.588 0.588;
+	texture "texture/chvillage_obj_01_de";
+}
+
+subshader "ch_house_05_v2_bf2_Material1" "StandardMesh/Default"
+{
+	lighting false;
+	lightingSpecular false;
+	materialDiffuse 0.588 0.588 0.588;
+	texture "texture/chvillage_01_de";
+}
+
+subshader "ch_house_05_v2_bf2_Material2" "StandardMesh/Default"
+{
+	lighting false;
+	lightingSpecular false;
+	materialDiffuse 0.588 0.588 0.588;
+	texture "texture/chvillage_01_de";
+}
+
+subshader "ch_house_05_v2_bf2_Material3" "StandardMesh/Default"
+{
+	lighting false;
+	lightingSpecular false;
+	materialDiffuse 0.588 0.588 0.588;
+	texture "texture/chvillage_02_de";
+}
+

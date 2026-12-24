@@ -1,0 +1,12 @@
+subshader "Harvest_DirtRoad_m1_Material0" "StandardMesh/Default"
+{
+	lighting true;
+	lightingSpecular true;
+	materialDiffuse 0.5 0.5 0.5;
+	materialSpecular 0.6 0.6 0.6;
+	materialSpecularPower 1;
+	texture "texture/Roads/dirt_road_light";
+	transparent true;
+	depthwrite false;
+}
+

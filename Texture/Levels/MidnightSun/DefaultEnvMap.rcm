@@ -1,0 +1,8 @@
+[CubeMap]
+PositiveX = Texture/Levels/MidnightSun/env_PositiveX.dds
+NegativeX = Texture/Levels/MidnightSun/env_NegativeX.dds
+PositiveY = Texture/Levels/MidnightSun/env_PositiveY.dds
+NegativeY = Texture/Levels/MidnightSun/env_NegativeY.dds
+PositiveZ = Texture/Levels/MidnightSun/env_PositiveZ.dds
+NegativeZ = Texture/Levels/MidnightSun/env_NegativeZ.dds
+

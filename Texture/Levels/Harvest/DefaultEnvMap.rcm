@@ -1,0 +1,8 @@
+[CubeMap]
+PositiveX = Texture/Levels/Harvest/env_PositiveX.dds
+NegativeX = Texture/Levels/Harvest/env_NegativeX.dds
+PositiveY = Texture/Levels/Harvest/env_PositiveY.dds
+NegativeY = Texture/Levels/Harvest/env_NegativeY.dds
+PositiveZ = Texture/Levels/Harvest/env_PositiveZ.dds
+NegativeZ = Texture/Levels/Harvest/env_NegativeZ.dds
+

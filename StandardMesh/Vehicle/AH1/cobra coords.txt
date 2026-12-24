@@ -1,0 +1,26 @@
+pilot		0/-1.2/1.6
+control stick	0/-1.5/2.15
+
+co pilot	0/-1.25/2.7
+
+chain gun turret	0/-1.85/3.26
+	gunbase			0/0/0
+		barrel			0/0/0
+			muzzle flash		0/0.03/1.28
+
+Optic		0/-1.2/4
+
+Main Rotor 	0/0/0
+Tail Rotor	0/0.31/-8
+
+FFAR Large	-1.05/-1.9/0
+	muzzle flash	0/0/0.86
+
+FFAR Small	-1.05/-1.9/0
+	muzzle flash	0/0/0.86
+
+Helfires	-1.625/-1.6/0
+	dummy helfires	-0.17/-0.3/0
+	dummy helfires	-0.17/-0.63/0
+	dummy helfires	0.17/-0.3/0
+	dummy helfires	0.17/-0.63/0

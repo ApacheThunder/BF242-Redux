@@ -1,0 +1,8 @@
+[CubeMap]
+PositiveX = Texture/Levels/Dalian/env_PositiveX.dds
+NegativeX = Texture/Levels/Dalian/env_NegativeX.dds
+PositiveY = Texture/Levels/Dalian/env_PositiveY.dds
+NegativeY = Texture/Levels/Dalian/env_NegativeY.dds
+PositiveZ = Texture/Levels/Dalian/env_PositiveZ.dds
+NegativeZ = Texture/Levels/Dalian/env_NegativeZ.dds
+

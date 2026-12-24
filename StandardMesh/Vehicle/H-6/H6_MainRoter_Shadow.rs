@@ -1,0 +1,1 @@
+subshader "H6_MainRoter_Shadow_Material0" "StandardMesh/Default" { alphaTestRef 1; }
