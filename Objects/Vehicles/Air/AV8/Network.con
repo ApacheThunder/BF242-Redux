@@ -1,0 +1,16 @@
+rem *** AV8B Network.con version: 9 ***
+
+NetworkableInfo.createNewInfo AV8_wing_info
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo AV8_engine_info
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo AV8_verticalengine_info
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo AV8_body_info
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo AV8_rack_info
+NetworkableInfo.setPredictionMode PMLinear

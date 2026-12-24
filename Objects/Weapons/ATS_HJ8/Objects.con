@@ -1,0 +1,164 @@
+rem
+rem *** TOW (HJ8 for Team 1) on low Tripod ***
+rem
+rem *** Converted from BF2 by Apache Thunder - 5/12/2014 ***
+
+ObjectTemplate.create PlayerControlObject ATS_HJ8
+ObjectTemplate.networkableInfo ATSHJ8_BodyInfo
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.aiTemplate StatTOWAI
+ObjectTemplate.setPcoId 0
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.hasMobilePhysics 0
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.hasArmor 1
+ObjectTemplate.hitPoints 35
+ObjectTemplate.maxHitPoints 35
+ObjectTemplate.material 52
+ObjectTemplate.addArmorEffect 0 e_Browning_Destroy 0/0.4/0.8
+ObjectTemplate.addArmorEffect 0 e_RichoCascadesPlane 0/0.25/0
+ObjectTemplate.addArmorEffect 0 e_ExplGas 0/0.2/0
+ObjectTemplate.addArmorEffect 0 e_atshj8_Scrap 0.0015/1.2/0.0017
+ObjectTemplate.fadeAtTimeToLiveAfterDeath 0
+ObjectTemplate.timeToLiveAfterDeath 25
+rem -------------------------------------
+ObjectTemplate.addTemplate lodATSHJ8
+rem -------------------------------------
+ObjectTemplate.vehicleFov 0.6
+ObjectTemplate.setSoldierExitLocation 0/0.7/-1.5 0/0/0
+ObjectTemplate.altSoldierExitPosition -0.4/0.6/0.55
+Objecttemplate.GUIIndex 81
+ObjectTemplate.setVehicleIcon "Vehicle/ATS_TOW.tga"
+ObjectTemplate.setVehicleIconPos 35/13
+ObjectTemplate.setNumberOfWeaponIcons 1
+ObjectTemplate.setPrimaryAmmoIcon "Ammo/icon_Tow_Ammo.dds"
+ObjectTemplate.setPrimaryAmmoBar ABReloadBarOnly
+ObjectTemplate.setCrossHairType CHTNone
+ObjectTemplate.setVehicleCategory VCLand
+ObjectTemplate.setVehicleType VTStationaryMG
+ObjectTemplate.setToolTipType TTStationaryMG
+ObjectTemplate.setMinimapIcon "Minimap/mini_armourdefsmall.tga"
+
+
+
+ObjectTemplate.create LodObject lodATSHJ8
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.hasDynamicShadow 1
+rem ------------------------------------------------
+ObjectTemplate.addTemplate ATSHJ8Complex
+ObjectTemplate.addTemplate ATSHJ8Wreck
+rem ------------------------------------------------
+ObjectTemplate.lodSelector DestructibleSelector
+
+
+
+ObjectTemplate.create Bundle ATSHJ8Complex
+ObjectTemplate.geometry ats_hj8_m1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.hasDynamicShadow 1
+rem -----------------------------------------------
+ObjectTemplate.addTemplate ATS_TOW_Entry
+ObjectTemplate.setPosition 0/2/0
+ObjectTemplate.addTemplate ATS_HJ8_barrelBase
+ObjectTemplate.setPosition 0.0015/0.5777/0.0017
+
+
+ObjectTemplate.create Bundle ATSHJ8Wreck
+ObjectTemplate.geometry ats_hj8_m1
+rem ------------------------------------
+ObjectTemplate.addTemplate ATSHJ8WreckPart
+ObjectTemplate.setPosition 0.0015/0.5777/0.0017
+
+ObjectTemplate.create SimpleObject ATSHJ8WreckPart
+ObjectTemplate.geometry ats_hj8_barrelBase_m1
+
+
+rem *** Stationary_TOW mount ***
+ObjectTemplate.create RotationalBundle ATS_HJ8_barrelBase
+ObjectTemplate.geometry ats_hj8_barrelBase_m1
+ObjectTemplate.setNetworkableInfo ATSHJ8_TurretInfo
+ObjectTemplate.loadSoundScript ../ATS_TOW/Sounds/Turret.ssc
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.hasMobilePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate ats_tow_Seat
+ObjectTemplate.setPosition -0.184/0.44121/-0.51
+ObjectTemplate.addTemplate ATS_HJ8_barrel
+ObjectTemplate.setPosition -0.0704/0.2491/0
+rem -------------------------------------
+ObjectTemplate.setMaxSpeed 60/0/0
+ObjectTemplate.setAcceleration 750/0/0
+ObjectTemplate.setInputToYaw c_PIMouseLookX
+
+ObjectTemplate.create RotationalBundle ATS_HJ8_barrel
+ObjectTemplate.setNetworkableInfo ATSHJ8_TurretInfo
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.hasMobilePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate lodatshj8_sight
+ObjectTemplate.addTemplate ats_hj8_Launcher
+ObjectTemplate.setPosition 0.108977/0.242346/0.899331
+ObjectTemplate.addTemplate ats_tow_Camera
+ObjectTemplate.setPosition -0.218/0.1538/0.25
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/-22/0
+ObjectTemplate.setMaxRotation 0/23/0
+ObjectTemplate.setMaxSpeed 0/60/0
+ObjectTemplate.setAcceleration 0/750/0
+ObjectTemplate.setInputToPitch c_PIMouseLookY
+
+
+ObjectTemplate.create LodObject lodatshj8_sight
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.hasMobilePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate ats_hj8_barrel3p
+ObjectTemplate.addTemplate ats_tow_sights_offset
+ObjectTemplate.setPosition -0.218/0.1599/-0.1619
+rem -------------------------------------
+ObjectTemplate.lodSelector ats_sight_Selector
+
+
+ObjectTemplate.create SimpleObject ats_hj8_barrel3p
+ObjectTemplate.geometry ats_hj8_barrel_m1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+
+
+
+rem *** Effects ***
+ObjectTemplate.create EffectBundle e_atshj8_Scrap
+ObjectTemplate.saveInSeparateFile 1
+rem -------------------------------------
+ObjectTemplate.addTemplate em_atshj8_Scrap
+rem -------------------------------------
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+
+ObjectTemplate.create Emitter em_atshj8_Scrap
+ObjectTemplate.template fx_atshj8_Scrap
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 500
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+ObjectTemplate.intensity CRD_NONE/1/0/0
+ObjectTemplate.startRotation CRD_NONE/0/0/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/10/18/0
+
+ObjectTemplate.create SimpleObject fx_atshj8_Scrap
+ObjectTemplate.geometry ats_hj8_wreck_m1
+ObjectTemplate.destroyed 1
+ObjectTemplate.timeToLiveAfterDeath 20
+ObjectTemplate.fadeAtTimeToLiveAfterDeath 0
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.mass 250
+ObjectTemplate.drag 3

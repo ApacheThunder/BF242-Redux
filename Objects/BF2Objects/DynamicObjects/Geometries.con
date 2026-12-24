@@ -1,0 +1,19 @@
+GeometryTemplate.create StandardMesh DestructObjectSpring_m1
+GeometryTemplate.file Vehicle/dummy_wheel_m1
+
+
+GeometryTemplate.create StandardMesh barrel_blue_bf2
+GeometryTemplate.file BF2/StaticObjects/barrel_blue_bf2
+
+GeometryTemplate.create StandardMesh fence_bf2
+GeometryTemplate.file BF2/StaticObjects/fence_bf2
+
+GeometryTemplate.create StandardMesh fence_dest_bf2
+GeometryTemplate.file BF2/StaticObjects/fence_dest_bf2
+
+GeometryTemplate.create StandardMesh train_rail_bar_des_bf2
+GeometryTemplate.file BF2/StaticObjects/train_rail_bar_des_bf2
+
+GeometryTemplate.create StandardMesh trestle01_dest_bf2
+GeometryTemplate.file BF2/StaticObjects/trestle01_dest_bf2
+GeometryTemplate.hasDynamicShadow 1

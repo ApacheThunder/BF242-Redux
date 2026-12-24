@@ -1,0 +1,111 @@
+newPatch
+load @ROOT/Sound/@RTD/silence.wav
+stereo
+volume 0
+
+newPatch
+load @ROOT/Sound/@RTD/silence.wav
+volume 0
+
+newPatch
+load @ROOT/Sound/@RTD/silence.wav
+volume 0
+
+newPatch
+load @ROOT/Sound/@RTD/silence.wav
+volume 0
+
+load @ROOT/Sound/@RTD/BF2/Rpk74/Rpk74_Release_1p.wav
+minDistance 2
+stereo
+pan 0.5
+reverbLevel 1
+priority 9
+
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 2
+	param 4
+	param 1
+	param -1
+endEffect
+
+load @ROOT/Sound/@RTD/BF2/Rpk74/Rpk74_Release_3p.wav
+minDistance 30
+pan 0.5
+reverbLevel 1
+priority 8
+
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 4
+	param 4
+	param 0
+	param 1
+endEffect
+
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 130
+	param 250
+	param 1
+	param -1
+endEffect
+
+newPatch
+load @ROOT/Sound/@RTD/silence.wav
+volume 0
+
+newPatch
+load @ROOT/Sound/@RTD/BF2/Rpk74/Rpk74_Fire_1p.wav
+minDistance 2
+stereo
+loop
+stop Immediate
+dopplerOff
+priority 10
+randomStartPitch 0.06 / 0.0
+
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 2
+	param 4
+	param 1
+	param -1
+endEffect
+
+load @ROOT/Sound/@RTD/BF2/Rpk74/Rpk74_Fire_3p.wav
+minDistance 30
+loop
+stop Immediate
+dopplerOff
+priority 8
+randomStartPitch 0.05 / 0.0
+
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 4
+	param 4
+	param 0
+	param 1
+endEffect
+
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 130
+	param 250
+	param 1
+	param -1
+endEffect

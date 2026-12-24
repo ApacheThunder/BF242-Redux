@@ -1,0 +1,159 @@
+
+rem *** UScommand Howitzer Dummy guns ***
+
+
+ObjectTemplate.create Bundle M777DummyHowitzer
+ObjectTemplate.saveInSeparateFile 1
+rem ---------------------------------------------------
+rem **  has no wreck model
+rem ObjectTemplate.addTemplate lodM777Dummy
+ObjectTemplate.addTemplate M777Dummy_Base
+rem ---------------------------------------------------
+
+beginrem
+rem *** lodM777Dummy ***
+ObjectTemplate.create LodObject lodM777Dummy
+rem ObjectTemplate.hasMobilePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate M777Dummy_Complex
+ObjectTemplate.addTemplate M777Dummy_Simple
+ObjectTemplate.addTemplate M777Dummy_Wreck
+rem -------------------------------------
+ObjectTemplate.lodSelector M777DummyLodSelector
+endrem
+
+rem *** M777Dummy_Complex ***
+rem ObjectTemplate.create RotationalBundle M777Dummy_Complex
+ObjectTemplate.create RotationalBundle M777Dummy_Base
+ObjectTemplate.setnetworkableInfo M77Dummy_BodyInfo
+ObjectTemplate.geometry M777_Base_m1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.setAttachToListener 1
+ObjectTemplate.loadSoundScript Sounds/M-109Turret.ssc
+rem -------------------------------------
+ObjectTemplate.addTemplate M777DummyYaw
+ObjectTemplate.setPosition 0/-0.1236/0.1822
+ObjectTemplate.setRotation 0/0/0
+ObjectTemplate.addTemplate M777Dummy_L_Fntleg
+ObjectTemplate.setPosition -1.382/-0.2043/1.38
+ObjectTemplate.setRotation -40/0/0
+ObjectTemplate.addTemplate M777Dummy_R_Fntleg
+ObjectTemplate.setPosition 1.369/-0.2043/1.38
+ObjectTemplate.setRotation 40/0/0
+ObjectTemplate.addTemplate M777Dummy_L_Rrleg
+ObjectTemplate.setPosition -1.38/0.0967/-1.35
+ObjectTemplate.setRotation 20/0/-10
+ObjectTemplate.addTemplate M777Dummy_R_Rrleg
+ObjectTemplate.setPosition 1.38/0.0967/-1.35
+ObjectTemplate.setRotation -20/0/10
+ObjectTemplate.addTemplate M777Dummy_L_strut
+ObjectTemplate.setPosition -1.06/-0.1853/1.35
+ObjectTemplate.setRotation 0/20/0
+ObjectTemplate.addTemplate M777Dummy_R_strut
+ObjectTemplate.setPosition 1.06/-0.1853/1.35
+ObjectTemplate.setRotation 0/20/0
+rem --------------------------------------
+ObjectTemplate.setminRotation 0/0/0
+ObjectTemplate.setmaxRotation 0/0/0
+ObjectTemplate.setMaxSpeed 35/0/0
+ObjectTemplate.setAcceleration 1000/0/0
+ObjectTemplate.setinputToYaw c_PIMouseLookX
+
+
+rem *** M777DummyYaw ***
+rem *** can't turn this or it loses alignment with guy in command truck
+rem ObjectTemplate.create RotationalBundle M777DummyYaw
+ObjectTemplate.create Bundle M777DummyYaw
+rem ObjectTemplate.setnetworkableInfo M77Dummy_BodyInfo
+ObjectTemplate.geometry M777_BaseTurn_m1
+ObjectTemplate.hasCollisionPhysics 1
+rem ObjectTemplate.loadSoundScript Sounds/M-109Turret.ssc
+rem -------------------------------------
+ObjectTemplate.addTemplate M777DummyPitch
+ObjectTemplate.setPosition 0/.774/-.317
+ObjectTemplate.setRotation 0/0/0
+rem --------------------------------------
+beginrem
+ObjectTemplate.setminRotation -10/0/0
+ObjectTemplate.setmaxRotation 10/0/0
+ObjectTemplate.setmaxSpeed 10/0/0
+ObjectTemplate.setacceleration 20/0/0
+ObjectTemplate.setinputToYaw c_PIMouseLookX
+endrem
+
+
+rem *** M777DummyPitch ***
+ObjectTemplate.create RotationalBundle M777DummyPitch
+ObjectTemplate.setnetworkableInfo M77Dummy_BodyInfo
+ObjectTemplate.geometry M777_Carrage_m1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.setAttachToListener 1
+ObjectTemplate.loadSoundScript Sounds/M-109gunbase.ssc
+rem -------------------------------------
+ObjectTemplate.addTemplate M777Dummy_Carrage_2
+ObjectTemplate.setPosition 0/-.014/2.817
+ObjectTemplate.setRotation 0/0/0
+ObjectTemplate.addTemplate M777Dummy_FX_Cannon
+ObjectTemplate.setPosition 0/.046/2.017
+rem -------------------------------------
+ObjectTemplate.setminRotation 0/-30/0
+ObjectTemplate.setmaxRotation 0/0/0
+ObjectTemplate.setmaxSpeed 0/45/0
+ObjectTemplate.setacceleration 0/1000/0
+ObjectTemplate.setinputToPitch c_PIMouseLookY
+
+
+
+rem *** M777Dummy_Carrage_2 ***
+ObjectTemplate.create SimpleObject M777Dummy_Carrage_2
+ObjectTemplate.geometry M777_Carrage2_m1
+
+
+rem *** M777Dummy_L_Fntleg ***
+ObjectTemplate.create SimpleObject M777Dummy_L_Fntleg
+ObjectTemplate.geometry M777_L_Fntleg_m1
+ObjectTemplate.hasCollisionPhysics 1
+
+rem *** M777Dummy_L_Rrleg ***
+ObjectTemplate.create SimpleObject M777Dummy_L_Rrleg
+ObjectTemplate.geometry M777_L_Rrleg_m1
+ObjectTemplate.hasCollisionPhysics 1
+
+rem *** M777Dummy_R_Fntleg ***
+ObjectTemplate.create SimpleObject M777Dummy_R_Fntleg
+ObjectTemplate.geometry M777_R_Fntleg_m1
+ObjectTemplate.hasCollisionPhysics 1
+
+rem *** M777Dummy_R_Rrleg ***
+ObjectTemplate.create SimpleObject M777Dummy_R_Rrleg
+ObjectTemplate.geometry M777_R_Rrleg_m1
+ObjectTemplate.hasCollisionPhysics 1
+
+rem *** M777Dummy_L_strut ***
+ObjectTemplate.create SimpleObject M777Dummy_L_strut
+ObjectTemplate.geometry M777_L_strut_m1
+ObjectTemplate.hasCollisionPhysics 1
+
+rem *** M777Dummy_R_strut ***
+ObjectTemplate.create SimpleObject M777Dummy_R_strut
+ObjectTemplate.geometry M777_R_strut_m1
+ObjectTemplate.hasCollisionPhysics 1
+
+beginrem
+
+rem *** M777Dummy_Simple ***
+ObjectTemplate.create SimpleObject M777Dummy_Simple
+ObjectTemplate.geometry M777_Base_m1
+
+
+rem *** M777Dummy_Wreck ***
+ObjectTemplate.create SimpleObject M777Dummy_Wreck
+rem ObjectTemplate.geometry M777_Base_m1
+
+
+rem *** M777DummyLodSelector ***
+LodSelectorTemplate.create DistCompareSelector2 M777DummyLodSelector
+LodSelectorTemplate.hasDestroyedLod 1
+LodSelectorTemplate.addLodDistance 100
+
+endrem

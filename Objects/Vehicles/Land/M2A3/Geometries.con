@@ -1,0 +1,190 @@
+renderer.beginGlobalCluster M2A3
+
+GeometryTemplate.create StandardMesh M2A3_Tower_m1
+GeometryTemplate.file Vehicle/M2A3/M2A3_Turret
+GeometryTemplate.hasDynamicShadow 1
+
+GeometryTemplate.create StandardMesh M2A3_Interior
+GeometryTemplate.file Vehicle/M2A3/M2A3_Interior
+
+GeometryTemplate.create StandardMesh M2A3_Cannon_m1
+GeometryTemplate.file Vehicle/M2A3/M2A3_Gun_Base
+GeometryTemplate.hasDynamicShadow 1
+
+GeometryTemplate.create StandardMesh M2A3_Base_m1
+GeometryTemplate.file Vehicle/M2A3/M2A3_Base
+GeometryTemplate.hasDynamicShadow 1
+
+GeometryTemplate.create StandardMesh M2A3_Cannon_Barrel_m1
+GeometryTemplate.file Vehicle/M2A3/M2A3_Cannon
+GeometryTemplate.hasDynamicShadow 1
+
+
+GeometryTemplate.create StandardMesh M2A3_TOW_Barrel_m1
+GeometryTemplate.file Vehicle/M2A3/M2A3_TOW
+GeometryTemplate.hasDynamicShadow 1
+
+
+GeometryTemplate.create StandardMesh M2A3_Hull_m1
+GeometryTemplate.file Vehicle/M2A3/M2A3_Hull
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10
+GeometryTemplate.setLodDistance 2 15
+GeometryTemplate.setLodDistance 3 30
+GeometryTemplate.setLodDistance 4 50
+GeometryTemplate.setLodDistance 5 100
+
+GeometryTemplate.create StandardMesh M2A3_Ramp_m1
+GeometryTemplate.file Vehicle/M2A3/M2A3_Ramp
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10
+GeometryTemplate.setLodDistance 2 15
+GeometryTemplate.setLodDistance 3 30
+GeometryTemplate.setLodDistance 4 50
+GeometryTemplate.setLodDistance 5 100
+
+GeometryTemplate.create StandardMesh M2A3_Antenna_m1
+GeometryTemplate.file Vehicle/M2A3/M2A3_antenna
+
+GeometryTemplate.create TreeMesh M2A3_Antenna_treeMesh_m1
+GeometryTemplate.file m2a3_antenna_m1
+GeometryTemplate.billboard 0
+GeometryTemplate.swayEnable 1
+GeometryTemplate.swayRangeDegrees 1.1
+
+GeometryTemplate.create AnimatedMesh M2A3_LeftTrack
+GeometryTemplate.file Vehicle/M2A3/M2A3_Left_Track_m1
+GeometryTemplate.setSkin animations/Chi-ha_Left_Track_m1.skn
+
+GeometryTemplate.create AnimatedMesh M2A3_RightTrack
+GeometryTemplate.file Vehicle/M2A3/M2A3_Right_Track_m1
+GeometryTemplate.setSkin animations/Chi-ha_Right_Track_m1.skn
+
+GeometryTemplate.create StandardMesh M2A3_Left_Whe1_m1
+GeometryTemplate.file Vehicle/M2A3/M2A3_Left_Whe1_m1
+GeometryTemplate.scale 0.92
+geometryTemplate.cullFactor 0.05
+GeometryTemplate.alphaTestValue 0.08
+GeometryTemplate.triangleSortLodDistance 0
+GeometryTemplate.alphaLodDistance 0
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh M2A3_Left_Whe2_m1
+GeometryTemplate.file Vehicle/M163/M163_Left_Whe2_m1
+geometryTemplate.cullFactor 0.05
+GeometryTemplate.alphaTestValue 0.08
+GeometryTemplate.triangleSortLodDistance 0
+GeometryTemplate.alphaLodDistance 0
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh M2A3_Left_Whe3_m1
+GeometryTemplate.file Vehicle/M163/M163_Left_Whe3_m1
+geometryTemplate.cullFactor 0.05
+GeometryTemplate.alphaTestValue 0.08
+GeometryTemplate.triangleSortLodDistance 0
+GeometryTemplate.alphaLodDistance 0
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+
+GeometryTemplate.create StandardMesh M2A3_Left_Whe4_m1
+GeometryTemplate.file Vehicle/M163/M163_Left_Whe4_m1
+geometryTemplate.cullFactor 0.05
+GeometryTemplate.alphaTestValue 0.08
+GeometryTemplate.triangleSortLodDistance 0
+GeometryTemplate.alphaLodDistance 0
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh M2A3_Left_Whe5_m1
+GeometryTemplate.file Vehicle/M163/M163_Left_Whe5_m1
+geometryTemplate.cullFactor 0.05
+GeometryTemplate.alphaTestValue 0.08
+GeometryTemplate.triangleSortLodDistance 0
+GeometryTemplate.alphaLodDistance 0
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh M2A3_Right_Whe1_m1
+GeometryTemplate.file Vehicle/M2A3/M2A3_Right_Whe1_m1
+GeometryTemplate.scale 0.92
+geometryTemplate.cullFactor 0.05
+GeometryTemplate.alphaTestValue 0.08
+GeometryTemplate.triangleSortLodDistance 0
+GeometryTemplate.alphaLodDistance 0
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh M2A3_Right_Whe2_m1
+GeometryTemplate.file Vehicle/M163/M163_Right_Whe2_m1
+geometryTemplate.cullFactor 0.05
+GeometryTemplate.alphaTestValue 0.08
+GeometryTemplate.triangleSortLodDistance 0
+GeometryTemplate.alphaLodDistance 0
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh M2A3_Right_Whe3_m1
+GeometryTemplate.file Vehicle/M163/M163_Right_Whe3_m1
+geometryTemplate.cullFactor 0.05
+GeometryTemplate.alphaTestValue 0.08
+GeometryTemplate.triangleSortLodDistance 0
+GeometryTemplate.alphaLodDistance 0
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh M2A3_Right_Whe4_m1
+GeometryTemplate.file Vehicle/M163/M163_Right_Whe4_m1
+geometryTemplate.cullFactor 0.05
+GeometryTemplate.alphaTestValue 0.08
+GeometryTemplate.triangleSortLodDistance 0
+GeometryTemplate.alphaLodDistance 0
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+
+GeometryTemplate.create StandardMesh M2A3_Right_Whe5_m1
+GeometryTemplate.file Vehicle/M163/M163_Right_Whe5_m1
+geometryTemplate.cullFactor 0.05
+GeometryTemplate.alphaTestValue 0.08
+GeometryTemplate.triangleSortLodDistance 0
+GeometryTemplate.alphaLodDistance 0
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+renderer.endGlobalCluster
+
+GeometryTemplate.create StandardMesh Wreck_M2A3_m1
+GeometryTemplate.file Vehicle/M2A3/M2A3_Wreak
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 150
+GeometryTemplate.setLodDistance 2 200
+GeometryTemplate.setLodDistance 3 250
+GeometryTemplate.setLodDistance 4 300
+GeometryTemplate.setLodDistance 5 500
+
+GeometryTemplate.create StandardMesh M2A3_TOW_Projectile_Model
+GeometryTemplate.file Weapon/TOW/TOW_Projectile

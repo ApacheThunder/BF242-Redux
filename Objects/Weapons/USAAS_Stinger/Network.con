@@ -1,0 +1,8 @@
+NetworkableInfo.createNewInfo USAAS_BodyInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo USAAS_TurretInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo USAAS_Weapon_Info
+NetworkableInfo.setPredictionMode PMLinear

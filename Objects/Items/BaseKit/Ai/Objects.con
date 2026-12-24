@@ -1,0 +1,122 @@
+rem *** KitTemplates ***
+
+rem   *** Medic ***
+
+kitTemplate.create Medic Medic
+
+kitTemplate.setStrategicStrength 0 2
+kitTemplate.setStrategicStrength 1 1
+
+kitTemplate.setBattleStrength Infantry    5.9
+kitTemplate.setBattleStrength LightArmour 2.3
+kitTemplate.setBattleStrength HeavyArmour 1.2
+kitTemplate.setBattleStrength NavalArmour 0.0
+kitTemplate.setBattleStrength Submarine   0.0
+kitTemplate.setBattleStrength Air         0.5
+
+rem   *** Engineer ***
+
+kitTemplate.create Engineer Engineer
+
+kitTemplate.setStrategicStrength 0 1
+kitTemplate.setStrategicStrength 1 2
+
+kitTemplate.setBattleStrength Infantry    5.4
+kitTemplate.setBattleStrength LightArmour 3.5
+kitTemplate.setBattleStrength HeavyArmour 1.4
+kitTemplate.setBattleStrength NavalArmour 0.0
+kitTemplate.setBattleStrength Submarine   0.0
+kitTemplate.setBattleStrength Air         0.8
+
+
+rem   *** AT ***
+
+kitTemplate.create AT AT
+
+kitTemplate.setStrategicStrength 0 1
+kitTemplate.setStrategicStrength 1 2
+
+kitTemplate.setBattleStrength Infantry    1.0
+kitTemplate.setBattleStrength LightArmour 3.7
+kitTemplate.setBattleStrength HeavyArmour 1.5
+kitTemplate.setBattleStrength NavalArmour 0.0
+kitTemplate.setBattleStrength Submarine   0.0
+kitTemplate.setBattleStrength Air         1.3
+
+
+rem   *** Assault ***
+
+kitTemplate.create Assault Assault
+
+kitTemplate.setStrategicStrength 0 2
+kitTemplate.setStrategicStrength 1 1
+
+kitTemplate.setBattleStrength Infantry    7.2
+kitTemplate.setBattleStrength LightArmour 3.5
+kitTemplate.setBattleStrength HeavyArmour 1.3
+kitTemplate.setBattleStrength NavalArmour 0.0
+kitTemplate.setBattleStrength Submarine   0.0
+kitTemplate.setBattleStrength Air         1.2
+
+
+rem   *** Scout ***
+
+kitTemplate.create Scout Scout
+
+kitTemplate.setStrategicStrength 0 1
+kitTemplate.setStrategicStrength 1 1
+
+kitTemplate.setBattleStrength Infantry    5.5
+kitTemplate.setBattleStrength LightArmour 1.8
+kitTemplate.setBattleStrength HeavyArmour 1.0
+kitTemplate.setBattleStrength NavalArmour 0.0
+kitTemplate.setBattleStrength Submarine   0.0
+kitTemplate.setBattleStrength Air         0.0
+
+rem *** These Kit types are invalid. ***
+beginRem
+
+rem   *** Sniper ***
+kitTemplate.create Sniper Sniper
+
+kitTemplate.setStrategicStrength 0 1
+kitTemplate.setStrategicStrength 1 1
+
+kitTemplate.setBattleStrength Infantry    5.5
+kitTemplate.setBattleStrength LightArmour 1.8
+kitTemplate.setBattleStrength HeavyArmour 1.1
+kitTemplate.setBattleStrength NavalArmour 0.0
+kitTemplate.setBattleStrength Submarine   0.0
+kitTemplate.setBattleStrength Air         0.0
+
+
+rem   *** Specops ***
+
+kitTemplate.create SpecOps SpecOps
+
+kitTemplate.setStrategicStrength 0 2
+kitTemplate.setStrategicStrength 1 1
+
+kitTemplate.setBattleStrength Infantry    6.0
+kitTemplate.setBattleStrength LightArmour 5.0
+kitTemplate.setBattleStrength HeavyArmour 4.0
+kitTemplate.setBattleStrength NavalArmour 0.0
+kitTemplate.setBattleStrength Submarine   0.0
+kitTemplate.setBattleStrength Air         2.5
+
+
+rem   *** HeavyAssault ***
+
+kitTemplate.create Support Support
+
+kitTemplate.setStrategicStrength 0 2
+kitTemplate.setStrategicStrength 1 1
+
+kitTemplate.setBattleStrength Infantry    7.2
+kitTemplate.setBattleStrength LightArmour 3.5
+kitTemplate.setBattleStrength HeavyArmour 1.3
+kitTemplate.setBattleStrength NavalArmour 0.0
+kitTemplate.setBattleStrength Submarine   0.0
+kitTemplate.setBattleStrength Air         1.3
+
+endRem

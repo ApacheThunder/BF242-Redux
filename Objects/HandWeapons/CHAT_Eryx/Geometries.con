@@ -1,0 +1,10 @@
+GeometryTemplate.create StandardMesh CHAT_Eryx_m1
+GeometryTemplate.file BF2/HandWeapons/CHAT_Eryx/CHAT_Eryx_m1
+GeometryTemplate.setLodRange 0 0 1 25 2 50
+GeometryTemplate.hasDynamicShadow 1
+
+GeometryTemplate.create StandardMesh CHAT_Eryx_Dummy_m1
+GeometryTemplate.file BF2/HandWeapons/CHAT_Eryx/CHAT_Eryx_Dummy_m1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 50
+GeometryTemplate.hasDynamicShadow 1

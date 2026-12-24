@@ -1,0 +1,278 @@
+Rem **************************
+rem *** MEC Command Truck ***
+rem *** *********************
+rem *** 
+rem ----------------------------------------
+rem ObjectTemplate.create PlayerControlObject MEC_CommandVehicle
+ObjectTemplate.create PlayerControlObject aircontroltower_mec
+ObjectTemplate.setNetworkableInfo MECCVBodyInfo
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.cullRadiusScale 10
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.explosionRadius 8
+ObjectTemplate.explosionDamage 5
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.hasArmor 1
+ObjectTemplate.hitpoints 4500
+ObjectTemplate.Maxhitpoints 4500
+ObjectTemplate.material 54
+ObjectTemplate.criticalDamage 100
+ObjectTemplate.explosionForceMod 5
+ObjectTemplate.hpLostWhileCriticalDamage 1
+ObjectTemplate.addArmorEffect 60 e_KatyushaDamage 0/0.1/0
+ObjectTemplate.addArmorEffect 6 e_KatyushaFire 0/0.1/0
+ObjectTemplate.addArmorEffect 0 e_ExplGas 0/0/0
+ObjectTemplate.addArmorEffect 0 e_scrapmetal 0/0/0
+ObjectTemplate.addArmorEffect -1 WaterWaterExplosion 0/0/0
+ObjectTemplate.timetoliveafterdeath 350
+ObjectTemplate.fadeAtTimeToLiveAfterDeath 0
+ObjectTemplate.aiTemplate MECCommanderTruck
+ObjectTemplate.sonarPos 1
+rem -------------------------------------
+ObjectTemplate.addTemplate lodMECCV
+rem -------------------------------------
+ObjectTemplate.loadSoundScript ../UAVTrailer_US/Sounds/CommandRadio.ssc
+rem -------------------------------------
+ObjectTemplate.setSoldierExitLocation 0/1.6/1.35 180/0/0
+ObjectTemplate.altSoldierExitLocation 0/1.6/-2
+ObjectTemplate.GUIIndex 20
+ObjectTemplate.setVehicleIcon "Vehicle/command.tga"
+ObjectTemplate.setMinimapIcon "Minimap/mini_Commander_small.dds"
+ObjectTemplate.setVehicleIconPos 1/2
+ObjectTemplate.setNumberOfWeaponIcons 2
+ObjectTemplate.setPrimaryAmmoIcon "Ammo/icon_deploy_UAV.dds"
+ObjectTemplate.setPrimaryAmmoBar ABReloadBarOnly
+ObjectTemplate.setSecondaryAmmoIcon "Ammo/icon_deploy_UAV.dds"
+ObjectTemplate.setSecondaryAmmoBar ABReloadBarOnly
+ObjectTemplate.setCrossHairType CHTIcon
+ObjectTemplate.setVehicleCategory VCLand
+ObjectTemplate.setVehicleType VTATGun
+ObjectTemplate.setToolTipType TTATGun
+rem ----------------------------------------
+ObjectTemplate.addTemplate CommanderAmbience
+ObjectTemplate.setPosition 0/1.6/0
+rem ----------------------------------------
+if v_arg1 == host
+ObjectTemplate.addTemplate UAVTrailerShadow
+endIf
+
+
+rem *** lodMECCV ***
+ObjectTemplate.create LodObject lodMECCV
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.hasDynamicShadow 1
+rem -------------------------------------
+ObjectTemplate.addTemplate MECCVComplex
+ObjectTemplate.addTemplate MECCVSimple
+ObjectTemplate.addTemplate MECCVWreck
+rem -------------------------------------
+ObjectTemplate.lodSelector MECCVLodSelector
+
+
+rem *** MECCVComplex ***
+ObjectTemplate.create Bundle MECCVComplex
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem ObjectTemplate.geometry MECCV_vehicle_m1
+ObjectTemplate.geometry UAVTrailer_MEC_m1
+ObjectTemplate.hasDynamicShadow 1
+rem ----------------------------------------
+ObjectTemplate.addTemplate RadarTowerRadarFacility
+ObjectTemplate.setPosition 0/15.0/0
+rem -------------------------------------
+rem ObjectTemplate.addTemplate lodMECCVCockpit
+ObjectTemplate.addTemplate MECCV_Entry
+ObjectTemplate.setPosition 0/-0.5/3.4
+ObjectTemplate.addTemplate MECCV_CommandTurret
+ObjectTemplate.setPosition 0/1.6/0
+ObjectTemplate.addTemplate MECCV_ArtilleryPCO
+ObjectTemplate.setPosition 0/1.23/-0.46
+ObjectTemplate.addTemplate MECCV_UAVLaunch
+ObjectTemplate.addTemplate MECCV_SupplyUAVLaunch
+ObjectTemplate.addTemplate MECCVPCO1
+
+rem *** lodUralCockpit ***
+ObjectTemplate.create LodObject lodMECCVCockpit
+rem -------------------------------------
+ObjectTemplate.addTemplate MECCVExterior
+ObjectTemplate.addTemplate MECCVExterior
+rem -------------------------------------
+ObjectTemplate.lodSelector MECCVCockpitSelector
+
+
+rem *** MECCVExterior ***
+ObjectTemplate.create SimpleObject MECCVExterior
+ObjectTemplate.geometry MECCV_vehicle_m1
+
+rem *** MECCVExterior2 ***
+ObjectTemplate.create SimpleObject MECCVExterior2
+ObjectTemplate.geometry MECCV_vehicle_m2
+
+rem *** MECCVCockpitSelector ***
+LodSelectorTemplate.create DistCompareSelector MECCVCockpitSelector
+LodSelectorTemplate.addLodDistance 15
+LodSelectorTemplate.addLodComparison 0.5
+
+rem *** MECCV_Entry ***
+ObjectTemplate.create EntryPoint MECCV_Entry
+ObjectTemplate.setEntryRadius 3.5
+
+
+rem *** MECCV_commandturret ***
+ObjectTemplate.create RotationalBundle MECCV_CommandTurret
+ObjectTemplate.setNetworkableInfo MECCVTurretInfo
+rem ------------------------------------
+ObjectTemplate.addTemplate MECCV_Camera
+rem -------------------------------------
+ObjectTemplate.setMinRotation -90/-45/0
+ObjectTemplate.setMaxRotation 90/25/0
+ObjectTemplate.setMaxSpeed 90/90/0
+ObjectTemplate.setAcceleration 1000/1000/0
+ObjectTemplate.lesserYawAtSpeed 50
+ObjectTemplate.setInputToYaw c_PIMouseLookX
+ObjectTemplate.setInputToPitch c_PIMouseLookY
+
+rem *** MECCV_Camera ***
+ObjectTemplate.create Camera MECCV_Camera
+
+rem *** ArtilleryPCO ***
+ObjectTemplate.create PlayerControlObject MECCV_ArtilleryPCO
+ObjectTemplate.setNetworkableInfo MECCVBodyInfo
+ObjectTemplate.aiTemplate MECVRWS
+rem -------------------------------------
+rem *** don't adjust this postion!!!!!
+ObjectTemplate.addTemplate MECFXHowitzerBundle
+ObjectTemplate.setPosition -0.511/-2.130/-0.135
+ObjectTemplate.addTemplate MECCVArtilleryBase
+ObjectTemplate.setPosition 0.0/130.0/50.0
+ObjectTemplate.addTemplate MECCV_Entry
+ObjectTemplate.setPosition 1/-1.2/-0.25
+rem -------------------------------------
+ObjectTemplate.setSoldierExitLocation 0/0/3 0/0/0
+ObjectTemplate.altSoldierExitLocation 0/0/-3
+ObjectTemplate.GUIIndex 107
+ObjectTemplate.setVehicleIcon "Vehicle/command.tga"
+ObjectTemplate.setVehicleIconPos 37/2
+ObjectTemplate.setNumberOfWeaponIcons 1
+ObjectTemplate.setPrimaryAmmoIcon "Ammo/Icon_howitz.tga"
+ObjectTemplate.setPrimaryAmmoBar ABReloadBarOnly
+ObjectTemplate.setCrossHairType CHTIcon
+Objecttemplate.setCrossHairIcon "HUD/ArtilleryHud.tga"
+ObjectTemplate.setVehicleCategory VCLand
+ObjectTemplate.setVehicleType VTATGun
+ObjectTemplate.setToolTipType TTATGun
+ObjectTemplate.artPos 1
+ObjectTemplate.DirBarXScale 25
+ObjectTemplate.DirBarYScaleAbove 85
+ObjectTemplate.DirBarYScaleBelow 0
+ObjectTemplate.DirBarYScaleMin -90
+ObjectTemplate.DirBarYScaleMax -5
+ObjectTemplate.hasRestrictedExit 1
+
+rem *** Weapon Drop ***
+ObjectTemplate.create PlayerControlObject MECCVPCO1
+ObjectTemplate.setNetworkableInfo MECCVBodyInfo
+rem -------------------------------------
+ObjectTemplate.addTemplate MECCV_Entry
+ObjectTemplate.setPosition -0.614/0/-2.5
+ObjectTemplate.addTemplate MECCV_Camera
+ObjectTemplate.setPosition 0.4/1.4/0
+ObjectTemplate.setRotation 90/0/0
+ObjectTemplate.addTemplate MECCVSquadWeaponBundle
+rem -------------------------------------
+ObjectTemplate.setSoldierExitLocation 0/1.6/1.35 180/0/0
+ObjectTemplate.altSoldierExitLocation 0/1.6/-2
+ObjectTemplate.GUIIndex 53
+ObjectTemplate.setVehicleIcon "Vehicle/command.tga"
+ObjectTemplate.setVehicleIconPos 59/2
+ObjectTemplate.setNumberOfWeaponIcons 2
+ObjectTemplate.setPrimaryAmmoBar ABReloadBarOnly
+ObjectTemplate.setSecondaryAmmoBar ABReloadBarOnly
+ObjectTemplate.setCrossHairType CHTNone
+ObjectTemplate.setVehicleCategory VCLand
+ObjectTemplate.setVehicleType VTAPC
+ObjectTemplate.setToolTipType TTAPC
+ObjectTemplate.hasRestrictedExit 1
+
+rem *** MECArtilleryBase ***
+ObjectTemplate.create RotationalBundle MECCVArtilleryBase
+ObjectTemplate.setNetworkableInfo MECCVTurretInfo
+rem -------------------------------------
+ObjectTemplate.addTemplate MECCVArtilleryPitch
+ObjectTemplate.setRotation 0/40/0
+rem -------------------------------------
+ObjectTemplate.setMaxSpeed 35/0/0
+ObjectTemplate.setAcceleration 1000/0/0
+ObjectTemplate.setInputToYaw c_PIMouseLookX
+
+
+rem *** MECCVArtilleryPitch
+ObjectTemplate.create RotationalBundle MECCVArtilleryPitch
+ObjectTemplate.setNetworkableInfo MECCVGunInfo
+rem -------------------------------------
+ObjectTemplate.addTemplate MECCVArtilleryCannon
+rem ObjectTemplate.setPosition 0/0/-10
+ObjectTemplate.addTemplate MECCVArtillery_Camera
+ObjectTemplate.setPosition 0/0/0
+rem ObjectTemplate.addTemplate lodUSCVArtillery_Cockpit
+rem ObjectTemplate.setPosition 0/0/0.3
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/-45/0
+ObjectTemplate.setMaxRotation 0/50/0
+ObjectTemplate.setMaxSpeed 0/45/0
+ObjectTemplate.setAcceleration 0/1000/0
+ObjectTemplate.setInputToPitch c_PIMouseLookY
+
+ObjectTemplate.create Bundle MECFXHowitzerBundle
+rem ** adjust each guns world position from here!!!*****
+rem *** Addtemplated stuff remmed out. Each map will use active command to add them instead! ***
+rem ---------------------------------------------------
+rem ObjectTemplate.addTemplate 2a65DummyHowitzer
+rem ObjectTemplate.setPosition -10/0/0
+rem ObjectTemplate.addTemplate 2a65DummyHowitzer
+rem ObjectTemplate.setPosition 10/0/0
+rem ---------------------------------------------------
+
+ObjectTemplate.create Bundle MECCVSquadWeaponBundle
+rem ** adjust Squad kits spawned
+rem ---------------------------------------------------
+rem ObjectTemplate.addTemplate MEC_Armory_VSS
+ObjectTemplate.addTemplate MECCV_VSS_Dropper
+ObjectTemplate.setPosition -3.11/-0.384/0
+ObjectTemplate.setRotation -90/0/0
+rem ObjectTemplate.addTemplate MEC_Armory_RG6
+ObjectTemplate.addTemplate MECCV_RG6_Dropper
+ObjectTemplate.setPosition 3.11/-0.384/0
+ObjectTemplate.setRotation -90/0/0
+rem ---------------------------------------------------
+
+
+rem *** MECCVCamera ***
+ObjectTemplate.create Camera MECCVArtillery_Camera
+ObjectTemplate.setMaxSpeed 0/0/0
+ObjectTemplate.setAcceleration 0/0/0
+ObjectTemplate.setInputToYaw c_PIMouseLookX
+ObjectTemplate.setInputToPitch c_PIMouseLookY
+ObjectTemplate.CVMExternTrace 1
+
+rem *** MECCVSimple ***
+ObjectTemplate.create SimpleObject MECCVSimple
+rem ObjectTemplate.geometry MECCV_vehicle_m1
+ObjectTemplate.geometry UAVTrailer_MEC_m1
+
+rem *** MECCVWreck ***
+ObjectTemplate.create Bundle MECCVWreck
+rem ObjectTemplate.geometry MECCV_vehicle_m1
+ObjectTemplate.geometry UAVTrailer_MEC_w_m1
+rem -----------------------------------------
+ObjectTemplate.addTemplate e_ExFumeFact
+ObjectTemplate.setPosition 0/-1.3/0
+ObjectTemplate.startOneffects 1
+
+
+rem *** MECCVLodSelector ***
+LodSelectorTemplate.create DistCompareSelector2 MECCVLodSelector
+LodSelectorTemplate.hasDestroyedLod 1
+LodSelectorTemplate.addLodDistance 400

@@ -1,0 +1,46 @@
+newPatch
+load @ROOT/Sound/@RTD/Vehicle/spandrel/spandrel_fire_m.wav
+minDistance 20
+dopplerOff
+loop
+priority 10
+
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 70
+	param 180
+	param 1
+	param -1
+endEffect
+
+*** distant spectators hear this ***
+load @ROOT/Sound/@RTD/Vehicle/spandrel/spandrel_fire_far_m.wav
+minDistance 100
+dopplerOff
+priority 6
+loop
+
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 70
+	param 250
+	param 0
+	param 1
+endEffect
+
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 250
+	param 400
+	param 1
+	param -1
+endEffect

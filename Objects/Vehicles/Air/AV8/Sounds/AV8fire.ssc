@@ -1,0 +1,11 @@
+#templateLevel HIGH
+
+	#include FireALL.ssc
+	
+#templateLevel MEDIUM
+
+	#include FireALL.ssc
+	
+#templateLevel LOW
+
+	#include FireALL.ssc

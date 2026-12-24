@@ -1,0 +1,81 @@
+rem *** SeaSparrowDummy ***
+ObjectTemplate.create SimpleObject SeaSparrowDummy
+ObjectTemplate.geometry SeaSparrowCap
+
+rem *** SeaSparrowMissileRack***
+ObjectTemplate.create FireArms SeaSparrowMissileRack
+ObjectTemplate.setNetworkableInfo PlaneFireArmInfo
+ObjectTemplate.aiTemplate SeaSparrowMainGun
+ObjectTemplate.loadSoundScript Sounds/pantsyr_fire.ssc
+ObjectTemplate.setAsynchronyFire 1
+ObjectTemplate.projectileTemplate SparrowMissile
+ObjectTemplate.projectilePosition 0/0/2
+ObjectTemplate.visibleDummyProjectileTemplate SeaSparrowDummy
+ObjectTemplate.autoReload 1
+ObjectTemplate.magSize 8
+ObjectTemplate.numOfMag -1
+ObjectTemplate.velocity 350
+ObjectTemplate.roundOfFire 3
+ObjectTemplate.reloadtime 4
+ObjectTemplate.setInputFire c_PIFire
+
+ObjectTemplate.addFireArmsPosition 1.7116/.2926/2.1761 0/0/0
+ObjectTemplate.addFireArmsPosition 1.7116/-.4276/2.1761 0/0/0
+
+ObjectTemplate.addFireArmsPosition -1.7116/.2926/2.1761 0/0/0
+ObjectTemplate.addFireArmsPosition -1.7116/-.4276/2.1761 0/0/0
+
+ObjectTemplate.addFireArmsPosition .9952/.2926/2.1761 0/0/0
+ObjectTemplate.addFireArmsPosition .9952/-.4276/2.1761 0/0/0
+
+ObjectTemplate.addFireArmsPosition -.9952/.2926/2.1761 0/0/0
+ObjectTemplate.addFireArmsPosition -.9952/-.4276/2.1761 0/0/0
+
+
+rem ** Rocket Blast
+
+ObjectTemplate.create FireArms RocketBlast
+ObjectTemplate.setNetworkableInfo PlaneFireArmInfo
+ObjectTemplate.projectileTemplate Blank_Projectile
+
+Rem ** Flash **
+ObjectTemplate.addTemplate e_MuzzDefGun
+ObjectTemplate.setPosition 0/1/0.0
+ObjectTemplate.setRotation -179.999/180/0
+ObjectTemplate.addTemplate e_MuzzDefGun
+ObjectTemplate.setPosition 0/1/1.0
+ObjectTemplate.setRotation -179.999/0/0
+rem **
+ObjectTemplate.autoReload 1
+ObjectTemplate.magSize 8
+ObjectTemplate.numOfMag -1
+ObjectTemplate.velocity 400
+ObjectTemplate.roundOfFire 3
+ObjectTemplate.reloadtime 4
+ObjectTemplate.setInputFire c_PIFire
+
+
+ObjectTemplate.create Projectile SparrowMissile
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.geometry AMRAAM
+ObjectTemplate.timeToLive CRD_UNIFORM/3/4/0
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.gravityModifier 0.0
+ObjectTemplate.drag 0.5
+ObjectTemplate.mass 25
+ObjectTemplate.startEffectTemplate e_SMAWSmoke
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.hasOnTimeEffect 1
+ObjectTemplate.invisibleAtEndEffect 1
+ObjectTemplate.stopAtEndEffect 1
+ObjectTemplate.dieAfterColl 1
+ObjectTemplate.invisible 0
+ObjectTemplate.damageType 1
+ObjectTemplate.radius 20
+ObjectTemplate.ForceOnExplosion 28
+rem ---------------------------------
+ObjectTemplate.material 851
+ObjectTemplate.material2 850
+ObjectTemplate.ProximityFusePrimer 0.25
+ObjectTemplate.explodeNearEnemyDistance 10
+ObjectTemplate.endEffectTemplate e_ExplGranade

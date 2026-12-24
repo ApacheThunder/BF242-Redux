@@ -1,0 +1,74 @@
+rem *** Type98GunBarrel ***
+ObjectTemplate.create FireArms Type98GunBarrel
+ObjectTemplate.setNetworkableInfo TankFireArmInfo
+ObjectTemplate.geometry Type98_Canon2_M1
+ObjectTemplate.loadSoundScript Sounds/T98Cannon.ssc
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.aiTemplate Type98MainGun
+ObjectTemplate.hasDynamicShadow 1
+rem -------------------------------------
+ObjectTemplate.addTemplate e_MuzzPanz
+ObjectTemplate.setPosition 0/0/3
+ObjectTemplate.setRotation -180/0/0
+rem -------------------------------------
+ObjectTemplate.projectileTemplate T72Projectile
+ObjectTemplate.projectilePosition 0/0/3
+ObjectTemplate.magSize 30
+ObjectTemplate.numOfMag 1
+ObjectTemplate.velocity 250
+ObjectTemplate.autoReload 1
+ObjectTemplate.reloadtime 0.1
+ObjectTemplate.roundOfFire 0.3
+ObjectTemplate.fireingForce 100
+ObjectTemplate.recoilSpeed 15
+ObjectTemplate.recoilSize 15
+
+ObjectTemplate.create FireArms T98_coaxialMG
+ObjectTemplate.fireInCameraDof 1
+ObjectTemplate.setNetworkableInfo T72coaxialMG_Info
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.loadSoundScript Sounds/t98MG.ssc
+ObjectTemplate.projectileTemplate 762mmHV_Projectile
+ObjectTemplate.setTracerTemplate 762x54_Tracer_Projectile CRD_NONE/5/0/0
+ObjectTemplate.projectilePosition 0/0/0.2
+ObjectTemplate.magSize 150
+ObjectTemplate.numOfMag 5
+ObjectTemplate.magType 0
+ObjectTemplate.reloadtime 4.2
+ObjectTemplate.recoilSpeed 1.0
+ObjectTemplate.roundOfFire 12
+ObjectTemplate.autoReload 1
+objectTemplate.aiTemplate T72CoaxMgAI
+ObjectTemplate.fireInCameraDof 1
+ObjectTemplate.velocity 900
+ObjectTemplate.setFireDev 0.48 0.45 0.08
+ObjectTemplate.setMinDev 0.45
+objectTemplate.heatAddWhenFire 0.0239
+objectTemplate.coolDownPerSec 0.27
+objectTemplate.timeDelayOnOverHeat 1
+ObjectTemplate.setInputFire c_PIAltFire
+rem --------------------------------------
+ObjectTemplate.addTemplate e_MuzzB17
+ObjectTemplate.startoneffects 1
+ObjectTemplate.setPosition 0/0.1/0
+ObjectTemplate.setRotation 0/0/0
+
+
+rem *** T72Projectile ***
+ObjectTemplate.create Projectile T72Projectile
+ObjectTemplate.createNotInGrid 1
+ObjectTemplate.loadSoundScript ../../Common/Sounds/M10Projectile.ssc
+ObjectTemplate.geometry projectile_Tank
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.gravityModifier 0.78
+ObjectTemplate.timeToLive CRD_NONE/15/0/0
+ObjectTemplate.damageType 1
+ObjectTemplate.radius 12
+ObjectTemplate.material 603
+ObjectTemplate.material2 602
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.ForceOnExplosion 20
+ObjectTemplate.addTemplate e_HEATTrail
+rem ObjectTemplate.addTemplate e_PanzShootTrail

@@ -1,0 +1,30 @@
+
+rem *** e_MuzzMachineGun ***
+ObjectTemplate.create EffectBundle e_MuzzMachineGun
+ObjectTemplate.saveInSeparateFile 1
+rem -------------------------------------
+ObjectTemplate.addTemplate Em_MuzzMachineGun_smoke
+ObjectTemplate.timeToLive CRD_NONE/-1/0/0
+rem -------------------------------------
+
+rem *** Em_MuzzMachineGun_smoke ***
+ObjectTemplate.create Emitter Em_MuzzMachineGun_smoke
+ObjectTemplate.template FX_MuzzMachineGun_smoke
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.timeToLive CRD_NONE/0.2/0/0
+ObjectTemplate.intensity CRD_NONE/7/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/0/0/0
+ObjectTemplate.positionalSpeedInUp CRD_NONE/0.5/0/0
+
+rem *** FX_MuzzMachineGun_smoke ***
+ObjectTemplate.create SpriteParticle FX_MuzzMachineGun_smoke
+ObjectTemplate.timeToLive CRD_UNIFORM/0.2/1/0
+ObjectTemplate.gravityModifier CRD_NONE/0/0/0
+ObjectTemplate.sizeOverTime 0/0.2|50/0.4|100/0.9
+ObjectTemplate.texture e_difus1
+ObjectTemplate.initRotation CRD_NONE/1/0/0
+ObjectTemplate.XYSizeRatio CRD_NORMAL/1/0/0
+ObjectTemplate.destBlendMode BMInvSourceAlpha
+rem ObjectTemplate.colorRGBAOverTime 0/155/155/155/30|87/150/150/150/30|100/150/150/150/0
+ObjectTemplate.colorRGBAOverTime 0/155/155/155/30|67/150/150/150/10|100/150/150/150/0

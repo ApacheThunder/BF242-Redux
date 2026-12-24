@@ -1,0 +1,8 @@
+NetworkableInfo.createNewInfo IGLA_BodyInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo IGLA_TurretInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo IGLA_Weapon_Info
+NetworkableInfo.setPredictionMode PMLinear

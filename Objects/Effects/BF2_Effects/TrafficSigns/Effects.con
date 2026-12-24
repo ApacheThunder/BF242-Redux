@@ -1,0 +1,346 @@
+ObjectTemplate.create EffectBundle e_SignDestruction_SFX
+ObjectTemplate.saveInSeparateFile 1
+rem -------------------------------------
+ObjectTemplate.loadSoundScript Sounds/AuthPers_sign_destruction.ssc
+rem -------------------------------------
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+
+
+ObjectTemplate.create EffectBundle e_sign_parking_dest_w
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.loadSoundScript Sounds/AuthPers_sign_destruction.ssc
+rem -------------------------------------
+ObjectTemplate.addTemplate em_sign_parking_dest_w
+rem -------------------------------------
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+
+ObjectTemplate.create Emitter em_sign_parking_dest_w
+ObjectTemplate.template sign_parking_dest_w_bf2
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 500
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+ObjectTemplate.intensity CRD_NONE/1/0/0
+ObjectTemplate.startRotation CRD_NONE/0/0/0
+
+ObjectTemplate.create SimpleObject sign_parking_dest_w_bf2
+ObjectTemplate.geometry sign_parking_dest_w_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.damageMod 0
+ObjectTemplate.mass 100
+ObjectTemplate.drag 2
+ObjectTemplate.destroyed 1
+ObjectTemplate.timeToLiveAfterDeath 59
+ObjectTemplate.fadeAtTimeToLiveAfterDeath 0
+
+
+ObjectTemplate.create EffectBundle e_sign_streetcrossing_dest_w
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.loadSoundScript Sounds/AuthPers_sign_destruction.ssc
+rem -------------------------------------
+ObjectTemplate.addTemplate em_sign_streetcrossing_dest_w
+rem -------------------------------------
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+
+ObjectTemplate.create Emitter em_sign_streetcrossing_dest_w
+ObjectTemplate.template sign_streetcrossing_dest_w_bf2
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 500
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+ObjectTemplate.intensity CRD_NONE/1/0/0
+ObjectTemplate.startRotation CRD_NONE/0/0/0
+
+ObjectTemplate.create SimpleObject sign_streetcrossing_dest_w_bf2
+ObjectTemplate.geometry sign_streetcrossing_dest_w_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.damageMod 0
+ObjectTemplate.mass 400
+ObjectTemplate.drag 2
+ObjectTemplate.destroyed 1
+ObjectTemplate.timeToLiveAfterDeath 59
+ObjectTemplate.fadeAtTimeToLiveAfterDeath 0
+
+
+ObjectTemplate.create EffectBundle e_xp2_highway_exit_w
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.loadSoundScript Sounds/AuthPers_sign_destruction.ssc
+rem -------------------------------------
+ObjectTemplate.addTemplate em_xp2_highway_exit_w
+rem -------------------------------------
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+
+ObjectTemplate.create Emitter em_xp2_highway_exit_w
+ObjectTemplate.template xp2_highway_exit_w_bf2
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 500
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+ObjectTemplate.intensity CRD_NONE/1/0/0
+ObjectTemplate.startRotation CRD_NONE/0/0/0
+
+ObjectTemplate.create SimpleObject xp2_highway_exit_w_bf2
+ObjectTemplate.geometry xp2_highway_exit_w_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.damageMod 0
+ObjectTemplate.mass 400
+ObjectTemplate.drag 2
+ObjectTemplate.destroyed 1
+ObjectTemplate.timeToLiveAfterDeath 59
+ObjectTemplate.fadeAtTimeToLiveAfterDeath 0
+
+
+ObjectTemplate.create EffectBundle e_xp2_sign_01_w
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.loadSoundScript Sounds/AuthPers_sign_destruction.ssc
+rem -------------------------------------
+ObjectTemplate.addTemplate em_xp2_sign_01_w
+rem -------------------------------------
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+
+ObjectTemplate.create Emitter em_xp2_sign_01_w
+ObjectTemplate.template xp2_sign_01_w_bf2
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 500
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+ObjectTemplate.intensity CRD_NONE/1/0/0
+ObjectTemplate.startRotation CRD_NONE/0/0/0
+
+ObjectTemplate.create SimpleObject xp2_sign_01_w_bf2
+ObjectTemplate.geometry xp2_sign_01_w_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.damageMod 0
+ObjectTemplate.mass 400
+ObjectTemplate.drag 2
+ObjectTemplate.destroyed 1
+ObjectTemplate.timeToLiveAfterDeath 59
+ObjectTemplate.fadeAtTimeToLiveAfterDeath 0
+
+
+ObjectTemplate.create EffectBundle e_sign_yieldright_dest_w
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.loadSoundScript Sounds/AuthPers_sign_destruction.ssc
+rem -------------------------------------
+ObjectTemplate.addTemplate em_sign_yieldright_dest_w
+rem -------------------------------------
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+
+ObjectTemplate.create Emitter em_sign_yieldright_dest_w
+ObjectTemplate.template sign_yieldright_dest_w_bf2
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 500
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+ObjectTemplate.intensity CRD_NONE/1/0/0
+ObjectTemplate.startRotation CRD_NONE/0/0/0
+
+ObjectTemplate.create SimpleObject sign_yieldright_dest_w_bf2
+ObjectTemplate.geometry sign_yieldright_dest_w_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.damageMod 0
+ObjectTemplate.mass 400
+ObjectTemplate.drag 2
+ObjectTemplate.destroyed 1
+ObjectTemplate.timeToLiveAfterDeath 59
+ObjectTemplate.fadeAtTimeToLiveAfterDeath 0
+
+
+ObjectTemplate.create EffectBundle e_xp2_alaskan_sign_04_w
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.loadSoundScript Sounds/AuthPers_sign_destruction.ssc
+rem -------------------------------------
+ObjectTemplate.addTemplate em_xp2_alaskan_sign_04_w
+rem -------------------------------------
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+
+ObjectTemplate.create Emitter em_xp2_alaskan_sign_04_w
+ObjectTemplate.template xp2_alaskan_sign_04_w_bf2
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 500
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+ObjectTemplate.intensity CRD_NONE/1/0/0
+ObjectTemplate.startRotation CRD_NONE/0/0/0
+
+ObjectTemplate.create SimpleObject xp2_alaskan_sign_04_w_bf2
+ObjectTemplate.geometry xp2_alaskan_sign_04_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.damageMod 0
+ObjectTemplate.mass 100
+ObjectTemplate.drag 2
+ObjectTemplate.destroyed 1
+ObjectTemplate.timeToLiveAfterDeath 59
+ObjectTemplate.fadeAtTimeToLiveAfterDeath 0
+
+ObjectTemplate.create EffectBundle e_xp2_alaskasign03_w
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.loadSoundScript Sounds/AuthPers_sign_destruction.ssc
+rem -------------------------------------
+ObjectTemplate.addTemplate em_xp2_alaskasign03_w
+rem -------------------------------------
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+
+ObjectTemplate.create Emitter em_xp2_alaskasign03_w
+ObjectTemplate.template xp2_alaskasign03_w_bf2
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 500
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+ObjectTemplate.intensity CRD_NONE/1/0/0
+ObjectTemplate.startRotation CRD_NONE/0/0/0
+
+ObjectTemplate.create SimpleObject xp2_alaskasign03_w_bf2
+ObjectTemplate.geometry xp2_alaskasign03_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.mass 100
+ObjectTemplate.drag 2
+ObjectTemplate.destroyed 1
+ObjectTemplate.damageMod 0
+ObjectTemplate.timeToLiveAfterDeath 59
+ObjectTemplate.fadeAtTimeToLiveAfterDeath 0
+
+
+ObjectTemplate.create EffectBundle e_xp2_sign_amish_01_w
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.loadSoundScript Sounds/AuthPers_sign_destruction.ssc
+rem -------------------------------------
+ObjectTemplate.addTemplate em_xp2_sign_amish_01_w
+rem -------------------------------------
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+
+ObjectTemplate.create Emitter em_xp2_sign_amish_01_w
+ObjectTemplate.template xp2_sign_amish_01_w_bf2
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 500
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+ObjectTemplate.intensity CRD_NONE/1/0/0
+ObjectTemplate.startRotation CRD_NONE/0/0/0
+
+ObjectTemplate.create SimpleObject xp2_sign_amish_01_w_bf2
+ObjectTemplate.geometry xp2_sign_amish_01_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.mass 100
+ObjectTemplate.drag 2
+ObjectTemplate.destroyed 1
+ObjectTemplate.damageMod 0
+ObjectTemplate.timeToLiveAfterDeath 59
+ObjectTemplate.fadeAtTimeToLiveAfterDeath 0
+
+
+ObjectTemplate.create EffectBundle e_parkingmeter_dest_w
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.loadSoundScript Sounds/AuthPers_sign_destruction.ssc
+rem -------------------------------------
+ObjectTemplate.addTemplate em_parkingmeter_dest_w
+rem -------------------------------------
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+
+ObjectTemplate.create Emitter em_parkingmeter_dest_w
+ObjectTemplate.template fx_parkingmeter_dest
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 500
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+ObjectTemplate.intensity CRD_NONE/1/0/0
+ObjectTemplate.startRotation CRD_NONE/0/0/0
+
+ObjectTemplate.create SimpleObject fx_parkingmeter_dest
+ObjectTemplate.geometry parkingmeter_dest_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.mass 100
+ObjectTemplate.drag 2
+ObjectTemplate.destroyed 1
+ObjectTemplate.damageMod 0
+ObjectTemplate.timeToLiveAfterDeath 59
+ObjectTemplate.fadeAtTimeToLiveAfterDeath 0
+
+
+ObjectTemplate.create EffectBundle e_sign_stop_dest_w
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.loadSoundScript Sounds/AuthPers_sign_destruction.ssc
+rem -------------------------------------
+ObjectTemplate.addTemplate em_sign_stop_dest_w
+rem -------------------------------------
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+
+ObjectTemplate.create Emitter em_sign_stop_dest_w
+ObjectTemplate.template fx_sign_stop_dest
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 500
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+ObjectTemplate.intensity CRD_NONE/1/0/0
+ObjectTemplate.startRotation CRD_NONE/0/0/0
+
+ObjectTemplate.create SimpleObject fx_sign_stop_dest
+ObjectTemplate.geometry sign_stop_dest_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.mass 100
+ObjectTemplate.drag 2
+ObjectTemplate.destroyed 1
+ObjectTemplate.damageMod 0
+ObjectTemplate.timeToLiveAfterDeath 59
+ObjectTemplate.fadeAtTimeToLiveAfterDeath 0
+
+
+ObjectTemplate.create EffectBundle e_trafficlight_dest_w
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.loadSoundScript Sounds/AuthPers_sign_destruction.ssc
+rem -------------------------------------
+ObjectTemplate.addTemplate em_trafficlight_dest_w
+rem -------------------------------------
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+
+ObjectTemplate.create Emitter em_trafficlight_dest_w
+ObjectTemplate.template fx_trafficlight_dest
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 500
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+ObjectTemplate.intensity CRD_NONE/1/0/0
+ObjectTemplate.startRotation CRD_NONE/0/0/0
+
+ObjectTemplate.create SimpleObject fx_trafficlight_dest
+ObjectTemplate.geometry trafficlight_dest_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.mass 100
+ObjectTemplate.drag 2
+ObjectTemplate.destroyed 1
+ObjectTemplate.damageMod 0
+ObjectTemplate.timeToLiveAfterDeath 59
+ObjectTemplate.fadeAtTimeToLiveAfterDeath 0

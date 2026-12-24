@@ -1,0 +1,144 @@
+rem *** TunguskaEngine ***
+ObjectTemplate.create Engine TunguskaEngine
+ObjectTemplate.setNetworkableInfo TunguskaEngineInfo
+ObjectTemplate.setAttachToListener 1
+ObjectTemplate.loadSoundScript Sounds/ShilkaEngine.ssc
+rem -------------------------------------
+ObjectTemplate.addTemplate Tunguska_Ltrack
+ObjectTemplate.setPosition -0.1/-.3/0
+ObjectTemplate.addTemplate Tunguska_Rtrack
+ObjectTemplate.setPosition 0.1/-.3/0
+rem -------------------------------------
+ObjectTemplate.setMinRotation -1/0/-1
+ObjectTemplate.setMaxRotation 1/0/1
+ObjectTemplate.setMaxSpeed 5/0/10
+ObjectTemplate.setAcceleration 4/0/10
+ObjectTemplate.setInputToYaw c_PIYaw
+ObjectTemplate.setInputToRoll c_PIThrottle
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setEngineType c_ETTank
+ObjectTemplate.setTorque 9.75
+ObjectTemplate.setDifferential 5
+ObjectTemplate.setNumberOfGears 4
+ObjectTemplate.setGearUp 0.95
+ObjectTemplate.setGearDown 0.45
+ObjectTemplate.setGearChangeTime 0.05
+
+
+
+rem *** TunguskaWheelLDust ***
+ObjectTemplate.create Spring TunguskaWheelLDust
+ObjectTemplate.setNetworkableInfo SpringInfo
+ObjectTemplate.geometry Tunguska_Whl2_L
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.setGrip c_PGFEngineGrip
+rem -------------------------------------
+ObjectTemplate.addTemplate e_wdustPanzL
+ObjectTemplate.addTemplate e_wdustPanz
+ObjectTemplate.addTemplate e_treadDryDirt_PoE
+ObjectTemplate.addTemplate e_treadsand_PoE
+ObjectTemplate.addTemplate e_treadgrass_PoE
+ObjectTemplate.addTemplate e_treadmud_PoE
+ObjectTemplate.addTemplate e_treadStone_PoE
+ObjectTemplate.addTemplate e_treadwetsand_PoE
+ObjectTemplate.addTemplate e_treadwetgrass_PoE
+ObjectTemplate.addTemplate e_treadwetdirt_PoE
+rem -------------------------------------
+ObjectTemplate.setStrength 18
+ObjectTemplate.setDamping 4
+
+rem *** TunguskaWheelLNoDust ***
+ObjectTemplate.create Spring TunguskaWheelLNoDust
+ObjectTemplate.geometry Tunguska_Whl2_L
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.setGrip c_PGFEngineDummyGrip
+ObjectTemplate.setStrength 18
+ObjectTemplate.setDamping 4
+
+rem *** TunguskaWheelLDummy ***
+ObjectTemplate.create Spring TunguskaWheelLDummy
+ObjectTemplate.geometry Tunguska_Whl2_L
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.setGrip c_PGFEngineDummyGrip
+ObjectTemplate.setStrength 0
+ObjectTemplate.setDamping 0
+
+rem *** TunguskaWheelRDust ***
+ObjectTemplate.create Spring TunguskaWheelRDust
+ObjectTemplate.setNetworkableInfo SpringInfo
+ObjectTemplate.geometry Tunguska_Whl2_R
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.Grip c_PGFEngineGrip
+rem -------------------------------------
+ObjectTemplate.addTemplate e_wdustPanzL
+ObjectTemplate.addTemplate e_wdustPanz
+ObjectTemplate.addTemplate e_treadDryDirt_PoE
+ObjectTemplate.addTemplate e_treadsand_PoE
+ObjectTemplate.addTemplate e_treadgrass_PoE
+ObjectTemplate.addTemplate e_treadmud_PoE
+ObjectTemplate.addTemplate e_treadStone_PoE
+ObjectTemplate.addTemplate e_treadwetsand_PoE
+ObjectTemplate.addTemplate e_treadwetgrass_PoE
+ObjectTemplate.addTemplate e_treadwetdirt_PoE
+rem -------------------------------------
+ObjectTemplate.Strength 18
+ObjectTemplate.Damping 4
+
+rem *** TunguskaWheelRNoDust ***
+ObjectTemplate.create Spring TunguskaWheelRNoDust
+ObjectTemplate.geometry Tunguska_Whl2_R
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.Grip c_PGFEngineDummyGrip
+ObjectTemplate.Strength 18
+ObjectTemplate.Damping 4
+
+rem *** TunguskaWheelRDummy ***
+ObjectTemplate.create Spring TunguskaWheelRDummy
+ObjectTemplate.geometry Tunguska_Whl2_R
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.Grip c_PGFEngineDummyGrip
+ObjectTemplate.Strength 0
+ObjectTemplate.Damping 0
+
+ObjectTemplate.create Spring TunguskaWheelLFront
+ObjectTemplate.geometry Tunguska_Whl1_L
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFEngineDummyGrip
+ObjectTemplate.setStrength 0
+ObjectTemplate.setDamping 0
+
+ObjectTemplate.create Spring TunguskaWheelRFront
+ObjectTemplate.geometry Tunguska_Whl1_R
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFEngineDummyGrip
+ObjectTemplate.setStrength 0
+ObjectTemplate.setDamping 0
+
+ObjectTemplate.create Spring TunguskaWheelLBack
+ObjectTemplate.geometry Tunguska_Whl3_L
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFEngineDummyGrip
+ObjectTemplate.setStrength 0
+ObjectTemplate.setDamping 0
+
+ObjectTemplate.create Spring TunguskaWheelRBack
+ObjectTemplate.geometry Tunguska_Whl3_R
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFEngineDummyGrip
+ObjectTemplate.setStrength 0
+ObjectTemplate.setDamping 0
+

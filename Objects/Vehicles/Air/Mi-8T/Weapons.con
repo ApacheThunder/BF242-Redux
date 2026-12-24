@@ -1,0 +1,33 @@
+rem *** real mod gave Mi-8 FFARs ***
+
+rem ======================= HYDRAS ==============================
+
+rem ------------------------------------------------
+rem *** Mi8_FFAR_Rack
+ObjectTemplate.create FireArms Mi8_FFAR_weps
+ObjectTemplate.setNetworkableInfo PlaneFireArmInfo
+ObjectTemplate.setAsynchronyFire 1
+ObjectTemplate.aiTemplate Mi8RocketsAI
+ObjectTemplate.projectileTemplate HydraRocket
+ObjectTemplate.projectilePosition 0/0/2
+
+ObjectTemplate.magSize 128
+
+ObjectTemplate.numOfMag 2
+ObjectTemplate.velocity 200
+ObjectTemplate.autoReload 1
+ObjectTemplate.reloadtime 6
+ObjectTemplate.roundOfFire 12
+rem ObjectTemplate.setInputFire c_PIFire
+ObjectTemplate.addRootSpeed 0
+rem ***********added for launch effect**********
+
+ObjectTemplate.visibleBarrelTemplate e_Hydrafire
+
+rem *** Added Convergance ***
+ObjectTemplate.addFireArmsPosition -2.55/-0.775/0.25 0.4/0/0
+ObjectTemplate.addFireArmsPosition  2.65/-0.775/0.25 -0.4/0/0
+ObjectTemplate.addFireArmsPosition -3.45/-0.775/0.25 0/0/0
+ObjectTemplate.addFireArmsPosition  3.55/-0.775/0.25 -0/0/0
+
+ObjectTemplate.AmmoType	7

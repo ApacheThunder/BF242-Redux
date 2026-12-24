@@ -1,0 +1,15 @@
+newPatch
+load @ROOT/Sound/@RTD/fence_explosion_01.wav
+minDistance 15
+dopplerOff
+priority 10
+
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 6
+	param 35
+	param 1
+	param -1
+endEffect

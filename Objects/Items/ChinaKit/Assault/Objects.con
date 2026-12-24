@@ -1,0 +1,36 @@
+ObjectTemplate.create Kit China_Assault
+ObjectTemplate.setType Assault
+ObjectTemplate.setKitTeam 1
+ObjectTemplate.geometry BF2_CH_Kit4
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.setHasCollisionPhysics 1
+ObjectTemplate.networkableInfo KitInfo
+ObjectTemplate.addTemplate Jap_Hip_Pack
+ObjectTemplate.addTemplate China_Helmet
+ObjectTemplate.addTemplate BacpacBig_jap
+
+ObjectTemplate.setHealthBarIcon "Ingame/Bars/empty.tga"
+ObjectTemplate.setHealthBarFullIcon "Ingame/Bars/longHealthSprintBar.tga"
+ObjectTemplate.addWeaponIcon "Weapon/KNI_KNIFE.tga"
+ObjectTemplate.addWeaponIcon "Weapon/CHPIS_QSZ92.tga"
+ObjectTemplate.addWeaponIcon "Weapon/RURIF_AK47.tga"
+ObjectTemplate.addWeaponIcon "Weapon/RURGL_GP25.tga"
+ObjectTemplate.addWeaponIcon "Weapon/Simrad.tga"
+ObjectTemplate.addWeaponIcon "Weapon/HGR_Smoke.tga"
+ObjectTemplate.addWeaponIcon "Weapon/SupplyDrop.tga"
+
+ObjectTemplate.setKitIcon 0 "kits/Icon_CH_Assault_selected.tga"
+ObjectTemplate.setKitName 0 "RESPAWN_ASSAULT"
+ObjectTemplate.setKitActiveName 0 "RESPAWN_ACTIVE_ASSAULT"
+
+rem *** The order is important, first the best weapons!
+ObjectTemplate.addTemplate AK47
+ObjectTemplate.addTemplate AK47GP25
+ObjectTemplate.addTemplate BrowningHipo
+ObjectTemplate.addTemplate KnifeAxis
+ObjectTemplate.addTemplate binoculars
+ObjectTemplate.addTemplate SmokeGrenade
+ObjectTemplate.addTemplate RequestSupplyDrop_Axis
+
+
+ObjectTemplate.aiTemplate Assault

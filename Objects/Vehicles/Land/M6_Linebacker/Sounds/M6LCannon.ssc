@@ -1,0 +1,339 @@
+newPatch
+#################
+### Near left ###
+#################
+load @ROOT/Sound/@RTD/silence.wav
+stereo
+volume 0
+
+##############
+### Reload ###
+##############
+newPatch
+load @ROOT/Sound/@RTD/silence.wav
+volume 0
+
+###############
+### Release ###
+###############
+newPatch
+load @ROOT/Sound/@RTD/silence.wav
+volume 0
+
+####################
+### Shell Bounce ###
+####################
+newPatch
+#include ShellBounce.ssc
+
+###################################################################################################
+### Reverb ###
+##############
+load @ROOT/Sound/@RTD/tigerrev.wav
+minDistance 8
+relativePosition -.6/0/1
+randomStartPitch 0.1 / 0.1
+priority 3
+
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 0
+	param 100
+	param 0
+	param 1
+endEffect
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 100
+	param 100
+	param 1
+	param -1
+endEffect
+
+*** Time Delay ***
+beginEffect
+	controlDestination Volume
+	controlSource Time
+	envelope Ramp
+	param .05
+	param .05
+	param 0
+	param 1
+endEffect
+
+trigger Volume
+
+##################
+### Reverb 100 ###
+##################
+load @ROOT/Sound/@RTD/tigerrev.wav
+minDistance 8
+randomStartPitch 0.1 / 0.1
+priority 1
+*** Start Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 100
+	param 100
+	param 0
+	param 1
+endEffect
+
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 200
+	param 200
+	param 1
+	param -1
+endEffect
+
+*** Time Delay ***
+beginEffect
+	controlDestination Volume
+	controlSource Time
+	envelope Ramp
+	param .35
+	param .35
+	param 0
+	param 1
+endEffect
+
+trigger Volume
+
+
+##################
+### Reverb 200 ###
+##################
+load @ROOT/Sound/@RTD/tigerrev.wav
+minDistance 8
+randomStartPitch 0.1 / 0.1
+priority -2
+*** Start Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 200
+	param 200
+	param 0
+	param 1
+endEffect
+
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 300
+	param 300
+	param 1
+	param -1
+endEffect
+
+*** Time Delay ***
+beginEffect
+	controlDestination Volume
+	controlSource Time
+	envelope Ramp
+	param .7
+	param .7
+	param 0
+	param 1
+endEffect
+
+trigger Volume
+
+
+###############################################
+### after fire ###
+##################
+*** gunner hears this ***
+load @ROOT/Sound/@RTD/BF2/M6L/M6_autocannon_1p_stop.wav
+minDistance 1
+stereo
+relativePosition 0/0/2.4
+priority 11
+volume 1
+
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 4
+	param 4
+	param 1
+	param -1
+endEffect
+
+
+*** spectators hear this ***
+load @ROOT/Sound/@RTD/BF2/M6L/M6_autocannon_3p_stop.wav
+minDistance 20
+dopplerOff
+priority 5
+relativePosition 0/0/2
+
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 4
+	param 4
+	param 0
+	param 1
+endEffect
+
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 50
+	param 150
+	param 1
+	param -1
+endEffect
+
+############################
+### Mashine gun distance ###
+############################
+newPatch
+load @ROOT/Sound/@RTD/silence.wav
+volume 0
+
+###########################################################################################################
+### Fire Loop ###
+#################
+newPatch
+
+*** Pilot hears this ***
+load @ROOT/Sound/@RTD/BF2/M6L/M6_autocannon_1p.wav
+minDistance 1
+loop
+stereo
+stop FinishSample
+dopplerOff
+priority 10
+randomStartPitch 0.06 / 0.0
+relativePosition 0/0/2.4
+volume 1
+
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 4
+	param 4
+	param 1
+	param -1
+endEffect
+
+
+*** spectators hear this ***
+load @ROOT/Sound/@RTD/BF2/M6L/M6_autocannon_3p.wav
+minDistance 30
+loop
+stop FinishSample
+dopplerOff
+priority 8
+randomStartPitch 0.05 / 0.0
+relativePosition 0/0/2
+
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 4
+	param 4
+	param 0
+	param 1
+endEffect
+
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 75
+	param 75
+	param 1
+	param -1
+endEffect
+
+*** medium dst spectators hear this ***
+load @ROOT/Sound/@RTD/BF2/M6L/M6_autocannon_3p.wav
+minDistance 30
+loop
+stop FinishSample
+dopplerOff
+priority 7
+randomStartPitch 0.05 / 0.0
+relativePosition 0/0/2
+
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 75
+	param 75
+	param 0
+	param 1
+endEffect
+
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 150
+	param 250
+	param 1
+	param -1
+endEffect
+
+
+*** distant spectators hear this ***
+load @ROOT/Sound/@RTD/BF2/M6L/M6_autocannon_3p.wav
+minDistance 50
+loop
+stop FinishSample
+dopplerOff
+priority 5
+relativePosition 0/0/2
+
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 150
+	param 250
+	param 0
+	param 1
+endEffect
+
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 300
+	param 450
+	param 1
+	param -1
+endEffect

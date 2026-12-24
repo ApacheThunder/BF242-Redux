@@ -1,0 +1,30 @@
+ObjectTemplate.create FireArms UAVSpotterWeapon
+ObjectTemplate.setNetworkableInfo PlaneFireArmInfo
+objectTemplate.aiTemplate UAVSpotterAI
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.magType 2
+ObjectTemplate.numOfMag 1
+ObjectTemplate.magSize -1
+ObjectTemplate.fireOnce 1
+ObjectTemplate.altFireOnce 1
+ObjectTemplate.projectileTemplate UAVArtProjectile
+ObjectTemplate.projectile2Template AUVArtProjectile2
+ObjectTemplate.fireInCameraDof 1
+ObjectTemplate.projectilePosition 0/0/2
+ObjectTemplate.setInputFire c_PIAltFire
+ObjectTemplate.GUIIndex 84
+
+
+ObjectTemplate.create Projectile UAVArtProjectile
+ObjectTemplate.networkableInfo SpyProjectileInfo
+ObjectTemplate.timeToLive CRD_NONE/240/0/0
+ObjectTemplate.hasCollisionPhysics 0
+ObjectTemplate.gravityModifier 0.0
+ObjectTemplate.hasCollisionEffect 0
+ObjectTemplate.damageType 3
+
+ObjectTemplate.create Projectile AUVArtProjectile2
+ObjectTemplate.timeToLive CRD_NONE/240/0/0
+ObjectTemplate.hasCollisionPhysics 0
+ObjectTemplate.gravityModifier 0.0
+ObjectTemplate.hasCollisionEffect 0

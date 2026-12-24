@@ -1,0 +1,37 @@
+ObjectTemplate.create Kit SEAL_Sniper
+ObjectTemplate.setType Scout
+ObjectTemplate.setKitTeam 2
+ObjectTemplate.geometry BF2_US_Kit1
+ObjectTemplate.setHasCollisionPhysics 1
+ObjectTemplate.networkableInfo KitInfo
+ObjectTemplate.hasDynamicShadow 1
+rem ObjectTemplate.addTemplate US_Scout_Helm
+ObjectTemplate.addTemplate Seal_Helmet
+ObjectTemplate.addTemplate US_Assault_Backpack
+ObjectTemplate.addTemplate US_Hip_Pack
+
+ObjectTemplate.setHealthBarIcon "Ingame/Bars/empty.tga"
+ObjectTemplate.setHealthBarFullIcon "Ingame/Bars/longHealthSprintBar.tga"
+
+ObjectTemplate.addWeaponIcon "Weapon/KNI_KNIFE.tga"
+ObjectTemplate.addWeaponIcon "Weapon/USPIS_92FS_Silenser.tga"
+ObjectTemplate.addWeaponIcon "Weapon/USRIF_M24.tga"
+ObjectTemplate.addWeaponIcon "Weapon/USHG_M67.tga"
+ObjectTemplate.addWeaponIcon "Weapon/claymore.tga"
+ObjectTemplate.addWeaponIcon "Empty.tga"
+ObjectTemplate.addWeaponIcon "Weapon/SupplyDrop.tga"
+
+ObjectTemplate.setKitIcon 5 "kits/Icon_US_Sniper_selected.tga"
+ObjectTemplate.setKitName 5 "RESPAWN_SCOUT"
+ObjectTemplate.setKitActiveName 5 "RESPAWN_ACTIVE_SCOUT"
+
+
+ObjectTemplate.addTemplate KnifeAllies
+ObjectTemplate.addTemplate MK23
+ObjectTemplate.addTemplate M25Sniper
+ObjectTemplate.addTemplate GrenadeAllies
+ObjectTemplate.addTemplate usmin_Claymore
+ObjectTemplate.addTemplate RequestSupplyDrop
+
+
+ObjectTemplate.aitemplate Scout

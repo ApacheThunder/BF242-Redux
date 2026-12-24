@@ -1,0 +1,158 @@
+ObjectTemplate.create EffectBundle e_office_03_window_01
+ObjectTemplate.loadSoundScript Sounds/GlassShatter.ssc
+ObjectTemplate.saveInSeparateFile 1
+rem -------------------------------------
+ObjectTemplate.addTemplate em_office_03_window_01
+rem -------------------------------------
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+
+ObjectTemplate.create EffectBundle e_office_03_window_02
+ObjectTemplate.loadSoundScript Sounds/GlassShatter.ssc
+ObjectTemplate.saveInSeparateFile 1
+rem -------------------------------------
+ObjectTemplate.addTemplate em_office_03_window_02
+rem -------------------------------------
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+
+ObjectTemplate.create EffectBundle e_office_03_window_03
+ObjectTemplate.loadSoundScript Sounds/GlassShatter.ssc
+ObjectTemplate.saveInSeparateFile 1
+rem -------------------------------------
+ObjectTemplate.addTemplate em_office_03_window_03
+rem -------------------------------------
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+
+ObjectTemplate.create EffectBundle e_office_03_window_04
+ObjectTemplate.loadSoundScript Sounds/GlassShatter.ssc
+ObjectTemplate.saveInSeparateFile 1
+rem -------------------------------------
+ObjectTemplate.addTemplate em_office_03_window_04
+rem -------------------------------------
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+
+ObjectTemplate.create EffectBundle e_office_03_window_05
+ObjectTemplate.loadSoundScript Sounds/GlassShatter.ssc
+ObjectTemplate.saveInSeparateFile 1
+rem -------------------------------------
+ObjectTemplate.addTemplate em_office_03_window_05
+rem -------------------------------------
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+
+ObjectTemplate.create EffectBundle e_office_03_window_06
+ObjectTemplate.loadSoundScript Sounds/GlassShatter.ssc
+ObjectTemplate.saveInSeparateFile 1
+rem -------------------------------------
+ObjectTemplate.addTemplate em_office_03_window_06
+rem -------------------------------------
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+
+
+ObjectTemplate.create Emitter em_office_03_window_01
+ObjectTemplate.template fx_office_03_window_01
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.startProbability 1
+ObjectTemplate.lodDistance 512
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+ObjectTemplate.intensity CRD_NONE/1.1/0/0
+ObjectTemplate.startRotation CRD_NONE/0/0/0
+
+ObjectTemplate.create Emitter em_office_03_window_02
+ObjectTemplate.template fx_office_03_window_02
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.startProbability 1
+ObjectTemplate.lodDistance 512
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+ObjectTemplate.intensity CRD_NONE/1.1/0/0
+ObjectTemplate.startRotation CRD_NONE/0/0/0
+
+ObjectTemplate.create Emitter em_office_03_window_03
+ObjectTemplate.template fx_office_03_window_03
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.startProbability 1
+ObjectTemplate.lodDistance 512
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+ObjectTemplate.intensity CRD_NONE/1.1/0/0
+ObjectTemplate.startRotation CRD_NONE/0/0/0
+
+ObjectTemplate.create Emitter em_office_03_window_04
+ObjectTemplate.template fx_office_03_window_04
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.startProbability 1
+ObjectTemplate.lodDistance 512
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+ObjectTemplate.intensity CRD_NONE/1.1/0/0
+ObjectTemplate.startRotation CRD_NONE/0/0/0
+
+ObjectTemplate.create Emitter em_office_03_window_05
+ObjectTemplate.template fx_office_03_window_05
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.startProbability 1
+ObjectTemplate.lodDistance 512
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+ObjectTemplate.intensity CRD_NONE/1.1/0/0
+ObjectTemplate.startRotation CRD_NONE/0/0/0
+
+ObjectTemplate.create Emitter em_office_03_window_06
+ObjectTemplate.template fx_office_03_window_06
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.startProbability 1
+ObjectTemplate.lodDistance 512
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+ObjectTemplate.intensity CRD_NONE/1.1/0/0
+ObjectTemplate.startRotation CRD_NONE/0/0/0
+
+
+
+ObjectTemplate.create SimpleObject fx_office_03_window_01
+ObjectTemplate.geometry office_03_window_01_w_bf2
+ObjectTemplate.destroyed 1
+ObjectTemplate.timeToLiveAfterDeath 25
+ObjectTemplate.fadeAtTimeToLiveAfterDeath 0
+ObjectTemplate.removeAtRestart 1
+ObjectTemplate.resetWhenRemoved 1
+
+ObjectTemplate.create SimpleObject fx_office_03_window_02
+ObjectTemplate.geometry office_03_window_02_w_bf2
+ObjectTemplate.destroyed 1
+ObjectTemplate.timeToLiveAfterDeath 25
+ObjectTemplate.fadeAtTimeToLiveAfterDeath 0
+ObjectTemplate.removeAtRestart 1
+ObjectTemplate.resetWhenRemoved 1
+
+ObjectTemplate.create SimpleObject fx_office_03_window_03
+ObjectTemplate.geometry office_03_window_03_w_bf2
+ObjectTemplate.destroyed 1
+ObjectTemplate.timeToLiveAfterDeath 25
+ObjectTemplate.fadeAtTimeToLiveAfterDeath 0
+ObjectTemplate.removeAtRestart 1
+ObjectTemplate.resetWhenRemoved 1
+
+ObjectTemplate.create SimpleObject fx_office_03_window_04
+ObjectTemplate.geometry office_03_window_04_w_bf2
+ObjectTemplate.destroyed 1
+ObjectTemplate.timeToLiveAfterDeath 25
+ObjectTemplate.fadeAtTimeToLiveAfterDeath 0
+ObjectTemplate.removeAtRestart 1
+ObjectTemplate.resetWhenRemoved 1
+
+ObjectTemplate.create SimpleObject fx_office_03_window_05
+ObjectTemplate.geometry office_03_window_05_w_bf2
+ObjectTemplate.destroyed 1
+ObjectTemplate.timeToLiveAfterDeath 25
+ObjectTemplate.fadeAtTimeToLiveAfterDeath 0
+ObjectTemplate.removeAtRestart 1
+ObjectTemplate.resetWhenRemoved 1
+
+ObjectTemplate.create SimpleObject fx_office_03_window_06
+ObjectTemplate.geometry office_03_window_06_w_bf2
+ObjectTemplate.destroyed 1
+ObjectTemplate.timeToLiveAfterDeath 25
+ObjectTemplate.fadeAtTimeToLiveAfterDeath 0
+ObjectTemplate.removeAtRestart 1
+ObjectTemplate.resetWhenRemoved 1

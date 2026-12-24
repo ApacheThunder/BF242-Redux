@@ -1,0 +1,24 @@
+GeometryTemplate.create StandardMesh rpg18_wep_m1
+GeometryTemplate.file Handweapon\rpg18\rpg18_o1
+GeometryTemplate.scale 1.1/1.1/1.25
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 7.5
+GeometryTemplate.setLodDistance 2 15
+GeometryTemplate.setLodDistance 3 30
+
+GeometryTemplate.create StandardMesh rpg18_done_m1
+GeometryTemplate.file Handweapon\rpg18\rpg18_o2
+GeometryTemplate.scale 1.1/1.1/1.1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 7.5
+GeometryTemplate.setLodDistance 2 15
+GeometryTemplate.setLodDistance 3 30
+
+GeometryTemplate.create StandardMesh Eryx_Body
+GeometryTemplate.file Handweapon\Milan\Eryx_Launcher
+geometryTemplate.cullFactor 0.15
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10
+GeometryTemplate.setLodDistance 2 30
+GeometryTemplate.setLodDistance 3 80

@@ -1,0 +1,7 @@
+GeometryTemplate.create StandardMesh Landmine_M21
+GeometryTemplate.file Handweapon\mines\mine_m21
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 35
+GeometryTemplate.setLodDistance 3 50

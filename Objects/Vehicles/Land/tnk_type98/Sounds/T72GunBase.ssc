@@ -1,0 +1,11 @@
+#templateLevel HIGH
+
+	#include ALL/T72_GunBase.ssc
+	
+#templateLevel MEDIUM
+
+	#include ALL/T72_GunBase.ssc
+	
+#templateLevel LOW
+
+	#include ALL/T72_GunBase.ssc

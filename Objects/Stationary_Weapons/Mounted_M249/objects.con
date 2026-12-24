@@ -1,0 +1,67 @@
+rem *** M249 vehicle machinegun ***
+
+rem *** weapon ***
+ObjectTemplate.create FireArms Mounted_M249
+ObjectTemplate.setNetworkableInfo Vehicle_SAW_Info
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.geometry M249_M1
+ObjectTemplate.aiTemplate Mounted_M249AI 
+ObjectTemplate.projectileTemplate 762x54_Projectile
+ObjectTemplate.setTracerTemplate 50cal_Tracer_Projectile CRD_NONE/2/0/0
+ObjectTemplate.projectilePosition 0/0/1
+ObjectTemplate.magSize 200
+ObjectTemplate.numOfMag 5
+ObjectTemplate.magType 0
+ObjectTemplate.reloadtime 2.75
+ObjectTemplate.recoilSpeed 50.0
+ObjectTemplate.roundOfFire 14.5
+ObjectTemplate.autoReload 1
+ObjectTemplate.setFireCameraShakeAnimationState FireMachineGunShake
+
+
+Rem *** Deviation Begin *****
+
+ObjectTemplate.velocity 900
+ObjectTemplate.setFireDev 0.45 0.45 0.08
+ObjectTemplate.setMinDev 0.4
+
+
+Rem *** Deviation  End *****
+ObjectTemplate.fireInCameraDof 1
+objectTemplate.heatAddWhenFire 0.0244
+objectTemplate.coolDownPerSec 0.28
+objectTemplate.timeDelayOnOverHeat 1
+
+ObjectTemplate.addSkeletonIK Bip01_R_Hand 0.04/-0.03/-0.07 0/80/90
+ObjectTemplate.addSkeletonIK Bip01_L_Hand -0.05/0.10/-0.18 0/-160/-20
+
+ObjectTemplate.addTemplate e_MuzzSG44
+ObjectTemplate.setInputId -1
+ObjectTemplate.startoneffects 0
+ObjectTemplate.setPosition .0121/0.0875/.5519
+ObjectTemplate.setRotation 0/0/0
+
+ObjectTemplate.addTemplate e_MuzzMachineGun
+ObjectTemplate.setInputId -1
+ObjectTemplate.startoneffects 0
+ObjectTemplate.setPosition .0121/0.0875/.5519
+ObjectTemplate.setRotation 0/0/0
+
+ObjectTemplate.addTemplate e_shell792mm
+ObjectTemplate.setInputId -1
+ObjectTemplate.startoneffects 1
+ObjectTemplate.setPosition 0/0.04/0.30
+ObjectTemplate.setRotation 0/0/0
+
+ObjectTemplate.addTemplate e_link_50cal
+ObjectTemplate.startoneffects 1
+ObjectTemplate.setPosition 0.02/0.10/0.16
+ObjectTemplate.setRotation 0/0/0
+
+rem *** Sound M2 ***
+ObjectTemplate.loadSoundScript Sounds/M249.ssc
+
+
+
+
+

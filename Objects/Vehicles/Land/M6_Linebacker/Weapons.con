@@ -1,0 +1,88 @@
+
+rem *** M6_GunBarrel ***
+ObjectTemplate.create FireArms M6LGunBarrel
+ObjectTemplate.setNetworkableInfo TankFireArmInfo
+ObjectTemplate.loadSoundScript Sounds/M6LCannon.ssc
+ObjectTemplate.geometry M2A3_Cannon_Barrel_m1
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.aiTemplate M6MainGunAIW
+rem -------------------------------------
+ObjectTemplate.addTemplate e_MuzzM2A3
+ObjectTemplate.setPosition 0.0/0/1.4
+rem -------------------------------------
+ObjectTemplate.projectileTemplate M6CGProjectile
+ObjectTemplate.projectilePosition 0/0/4
+ObjectTemplate.setTracerTemplate 20mm_Tracer_Projectile CRD_NONE/2/0/0
+ObjectTemplate.magSize 500
+ObjectTemplate.numOfMag 5
+ObjectTemplate.reloadtime 5
+ObjectTemplate.magType 0
+ObjectTemplate.velocity 940
+ObjectTemplate.roundOfFire 4.25
+ObjectTemplate.autoReload 1
+ObjectTemplate.fireingForce 5
+ObjectTemplate.recoilSpeed 20
+ObjectTemplate.recoilSize 3
+objectTemplate.heatAddWhenFire 0.012
+objectTemplate.coolDownPerSec 0.46
+objectTemplate.timeDelayOnOverHeat 1
+ObjectTemplate.fireInCameraDof 1
+
+
+
+rem *** M6-Linebacker_SA Launcher ***
+ObjectTemplate.create FireArms M6LinebackerStinger
+ObjectTemplate.setNetworkableInfo M6_AAM_Info
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.aiTemplate M6AAGun
+ObjectTemplate.projectileTemplate M6StingerMissile
+ObjectTemplate.visibleDummyProjectileTemplate M6_Stinger_Dummy
+ObjectTemplate.projectilePosition -0.5/0/1
+ObjectTemplate.setAsynchronyFire 1
+ObjectTemplate.magSize 4
+ObjectTemplate.numOfMag 8
+ObjectTemplate.reloadtime 8
+ObjectTemplate.roundOfFire 1
+ObjectTemplate.autoReload 1
+ObjectTemplate.altFireOnce 1
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setInputFire c_PIAltFire
+ObjectTemplate.addRootSpeed 0
+ObjectTemplate.loadSoundScript Sounds/Stinger.ssc
+ObjectTemplate.velocity 200
+ObjectTemplate.visibleBarrelTemplate e_spandrelfire
+rem *** Top Missile Rack ***
+ObjectTemplate.addFireArmsPosition -0.534/0.77/-0.214 0.3/0.55/0
+ObjectTemplate.addFireArmsPosition -0.26/0.77/-0.214 0.3/0.55/0
+rem *** Bottom Missile Rack ***
+ObjectTemplate.addFireArmsPosition -0.534/0.495/-0.214 0.3/0.55/0
+ObjectTemplate.addFireArmsPosition -0.26/0.495/-0.214 0.3/0.55/0
+
+
+ObjectTemplate.create Projectile M6StingerMissile
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.geometry StingerMiss_m1
+ObjectTemplate.timeToLive CRD_UNIFORM/3/4/0
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.gravityModifier 0.0
+ObjectTemplate.drag 0.3
+ObjectTemplate.mass 30
+ObjectTemplate.startEffectTemplate e_SMAWSmoke
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.hasOnTimeEffect 1
+ObjectTemplate.invisibleAtEndEffect 1
+ObjectTemplate.stopAtEndEffect 1
+ObjectTemplate.dieAfterColl 1
+ObjectTemplate.invisible 0
+ObjectTemplate.damageType 1
+ObjectTemplate.radius 20
+ObjectTemplate.ForceOnExplosion 28
+rem ---------------------------------
+ObjectTemplate.material 851
+ObjectTemplate.material2 850
+ObjectTemplate.ProximityFusePrimer 0.2
+ObjectTemplate.explodeNearEnemyDistance 12
+ObjectTemplate.endEffectTemplate e_ExplGranade
+
+ObjectTemplate.create SimpleObject M6_Stinger_Dummy
+ObjectTemplate.geometry M6_Stinger_M1

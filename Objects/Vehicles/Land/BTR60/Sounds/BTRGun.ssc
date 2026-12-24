@@ -1,0 +1,11 @@
+#templateLevel HIGH
+
+	#include High/BTRGun.ssc
+	
+#templateLevel MEDIUM
+
+	#include High/BTRGun.ssc
+	
+#templateLevel LOW
+
+	#include High/BTRGun.ssc

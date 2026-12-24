@@ -1,0 +1,5 @@
+NetworkableInfo.createNewInfo US_SupplyDropInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo MEC_SupplyDropInfo
+NetworkableInfo.setPredictionMode PMLinear

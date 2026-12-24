@@ -1,0 +1,34 @@
+ObjectTemplate.create Kit China_Sniper
+ObjectTemplate.setType Scout
+ObjectTemplate.setKitTeam 1
+ObjectTemplate.geometry BF2_CH_Kit1
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.setHasCollisionPhysics 1
+ObjectTemplate.networkableInfo KitInfo
+
+ObjectTemplate.addTemplate China_Helmet
+ObjectTemplate.addTemplate Jap_Hip_Pack
+
+ObjectTemplate.setHealthBarIcon "Ingame/Bars/empty.tga"
+ObjectTemplate.setHealthBarFullIcon "Ingame/Bars/longHealthSprintBar.tga"
+
+ObjectTemplate.addWeaponIcon "Weapon/KNI_KNIFE.tga"
+ObjectTemplate.addWeaponIcon "Weapon/CHPIS_QSZ92_Silenser.tga"
+ObjectTemplate.addWeaponIcon "Weapon/RURIF_Dragunov.tga"
+ObjectTemplate.addWeaponIcon "Weapon/USHG_M67.tga"
+ObjectTemplate.addWeaponIcon "Weapon/claymore.tga"
+ObjectTemplate.addWeaponIcon "Empty.tga"
+ObjectTemplate.addWeaponIcon "Weapon/SupplyDrop.tga"
+
+ObjectTemplate.setKitIcon 5 "kits/Icon_CH_Sniper_selected.tga"
+ObjectTemplate.setKitName 5 "RESPAWN_SCOUT"
+ObjectTemplate.setKitActiveName 5 "RESPAWN_ACTIVE_SCOUT"
+
+ObjectTemplate.addTemplate Dragunov
+ObjectTemplate.addTemplate PSS
+ObjectTemplate.addTemplate KnifeAxis
+ObjectTemplate.addTemplate GrenadeAllies
+ObjectTemplate.addTemplate usmin_claymore
+ObjectTemplate.addTemplate RequestSupplyDrop_Axis
+
+ObjectTemplate.aiTemplate Scout

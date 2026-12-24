@@ -1,0 +1,37 @@
+ObjectTemplate.create Projectile TOW_Projectile 
+ObjectTemplate.geometry TOW_Projectile_Model
+ObjectTemplate.timeToLive CRD_NONE/10/0/0
+ObjectTemplate.timeOnEndEffect 0.5
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.gravityModifier 0
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.invisibleAtEndEffect 1
+ObjectTemplate.damageType 1
+ObjectTemplate.material 487
+ObjectTemplate.material2 486
+ObjectTemplate.radius 12
+ObjectTemplate.ForceOnExplosion 18
+ObjectTemplate.setposition 0/0/-1
+ObjectTemplate.loadSoundScript Sounds/TOW_rkt.ssc
+rem ObjectTemplate.addTemplate e_rocketFume
+ObjectTemplate.addTemplate e_TOWFume
+
+
+
+ObjectTemplate.create Projectile AdvancedTOW_Projectile 
+ObjectTemplate.geometry TOW_Projectile_Model
+ObjectTemplate.timeToLive CRD_NONE/10/0/0
+ObjectTemplate.timeOnEndEffect 0.5
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.gravityModifier 0
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.invisibleAtEndEffect 1
+ObjectTemplate.damageType 1
+ObjectTemplate.material 489
+ObjectTemplate.material2 488
+ObjectTemplate.radius 12
+ObjectTemplate.ForceOnExplosion 18
+ObjectTemplate.setposition 0/0/-1
+ObjectTemplate.loadSoundScript Sounds/TOW_rkt.ssc
+rem ObjectTemplate.addTemplate e_rocketFume
+ObjectTemplate.addTemplate e_TOWFume

@@ -1,0 +1,131 @@
+rem ******************************************
+rem - BF242
+rem ******************************************
+rem Added less fire deviation per SW request - FD 7/25/2003
+rem changed to M249PKM Projectile - FD 8/30/2003
+rem changed rate of fire to match realistic weapon (725 rounds per minute) - FD - 8/31/2003
+
+ObjectTemplate.create HandFireArms M249
+ObjectTemplate.itemIndex 3
+ObjectTemplate.networkableInfo HandFireArmsInfo
+ObjectTemplate.projectileTemplate 556_Projectile
+ObjectTemplate.setTracerTemplate 556x45_Tracer CRD_NONE/4/0/0
+ObjectTemplate.projectilePosition 0/0/0
+ObjectTemplate.magSize 200
+ObjectTemplate.numOfMag 4
+ObjectTemplate.magType 0
+ObjectTemplate.reloadtime 4
+ObjectTemplate.roundOfFire 14.5
+objectTemplate.aiTemplate M249AI
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.zoomFov 0.75
+ObjectTemplate.addRootSpeed 0
+ObjectTemplate.ammoType 1
+ObjectTemplate.autoReload 1
+ObjectTemplate.GUIIndex 3
+ObjectTemplate.setHudAmmoType ATIconAndStrengthBar
+ObjectTemplate.setAmmoIcon "Ammo/overheat1.tga"
+rem ** BF242 Ammo HUD
+ObjectTemplate.setAmmoBar "Ingame/Bars/empty.tga"
+ObjectTemplate.setAmmoBarFill "Ingame/Bars/shortHealthSprintBar.tga"
+ObjectTemplate.setAmmoBarSize 78
+ObjectTemplate.setAmmoBarPosX 24
+ObjectTemplate.setAmmoBarPosY 9
+ObjectTemplate.setAmmoBarTextPosX 110
+ObjectTemplate.setAmmoBarTextPosY -8
+rem **
+ObjectTemplate.setCrossHairType CHTCrossHair
+
+rem ObjectTemplate.altFireOnce 1
+rem ObjectTemplate.soldierZoomFov 0.5
+rem ObjectTemplate.soldierZoomPosition -.03/-0.03/0.03
+rem ObjectTemplate.soldierCameraPosition 0.025/0.0/0.06
+
+rem *** BF242 sights -------------------
+ObjectTemplate.useScope 1
+ObjectTemplate.setScopeIcon "Crosshairs/blurscope_06.dds"
+ObjectTemplate.setSightIcon "scope_blank.tga"
+ObjectTemplate.setSniperSight 0
+
+ObjectTemplate.altFireOnce 1
+ObjectTemplate.soldierZoomFov 0.5
+ObjectTemplate.soldierZoomPosition -0.03/-0.03/-0.03
+ObjectTemplate.soldierCameraPosition 0.025/0.0/0.06
+rem *** -------------------
+
+Rem *** Deviation Begin *****
+
+ObjectTemplate.velocity 900
+
+ObjectTemplate.setRecoilForceUp CRD_UNIFORM/0.3/0.4/0
+ObjectTemplate.setRecoilForceLeftRight CRD_UNIFORM/-0.21/0.12/0
+
+ObjectTemplate.setHasRecoilForce 1
+ObjectTemplate.setGoBackOnRecoil 0
+
+objectTemplate.heatAddWhenFire 0.0225
+objectTemplate.coolDownPerSec 0.25
+objectTemplate.timeDelayOnOverHeat 1
+
+ObjectTemplate.setFireDev 2.7 0.5 0.1
+ObjectTemplate.setDevMod 2 1.3 0.65
+ObjectTemplate.setTurnDev 1.5 0.125 0.125 0.12
+ObjectTemplate.setSpeedDev 1.6 0.25 0.2 0.12
+ObjectTemplate.setMiscDev 3 2.5 0.12
+ObjectTemplate.setMinDev 0.45
+
+Rem *** Deviation End *****
+
+
+ObjectTemplate.fireInCameraDof 1
+ObjectTemplate.loadSoundScript Sounds/M249.ssc
+
+ObjectTemplate.createSkeleton animations/M249.ske
+ObjectTemplate.useSkeletonPartAsMain Base
+
+
+rem *** LodObject must be located as first child to work on handweapons.
+
+ObjectTemplate.addTemplate M249Lod
+
+ObjectTemplate.addTemplate e_MuzzSG44
+ObjectTemplate.setInputId -1
+ObjectTemplate.startoneffects 0
+ObjectTemplate.setPosition .0121/0.0875/.5519
+ObjectTemplate.setRotation 0/0/0
+
+ObjectTemplate.addTemplate e_MuzzMachineGun
+ObjectTemplate.setInputId -1
+ObjectTemplate.startoneffects 0
+ObjectTemplate.setPosition .0121/0.0875/.5519
+ObjectTemplate.setRotation 0/0/0
+
+ObjectTemplate.addTemplate e_shell792mm
+ObjectTemplate.setInputId -1
+ObjectTemplate.startoneffects 1
+ObjectTemplate.setPosition 0/0.04/0.30
+ObjectTemplate.setRotation 0/0/0
+
+ObjectTemplate.create SimpleObject M249Simple
+ObjectTemplate.geometry M249Simple
+
+ObjectTemplate.create SimpleObject M249Magasin
+ObjectTemplate.geometry M249Magasin
+
+ObjectTemplate.create SimpleObject M249trigger
+ObjectTemplate.geometry M249trigger
+
+ObjectTemplate.create AnimatedBundle M249Complex
+ObjectTemplate.createSkeleton animations/M249.ske
+ObjectTemplate.geometry M249
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.addTemplate M249trigger
+ObjectTemplate.bindToSkeletonPart Trigger
+rem ObjectTemplate.addTemplate M249Magasin
+rem ObjectTemplate.bindToSkeletonPart mag
+
+ObjectTemplate.create LodObject M249Lod
+ObjectTemplate.lodselector HandWeaponLodSelector
+ObjectTemplate.addTemplate M249Complex
+ObjectTemplate.addTemplate M249Simple
+

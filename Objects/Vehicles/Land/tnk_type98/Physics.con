@@ -1,0 +1,191 @@
+
+
+rem *** Type98Engine ***
+ObjectTemplate.create Engine Type98Engine
+ObjectTemplate.NetworkableInfo Type98EngineInfo
+ObjectTemplate.AttachToListener 1
+ObjectTemplate.loadSoundScript Sounds/T72Engine.ssc
+rem -------------------------------------
+ObjectTemplate.addTemplate Type98TrackL
+ObjectTemplate.setPosition -1.35/-0.75/-0.9
+ObjectTemplate.addTemplate Type98TrackR
+ObjectTemplate.setPosition 1.3/-0.75/-0.9
+rem -------------------------------------
+ObjectTemplate.setMinRotation -1/0/-1
+ObjectTemplate.setMaxRotation 1/0/1
+ObjectTemplate.setMaxSpeed 4/0/20
+ObjectTemplate.setAcceleration 4/0/20
+ObjectTemplate.setInputToYaw c_PIYaw
+ObjectTemplate.setInputToRoll c_PIThrottle
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setEngineType c_ETTank
+ObjectTemplate.setTorque 10
+ObjectTemplate.setDifferential 4
+ObjectTemplate.setNumberOfGears 5
+ObjectTemplate.setGearUp 0.95
+ObjectTemplate.setGearDown 0.45
+ObjectTemplate.setGearChangeTime 0.05
+
+rem *** Type98WheelL1Dummy ***
+ObjectTemplate.create Spring Type98WheelL1Dummy
+ObjectTemplate.geometry Type98_whe1L_M1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.Grip c_PGFEngineDummyGrip
+rem -------------------------------------
+ObjectTemplate.addTemplate e_wdustPanzL
+ObjectTemplate.addTemplate e_wdustPanz
+rem -------------------------------------
+ObjectTemplate.setStrength 0
+ObjectTemplate.setDamping 0
+
+
+rem *** Type98WheelL2Dummy ***
+ObjectTemplate.create Spring Type98WheelL2Dummy
+ObjectTemplate.geometry Type98_whe2L_M1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.Grip c_PGFEngineDummyGrip
+ObjectTemplate.setStrength 0
+ObjectTemplate.setDamping 0
+
+rem *** Type98WheelL3Dummy ***
+ObjectTemplate.create Spring Type98WheelL3Dummy
+ObjectTemplate.geometry Type98_whe3L_M1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.Grip c_PGFEngineDummyGrip
+ObjectTemplate.setStrength 0
+ObjectTemplate.setDamping 0
+
+
+rem *** Type98WheelL3 ***
+ObjectTemplate.create Spring Type98WheelL3
+ObjectTemplate.NetworkableInfo SpringInfo
+ObjectTemplate.geometry Type98_whe3L_M1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.Grip c_PGFEngineGrip
+rem -------------------------------------
+ObjectTemplate.addTemplate e_wdustPanzL
+ObjectTemplate.addTemplate e_wdustPanz
+ObjectTemplate.addTemplate e_treadDryDirt_PoE
+ObjectTemplate.addTemplate e_treadsand_PoE
+ObjectTemplate.addTemplate e_treadgrass_PoE
+ObjectTemplate.addTemplate e_treadmud_PoE
+ObjectTemplate.addTemplate e_treadStone_PoE
+ObjectTemplate.addTemplate e_treadwetsand_PoE
+ObjectTemplate.addTemplate e_treadwetgrass_PoE
+ObjectTemplate.addTemplate e_treadwetdirt_PoE
+rem -------------------------------------
+ObjectTemplate.setStrength 18
+ObjectTemplate.setDamping 4
+
+
+rem *** Type98WheelL3DummySmoke ***
+ObjectTemplate.create Spring Type98WheelL3DummySmoke
+ObjectTemplate.geometry Type98_whe3L_M1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.Grip c_PGFEngineDummyGrip
+rem -------------------------------------
+ObjectTemplate.addTemplate e_wdustPanzL
+ObjectTemplate.addTemplate e_wdustPanz
+ObjectTemplate.addTemplate e_treadDryDirt_PoE
+ObjectTemplate.addTemplate e_treadsand_PoE
+ObjectTemplate.addTemplate e_treadgrass_PoE
+ObjectTemplate.addTemplate e_treadmud_PoE
+ObjectTemplate.addTemplate e_treadStone_PoE
+ObjectTemplate.addTemplate e_treadwetsand_PoE
+ObjectTemplate.addTemplate e_treadwetgrass_PoE
+ObjectTemplate.addTemplate e_treadwetdirt_PoE
+rem -------------------------------------
+ObjectTemplate.setStrength 0
+ObjectTemplate.setDamping 0
+
+
+rem *** Type98WheelR1Dummy ***
+ObjectTemplate.create Spring Type98WheelR1Dummy
+ObjectTemplate.geometry Type98_whe1R_M1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.Grip c_PGFEngineDummyGrip
+rem -------------------------------------
+ObjectTemplate.addTemplate e_wdustPanzL
+ObjectTemplate.addTemplate e_wdustPanz
+ObjectTemplate.addTemplate e_treadDryDirt_PoE
+ObjectTemplate.addTemplate e_treadsand_PoE
+ObjectTemplate.addTemplate e_treadgrass_PoE
+ObjectTemplate.addTemplate e_treadmud_PoE
+ObjectTemplate.addTemplate e_treadStone_PoE
+ObjectTemplate.addTemplate e_treadwetsand_PoE
+ObjectTemplate.addTemplate e_treadwetgrass_PoE
+ObjectTemplate.addTemplate e_treadwetdirt_PoE
+rem -------------------------------------
+ObjectTemplate.setStrength 0
+ObjectTemplate.setDamping 0
+
+
+rem *** Type98WheelR2Dummy ***
+ObjectTemplate.create Spring Type98WheelR2Dummy
+ObjectTemplate.geometry Type98_whe2R_M1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.Grip c_PGFEngineDummyGrip
+ObjectTemplate.setStrength 0
+ObjectTemplate.setDamping 0
+
+
+rem *** Type98WheelR3Dummy ***
+ObjectTemplate.create Spring Type98WheelR3Dummy
+ObjectTemplate.geometry Type98_whe3R_M1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.Grip c_PGFEngineDummyGrip
+ObjectTemplate.setStrength 0
+ObjectTemplate.setDamping 0
+
+
+rem *** Type98WheelR3 ***
+ObjectTemplate.create Spring Type98WheelR3
+ObjectTemplate.NetworkableInfo SpringInfo
+ObjectTemplate.geometry Type98_whe3R_M1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.Grip c_PGFEngineGrip
+rem -------------------------------------
+ObjectTemplate.addTemplate e_wdustPanzL
+ObjectTemplate.addTemplate e_wdustPanz
+ObjectTemplate.addTemplate e_treadDryDirt_PoE
+ObjectTemplate.addTemplate e_treadsand_PoE
+ObjectTemplate.addTemplate e_treadgrass_PoE
+ObjectTemplate.addTemplate e_treadmud_PoE
+ObjectTemplate.addTemplate e_treadStone_PoE
+ObjectTemplate.addTemplate e_treadwetsand_PoE
+ObjectTemplate.addTemplate e_treadwetgrass_PoE
+ObjectTemplate.addTemplate e_treadwetdirt_PoE
+rem -------------------------------------
+ObjectTemplate.setStrength 18
+ObjectTemplate.setDamping 4
+
+
+rem *** Type98WheelR3DummySmoke ***
+ObjectTemplate.create Spring Type98WheelR3DummySmoke
+ObjectTemplate.geometry Type98_whe3R_M1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.Grip c_PGFEngineDummyGrip
+rem -------------------------------------
+ObjectTemplate.addTemplate e_wdustPanzL
+ObjectTemplate.addTemplate e_wdustPanz
+ObjectTemplate.addTemplate e_treadDryDirt_PoE
+ObjectTemplate.addTemplate e_treadsand_PoE
+ObjectTemplate.addTemplate e_treadgrass_PoE
+ObjectTemplate.addTemplate e_treadmud_PoE
+ObjectTemplate.addTemplate e_treadStone_PoE
+ObjectTemplate.addTemplate e_treadwetsand_PoE
+ObjectTemplate.addTemplate e_treadwetgrass_PoE
+ObjectTemplate.addTemplate e_treadwetdirt_PoE
+rem -------------------------------------
+ObjectTemplate.setStrength 0
+ObjectTemplate.setDamping 0

@@ -1,0 +1,11 @@
+#templateLevel HIGH
+
+	#include ../../../../Stationary_weapons/TOW/sounds/TowHigh.ssc
+
+#templateLevel MEDIUM
+
+	#include ../../../../Stationary_weapons/TOW/sounds/TowMedium.ssc
+
+#templateLevel LOW
+
+	#include ../../../../Stationary_weapons/TOW/sounds/TowLow.ssc

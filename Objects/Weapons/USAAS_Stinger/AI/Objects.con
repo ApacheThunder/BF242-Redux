@@ -1,0 +1,55 @@
+aiTemplatePlugIn.create Unit Stat_AASUnit
+aiTemplatePlugIn.equipmentType 4
+aiTemplatePlugIn.setStrategicStrength 0 1
+aiTemplatePlugIn.setStrategicStrength 1 3
+aiTemplatePlugIn.setUseNoPathfindingToGetToObject 1
+aiTemplatePlugIn.setHasExposedSoldier 1
+aiTemplatePlugIn.setAlwaysTargetSoldier 1
+
+aiTemplatePlugIn.create Armament Stat_AASArmament
+aiTemplatePlugIn.setIsAntiAircraft 1
+
+aiTemplatePlugIn.create Physical Stat_AASPhysical
+aiTemplatePlugIn.setStrType LightArmour
+
+aiTemplatePlugIn.create ControlInfo Stat_AASCtrl
+aiTemplatePlugIn.driveTurnControl           PIYaw
+aiTemplatePlugIn.driveThrottleControl       PIThrottle
+aiTemplatePlugIn.aimHorizontalControl       PIMouseLookX
+aiTemplatePlugIn.aimVerticalControl         PIMouseLookY
+aiTemplatePlugIn.lookHorizontalControl      PIMouseLookX
+aiTemplatePlugIn.lookVerticalControl        PIMouseLookY
+aiTemplatePlugIn.throttleSensitivity       -1.0
+aiTemplatePlugIn.pitchSensitivity           0.21817
+aiTemplatePlugIn.rollSensitivity           -0.21817
+aiTemplatePlugIn.yawSensitivity            -2.5
+aiTemplatePlugIn.lookVerticalSensitivity    0.21817
+aiTemplatePlugIn.lookHorizontalSensitivity -0.21817
+aiTemplatePlugIn.throttleLookAhead          1.0
+aiTemplatePlugIn.pitchLookAhead             1.5
+aiTemplatePlugIn.rollLookAhead              1.5
+aiTemplatePlugIn.yawLookAhead               1.5
+aiTemplatePlugIn.lookVerticalLookAhead      1.5
+aiTemplatePlugIn.lookHorizontalLookAhead    1.5
+aiTemplatePlugIn.throttleScale              1.0
+aiTemplatePlugIn.pitchScale                 5.0
+aiTemplatePlugIn.rollScale                  5.0
+aiTemplatePlugIn.yawScale                   1.020
+aiTemplatePlugIn.lookVerticalScale          1.5
+aiTemplatePlugIn.lookHorizontalScale        1.5
+aiTemplatePlugIn.setCameraRelativeMinRotationDeg -360/-65/0
+aiTemplatePlugIn.setCameraRelativeMaxRotationDeg 360/15/0
+
+
+aiTemplate.create StatAASAI
+aiTemplate.addType ITUnit
+aiTemplate.addType ITGround
+aiTemplate.addType ITFixed
+aiTemplate.degeneration 20
+aiTemplate.allowedTimeDiff 3
+aiTemplate.basicTemp 14
+aiTemplate.commonKnowledge 0
+aiTemplate.addPlugIn Stat_AASUnit
+aiTemplate.addPlugIn Stat_AASPhysical
+aiTemplate.addPlugIn Stat_AASArmament
+aiTemplate.addPlugIn Stat_AASCtrl

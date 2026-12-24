@@ -1,0 +1,14 @@
+NetworkableInfo.createNewInfo F35B_wing_info
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo F35B_engine_info
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo F35B_body_info
+NetworkableInfo.setPredictionMode PMLinear
+
+rem NetworkableInfo.createNewInfo F35B_vtol_info
+rem NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo F35B_vtol_engine_info
+NetworkableInfo.setPredictionMode PMLinear

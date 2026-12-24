@@ -1,0 +1,11 @@
+#templateLevel HIGH
+
+	#include ALL/m2a3_Tower.ssc
+	
+#templateLevel MEDIUM
+
+	#include ALL/m2a3_Tower.ssc
+	
+#templateLevel LOW
+
+	#include ALL/m2a3_Tower.ssc

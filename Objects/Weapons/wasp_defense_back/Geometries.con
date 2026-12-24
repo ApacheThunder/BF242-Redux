@@ -1,0 +1,44 @@
+renderer.beginGlobalCluster wasp_defence_back
+
+GeometryTemplate.create StandardMesh wasp_defense_back_m1
+GeometryTemplate.file BF2/Weapons/Wasp_Defense_Back/wasp_defense_back_m1
+
+GeometryTemplate.create StandardMesh Back_Phalanx_Barrel_m1
+GeometryTemplate.file BF2/Weapons/Wasp_Defense_Back/Phalanx_Barrel_m1
+
+GeometryTemplate.create StandardMesh Back_Phalanx_BarrelBase_m1
+GeometryTemplate.file BF2/Weapons/Wasp_Defense_Back/Phalanx_BarrelBase_m1
+
+GeometryTemplate.create StandardMesh Back_Phalanx_Sadle_m1
+GeometryTemplate.file BF2/Weapons/Wasp_Defense_Back/Phalanx_Sadle_m1
+
+GeometryTemplate.create StandardMesh Back_SeaSparrow_Barrel_m1
+GeometryTemplate.file BF2/Weapons/Wasp_Defense_Back/SeaSparrow_Barrel_m1
+
+GeometryTemplate.create StandardMesh Back_SeaSparrow_Sadle_m1
+GeometryTemplate.file BF2/Weapons/Wasp_Defense_Back/SeaSparrow_Sadle_m1
+
+renderer.endGlobalCluster
+
+
+GeometryTemplate.create StandardMesh wasp_defense_hud_m1
+GeometryTemplate.file BF2/Huds/wasp_defense_hud_m1
+
+
+GeometryTemplate.create StandardMesh wasp_defense_back_w_m1
+GeometryTemplate.file BF2/Weapons/Wasp_Defense_Back/wasp_defense_back_w_m1
+
+GeometryTemplate.create StandardMesh Back_Phalanx_BarrelBase_w_m1
+GeometryTemplate.file BF2/Weapons/Wasp_Defense_Back/Phalanx_BarrelBase_w_m1
+
+GeometryTemplate.create StandardMesh Back_Phalanx_Barrel_w_m1
+GeometryTemplate.file BF2/Weapons/Wasp_Defense_Back/Phalanx_Barrel_w_m1
+
+GeometryTemplate.create StandardMesh Back_Phalanx_Sadle_w_m1
+GeometryTemplate.file BF2/Weapons/Wasp_Defense_Back/Phalanx_Sadle_w_m1
+
+GeometryTemplate.create StandardMesh Back_SeaSparrow_Barrel_w_m1
+GeometryTemplate.file BF2/Weapons/Wasp_Defense_Back/SeaSparrow_Barrel_w_m1
+
+GeometryTemplate.create StandardMesh Back_SeaSparrow_Sadle_w_m1
+GeometryTemplate.file BF2/Weapons/Wasp_Defense_Back/SeaSparrow_Sadle_w_m1

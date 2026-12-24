@@ -1,0 +1,62 @@
+GeometryTemplate.create StandardMesh xp2_interchange_01_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_interchange_01_bf2
+
+GeometryTemplate.create StandardMesh xp2_interchange_02_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_interchange_02_bf2
+
+GeometryTemplate.create StandardMesh xp2_highwaybridge_02_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_highwaybridge_02_bf2
+
+GeometryTemplate.create StandardMesh xp2_highwaybridge_01_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_highwaybridge_01_bf2
+
+GeometryTemplate.create StandardMesh xp2_interchange_03_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_interchange_03_bf2
+
+GeometryTemplate.create StandardMesh lrg_stonebridge_bf2
+GeometryTemplate.file BF2/StaticObjects/lrg_stonebridge_bf2
+
+GeometryTemplate.create StandardMesh xp2_trainbridge_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_trainbridge_bf2
+
+GeometryTemplate.create StandardMesh xp2_alaskabridge_01_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_alaskabridge_01_bf2
+
+GeometryTemplate.create StandardMesh xp2_alaskabridge_01_markings_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_alaskabridge_01_markings_bf2
+GeometryTemplate.alphaLodDistance 1024
+
+GeometryTemplate.create StandardMesh xp2_coveredbridge_01_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_coveredbridge_01_bf2
+
+GeometryTemplate.create StandardMesh xp2_metalbridge_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_metalbridge_bf2
+
+GeometryTemplate.create StandardMesh xp2_metalbridge_markings_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_metalbridge_markings_bf2
+GeometryTemplate.alphaLodDistance 1024
+
+GeometryTemplate.create StandardMesh xp2_metalbridge_ramp_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_metalbridge_ramp_bf2
+
+GeometryTemplate.create StandardMesh xp2_metalbridge_ramp_markings_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_metalbridge_ramp_markings_bf2
+GeometryTemplate.alphaLodDistance 1024
+
+GeometryTemplate.create StandardMesh xp2_metalbridgesupport_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_metalbridgesupport_bf2
+
+GeometryTemplate.create StandardMesh lrg_stonebridge_head_bf2
+GeometryTemplate.file BF2/StaticObjects/lrg_stonebridge_head_bf2
+
+GeometryTemplate.create StandardMesh xp2_trainbridgesupport_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_trainbridgesupport_bf2
+
+GeometryTemplate.create StandardMesh highway_bridge_low_head_bf2
+GeometryTemplate.file BF2/StaticObjects/highway_bridge_low_head_bf2
+
+GeometryTemplate.create StandardMesh highway_bridge_low_segment_bf2
+GeometryTemplate.file BF2/StaticObjects/highway_bridge_low_segment_bf2
+
+GeometryTemplate.create StandardMesh highway_bridge_support_bf2
+GeometryTemplate.file BF2/StaticObjects/highway_bridge_support_bf2

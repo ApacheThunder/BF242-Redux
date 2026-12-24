@@ -1,0 +1,16 @@
+rem *** e_ExplGas_air ***
+ObjectTemplate.create EffectBundle e_ExplGas_air
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.loadSoundScript Sounds/ExplGas_air.ssc
+rem -------------------------------------
+ObjectTemplate.addTemplate Em_ExplGast
+ObjectTemplate.addTemplate Em_ExplGas_Smoke
+ObjectTemplate.addTemplate Em_ExplGas_Flash
+ObjectTemplate.addTemplate Em_ExplGas_Sparks
+ObjectTemplate.timeToLive CRD_NONE/3/0/0
+
+ObjectTemplate.addTemplate Em_drifting_embers1
+ObjectTemplate.addTemplate Em_drifting_embers2
+ObjectTemplate.addTemplate Em_drifting_embers3
+
+rem -------------------------------------

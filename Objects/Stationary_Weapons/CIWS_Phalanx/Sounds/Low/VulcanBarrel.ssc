@@ -1,0 +1,97 @@
+newPatch
+*** mechanical spin start ***
+load @ROOT/Sound/@RTD/DesertCombat/minigun/minigun_spinup.wav
+minDistance 1
+volume 1
+priority 2
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 5
+	param 10
+	param 1
+	param -1	
+endEffect
+
+*** mechanical spin loop ***
+load @ROOT/Sound/@RTD/DesertCombat/minigun/minigun_spin.wav
+loop
+minDistance 1
+dopplerOff
+volume 0.5
+priority 1
+*** Engine Pitch ***
+beginEffect
+	controlDestination Pitch
+	controlSource Default
+	envelope Linear
+	param 1
+	param 0
+endEffect
+
+*** Engine Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Default
+	envelope Ramp
+	param 0.001
+	param 35
+	param 0
+	param 1
+endEffect
+
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 5
+	param 10
+	param 1
+	param -1	
+endEffect
+
+
+*** background engine sound ***
+load @ROOT/Sound/@RTD/WWSXCGYAW.wav
+loop
+minDistance 5
+volume .66
+dopplerOff
+priority 3
+*** Engine Pitch ***
+beginEffect
+	controlDestination Pitch
+	controlSource Default 
+	envelope Ramp
+	param 1
+	param 0
+	param .9
+	param .08
+	param 2
+	param .16
+endEffect
+
+*** Engine Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Default
+	envelope Ramp
+	param 0
+	param 35
+	param 0
+	param 1
+endEffect
+
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 20
+	param 1
+	param -1	
+endEffect

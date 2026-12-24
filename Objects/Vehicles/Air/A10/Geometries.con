@@ -1,0 +1,144 @@
+
+rem ******************************************
+rem - Vehicle
+rem - Version .39a
+rem - July 16th
+rem - Revision 1
+rem ******************************************
+
+renderer.beginGlobalCluster A10
+
+GeometryTemplate.create StandardMesh A10_Fuselage_M1
+GeometryTemplate.file /Vehicle/A10/A10_Fus
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 50
+GeometryTemplate.setLodDistance 2 100
+GeometryTemplate.setLodDistance 3 200
+GeometryTemplate.setLodDistance 4 300
+GeometryTemplate.setLodDistance 5 500
+
+GeometryTemplate.create StandardMesh A10_Fuselage1_M1
+GeometryTemplate.file /Vehicle/A10/A10_Fus1
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 50
+GeometryTemplate.setLodDistance 2 100
+GeometryTemplate.setLodDistance 3 200
+GeometryTemplate.setLodDistance 4 300
+GeometryTemplate.setLodDistance 5 500
+
+GeometryTemplate.create StandardMesh A10_Fuselage2_M1
+GeometryTemplate.file Vehicle/A10/A10_Fus2
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 50
+GeometryTemplate.setLodDistance 2 100
+GeometryTemplate.setLodDistance 3 200
+GeometryTemplate.setLodDistance 4 300
+GeometryTemplate.setLodDistance 5 500
+
+GeometryTemplate.create StandardMesh A10_Gear_Front
+GeometryTemplate.file Vehicle/A10/A10_Gear
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh A10_Gear_BR
+GeometryTemplate.file Vehicle/A10/A10_Gear
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh A10_Gear_BL
+GeometryTemplate.file Vehicle/A10/A10_Gear
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh A10_Wheel_Front
+GeometryTemplate.file Vehicle/AV8/AV8_FrontWhe
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+
+GeometryTemplate.create StandardMesh A10_Wheel_BR
+GeometryTemplate.file Vehicle/AV8/AV8_RearWhe
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh A10_Wheel_BL
+GeometryTemplate.file Vehicle/AV8/AV8_RearWhe
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh A10_whe1_M1
+GeometryTemplate.file Ju87_Wheel_Left_M1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+
+GeometryTemplate.create StandardMesh A10_whe3_M1
+GeometryTemplate.file Ju87_Wheel_Left_M1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh A10_whe2_M1
+GeometryTemplate.file Ju87_Wheel_Right_M1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh A10_wheB_M1
+GeometryTemplate.file Ju87_Wheel_Back_M1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+
+
+GeometryTemplate.create StandardMesh A10_prp1
+GeometryTemplate.file Vehicle/A10/A10_Prop
+
+GeometryTemplate.create StandardMesh A10_prp2
+GeometryTemplate.file Vehicle/A10/A10_Prop_Blur
+GeometryTemplate.alphaLodDistance 750
+
+
+GeometryTemplate.create StandardMesh 1P_A10_Driver_M1
+GeometryTemplate.file Vehicle/A10/A10_Cockpit
+
+renderer.endGlobalCluster
+
+GeometryTemplate.create StandardMesh A10_Fuselage_L1
+GeometryTemplate.file Vehicle/A10/A-10_Fus_Low
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 300
+GeometryTemplate.setLodDistance 2 500
+
+
+GeometryTemplate.create StandardMesh Wreck_A10_m1
+GeometryTemplate.file Vehicle/A10/Wreck_A10_Fus
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 200
+GeometryTemplate.setLodDistance 2 250
+GeometryTemplate.setLodDistance 3 300
+GeometryTemplate.setLodDistance 4 400
+GeometryTemplate.setLodDistance 5 500
+
+

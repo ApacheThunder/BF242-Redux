@@ -1,0 +1,408 @@
+rem *** Plugins ***
+aiTemplatePlugIn.create Unit UH-60Unit
+aiTemplatePlugIn.equipmentType 18
+aiTemplatePlugIn.setStrategicStrength 0 1
+aiTemplatePlugIn.setStrategicStrength 1 1
+aiTemplatePlugIn.setSelectKey PIMenuSelect1
+
+aiTemplatePlugIn.create Cover UH-60Cover
+aiTemplatePlugIn.coverValue 2.0
+
+aiTemplatePlugIn.create Physical UH-60Physical
+aiTemplatePlugIn.setStrType Air
+
+aiTemplatePlugIn.create ControlInfo3d UH-60Ctrl
+aiTemplatePlugIn.driveTurnControl     PIYaw
+aiTemplatePlugIn.driveThrottleControl PIThrottle
+aiTemplatePlugIn.aimHorizontalControl PIYaw
+aiTemplatePlugIn.aimVerticalControl   PIPitch
+aiTemplatePlugIn.driveRollControl     PIRoll
+aiTemplatePlugIn.drivePitchControl    PIPitch
+aiTemplatePlugIn.aimRollControl       PIYaw
+aiTemplatePlugIn.aimThrottleControl   PIThrottle
+aiTemplatePlugIn.throttleSensitivity -0.26
+aiTemplatePlugIn.pitchSensitivity     0.46
+aiTemplatePlugIn.rollSensitivity      0.64
+aiTemplatePlugIn.yawSensitivity      -3.8
+aiTemplatePlugIn.throttleLookAhead    0.2
+aiTemplatePlugIn.pitchLookAhead       0.2
+aiTemplatePlugIn.rollLookAhead        0.1
+aiTemplatePlugIn.yawLookAhead         0.04
+aiTemplatePlugIn.throttleScale        0.4
+rem *** Angle in radians ***
+aiTemplatePlugIn.pitchScale           0.0002
+aiTemplatePlugIn.rollScale            0.0010
+aiTemplatePlugIn.yawScale             0.0010
+aiTemplatePlugIn.maxRollAngle         0.0002
+aiTemplatePlugIn.maxClimbAngle       -0.0233
+
+aiTemplatePlugIn.create Mobile UH-60Mobile
+aiTemplatePlugIn.vehicleNumber -1
+aiTemplatePlugIn.maxSpeed 40.0
+aiTemplatePlugIn.turnRadius 25.0
+aiTemplatePlugIn.avoidCollisionLookAhead 190.0
+
+aiTemplatePlugIn.create Armament UH-60Arms
+
+rem *** AITemplate ***
+aiTemplate.create UH-60Pilot
+aiTemplate.addType ITUnit
+aiTemplate.addType ITMobile
+aiTemplate.addType ITAir
+aiTemplate.addType ITTransportation
+aiTemplate.degeneration 5
+aiTemplate.allowedTimeDiff 0.5
+aiTemplate.basicTemp 15
+aiTemplate.commonKnowledge 0
+aiTemplate.addPlugIn UH-60Unit
+aiTemplate.addPlugIn UH-60Cover
+aiTemplate.addPlugIn UH-60Physical
+aiTemplate.addPlugIn UH-60Ctrl
+aiTemplate.addPlugIn UH-60Mobile
+aiTemplate.addPlugIn UH-60Arms
+
+
+rem  *** Minigun Controls
+rem *********************************************************************
+
+rem *** Plugins ***
+aiTemplatePlugIn.create Armament UH-60_GunnerArms
+rem aiTemplatePlugIn.setIsAntiAircraft 1
+
+aiTemplatePlugIn.create Unit UH-60_ArmsUnit
+aiTemplatePlugIn.equipmentType 4
+aiTemplatePlugIn.setStrategicStrength 0 5
+aiTemplatePlugIn.setStrategicStrength 1 2
+aiTemplatePlugIn.setSelectKey PIMenuSelect3
+
+aiTemplatePlugIn.create ControlInfo UH-60_GunnerCtrl
+aiTemplatePlugIn.driveTurnControl           PIYaw
+aiTemplatePlugIn.driveThrottleControl       PIThrottle
+aiTemplatePlugIn.aimHorizontalControl       PIMouseLookX
+aiTemplatePlugIn.aimVerticalControl         PIMouseLookY
+aiTemplatePlugIn.lookHorizontalControl      PIMouseLookX
+aiTemplatePlugIn.lookVerticalControl        PIMouseLookY
+aiTemplatePlugIn.throttleSensitivity       -1.0
+aiTemplatePlugIn.pitchSensitivity           0.21817
+aiTemplatePlugIn.rollSensitivity           -0.21817
+aiTemplatePlugIn.yawSensitivity            -2.5
+aiTemplatePlugIn.lookVerticalSensitivity    0.21817
+aiTemplatePlugIn.lookHorizontalSensitivity -0.21817
+aiTemplatePlugIn.throttleLookAhead          1.0
+aiTemplatePlugIn.pitchLookAhead             1.5
+aiTemplatePlugIn.rollLookAhead              1.5
+aiTemplatePlugIn.yawLookAhead               1.5
+aiTemplatePlugIn.lookVerticalLookAhead      1.5
+aiTemplatePlugIn.lookHorizontalLookAhead    1.5
+aiTemplatePlugIn.throttleScale              1.0
+rem *** Angle in radians ***
+aiTemplatePlugIn.pitchScale                 5.5
+aiTemplatePlugIn.rollScale                  5.5
+aiTemplatePlugIn.yawScale                   0.0020
+aiTemplatePlugIn.lookVerticalScale          1.5
+aiTemplatePlugIn.lookHorizontalScale        1.5
+rem *** adjust Turret Rotation
+aiTemplatePlugIn.setCameraRelativeMinRotationDeg 15/-80/0
+aiTemplatePlugIn.setCameraRelativeMaxRotationDeg 170/80/0
+
+rem *** AITemplate ***
+aiTemplate.create UH-60_GunnerR
+aiTemplate.addType ITUnit
+aiTemplate.addType ITAir
+aiTemplate.degeneration 5
+aiTemplate.allowedTimeDiff 0.5
+aiTemplate.basicTemp 19
+aiTemplate.secondary 1
+aiTemplate.commonKnowledge 0
+aiTemplate.addPlugIn UH-60_GunnerArms
+aiTemplate.addPlugIn UH-60_ArmsUnit
+aiTemplate.addPlugIn UH-60_GunnerCtrl
+
+rem ******************************************************************
+
+rem  *** Minigun Controls
+rem *********************************************************************
+
+rem *** Plugins ***
+aiTemplatePlugIn.create Armament UH-60_LeftGunnerArms
+rem aiTemplatePlugIn.setIsAntiAircraft 1
+
+aiTemplatePlugIn.create Unit UH-60_LeftArmsUnit
+aiTemplatePlugIn.equipmentType 4
+aiTemplatePlugIn.setStrategicStrength 0 5
+aiTemplatePlugIn.setStrategicStrength 1 2
+aiTemplatePlugIn.setSelectKey PIMenuSelect2
+
+aiTemplatePlugIn.create ControlInfo UH-60_LeftGunnerCtrl
+aiTemplatePlugIn.driveTurnControl           PIYaw
+aiTemplatePlugIn.driveThrottleControl       PIThrottle
+aiTemplatePlugIn.aimHorizontalControl       PIMouseLookX
+aiTemplatePlugIn.aimVerticalControl         PIMouseLookY
+aiTemplatePlugIn.lookHorizontalControl      PIMouseLookX
+aiTemplatePlugIn.lookVerticalControl        PIMouseLookY
+aiTemplatePlugIn.throttleSensitivity       -1.0
+aiTemplatePlugIn.pitchSensitivity           0.21817
+aiTemplatePlugIn.rollSensitivity           -0.21817
+aiTemplatePlugIn.yawSensitivity            -2.5
+aiTemplatePlugIn.lookVerticalSensitivity    0.21817
+aiTemplatePlugIn.lookHorizontalSensitivity -0.21817
+aiTemplatePlugIn.throttleLookAhead          1.0
+aiTemplatePlugIn.pitchLookAhead             1.5
+aiTemplatePlugIn.rollLookAhead              1.5
+aiTemplatePlugIn.yawLookAhead               1.5
+aiTemplatePlugIn.lookVerticalLookAhead      1.5
+aiTemplatePlugIn.lookHorizontalLookAhead    1.5
+aiTemplatePlugIn.throttleScale              1.0
+rem *** Angle in radians ***
+aiTemplatePlugIn.pitchScale                 5.5
+aiTemplatePlugIn.rollScale                  5.5
+aiTemplatePlugIn.yawScale                   0.0020
+aiTemplatePlugIn.lookVerticalScale          1.5
+aiTemplatePlugIn.lookHorizontalScale        1.5
+rem *** adjust Turret Rotation
+aiTemplatePlugIn.setCameraRelativeMinRotationDeg -170/-80/0
+aiTemplatePlugIn.setCameraRelativeMaxRotationDeg -15/80/0
+
+rem *** AITemplate ***
+aiTemplate.create UH-60_GunnerL
+aiTemplate.addType ITUnit
+aiTemplate.addType ITAir
+aiTemplate.degeneration 5
+aiTemplate.allowedTimeDiff 0.5
+aiTemplate.basicTemp 19
+aiTemplate.secondary 1
+aiTemplate.commonKnowledge 0
+aiTemplate.addPlugIn UH-60_LeftGunnerArms
+aiTemplate.addPlugIn UH-60_LeftArmsUnit
+aiTemplate.addPlugIn UH-60_LeftGunnerCtrl
+
+rem ******************************************************************
+rem ******************************************************************
+
+rem *** Plugins ***
+
+aiTemplatePlugIn.create Unit UH-60PassengerUnit
+aiTemplatePlugIn.equipmentType 8
+aiTemplatePlugIn.setStrategicStrength 0 1
+aiTemplatePlugIn.setStrategicStrength 1 0
+aiTemplatePlugIn.setSelectKey PIMenuSelect4
+
+aiTemplatePlugIn.create ControlInfo UH-60PassengerCtrl
+aiTemplatePlugIn.driveTurnControl           PIYaw
+aiTemplatePlugIn.driveThrottleControl       PIThrottle
+aiTemplatePlugIn.aimHorizontalControl       PIMouseLookX
+aiTemplatePlugIn.aimVerticalControl         PIMouseLookY
+aiTemplatePlugIn.lookHorizontalControl      PIMouseLookX
+aiTemplatePlugIn.lookVerticalControl        PIMouseLookY
+aiTemplatePlugIn.throttleSensitivity       -1.0
+aiTemplatePlugIn.pitchSensitivity           0.21817
+aiTemplatePlugIn.rollSensitivity           -0.21817
+aiTemplatePlugIn.yawSensitivity            -2.5
+aiTemplatePlugIn.lookVerticalSensitivity    0.21817
+aiTemplatePlugIn.lookHorizontalSensitivity -0.21817
+aiTemplatePlugIn.throttleLookAhead          1.0
+aiTemplatePlugIn.pitchLookAhead             1.0
+aiTemplatePlugIn.rollLookAhead              1.0
+aiTemplatePlugIn.yawLookAhead               1.0
+aiTemplatePlugIn.lookVerticalLookAhead      1.0
+aiTemplatePlugIn.lookHorizontalLookAhead    1.0
+aiTemplatePlugIn.throttleScale              1.0
+rem *** Angle in radians ***
+aiTemplatePlugIn.pitchScale                 5.0
+aiTemplatePlugIn.rollScale                  5.0
+aiTemplatePlugIn.yawScale                   0.0020
+aiTemplatePlugIn.lookVerticalScale          1.0
+aiTemplatePlugIn.lookHorizontalScale        1.0
+aiTemplatePlugIn.setCameraRelativeMinRotationDeg -80/-80/0
+aiTemplatePlugIn.setCameraRelativeMaxRotationDeg 80/80/0
+
+aiTemplatePlugIn.create Armament UH-60PassengerArms
+aiTemplatePlugIn.setIsAntiAircraft 1
+
+rem *** AITemplate ***
+aiTemplate.create UH-60_Passenger
+aiTemplate.addType ITUnit
+aiTemplate.addType ITBiological
+aiTemplate.addType ITAir
+aiTemplate.degeneration 10
+aiTemplate.allowedTimeDiff 0.5
+aiTemplate.basicTemp 15
+aiTemplate.commonKnowledge 0
+aiTemplate.secondary 1
+aiTemplate.addPlugIn UH-60PassengerUnit
+aiTemplate.addPlugIn UH-60PassengerArms
+aiTemplate.addPlugIn UH-60PassengerCtrl
+
+rem ******************************************************************
+rem ******************************************************************
+
+rem ******************************************************************
+rem ******************************************************************
+
+rem *** Plugins ***
+
+aiTemplatePlugIn.create Unit UH-60Passenger1Unit
+aiTemplatePlugIn.equipmentType 8
+aiTemplatePlugIn.setStrategicStrength 0 1
+aiTemplatePlugIn.setStrategicStrength 1 0
+aiTemplatePlugIn.setSelectKey PIMenuSelect4
+
+aiTemplatePlugIn.create ControlInfo UH-60Passenger1Ctrl
+aiTemplatePlugIn.driveTurnControl           PIYaw
+aiTemplatePlugIn.driveThrottleControl       PIThrottle
+aiTemplatePlugIn.aimHorizontalControl       PIMouseLookX
+aiTemplatePlugIn.aimVerticalControl         PIMouseLookY
+aiTemplatePlugIn.lookHorizontalControl      PIMouseLookX
+aiTemplatePlugIn.lookVerticalControl        PIMouseLookY
+aiTemplatePlugIn.throttleSensitivity       -1.0
+aiTemplatePlugIn.pitchSensitivity           0.21817
+aiTemplatePlugIn.rollSensitivity           -0.21817
+aiTemplatePlugIn.yawSensitivity            -2.5
+aiTemplatePlugIn.lookVerticalSensitivity    0.21817
+aiTemplatePlugIn.lookHorizontalSensitivity -0.21817
+aiTemplatePlugIn.throttleLookAhead          1.0
+aiTemplatePlugIn.pitchLookAhead             1.0
+aiTemplatePlugIn.rollLookAhead              1.0
+aiTemplatePlugIn.yawLookAhead               1.0
+aiTemplatePlugIn.lookVerticalLookAhead      1.0
+aiTemplatePlugIn.lookHorizontalLookAhead    1.0
+aiTemplatePlugIn.throttleScale              1.0
+rem *** Angle in radians ***
+aiTemplatePlugIn.pitchScale                 5.0
+aiTemplatePlugIn.rollScale                  5.0
+aiTemplatePlugIn.yawScale                   0.0020
+aiTemplatePlugIn.lookVerticalScale          1.0
+aiTemplatePlugIn.lookHorizontalScale        1.0
+aiTemplatePlugIn.setCameraRelativeMinRotationDeg -80/-80/0
+aiTemplatePlugIn.setCameraRelativeMaxRotationDeg 80/80/0
+
+rem *** AITemplate ***
+aiTemplate.create UH-60_Passenger1
+aiTemplate.addType ITUnit
+aiTemplate.addType ITBiological
+aiTemplate.addType ITAir
+aiTemplate.degeneration 10
+aiTemplate.allowedTimeDiff 0.5
+aiTemplate.basicTemp 15
+aiTemplate.commonKnowledge 0
+aiTemplate.secondary 1
+aiTemplate.addPlugIn UH-60Passenger1Unit
+aiTemplate.addPlugIn UH-60Passenger1Ctrl
+
+rem ******************************************************************
+rem ******************************************************************
+
+rem ******************************************************************
+rem ******************************************************************
+
+rem *** Plugins ***
+
+aiTemplatePlugIn.create Unit UH-60Passenger2Unit
+aiTemplatePlugIn.equipmentType 8
+aiTemplatePlugIn.setStrategicStrength 0 1
+aiTemplatePlugIn.setStrategicStrength 1 0
+aiTemplatePlugIn.setSelectKey PIMenuSelect5
+
+aiTemplatePlugIn.create ControlInfo UH-60Passenger2Ctrl
+aiTemplatePlugIn.driveTurnControl           PIYaw
+aiTemplatePlugIn.driveThrottleControl       PIThrottle
+aiTemplatePlugIn.aimHorizontalControl       PIMouseLookX
+aiTemplatePlugIn.aimVerticalControl         PIMouseLookY
+aiTemplatePlugIn.lookHorizontalControl      PIMouseLookX
+aiTemplatePlugIn.lookVerticalControl        PIMouseLookY
+aiTemplatePlugIn.throttleSensitivity       -1.0
+aiTemplatePlugIn.pitchSensitivity           0.21817
+aiTemplatePlugIn.rollSensitivity           -0.21817
+aiTemplatePlugIn.yawSensitivity            -2.5
+aiTemplatePlugIn.lookVerticalSensitivity    0.21817
+aiTemplatePlugIn.lookHorizontalSensitivity -0.21817
+aiTemplatePlugIn.throttleLookAhead          1.0
+aiTemplatePlugIn.pitchLookAhead             1.0
+aiTemplatePlugIn.rollLookAhead              1.0
+aiTemplatePlugIn.yawLookAhead               1.0
+aiTemplatePlugIn.lookVerticalLookAhead      1.0
+aiTemplatePlugIn.lookHorizontalLookAhead    1.0
+aiTemplatePlugIn.throttleScale              1.0
+rem *** Angle in radians ***
+aiTemplatePlugIn.pitchScale                 5.0
+aiTemplatePlugIn.rollScale                  5.0
+aiTemplatePlugIn.yawScale                   0.0020
+aiTemplatePlugIn.lookVerticalScale          1.0
+aiTemplatePlugIn.lookHorizontalScale        1.0
+aiTemplatePlugIn.setCameraRelativeMinRotationDeg -80/-80/0
+aiTemplatePlugIn.setCameraRelativeMaxRotationDeg 80/80/0
+
+rem *** AITemplate ***
+aiTemplate.create UH-60_Passenger2
+aiTemplate.addType ITUnit
+aiTemplate.addType ITBiological
+aiTemplate.addType ITAir
+aiTemplate.degeneration 10
+aiTemplate.allowedTimeDiff 0.5
+aiTemplate.basicTemp 15
+aiTemplate.commonKnowledge 0
+aiTemplate.secondary 1
+aiTemplate.addPlugIn UH-60Passenger2Unit
+aiTemplate.addPlugIn UH-60Passenger2Ctrl
+
+rem ******************************************************************
+rem ******************************************************************
+
+rem ******************************************************************
+rem ******************************************************************
+
+rem *** Plugins ***
+
+aiTemplatePlugIn.create Unit UH-60Passenger3Unit
+aiTemplatePlugIn.equipmentType 8
+aiTemplatePlugIn.setStrategicStrength 0 1
+aiTemplatePlugIn.setStrategicStrength 1 0
+aiTemplatePlugIn.setSelectKey PIMenuSelect6
+
+aiTemplatePlugIn.create ControlInfo UH-60Passenger3Ctrl
+aiTemplatePlugIn.driveTurnControl           PIYaw
+aiTemplatePlugIn.driveThrottleControl       PIThrottle
+aiTemplatePlugIn.aimHorizontalControl       PIMouseLookX
+aiTemplatePlugIn.aimVerticalControl         PIMouseLookY
+aiTemplatePlugIn.lookHorizontalControl      PIMouseLookX
+aiTemplatePlugIn.lookVerticalControl        PIMouseLookY
+aiTemplatePlugIn.throttleSensitivity       -1.0
+aiTemplatePlugIn.pitchSensitivity           0.21817
+aiTemplatePlugIn.rollSensitivity           -0.21817
+aiTemplatePlugIn.yawSensitivity            -2.5
+aiTemplatePlugIn.lookVerticalSensitivity    0.21817
+aiTemplatePlugIn.lookHorizontalSensitivity -0.21817
+aiTemplatePlugIn.throttleLookAhead          1.0
+aiTemplatePlugIn.pitchLookAhead             1.0
+aiTemplatePlugIn.rollLookAhead              1.0
+aiTemplatePlugIn.yawLookAhead               1.0
+aiTemplatePlugIn.lookVerticalLookAhead      1.0
+aiTemplatePlugIn.lookHorizontalLookAhead    1.0
+aiTemplatePlugIn.throttleScale              1.0
+rem *** Angle in radians ***
+aiTemplatePlugIn.pitchScale                 5.0
+aiTemplatePlugIn.rollScale                  5.0
+aiTemplatePlugIn.yawScale                   0.0020
+aiTemplatePlugIn.lookVerticalScale          1.0
+aiTemplatePlugIn.lookHorizontalScale        1.0
+aiTemplatePlugIn.setCameraRelativeMinRotationDeg -80/-80/0
+aiTemplatePlugIn.setCameraRelativeMaxRotationDeg 80/80/0
+
+
+rem *** AITemplate ***
+aiTemplate.create UH-60_Passenger3
+aiTemplate.addType ITUnit
+aiTemplate.addType ITBiological
+aiTemplate.addType ITAir
+aiTemplate.degeneration 10
+aiTemplate.allowedTimeDiff 0.5
+aiTemplate.basicTemp 15
+aiTemplate.commonKnowledge 0
+aiTemplate.secondary 1
+aiTemplate.addPlugIn UH-60Passenger3Unit
+aiTemplate.addPlugIn UH-60Passenger3Ctrl
+
+rem ******************************************************************
+
+
+

@@ -1,0 +1,949 @@
+rem *** Nimitz ***
+ObjectTemplate.create PlayerControlObject Nimitz
+ObjectTemplate.setNetworkableInfo NimitzBodyInfo
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasMobilePhysics 0
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 0
+ObjectTemplate.drag 3
+ObjectTemplate.mass 25000000
+ObjectTemplate.hasArmor 1
+ObjectTemplate.hitpoints 1500
+ObjectTemplate.maxhitpoints 1500
+ObjectTemplate.material 59
+ObjectTemplate.criticalDamage 100
+ObjectTemplate.hpLostWhileCriticalDamage 1
+ObjectTemplate.explosionForceMod 5
+ObjectTemplate.dontClearTeamOnExit 1
+ObjectTemplate.aiTemplate Nimitz
+ObjectTemplate.addArmorEffect 300 em_EnterpriseDamage 0/0/0
+ObjectTemplate.addArmorEffect 150 em_EnterpriseDamage 0/0/0
+ObjectTemplate.addArmorEffect 150 e_waterBoatSink 0/10/0
+ObjectTemplate.addArmorEffect 100 em_EnterpriseDamage 0/0/0
+ObjectTemplate.addArmorEffect 100 e_waterBoatSink 0/10/0
+ObjectTemplate.addArmorEffect 100 e_waterBoatSinkEf 23/6/-5
+ObjectTemplate.addArmorEffect 100 e_waterBoatSinkEf 22/2/-45
+ObjectTemplate.addArmorEffect 100 e_waterBoatSinkEf 21/2/-85
+ObjectTemplate.addArmorEffect 100 e_waterBoatSinkEf 20/2/-125
+ObjectTemplate.addArmorEffect 100 e_waterBoatSinkEf 21/3/25
+ObjectTemplate.addArmorEffect 100 e_waterBoatSinkEf 22/3/45
+ObjectTemplate.addArmorEffect 100 e_waterBoatSinkEf 23/2/65
+ObjectTemplate.addArmorEffect 100 e_waterBoatSinkEf 20/2/85
+ObjectTemplate.addArmorEffect 100 e_waterBoatSinkEf 0/3/125
+ObjectTemplate.addArmorEffect 100 e_waterBoatSinkEf 0/6/35
+ObjectTemplate.addArmorEffect 100 e_waterBoatSinkEf 0/5/-25
+ObjectTemplate.addArmorEffect 100 e_waterBoatSinkEf 0/15/-5
+ObjectTemplate.addArmorEffect 100 e_waterBoatSinkEf 0/3/-90
+ObjectTemplate.addArmorEffect 100 e_waterBoatSinkEf -23/6/-5
+ObjectTemplate.addArmorEffect 100 e_waterBoatSinkEf -22/3/-35
+ObjectTemplate.addArmorEffect 100 e_waterBoatSinkEf -21/2/-75
+ObjectTemplate.addArmorEffect 100 e_waterBoatSinkEf -22/2/-125
+ObjectTemplate.addArmorEffect 100 e_waterBoatSinkEf -21/3/25
+ObjectTemplate.addArmorEffect 100 e_waterBoatSinkEf -23/3/45
+ObjectTemplate.addArmorEffect 100 e_waterBoatSinkEf -22/2/65
+ObjectTemplate.addArmorEffect 100 e_waterBoatSinkEf -20/2/85
+ObjectTemplate.addArmorEffect -1 WaterWaterExplosion 0/0/0
+rem -------------------------------------
+ObjectTemplate.addTemplate lodNimitz
+rem -------------------------------------
+ObjectTemplate.setPcoId 0
+ObjectTemplate.setSoldierExitLocation 24.2965/36.3435/-49.6649 -90/0/0
+ObjectTemplate.GUIIndex 35
+ObjectTemplate.setVehicleIcon "Vehicle/icon_nimitz_1.tga"
+ObjectTemplate.setVehicleIconPos 45/65
+ObjectTemplate.setPrimaryAmmoBar ABNone
+ObjectTemplate.setCrossHairType CHTNone
+ObjectTemplate.setVehicleCategory VCSea
+ObjectTemplate.setVehicleType VTCarrier
+ObjectTemplate.setToolTipType TTCarrier
+ObjectTemplate.setMinimapIcon "Minimap/minimap_icon_nimitz_64x64.tga"
+ObjectTemplate.setMinimapIconSize 64
+
+
+rem *** Nimitz ***
+ObjectTemplate.create PlayerControlObject Nimitz_Static_Empty
+ObjectTemplate.setNetworkableInfo NimitzBodyInfo
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasMobilePhysics 0
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 0
+ObjectTemplate.drag 10
+ObjectTemplate.mass 25000000
+ObjectTemplate.hasArmor 1
+ObjectTemplate.hitpoints 6000
+ObjectTemplate.maxhitpoints 6000
+ObjectTemplate.material 59
+ObjectTemplate.criticalDamage 100
+ObjectTemplate.hpLostWhileCriticalDamage 1
+ObjectTemplate.explosionForceMod 5
+ObjectTemplate.dontClearTeamOnExit 1
+ObjectTemplate.aiTemplate Nimitz
+ObjectTemplate.addArmorEffect 300 em_EnterpriseDamage 0/0/0
+ObjectTemplate.addArmorEffect 150 em_EnterpriseDamage 0/0/0
+ObjectTemplate.addArmorEffect 150 e_waterBoatSink 0/10/0
+ObjectTemplate.addArmorEffect 100 em_EnterpriseDamage 0/0/0
+ObjectTemplate.addArmorEffect 100 e_waterBoatSink 0/10/0
+ObjectTemplate.addArmorEffect 100 e_waterBoatSinkEf 23/6/-5
+ObjectTemplate.addArmorEffect 100 e_waterBoatSinkEf 22/2/-45
+ObjectTemplate.addArmorEffect 100 e_waterBoatSinkEf 21/2/-85
+ObjectTemplate.addArmorEffect 100 e_waterBoatSinkEf 20/2/-125
+ObjectTemplate.addArmorEffect 100 e_waterBoatSinkEf 21/3/25
+ObjectTemplate.addArmorEffect 100 e_waterBoatSinkEf 22/3/45
+ObjectTemplate.addArmorEffect 100 e_waterBoatSinkEf 23/2/65
+ObjectTemplate.addArmorEffect 100 e_waterBoatSinkEf 20/2/85
+ObjectTemplate.addArmorEffect 100 e_waterBoatSinkEf 0/3/125
+ObjectTemplate.addArmorEffect 100 e_waterBoatSinkEf 0/6/35
+ObjectTemplate.addArmorEffect 100 e_waterBoatSinkEf 0/5/-25
+ObjectTemplate.addArmorEffect 100 e_waterBoatSinkEf 0/15/-5
+ObjectTemplate.addArmorEffect 100 e_waterBoatSinkEf 0/3/-90
+ObjectTemplate.addArmorEffect 100 e_waterBoatSinkEf -23/6/-5
+ObjectTemplate.addArmorEffect 100 e_waterBoatSinkEf -22/3/-35
+ObjectTemplate.addArmorEffect 100 e_waterBoatSinkEf -21/2/-75
+ObjectTemplate.addArmorEffect 100 e_waterBoatSinkEf -22/2/-125
+ObjectTemplate.addArmorEffect 100 e_waterBoatSinkEf -21/3/25
+ObjectTemplate.addArmorEffect 100 e_waterBoatSinkEf -23/3/45
+ObjectTemplate.addArmorEffect 100 e_waterBoatSinkEf -22/2/65
+ObjectTemplate.addArmorEffect 100 e_waterBoatSinkEf -20/2/85
+ObjectTemplate.addArmorEffect -1 WaterWaterExplosion 0/0/0
+rem -------------------------------------
+ObjectTemplate.addTemplate lodNimitz_Static
+rem -------------------------------------
+ObjectTemplate.setPcoId 0
+ObjectTemplate.setSoldierExitLocation 24.2965/36.3435/-49.6649 -90/0/0
+ObjectTemplate.GUIIndex 35
+ObjectTemplate.setVehicleIcon "Vehicle/icon_nimitz_1.tga"
+ObjectTemplate.setVehicleIconPos 45/65
+ObjectTemplate.setPrimaryAmmoBar ABNone
+ObjectTemplate.setCrossHairType CHTNone
+ObjectTemplate.setVehicleCategory VCSea
+ObjectTemplate.setVehicleType VTCarrier
+ObjectTemplate.setToolTipType TTCarrier
+ObjectTemplate.setMinimapIcon "Minimap/minimap_icon_nimitz_64x64.tga"
+ObjectTemplate.setMinimapIconSize 64
+
+rem *** Nimitz ***
+ObjectTemplate.create PlayerControlObject Nimitz_Static
+ObjectTemplate.setNetworkableInfo NimitzBodyInfo
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasMobilePhysics 0
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 0
+ObjectTemplate.drag 3
+ObjectTemplate.mass 25000000
+ObjectTemplate.hasArmor 1
+ObjectTemplate.hitpoints 1500
+ObjectTemplate.maxhitpoints 1500
+ObjectTemplate.material 59
+ObjectTemplate.criticalDamage 100
+ObjectTemplate.hpLostWhileCriticalDamage 1
+ObjectTemplate.explosionForceMod 5
+ObjectTemplate.dontClearTeamOnExit 1
+ObjectTemplate.aiTemplate Nimitz
+ObjectTemplate.addArmorEffect 300 em_EnterpriseDamage 0/0/0
+ObjectTemplate.addArmorEffect 150 em_EnterpriseDamage 0/0/0
+ObjectTemplate.addArmorEffect 150 e_waterBoatSink 0/10/0
+ObjectTemplate.addArmorEffect 100 em_EnterpriseDamage 0/0/0
+ObjectTemplate.addArmorEffect 100 e_waterBoatSink 0/10/0
+ObjectTemplate.addArmorEffect 100 e_waterBoatSinkEf 23/6/-5
+ObjectTemplate.addArmorEffect 100 e_waterBoatSinkEf 22/2/-45
+ObjectTemplate.addArmorEffect 100 e_waterBoatSinkEf 21/2/-85
+ObjectTemplate.addArmorEffect 100 e_waterBoatSinkEf 20/2/-125
+ObjectTemplate.addArmorEffect 100 e_waterBoatSinkEf 21/3/25
+ObjectTemplate.addArmorEffect 100 e_waterBoatSinkEf 22/3/45
+ObjectTemplate.addArmorEffect 100 e_waterBoatSinkEf 23/2/65
+ObjectTemplate.addArmorEffect 100 e_waterBoatSinkEf 20/2/85
+ObjectTemplate.addArmorEffect 100 e_waterBoatSinkEf 0/3/125
+ObjectTemplate.addArmorEffect 100 e_waterBoatSinkEf 0/6/35
+ObjectTemplate.addArmorEffect 100 e_waterBoatSinkEf 0/5/-25
+ObjectTemplate.addArmorEffect 100 e_waterBoatSinkEf 0/15/-5
+ObjectTemplate.addArmorEffect 100 e_waterBoatSinkEf 0/3/-90
+ObjectTemplate.addArmorEffect 100 e_waterBoatSinkEf -23/6/-5
+ObjectTemplate.addArmorEffect 100 e_waterBoatSinkEf -22/3/-35
+ObjectTemplate.addArmorEffect 100 e_waterBoatSinkEf -21/2/-75
+ObjectTemplate.addArmorEffect 100 e_waterBoatSinkEf -22/2/-125
+ObjectTemplate.addArmorEffect 100 e_waterBoatSinkEf -21/3/25
+ObjectTemplate.addArmorEffect 100 e_waterBoatSinkEf -23/3/45
+ObjectTemplate.addArmorEffect 100 e_waterBoatSinkEf -22/2/65
+ObjectTemplate.addArmorEffect 100 e_waterBoatSinkEf -20/2/85
+ObjectTemplate.addArmorEffect -1 WaterWaterExplosion 0/0/0
+rem -------------------------------------
+ObjectTemplate.addTemplate lodNimitz_Static
+rem -------------------------------------
+ObjectTemplate.setPcoId 0
+ObjectTemplate.setSoldierExitLocation 24.2965/36.3435/-49.6649 -90/0/0
+ObjectTemplate.GUIIndex 35
+ObjectTemplate.setVehicleIcon "Vehicle/icon_nimitz_1.tga"
+ObjectTemplate.setVehicleIconPos 45/65
+ObjectTemplate.setPrimaryAmmoBar ABNone
+ObjectTemplate.setCrossHairType CHTNone
+ObjectTemplate.setVehicleCategory VCSea
+ObjectTemplate.setVehicleType VTCarrier
+ObjectTemplate.setToolTipType TTCarrier
+ObjectTemplate.setMinimapIcon "Minimap/minimap_icon_nimitz_64x64.tga"
+ObjectTemplate.setMinimapIconSize 64
+
+
+rem *** lodNimitz ***
+ObjectTemplate.create LodObject lodNimitz
+ObjectTemplate.hasMobilePhysics 0
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 0
+rem -------------------------------------
+ObjectTemplate.addTemplate NimitzComplex
+ObjectTemplate.addTemplate NimitzSimple
+rem -------------------------------------
+ObjectTemplate.lodSelector NimitzLodSelector
+
+rem *** lodNimitz ***
+ObjectTemplate.create LodObject lodNimitz_Static
+ObjectTemplate.hasCollisionPhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate NimitzComplex_Static
+ObjectTemplate.addTemplate NimitzSimple
+rem -------------------------------------
+ObjectTemplate.lodSelector NimitzLodSelector
+
+
+rem *** NimitzComplex ***
+ObjectTemplate.create Bundle NimitzComplex
+ObjectTemplate.hasMobilePhysics 0
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 0
+ObjectTemplate.geometry N_Runway
+rem -------------------------------------
+rem *** Floaters ***
+ObjectTemplate.addTemplate Nimitz_Floater
+ObjectTemplate.setPosition 0/-1/140
+ObjectTemplate.addTemplate Nimitz_Floater
+ObjectTemplate.setPosition -14/-1/70
+ObjectTemplate.addTemplate Nimitz_Floater
+ObjectTemplate.setPosition 14/-1/70
+ObjectTemplate.addTemplate Nimitz_Floater
+ObjectTemplate.setPosition -17/-1/0
+ObjectTemplate.addTemplate Nimitz_Floater
+ObjectTemplate.setPosition 17/-1/0
+ObjectTemplate.addTemplate Nimitz_Floater
+ObjectTemplate.setPosition -14/-1/-70
+ObjectTemplate.addTemplate Nimitz_Floater
+ObjectTemplate.setPosition 14/-1/-70
+ObjectTemplate.addTemplate Nimitz_Floater
+ObjectTemplate.setPosition 0/-1/-140
+
+ObjectTemplate.addTemplate NimitzCamera
+ObjectTemplate.setPosition 0/40/-20
+
+ObjectTemplate.addTemplate NimitzEntry
+ObjectTemplate.setPosition 24.2965/36.3435/-49.6649
+
+ObjectTemplate.addTemplate NimitzEntry
+ObjectTemplate.setPosition 25.3436/20.3491/-48.3053
+
+ObjectTemplate.addTemplate NimitzEntry
+ObjectTemplate.setPosition 30.4524/20.3491/-62.1002
+
+ObjectTemplate.addTemplate NimitzTower
+ObjectTemplate.addTemplate N_Hull
+ObjectTemplate.addTemplate N_Parts_L
+ObjectTemplate.addTemplate N_Parts_R
+ObjectTemplate.addTemplate N_Walkways
+ObjectTemplate.addTemplate Nimitz_Rudder
+ObjectTemplate.setPosition 0/-12.6076/-155.7994
+ObjectTemplate.setRotation 0/0/-90
+ObjectTemplate.addTemplate N_Port_Elev
+ObjectTemplate.addTemplate N_Starboard_Elev
+ObjectTemplate.setPosition 28.6321/17.6769/-100.3081
+ObjectTemplate.addTemplate N_Starboard_Elev
+ObjectTemplate.setPosition 28.6321/17.6769/-22.9806
+ObjectTemplate.addTemplate N_Starboard_Elev
+ObjectTemplate.setPosition 28.6321/17.6769/22.5398
+
+ObjectTemplate.addTemplate short_nimitz_ladder
+ObjectTemplate.setPosition -15.1511/16/-149.5
+ObjectTemplate.setRotation 0/0/0
+ObjectTemplate.addTemplate ladder_5m_m1
+ObjectTemplate.setPosition 22.6359/17.3403/-156.2777
+ObjectTemplate.setRotation -98.435/0/0
+ObjectTemplate.addTemplate ladder_5m_m1
+ObjectTemplate.setPosition -15.1511/12.6348/-156.3
+ObjectTemplate.setRotation 0/0/0
+rem *** Ladder Front Right ***
+ObjectTemplate.addTemplate ladder_5m_m1
+ObjectTemplate.setPosition 18.3055/15.6865/94.5920
+ObjectTemplate.setRotation -4.17/0/0
+rem *** Ladder Front Left ***
+ObjectTemplate.addTemplate ladder_5m_m1
+ObjectTemplate.setPosition -15.6517/15.6865/94.564
+ObjectTemplate.setRotation 4.17/0/0
+ObjectTemplate.addTemplate ClimbingNet_6mx11m
+ObjectTemplate.setPosition -3.5407/2.469/-165.2475
+
+rem -------- Weapons
+ObjectTemplate.addTemplate Nimitz_CIWS_1
+ObjectTemplate.setPosition -18.6545/15.4363/98.2803
+ObjectTemplate.setRotation -90/0/0
+
+ObjectTemplate.addTemplate Nimitz_SS_1
+rem ObjectTemplate.setPosition -18.0267/16.6627/-151.8428
+ObjectTemplate.setPosition -17.4953/16.6255/-153.2436
+ObjectTemplate.setRotation -90/0/0
+
+ObjectTemplate.addTemplate Nimitz_CIWS_3
+ObjectTemplate.setPosition -1.2026/10.9523/-162.191
+ObjectTemplate.setRotation 180/0/0
+
+ObjectTemplate.addTemplate Nimitz_CIWS_2
+rem ObjectTemplate.setPosition 20.8722/15.4363/98.2803
+ObjectTemplate.setPosition 28.1338/18.1057/-153.0785
+ObjectTemplate.setRotation 90/0/0
+
+ObjectTemplate.addTemplate Nimitz_SS_2
+ObjectTemplate.setPosition 22.5679/14.477/95.788
+ObjectTemplate.setRotation 90/0/0
+
+rem -------- Soldiers
+ObjectTemplate.addTemplate Nimitz_SoldierSpawn
+ObjectTemplate.setPosition 0/8.5/-100
+ObjectTemplate.addTemplate Nimitz_SoldierSpawn
+ObjectTemplate.setPosition 22/19.5/-50
+ObjectTemplate.addTemplate Nimitz_SoldierSpawn
+ObjectTemplate.setPosition 20/19.5/-137
+
+rem cwiz spawn point
+ObjectTemplate.addTemplate Nimitz_CIWSSoldierSpawn
+ObjectTemplate.setPosition -17/14/99
+ObjectTemplate.addTemplate Nimitz_CIWSSoldierSpawn
+ObjectTemplate.setPosition 19/14/97
+
+rem spawn on lcvp
+ObjectTemplate.addTemplate Nimitz_RHIBSoldierSpawn
+ObjectTemplate.setPosition 8/8.5/-160.38
+
+ObjectTemplate.addTemplate Nimitz_AirCraftSoldierSpawn
+ObjectTemplate.setPosition 17/20/42
+ObjectTemplate.addTemplate Nimitz_AirCraftSoldierSpawn
+ObjectTemplate.setPosition 1.0203/20/30
+ObjectTemplate.addTemplate Nimitz_AirCraftSoldierSpawn
+ObjectTemplate.setPosition 26/20/-20
+ObjectTemplate.addTemplate Nimitz_AirCraftSoldierSpawn
+ObjectTemplate.setPosition 26.2/20/-98
+
+rem -------- Aircraft
+
+ObjectTemplate.addTemplate Nimitz_FighterJet_Spawner
+ObjectTemplate.setPosition 1.0203/21.70/33.3961
+ObjectTemplate.setRotation -1.482/0/0
+ObjectTemplate.addTemplate Nimitz_FighterJet_Spawner
+ObjectTemplate.setPosition 15.0317/21.70/45.8156
+ObjectTemplate.setRotation -3.329/0/0
+ObjectTemplate.addTemplate Nimitz_TransportHelo_Spawner
+ObjectTemplate.setPosition 26/21.5/-100
+ObjectTemplate.setRotation -60/0/0
+ObjectTemplate.addTemplate Nimitz_AttackHelo_Spawner
+ObjectTemplate.setPosition 21/21.5/-130
+ObjectTemplate.setRotation -25/0/0
+ObjectTemplate.addTemplate Nimitz_Bomber_Spawner
+ObjectTemplate.setPosition 28.1975/21/-23.9946
+ObjectTemplate.setRotation -90/0/0
+ObjectTemplate.addTemplate Nimitz_Bomber_Spawner2
+ObjectTemplate.setPosition 0/21/-140
+ObjectTemplate.setRotation -9/0/0
+
+ObjectTemplate.addTemplate Nimitz_RHIB
+ObjectTemplate.setPosition 7.93/7.68/-164.58
+ObjectTemplate.setRotation 94/0/0
+
+ObjectTemplate.addTemplate NimitzRepairpoint
+ObjectTemplate.setPosition 15.0317/21.70/45.0
+ObjectTemplate.addTemplate NimitzAirplaneSupplyDepot
+ObjectTemplate.setPosition -21.4189/21.5/37.2431
+ObjectTemplate.addTemplate NimitzAirplaneSupplyDepot
+ObjectTemplate.setPosition -24.5818/21.5/25.6499
+ObjectTemplate.addTemplate NimitzAirplaneSupplyDepot
+ObjectTemplate.setPosition -18.2561/21.5/15.7601
+ObjectTemplate.addTemplate NimitzAirplaneSupplyDepot
+ObjectTemplate.setPosition -15.0932/21.5/-5.7229
+ObjectTemplate.addTemplate NimitzAirplaneSupplyDepot
+ObjectTemplate.setPosition -11.9304/21.5/-27.206
+ObjectTemplate.addTemplate NimitzAirplaneSupplyDepot
+ObjectTemplate.setPosition -8.7675/21.5/-48.689
+ObjectTemplate.addTemplate NimitzAirplaneSupplyDepot
+ObjectTemplate.setPosition -5.6047/21.5/-70.172
+ObjectTemplate.addTemplate NimitzAirplaneSupplyDepot
+ObjectTemplate.setPosition -2.4418/21.5/-91.655
+ObjectTemplate.addTemplate NimitzAirplaneSupplyDepot
+ObjectTemplate.setPosition .721/21.5/-113.138
+ObjectTemplate.addTemplate NimitzAirplaneSupplyDepot
+ObjectTemplate.setPosition 3.8839/21.5/-134.6211
+ObjectTemplate.addTemplate NimitzAirplaneSupplyDepot
+ObjectTemplate.setPosition 7.0468/21.5/-156.1041
+
+rem -------------------------------------
+
+
+rem *** NimitzComplex ***
+ObjectTemplate.create Bundle NimitzComplex_Static
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.geometry N_Runway
+rem -------------------------------------
+
+ObjectTemplate.addTemplate NimitzCamera
+ObjectTemplate.setPosition 0/40/-20
+
+ObjectTemplate.addTemplate NimitzEntry
+ObjectTemplate.setPosition 24.2965/36.3435/-49.6649
+
+ObjectTemplate.addTemplate NimitzEntry
+ObjectTemplate.setPosition 25.3436/20.3491/-48.3053
+
+ObjectTemplate.addTemplate NimitzEntry
+ObjectTemplate.setPosition 30.4524/20.3491/-62.1002
+
+rem *** This vehicle version doesn't have mobile physics....So what's the point in having a engine and rudder? :D ***
+beginrem
+ObjectTemplate.addTemplate Nimitz_Engine
+ObjectTemplate.setPosition 0/-16.2636/-128.3456
+ObjectTemplate.addTemplate Nimitz_Rudder
+ObjectTemplate.setPosition 0/-12.6076/-155.7994
+ObjectTemplate.setRotation 0/0/-90
+endrem
+
+ObjectTemplate.addTemplate NimitzTower
+ObjectTemplate.addTemplate N_Hull
+ObjectTemplate.addTemplate N_Parts_L
+ObjectTemplate.addTemplate N_Parts_R
+ObjectTemplate.addTemplate N_Walkways
+rem ObjectTemplate.addTemplate N_Port_Elev
+ObjectTemplate.addTemplate N_PortElevatorRot1
+rem ObjectTemplate.setPosition -0.15/0/0
+ObjectTemplate.setPosition 5.33/5.0/-1.462
+ObjectTemplate.setRotation 3.485/0/0
+ObjectTemplate.addTemplate N_Starboard_Elev
+ObjectTemplate.setPosition 28.6321/17.6769/-100.3081
+ObjectTemplate.addTemplate N_Starboard_Elev
+ObjectTemplate.setPosition 28.6321/17.6769/-22.9806
+ObjectTemplate.addTemplate N_Starboard_Elev
+ObjectTemplate.setPosition 28.6321/17.6769/22.5398
+
+ObjectTemplate.addTemplate short_nimitz_ladder
+ObjectTemplate.setPosition -15.1511/16/-149.5
+ObjectTemplate.setRotation 0/0/0
+ObjectTemplate.addTemplate ladder_5m_m1
+ObjectTemplate.setPosition 22.6359/17.3403/-156.2777
+ObjectTemplate.setRotation -98.435/0/0
+ObjectTemplate.addTemplate ladder_5m_m1
+ObjectTemplate.setPosition -15.1511/12.6348/-156.3
+ObjectTemplate.setRotation 0/0/0
+rem *** Ladder Front Right ***
+ObjectTemplate.addTemplate ladder_5m_m1
+ObjectTemplate.setPosition 18.3055/15.6865/94.5920
+ObjectTemplate.setRotation -4.17/0/0
+rem *** Ladder Front Left ***
+ObjectTemplate.addTemplate ladder_5m_m1
+ObjectTemplate.setPosition -15.6517/15.6865/94.564
+ObjectTemplate.setRotation 4.17/0/0
+ObjectTemplate.addTemplate ClimbingNet_6mx11m
+ObjectTemplate.setPosition -3.5407/2.469/-165.2475
+rem -------- Weapons
+
+ObjectTemplate.addTemplate Nimitz_CIWS_1
+ObjectTemplate.setPosition -18.6545/15.4363/98.2803
+ObjectTemplate.setRotation -90/0/0
+
+ObjectTemplate.addTemplate Nimitz_SS_1
+rem ObjectTemplate.setPosition -18.0267/16.6627/-151.8428
+ObjectTemplate.setPosition -17.4953/16.6255/-153.2436
+ObjectTemplate.setRotation -90/0/0
+
+ObjectTemplate.addTemplate Nimitz_CIWS_3
+ObjectTemplate.setPosition -1.2026/10.9523/-162.191
+ObjectTemplate.setRotation 180/0/0
+
+ObjectTemplate.addTemplate Nimitz_CIWS_2
+rem ObjectTemplate.setPosition 20.8722/15.4363/98.2803
+ObjectTemplate.setPosition 28.1338/18.1057/-153.0785
+ObjectTemplate.setRotation 90/0/0
+
+ObjectTemplate.addTemplate Nimitz_SS_2
+ObjectTemplate.setPosition 22.5679/14.477/95.788
+ObjectTemplate.setRotation 90/0/0
+
+rem -------- Commander Assets
+rem ObjectTemplate.addTemplate Nimitz_USCommand_Spawner
+rem ObjectTemplate.setPosition 23/20.5/-64
+
+rem -------- Soldiers
+ObjectTemplate.addTemplate Nimitz_SoldierSpawn
+ObjectTemplate.setPosition 0/8.5/-100
+ObjectTemplate.addTemplate Nimitz_SoldierSpawn
+ObjectTemplate.setPosition 22/19.5/-50
+ObjectTemplate.addTemplate Nimitz_SoldierSpawn
+ObjectTemplate.setPosition 20/19.5/-137
+
+rem cwiz spawn point
+ObjectTemplate.addTemplate Nimitz_CIWSSoldierSpawn
+ObjectTemplate.setPosition -17/14/99
+ObjectTemplate.addTemplate Nimitz_CIWSSoldierSpawn
+ObjectTemplate.setPosition 19/14/97
+
+rem spawn on lcvp
+ObjectTemplate.addTemplate Nimitz_RHIBSoldierSpawn
+ObjectTemplate.setPosition 8/8.5/-160.38
+
+ObjectTemplate.addTemplate Nimitz_AirCraftSoldierSpawn
+ObjectTemplate.setPosition 17/20/42
+ObjectTemplate.addTemplate Nimitz_AirCraftSoldierSpawn
+ObjectTemplate.setPosition 1.0203/20/30
+ObjectTemplate.addTemplate Nimitz_AirCraftSoldierSpawn
+ObjectTemplate.setPosition 26/20/-20
+ObjectTemplate.addTemplate Nimitz_AirCraftSoldierSpawn
+ObjectTemplate.setPosition 26.2/20/-98
+
+rem -------- Aircraft
+ObjectTemplate.addTemplate Nimitz_FighterJet_Spawner
+ObjectTemplate.setPosition 1.0203/21.70/33.3961
+ObjectTemplate.setRotation -1.482/0/0
+ObjectTemplate.addTemplate Nimitz_FighterJet_Spawner
+ObjectTemplate.setPosition 15.0317/21.70/45.8156
+ObjectTemplate.setRotation -3.329/0/0
+ObjectTemplate.addTemplate Nimitz_TransportHelo_Spawner
+ObjectTemplate.setPosition 26/21.5/-100
+ObjectTemplate.setRotation -60/0/0
+ObjectTemplate.addTemplate Nimitz_AttackHelo_Spawner
+ObjectTemplate.setPosition 21/21.5/-130
+ObjectTemplate.setRotation -25/0/0
+ObjectTemplate.addTemplate Nimitz_Bomber_Spawner
+ObjectTemplate.setPosition 28.1975/21/-23.9946
+ObjectTemplate.setRotation -90/0/0
+
+ObjectTemplate.addTemplate Nimitz_Bomber_Spawner2
+ObjectTemplate.setPosition 0/21/-140
+ObjectTemplate.setRotation -9/0/0
+
+rem ObjectTemplate.addTemplate Nimitz_Forklift_Spawner
+rem ObjectTemplate.setPosition 0/10/-95
+rem ObjectTemplate.setRotation -56/0/0
+
+ObjectTemplate.addTemplate NimitzRepairpoint
+ObjectTemplate.setPosition 15.0317/21.70/45.8156
+ObjectTemplate.addTemplate NimitzAirplaneSupplyDepot
+ObjectTemplate.setPosition -24.5818/21.5/25.6499
+ObjectTemplate.addTemplate NimitzAirplaneSupplyDepot
+ObjectTemplate.setPosition -21.4189/21.5/37.2431
+ObjectTemplate.addTemplate NimitzAirplaneSupplyDepot
+ObjectTemplate.setPosition -18.2561/21.5/15.7601
+ObjectTemplate.addTemplate NimitzAirplaneSupplyDepot
+ObjectTemplate.setPosition -15.0932/21.5/-5.7229
+ObjectTemplate.addTemplate NimitzAirplaneSupplyDepot
+ObjectTemplate.setPosition -11.9304/21.5/-27.206
+ObjectTemplate.addTemplate NimitzAirplaneSupplyDepot
+ObjectTemplate.setPosition -8.7675/21.5/-48.689
+ObjectTemplate.addTemplate NimitzAirplaneSupplyDepot
+ObjectTemplate.setPosition -5.6047/21.5/-70.172
+ObjectTemplate.addTemplate NimitzAirplaneSupplyDepot
+ObjectTemplate.setPosition -2.4418/21.5/-91.655
+ObjectTemplate.addTemplate NimitzAirplaneSupplyDepot
+ObjectTemplate.setPosition .721/21.5/-113.138
+ObjectTemplate.addTemplate NimitzAirplaneSupplyDepot
+ObjectTemplate.setPosition 3.8839/21.5/-134.6211
+ObjectTemplate.addTemplate NimitzAirplaneSupplyDepot
+ObjectTemplate.setPosition 7.0468/21.5/-156.1041
+ObjectTemplate.addTemplate Nimitz_RHIB
+ObjectTemplate.setPosition 7.93/7.68/-164.58
+ObjectTemplate.setRotation 94/0/0
+
+rem *** NimitzTower ***
+ObjectTemplate.create Bundle NimitzTower
+ObjectTemplate.geometry N_Tower
+ObjectTemplate.hasCollisionPhysics 1
+rem ----------------------
+ObjectTemplate.addTemplate long_nimitz_ladder
+ObjectTemplate.setPosition 24.075/24.631/-54.6244
+ObjectTemplate.setRotation 180/0/0
+ObjectTemplate.addTemplate long_nimitz_ladder
+ObjectTemplate.setPosition 31.8345/24.631/-51.6113
+ObjectTemplate.setRotation 180/0/0
+rem *** Ladder Near Tower ***
+ObjectTemplate.addTemplate long_nimitz_ladder
+ObjectTemplate.setPosition 27.1897/13.9829/-69.6517
+ObjectTemplate.setRotation 90/0/0
+ObjectTemplate.addTemplate short_nimitz_ladder
+ObjectTemplate.setPosition 31.8363/33.9452/-51.6095
+ObjectTemplate.setRotation 180/0/0
+ObjectTemplate.addTemplate short_nimitz_ladder
+ObjectTemplate.setPosition 31.8265/31.1096/-58.6942
+ObjectTemplate.setRotation 0/0/0
+
+rem -------------------------------------
+
+rem *** NimitzEntry ***
+ObjectTemplate.create EntryPoint NimitzEntry
+ObjectTemplate.setEntryRadius 7.1
+
+rem *** NimitzCamera ***
+ObjectTemplate.create Camera NimitzCamera
+ObjectTemplate.setMinRotation 0/0/0
+ObjectTemplate.setMaxRotation 0/0/0
+ObjectTemplate.setMaxSpeed 50/0/0
+ObjectTemplate.setAcceleration 100000/0/0
+ObjectTemplate.setInputToYaw c_PIMouseLookX
+
+rem *** NimitzSimple ***
+ObjectTemplate.create SimpleObject NimitzSimple
+ObjectTemplate.geometry NimitzSimple
+
+rem *** NimitzWreck ***
+ObjectTemplate.create Bundle NimitzWreck
+ObjectTemplate.geometry N_Wreck
+ObjectTemplate.setHasCollisionPhysics 1
+ObjectTemplate.addTemplate e_ExFumeFact
+ObjectTemplate.startoneffects 1
+ObjectTemplate.setPosition 0/1/-2
+
+rem *** NimitzLodSelector ***
+LodSelectorTemplate.create DistCompareSelector2 NimitzLodSelector
+LodSelectorTemplate.addLodDistance 450
+
+rem *** Nimitz_CIWS_1 ***
+ObjectTemplate.create PlayerControlObject Nimitz_CIWS_1
+ObjectTemplate.NameTagOffset 0/0.6/0
+ObjectTemplate.setNetworkableInfo NimitzBodyInfo
+ObjectTemplate.aiTemplate NimitzAA2
+rem -------------------------------------
+ObjectTemplate.addTemplate CIWS_Phalanx
+rem -------------------------------------
+ObjectTemplate.setSoldierExitLocation 0/0/-3 0/0/0
+ObjectTemplate.setVehicleIcon "Vehicle/icon_nimitz_1.tga"
+ObjectTemplate.setVehicleIconPos 102/87
+ObjectTemplate.setNumberOfWeaponIcons 1
+ObjectTemplate.setPrimaryAmmoIcon "Ammo/Icon_40mmAA.tga"
+ObjectTemplate.setPrimaryAmmoBar ABAmmoBarHeatBar
+ObjectTemplate.setCrossHairType CHTIcon
+ObjectTemplate.setVehicleCategory VCSea
+ObjectTemplate.setVehicleType VTCarrier
+ObjectTemplate.setToolTipType TTCarrier
+ObjectTemplate.hasRestrictedExit 1
+
+rem *** Nimitz_CIWS_2 ***
+ObjectTemplate.create PlayerControlObject Nimitz_CIWS_2
+ObjectTemplate.NameTagOffset 0/-0.6/0
+ObjectTemplate.setNetworkableInfo NimitzBodyInfo
+ObjectTemplate.aiTemplate NimitzAA3
+rem -------------------------------------
+ObjectTemplate.addTemplate CIWS_Phalanx
+rem -------------------------------------
+ObjectTemplate.setSoldierExitLocation 0/0/-3 0/0/0
+ObjectTemplate.setVehicleIcon "Vehicle/icon_nimitz_1.tga"
+ObjectTemplate.setVehicleIconPos 25/28
+ObjectTemplate.setNumberOfWeaponIcons 1
+ObjectTemplate.setPrimaryAmmoIcon "Ammo/Icon_40mmAA.tga"
+ObjectTemplate.setPrimaryAmmoBar ABAmmoBarHeatBar
+ObjectTemplate.setCrossHairType CHTIcon
+ObjectTemplate.setVehicleCategory VCSea
+ObjectTemplate.setVehicleType VTCarrier
+ObjectTemplate.setToolTipType TTCarrier
+ObjectTemplate.hasRestrictedExit 1
+
+rem *** Nimitz_CIWS_3 ***
+ObjectTemplate.create PlayerControlObject Nimitz_CIWS_3
+ObjectTemplate.NameTagOffset 0/-0.6/0
+ObjectTemplate.setNetworkableInfo NimitzBodyInfo
+ObjectTemplate.aiTemplate NimitzAA4
+rem -------------------------------------
+ObjectTemplate.addTemplate CIWS_Phalanx
+rem -------------------------------------
+ObjectTemplate.setSoldierExitLocation 0/0/-3 0/0/0
+ObjectTemplate.setVehicleIcon "Vehicle/icon_nimitz_1.tga"
+ObjectTemplate.setVehicleIconPos 11/27
+ObjectTemplate.setNumberOfWeaponIcons 1
+ObjectTemplate.setPrimaryAmmoIcon "Ammo/Icon_40mmAA.tga"
+ObjectTemplate.setPrimaryAmmoBar ABAmmoBarHeatBar
+ObjectTemplate.setCrossHairType CHTIcon
+ObjectTemplate.setVehicleCategory VCSea
+ObjectTemplate.setVehicleType VTCarrier
+ObjectTemplate.setToolTipType TTCarrier
+ObjectTemplate.hasRestrictedExit 1
+
+rem *** Nimitz_SS_1 ***
+ObjectTemplate.create PlayerControlObject Nimitz_SS_1
+ObjectTemplate.NameTagOffset 0/-0.6/0
+ObjectTemplate.setNetworkableInfo NimitzBodyInfo
+ObjectTemplate.aiTemplate NimitzSparrow
+rem -------------------------------------
+ObjectTemplate.addTemplate SeaSparrow
+rem -------------------------------------
+ObjectTemplate.setSoldierExitLocation 0/0/-3 0/0/0
+ObjectTemplate.setVehicleIcon "Vehicle/icon_nimitz_1.tga"
+ObjectTemplate.setVehicleIconPos 6/40
+ObjectTemplate.setNumberOfWeaponIcons 1
+ObjectTemplate.setPrimaryAmmoIcon "Ammo/ICON_SEADART.tga"
+ObjectTemplate.setPrimaryAmmoBar ABAmmoBarHeatBar
+ObjectTemplate.setCrossHairType CHTIcon
+ObjectTemplate.setVehicleCategory VCSea
+ObjectTemplate.setVehicleType VTCarrier
+ObjectTemplate.setToolTipType TTCarrier
+ObjectTemplate.hasRestrictedExit 1
+
+rem *** Nimitz_SS_2 ***
+ObjectTemplate.create PlayerControlObject Nimitz_SS_2
+ObjectTemplate.NameTagOffset 0/-0.6/0
+ObjectTemplate.setNetworkableInfo NimitzBodyInfo
+ObjectTemplate.aiTemplate NimitzSparrow6
+rem -------------------------------------
+ObjectTemplate.addTemplate SeaSparrow
+rem -------------------------------------
+ObjectTemplate.setSoldierExitLocation 0/0/-3 0/0/0
+ObjectTemplate.setVehicleIcon "Vehicle/icon_nimitz_1.tga"
+ObjectTemplate.setVehicleIconPos 74/94
+ObjectTemplate.setNumberOfWeaponIcons 1
+ObjectTemplate.setPrimaryAmmoIcon "Ammo/ICON_SEADART.tga"
+ObjectTemplate.setPrimaryAmmoBar ABAmmoBarHeatBar
+ObjectTemplate.setCrossHairType CHTIcon
+ObjectTemplate.setVehicleCategory VCSea
+ObjectTemplate.setVehicleType VTCarrier
+ObjectTemplate.setToolTipType TTCarrier
+ObjectTemplate.hasRestrictedExit 1
+
+
+rem *** Nimitz_SoldierSpawn ***
+rem *** Group 72 is HumanOnly
+ObjectTemplate.create SpawnPoint Nimitz_SoldierSpawn
+ObjectTemplate.setSpawnRotation 0/0/0
+ObjectTemplate.setSpawnPositionOffset 0/0/0
+ObjectTemplate.setSpawnPreventionDelay 0
+ObjectTemplate.setSpawnId 0
+ObjectTemplate.setGroup 72
+ObjectTemplate.setEnterOnSpawn 0
+ObjectTemplate.setAIEnterOnSpawn 1
+ObjectTemplate.setSpawnAsParaTroper 0
+
+rem *** Nimitz_AirCraftSoldierSpawn ***
+ObjectTemplate.create SpawnPoint Nimitz_AirCraftSoldierSpawn
+ObjectTemplate.setSpawnRotation 0/0/0
+ObjectTemplate.setSpawnPositionOffset 0/0/0
+ObjectTemplate.setSpawnPreventionDelay 0
+ObjectTemplate.setSpawnId 0
+ObjectTemplate.setGroup 74
+ObjectTemplate.setEnterOnSpawn 0
+ObjectTemplate.setAIEnterOnSpawn 1
+ObjectTemplate.setSpawnAsParaTroper 0
+
+rem *** Nimitz_RHIBSoldierSpawn ***
+ObjectTemplate.create SpawnPoint Nimitz_RHIBSoldierSpawn
+ObjectTemplate.setSpawnRotation 0/0/0
+ObjectTemplate.setSpawnPositionOffset 0/0/0
+ObjectTemplate.setSpawnPreventionDelay 0
+ObjectTemplate.setSpawnId 0
+ObjectTemplate.setGroup 73
+ObjectTemplate.setEnterOnSpawn 0
+ObjectTemplate.setAIEnterOnSpawn 1
+ObjectTemplate.setSpawnAsParaTroper 0
+
+rem *** Nimitz_CIWSSoldierSpawn ***
+ObjectTemplate.create SpawnPoint Nimitz_CIWSSoldierSpawn
+ObjectTemplate.setSpawnRotation 0/0/0
+ObjectTemplate.setSpawnPositionOffset 0/0/0
+ObjectTemplate.setSpawnPreventionDelay 0
+ObjectTemplate.setSpawnId 0
+ObjectTemplate.setGroup 74
+ObjectTemplate.setEnterOnSpawn 0
+ObjectTemplate.setAIEnterOnSpawn 1
+ObjectTemplate.setSpawnAsParaTroper 0
+
+rem *** Define this in map to have command vehicle on ship
+rem *** Nimitz_Static only
+rem ObjectTemplate.create ObjectSpawner Nimitz_USCommand_Spawner
+
+
+rem *** Nimitz_FighterJet_Spawner ***
+ObjectTemplate.create ObjectSpawner Nimitz_FighterJet_Spawner
+ObjectTemplate.setObjectTemplate 1 F-15C
+ObjectTemplate.setObjectTemplate 2 F-15C
+ObjectTemplate.minSpawnDelay 20
+ObjectTemplate.maxSpawnDelay 40
+ObjectTemplate.TimeToLive 120
+ObjectTemplate.Distance 200
+ObjectTemplate.spawnOffset 0/0/0
+ObjectTemplate.holdObject 1
+ObjectTemplate.MaxNrOfObjectSpawned 1
+ObjectTemplate.team 2
+ObjectTemplate.teamOnVehicle 1
+
+rem *** Nimitz_TransportHelo_Spawner ***
+ObjectTemplate.create ObjectSpawner Nimitz_TransportHelo_Spawner
+rem ObjectTemplate.setObjectTemplate 1 MH-53
+rem ObjectTemplate.setObjectTemplate 2 MH-53
+ObjectTemplate.setObjectTemplate 1 UH-60
+ObjectTemplate.setObjectTemplate 2 UH-60
+ObjectTemplate.minSpawnDelay 20
+ObjectTemplate.maxSpawnDelay 40
+ObjectTemplate.TimeToLive 120
+ObjectTemplate.Distance 200
+ObjectTemplate.spawnOffset 0/0/0
+ObjectTemplate.holdObject 0
+ObjectTemplate.MaxNrOfObjectSpawned 1
+ObjectTemplate.team 2
+ObjectTemplate.teamOnVehicle 1
+
+rem *** Nimitz_AttackHelo_Spawner ***
+ObjectTemplate.create ObjectSpawner Nimitz_AttackHelo_Spawner
+ObjectTemplate.setObjectTemplate 1 AH1
+ObjectTemplate.setObjectTemplate 2 AH1
+ObjectTemplate.minSpawnDelay 20
+ObjectTemplate.maxSpawnDelay 40
+ObjectTemplate.TimeToLive 120
+ObjectTemplate.Distance 200
+ObjectTemplate.spawnOffset 0/0/0
+ObjectTemplate.holdObject 0
+ObjectTemplate.MaxNrOfObjectSpawned 1
+ObjectTemplate.team 2
+ObjectTemplate.teamOnVehicle 1
+
+rem *** Nimitz_Bomber_Spawner ***
+ObjectTemplate.create ObjectSpawner Nimitz_Bomber_Spawner
+ObjectTemplate.setObjectTemplate 1 AV-8B
+ObjectTemplate.setObjectTemplate 2 AV-8B
+ObjectTemplate.minSpawnDelay 20
+ObjectTemplate.maxSpawnDelay 40
+ObjectTemplate.TimeToLive 120
+ObjectTemplate.Distance 200
+ObjectTemplate.spawnOffset 0/0/0
+ObjectTemplate.holdObject 1
+ObjectTemplate.MaxNrOfObjectSpawned 1
+ObjectTemplate.team 2
+ObjectTemplate.teamOnVehicle 1
+
+rem *** Nimitz_Bomber_Spawner2 ***
+ObjectTemplate.create ObjectSpawner Nimitz_Bomber_Spawner2
+ObjectTemplate.setObjectTemplate 1 AV-8C
+ObjectTemplate.setObjectTemplate 2 AV-8C
+ObjectTemplate.minSpawnDelay 20
+ObjectTemplate.maxSpawnDelay 40
+ObjectTemplate.TimeToLive 120
+ObjectTemplate.Distance 200
+ObjectTemplate.spawnOffset 0/0/0
+ObjectTemplate.holdObject 1
+ObjectTemplate.MaxNrOfObjectSpawned 1
+ObjectTemplate.team 2
+ObjectTemplate.teamOnVehicle 1
+
+ObjectTemplate.create ObjectSpawner Nimitz_RHIB
+ObjectTemplate.setObjectTemplate 1 Lcvp
+ObjectTemplate.setObjectTemplate 2 Lcvp
+ObjectTemplate.minSpawnDelay 20
+ObjectTemplate.maxSpawnDelay 40
+ObjectTemplate.TimeToLive 120
+ObjectTemplate.Distance 200
+ObjectTemplate.spawnOffset 0/0/0
+ObjectTemplate.holdObject 1
+ObjectTemplate.MaxNrOfObjectSpawned 4
+ObjectTemplate.team 2
+
+ObjectTemplate.create ObjectSpawner Nimitz_Forklift_Spawner
+ObjectTemplate.setObjectTemplate 1 forklift
+ObjectTemplate.setObjectTemplate 2 forklift
+ObjectTemplate.minSpawnDelay 20
+ObjectTemplate.maxSpawnDelay 40
+ObjectTemplate.TimeToLive 120
+ObjectTemplate.Distance 50
+ObjectTemplate.spawnOffset 0/0/0
+ObjectTemplate.holdObject 1
+ObjectTemplate.MaxNrOfObjectSpawned 1
+ObjectTemplate.team 2
+
+rem *** NimitzAirplaneSupplyDepot ***
+ObjectTemplate.create SupplyDepot NimitzAirplaneSupplyDepot
+ObjectTemplate.radius 20
+ObjectTemplate.team 2
+ObjectTemplate.setHealth -1 4 0
+ObjectTemplate.addAmmoType 7 -1 20 0
+ObjectTemplate.addAmmoType 8 -1 20 0
+ObjectTemplate.addAmmoType 9 -1 2 0
+ObjectTemplate.workOnVehicles 1
+ObjectTemplate.workOnSoldiers 0
+
+ObjectTemplate.create SimpleObject short_nimitz_ladder
+ObjectTemplate.geometry short_nimitz_ladder
+ObjectTemplate.setHasCollisionPhysics 1
+ObjectTemplate.addToCollisionGroup c_CGLadders
+ObjectTemplate.addToCollisionGroup c_CGProjectiles
+
+ObjectTemplate.create SimpleObject long_nimitz_ladder
+ObjectTemplate.geometry long_nimitz_ladder
+ObjectTemplate.setHasCollisionPhysics 1
+ObjectTemplate.addToCollisionGroup c_CGLadders
+ObjectTemplate.addToCollisionGroup c_CGProjectiles
+
+rem *** N_Hull ***
+ObjectTemplate.create SimpleObject N_Hull
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 0
+ObjectTemplate.geometry N_Hull
+
+rem *** N_Parts_L ***
+ObjectTemplate.create SimpleObject N_Parts_L 
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 0
+ObjectTemplate.geometry N_Parts_L 
+
+rem *** N_Parts_R ***
+ObjectTemplate.create SimpleObject N_Parts_R 
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.geometry N_Parts_R
+
+rem *** N_Walkways ***
+ObjectTemplate.create SimpleObject N_Walkways
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.geometry N_Walkways
+
+rem *** N_Port_Elev ***
+ObjectTemplate.create Bundle N_Port_Elev
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.geometry N_Port_Elev
+
+
+rem *** N_Starboard_Elev ***
+ObjectTemplate.create Bundle N_Starboard_Elev
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.geometry N_Starboard_Elev
+
+ObjectTemplate.create Bundle NimitzRepairpoint
+ObjectTemplate.addTemplate US_AirplaneRepairpoint
+
+rem *** lowest setting
+rem ObjectTemplate.addTemplate N_Port_Elev
+rem ObjectTemplate.setPosition -0.15/0/0
+rem ***  highest setting - level with deck
+rem ObjectTemplate.addTemplate N_Port_Elev
+rem ObjectTemplate.setPosition 5.33/10.85/-1.462
+rem ObjectTemplate.setRotation 3.485/0/0
+
+ObjectTemplate.create RotationalBundle N_PortElevatorRot1
+ObjectTemplate.setPivotPosition 0/0/0
+ObjectTemplate.setMaxSpeed 0/0/15
+ObjectTemplate.setAcceleration 0/0/15
+ObjectTemplate.setContinousRotationSpeed 0/0/15
+rem -------------------------------------
+ObjectTemplate.addTemplate N_PortElevatorRot2
+rem ObjectTemplate.setPosition 0/5.425/0
+ObjectTemplate.setPosition 0/3.0/0
+ObjectTemplate.setRotation 0/0/0
+rem -------------------------------------
+
+ObjectTemplate.create RotationalBundle N_PortElevatorRot2
+ObjectTemplate.setPivotPosition 0/0/0
+ObjectTemplate.setMaxSpeed 0/0/-30
+ObjectTemplate.setAcceleration 0/0/-30
+ObjectTemplate.setContinousRotationSpeed 0/0/-30
+rem -------------------------------------
+ObjectTemplate.addTemplate N_PortElevatorRot3
+ObjectTemplate.setPosition 0/3.0/0
+ObjectTemplate.setRotation 0/0/0
+rem -------------------------------------
+
+ObjectTemplate.create RotationalBundle N_PortElevatorRot3
+ObjectTemplate.geometry N_Port_Elev
+ObjectTemplate.setHasCollisionPhysics 1
+ObjectTemplate.setPivotPosition 0/0/0
+ObjectTemplate.setMaxSpeed 0/0/15
+ObjectTemplate.setAcceleration 0/0/15
+ObjectTemplate.setContinousRotationSpeed 0/0/15

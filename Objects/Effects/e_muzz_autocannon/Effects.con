@@ -1,0 +1,199 @@
+rem *** e_MuzzAutocannon for Bushmaster ***
+ObjectTemplate.create EffectBundle e_MuzzAutocannon
+ObjectTemplate.saveInSeparateFile 1
+rem -------------------------------------
+ObjectTemplate.addTemplate Em_MuzzAutocannon_Flare
+ObjectTemplate.setPosition 0.02/-0.023/-.25
+ObjectTemplate.addTemplate Em_MuzzAutocannon_WSmoke
+ObjectTemplate.setPosition 0.02/-0.023/0
+rem ObjectTemplate.addTemplate Em_MuzzAutocannon_Smoke
+rem ObjectTemplate.setPosition 0.0/-0.1/0
+ObjectTemplate.addTemplate Em_MuzzAutocannon_Smoke1
+ObjectTemplate.setPosition 0.0/-0.1/0.5
+ObjectTemplate.addTemplate Em_MuzzAutocannon_Smoke1
+ObjectTemplate.setPosition 0.0/-0.1/1.5
+ObjectTemplate.addTemplate Em_MuzzAutocannon_Puff
+ObjectTemplate.setPosition 0.02/-0.023/0
+ObjectTemplate.timeToLive CRD_NONE/-1/0/0
+rem -------------------------------------
+
+rem *** e_MuzzAutocannon for BMP-2 ***
+ObjectTemplate.create EffectBundle e_MuzzAutocannon2
+ObjectTemplate.saveInSeparateFile 1
+rem -------------------------------------
+ObjectTemplate.addTemplate Em_MuzzAutocannon_Flare2
+ObjectTemplate.setPosition 0.02/-0.023/-0.25
+ObjectTemplate.addTemplate Em_MuzzAutocannon_WSmoke
+ObjectTemplate.setPosition 0.02/-0.023/0
+ObjectTemplate.addTemplate Em_MuzzAutocannon_Smoke
+ObjectTemplate.setPosition 0.0/-0.1/0
+ObjectTemplate.addTemplate Em_MuzzAutocannon_Smoke1
+ObjectTemplate.setPosition 0.0/-0.1/0.5
+ObjectTemplate.addTemplate Em_MuzzAutocannon_Smoke1
+ObjectTemplate.setPosition 0.0/-0.1/1.5
+ObjectTemplate.addTemplate Em_MuzzAutocannon_Puff
+ObjectTemplate.setPosition 0.02/-0.023/0
+ObjectTemplate.timeToLive CRD_NONE/-1/0/0
+rem -------------------------------------
+
+
+rem *** Em_MuzzAutocannon_Flare ***
+ObjectTemplate.create Emitter Em_MuzzAutocannon_Flare
+ObjectTemplate.template Fx_MuzzAutocannon_Flare
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 800
+ObjectTemplate.timeToLive CRD_NONE/0.2/0/0
+ObjectTemplate.intensity CRD_NONE/200/0/0
+ObjectTemplate.relativePositionInDof CRD_UNIFORM/0/0.25/0
+ObjectTemplate.positionalSpeedInDof CRD_NONE/30/0/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+rem *** Fx_MuzzAutocannon_Flare ***
+ObjectTemplate.create SpriteParticle Fx_MuzzAutocannon_Flare
+ObjectTemplate.timeToLive CRD_NONE/0.1/0.1/0
+ObjectTemplate.size CRD_NONE/0.15/0/0
+ObjectTemplate.gravityModifier CRD_NONE/0/0/0
+ObjectTemplate.drag CRD_NONE/5/0/0
+ObjectTemplate.sizeOverTime 0/3|42/0.760048|100/0.420148
+ObjectTemplate.texture e_muz1_I
+ObjectTemplate.initRotation CRD_UNIFORM/1/180/1
+ObjectTemplate.destBlendMode BMOne
+ObjectTemplate.rotationSpeed CRD_UNIFORM/1/180/1
+ObjectTemplate.XYSizeRatioOverTime 0/1|100/3
+ObjectTemplate.colorRGBAOverTime 0/255/255/128/255|21/255/177/0/200|53/200/64/0/119|60/0/0/0/101|100/0/0/0/0
+
+rem *** Em_MuzzAutocannon_Flare2 for larger cannon ***
+ObjectTemplate.create Emitter Em_MuzzAutocannon_Flare2
+ObjectTemplate.template Fx_MuzzAutocannon_Flare2
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 800
+ObjectTemplate.timeToLive CRD_NONE/0.2/0/0
+ObjectTemplate.intensity CRD_NONE/200/0/0
+ObjectTemplate.relativePositionInDof CRD_UNIFORM/0/0.25/0
+ObjectTemplate.positionalSpeedInDof CRD_NONE/30/0/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+rem *** Fx_MuzzAutocannon_Flare2 ***
+ObjectTemplate.create SpriteParticle Fx_MuzzAutocannon_Flare2
+ObjectTemplate.timeToLive CRD_NONE/0.1/0.1/0
+ObjectTemplate.size CRD_NONE/0.25/0/0
+ObjectTemplate.gravityModifier CRD_NONE/0/0/0
+ObjectTemplate.drag CRD_NONE/5/0/0
+ObjectTemplate.sizeOverTime 0/3|42/0.760048|100/0.420148
+ObjectTemplate.texture e_muz1_I
+ObjectTemplate.initRotation CRD_UNIFORM/1/180/1
+ObjectTemplate.destBlendMode BMOne
+ObjectTemplate.rotationSpeed CRD_UNIFORM/1/180/1
+ObjectTemplate.XYSizeRatioOverTime 0/1|100/3
+ObjectTemplate.colorRGBAOverTime 0/255/255/128/255|21/255/177/0/200|53/200/64/0/119|60/0/0/0/101|100/0/0/0/0
+
+
+rem *** Em_MuzzAutocannon_WSmoke ***
+ObjectTemplate.create Emitter Em_MuzzAutocannon_WSmoke
+ObjectTemplate.template Fx_MuzzAutocannon_WSmoke
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 350
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_NONE/20/30/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/5/10/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+ObjectTemplate.addChild 1
+rem *** Fx_MuzzAutocannon_WSmoke ***
+ObjectTemplate.create SpriteParticle Fx_MuzzAutocannon_WSmoke
+ObjectTemplate.timeToLive CRD_NONE/0.4/0.5/0
+ObjectTemplate.gravityModifier CRD_NONE/0.5/0/0
+ObjectTemplate.drag CRD_NONE/1/0/0
+ObjectTemplate.sizeOverTime 0/0.800195|46/1.10013|100/2.0
+ObjectTemplate.gravityModifierOverTime 0/1|100/1
+ObjectTemplate.texture e_muzs3_I
+ObjectTemplate.initRotation CRD_UNIFORM/1/180/1
+ObjectTemplate.destBlendMode BMInvSourceAlpha
+ObjectTemplate.rotationSpeed CRD_UNIFORM/1/30/0
+ObjectTemplate.rotationSpeedOverTime 0/3.47993|64/5.03995|100/6
+ObjectTemplate.colorRGBAOverTime 0/254/253/226/152|60/250/250/250/40|100/250/250/250/0
+
+
+rem *** Em_MuzzAutocannon_Smoke ***
+ObjectTemplate.create Emitter Em_MuzzAutocannon_Smoke
+ObjectTemplate.template Fx_MuzzAutocannon_Smoke
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 350
+ObjectTemplate.timeToLive CRD_NONE/0.2/0/0
+ObjectTemplate.intensity CRD_NONE/10/0/0
+ObjectTemplate.relativePositionInDof CRD_NONE/-0.1/0/0
+ObjectTemplate.positionalSpeedInDof CRD_NONE/5/0/0
+ObjectTemplate.positionalSpeedInUp CRD_NONE/1/0/0
+ObjectTemplate.rotationalSpeedInDof CRD_UNIFORM/2/0/1
+ObjectTemplate.startRotation CRD_UNIFORM/10/0/1
+rem *** Fx_MuzzAutocannon_Smoke ***
+ObjectTemplate.create SpriteParticle Fx_MuzzAutocannon_Smoke
+ObjectTemplate.timeToLive CRD_NONE/0.6/0.8/0
+ObjectTemplate.drag CRD_NONE/2/0/0
+ObjectTemplate.sizeOverTime 0/1.04001|100/2
+ObjectTemplate.gravityModifierOverTime 0/0.200003|100/0.940001
+ObjectTemplate.dragOverTime 0/0.800012|38/2|100/2
+ObjectTemplate.texture e_muzs3_I
+ObjectTemplate.initRotation CRD_UNIFORM/1/10/1
+ObjectTemplate.destBlendMode BMInvSourceAlpha
+ObjectTemplate.rotationSpeed CRD_UNIFORM/0/10/1
+ObjectTemplate.rotationSpeedOverTime 0/2.28001|22/2.94003|41/3.60015|64/5.03995|100/6
+ObjectTemplate.colorRGBAOverTime 0/200/200/200/155|47/255/255/255/110|100/255/255/255/0
+
+
+rem *** Em_MuzzAutocannon_Smoke1 ***
+ObjectTemplate.create Emitter Em_MuzzAutocannon_Smoke1
+ObjectTemplate.template Fx_MuzzAutocannon_Smoke1
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 350
+ObjectTemplate.timeToLive CRD_NONE/0.3/0/0
+ObjectTemplate.intensity CRD_NONE/10/0/0
+ObjectTemplate.positionalSpeedInDof CRD_NONE/8/12/0
+ObjectTemplate.positionalSpeedInUp CRD_NONE/0.8/1.2/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+rem *** Fx_MuzzAutocannon_Smoke1 ***
+ObjectTemplate.create SpriteParticle Fx_MuzzAutocannon_Smoke1
+ObjectTemplate.timeToLive CRD_UNIFORM/0.8/1.0/0
+ObjectTemplate.drag CRD_NONE/2.9/3.1/0
+ObjectTemplate.sizeOverTime 0/0.1|20/0.35|100/1
+ObjectTemplate.gravityModifierOverTime 0/0.199988|100/0.199988
+ObjectTemplate.texture e_muzs3_I
+ObjectTemplate.initRotation CRD_UNIFORM/1/180/1
+ObjectTemplate.destBlendMode BMInvSourceAlpha
+ObjectTemplate.rotationSpeed CRD_UNIFORM/0/10/1
+ObjectTemplate.rotationSpeedOverTime 0/2.04004|26/2.40031|64/3.48003|100/6
+rem ObjectTemplate.colorRGBAOverTime 0/250/250/250/100|31/250/250/250/80|55/250/250/250/60|100/250/250/250/0
+rem thinner
+ObjectTemplate.colorRGBAOverTime 0/250/250/250/60|100/250/250/250/0
+
+
+rem *** Em_MuzzAutocannon_Puff ***
+ObjectTemplate.create Emitter Em_MuzzAutocannon_Puff
+ObjectTemplate.template Fx_MuzzAutocannon_Puff
+ObjectTemplate.delay CRD_UNIFORM/0.3/0.5/0
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 200
+ObjectTemplate.timeToLive CRD_NONE/0.5/0/0
+ObjectTemplate.intensity CRD_NONE/30/0/0
+ObjectTemplate.relativePositionInDof CRD_NONE/0/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/3/2/0
+ObjectTemplate.positionalSpeedInUp CRD_NONE/-0.75/0/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+ObjectTemplate.addChild 1
+rem *** Fx_MuzzAutocannon_Puff ***
+ObjectTemplate.create SpriteParticle Fx_MuzzAutocannon_Puff
+ObjectTemplate.timeToLive CRD_UNIFORM/1.5/2/0
+ObjectTemplate.size CRD_UNIFORM/0.2/0.35/0
+ObjectTemplate.sizeOverTime 0/0.25|100/1.5
+ObjectTemplate.gravityModifierOverTime 0/0.01|100/0.01
+ObjectTemplate.drag CRD_NONE/0.5/0/0
+ObjectTemplate.texture e_muzs3_I
+ObjectTemplate.initRotation CRD_UNIFORM/1/180/1
+ObjectTemplate.XYSizeRatio CRD_NONE/1.1/0/0
+ObjectTemplate.destBlendMode BMInvSourceAlpha
+ObjectTemplate.rotationSpeed CRD_UNIFORM/0/10/1
+ObjectTemplate.rotationSpeedOverTime 0/2.04004|26/3.36|64/3.84002|100/6
+ObjectTemplate.colorRGBAOverTime 0/128/128/128/225|15/180/180/180/225|100/225/225/225/0

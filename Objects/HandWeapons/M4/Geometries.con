@@ -1,0 +1,37 @@
+rem ** based on car-15
+GeometryTemplate.create StandardMesh M4_usi_m1
+GeometryTemplate.file Handweapon/M4/M4_usi_M1
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 3
+GeometryTemplate.setLodDistance 2 10
+GeometryTemplate.setLodDistance 3 20
+GeometryTemplate.setLodDistance 4 30
+GeometryTemplate.setLodDistance 5 100
+
+rem ** from SG BFM M4
+GeometryTemplate.create StandardMesh usrif_m4
+GeometryTemplate.file Handweapon/m4/usrif_m4_m1
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 3
+GeometryTemplate.setLodDistance 2 10
+GeometryTemplate.setLodDistance 3 20
+GeometryTemplate.setLodDistance 4 30
+GeometryTemplate.setLodDistance 5 100
+
+GeometryTemplate.create StandardMesh m4Magasin
+GeometryTemplate.file Handweapon/m4/m4Magasin
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 3
+GeometryTemplate.setLodDistance 2 10
+GeometryTemplate.setLodDistance 3 20
+GeometryTemplate.setLodDistance 4 50
+GeometryTemplate.setLodDistance 5 100
+
+GeometryTemplate.create StandardMesh M4Simple
+rem GeometryTemplate.file Handweapon/M4/M4_usi_M1
+GeometryTemplate.file Handweapon/m4/m4Simple_m1
+GeometryTemplate.hasDynamicShadow 0
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 300

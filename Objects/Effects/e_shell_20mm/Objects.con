@@ -1,0 +1,7 @@
+ObjectTemplate.create SimpleObject shell_20mmHiVis_m1
+ObjectTemplate.geometry shell_20mmHiVis_m1
+ObjectTemplate.setHasCollisionPhysics 0
+
+ObjectTemplate.create SimpleObject shell_20mmLoVis_m1
+ObjectTemplate.geometry shell_20mmLoVis_m1
+ObjectTemplate.setHasCollisionPhysics 0

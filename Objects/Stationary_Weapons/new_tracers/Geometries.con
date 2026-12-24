@@ -1,0 +1,25 @@
+rem  ***** TRACER ******
+GeometryTemplate.create StandardMesh TLight_m1
+GeometryTemplate.file TLight_m1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10000
+
+
+GeometryTemplate.create StandardMesh MGPointDummy
+GeometryTemplate.file bullet_m1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 25
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 75
+GeometryTemplate.setLodDistance 4 100
+GeometryTemplate.setLodDistance 5 200
+
+GeometryTemplate.create StandardMesh TLight2_m1
+GeometryTemplate.file TLigh2t_m1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10000
+
+GeometryTemplate.create StandardMesh TLight3_m1
+GeometryTemplate.file TLight3_m1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10000

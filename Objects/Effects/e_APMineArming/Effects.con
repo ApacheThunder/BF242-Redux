@@ -1,0 +1,3 @@
+ObjectTemplate.create EffectBundle e_APMineArming
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.loadSoundScript Sounds/APMineArmed.ssc

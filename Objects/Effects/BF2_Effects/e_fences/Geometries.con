@@ -1,0 +1,9 @@
+GeometryTemplate.create StandardMesh fence_w_bf2
+GeometryTemplate.file BF2/StaticObjects/fence_w_bf2
+
+GeometryTemplate.create StandardMesh fence_dest_w_bf2
+GeometryTemplate.file BF2/StaticObjects/fence_dest_w_bf2
+
+GeometryTemplate.create StandardMesh fence_particle_bf2
+GeometryTemplate.file BF2/StaticObjects/fence_particle_bf2
+GeometryTempalte.hasDynamicShadow 1

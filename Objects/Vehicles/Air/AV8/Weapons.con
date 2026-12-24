@@ -1,0 +1,169 @@
+rem *** AV8Gun ***
+ObjectTemplate.create FireArms AV8Gun
+ObjectTemplate.setAsynchronyFire 0
+ObjectTemplate.setNetworkableInfo PlaneFireArmInfo
+ObjectTemplate.loadSoundScript Sounds/AV8fire.ssc
+ObjectTemplate.aiTemplate AV8Gun
+rem -------------------------------------
+ObjectTemplate.visibleBarrelTemplate e_MuzzAAgunB
+rem -------------------------------------
+ObjectTemplate.projectileTemplate  30mmHE_Projectile
+ObjectTemplate.projectilePosition 0/0/2
+ObjectTemplate.setTracerTemplate 30mmAP_Tracer CRD_NONE/4/6/0
+ObjectTemplate.magSize 1800
+ObjectTemplate.numOfMag 1
+ObjectTemplate.velocity 1000
+ObjectTemplate.roundOfFire 22
+ObjectTemplate.reloadtime .01
+ObjectTemplate.autoReload 1
+ObjectTemplate.addFireArmsPosition -0.53/-.8/2 0/0/0
+ObjectTemplate.addFireArmsPosition 0.53/-.8/2 0/0/0
+ObjectTemplate.AmmoType	8
+ObjectTemplate.setInputFire c_PIFire
+
+rem *** AV8AAim9Rack ***
+ObjectTemplate.create FireArms AV8AAim9Rack
+ObjectTemplate.setNetworkableInfo PlaneFireArmInfo
+ObjectTemplate.aiTemplate AV8AAim9s
+ObjectTemplate.setAsynchronyFire 1
+ObjectTemplate.projectileTemplate Aim9sidewinder
+ObjectTemplate.visibleDummyProjectileTemplate Aim9Dummy
+ObjectTemplate.autoReload 1
+ObjectTemplate.magSize 4
+ObjectTemplate.numOfMag 8
+ObjectTemplate.velocity 400
+ObjectTemplate.roundOfFire 2.0
+ObjectTemplate.reloadtime 2
+ObjectTemplate.setInputFire c_PIAltFire
+ObjectTemplate.AmmoType	8
+ObjectTemplate.projectilePosition 0/0/8
+
+ObjectTemplate.addFireArmsPosition -4.233/-0.577/-1.375  1.593/0/0
+ObjectTemplate.addFireArmsPosition  4.233/-0.577/-1.375 -1.593/0/0
+ObjectTemplate.addFireArmsPosition -3.464/-0.328/-0.971  1.363/0/0
+ObjectTemplate.addFireArmsPosition  3.464/-0.328/-0.971 -1.363/0/0
+ObjectTemplate.visibleBarrelTemplate e_Hydrafirejet
+
+rem *** MK83Dummy ***
+ObjectTemplate.create SimpleObject MK83Dummy
+ObjectTemplate.geometry Bomb_MK83
+
+rem *** AV8BBombRack_L ***
+rem *** Renamed to AV8BBombRack. The AV8BBombRack_R is no longer used as it causes a server CTD. ***
+rem *** Added fire arms position from  AV8BombRack_R to this one. If both firearms are addTemplated, it causes a 
+rem "too many state masks" error during network play! ***
+ObjectTemplate.create FireArms AV8BBombRack
+ObjectTemplate.setNetworkableInfo PlaneFireArmInfo
+ObjectTemplate.aiTemplate AV8BBombs
+ObjectTemplate.setAsynchronyFire 1
+ObjectTemplate.projectileTemplate MK83Bomb
+ObjectTemplate.projectilePosition 0/-1.0/0.75
+ObjectTemplate.visibleDummyProjectileTemplate MK83Dummy
+ObjectTemplate.autoReload 1
+ObjectTemplate.magSize 2
+ObjectTemplate.numOfMag 6
+ObjectTemplate.velocity 10
+ObjectTemplate.roundOfFire 1
+ObjectTemplate.reloadTime 4
+ObjectTemplate.setInputFire c_PIAltFire
+ObjectTemplate.AmmoType	7
+ObjectTemplate.addFireArmsPosition -4.233/-0.665/-1.599 0/35/0
+ObjectTemplate.addFireArmsPosition -3.464/-0.415/-1.172 0/35/0
+ObjectTemplate.addFireArmsPosition 4.233/-0.665/-1.599 0/35/0
+ObjectTemplate.addFireArmsPosition 3.464/-0.415/-1.172 0/35/0
+
+rem *** Disabled...Causes server crash! ***
+rem *** AV8BBombRack_R ***
+beginrem
+ObjectTemplate.create FireArms AV8BBombRack_R
+ObjectTemplate.setNetworkableInfo PlaneFireArmInfo
+ObjectTemplate.aiTemplate AV8BBombs
+ObjectTemplate.projectileTemplate MK83Bomb
+ObjectTemplate.projectilePosition 0/-1.0/0.5
+ObjectTemplate.visibleDummyProjectileTemplate MK83Dummy
+ObjectTemplate.setAsynchronyFire 1
+ObjectTemplate.autoReload 1
+ObjectTemplate.magSize 2
+ObjectTemplate.numOfMag 6
+ObjectTemplate.velocity 10
+ObjectTemplate.roundOfFire 1
+ObjectTemplate.reloadTime 4
+ObjectTemplate.setInputFire c_PIAltFire
+ObjectTemplate.AmmoType	7
+ObjectTemplate.addFireArmsPosition 4.233/-0.665/-1.599 0/35/0
+ObjectTemplate.addFireArmsPosition 3.464/-0.415/-1.172 0/35/0
+endrem
+
+rem replaced with snakeye as cluster bomb didn't reload
+rem properly and would only work on first mag set
+
+rem *** AV8CCBU87Dummy ***
+ObjectTemplate.create FireArms AV8CCBU87VizRack
+ObjectTemplate.setNetworkableInfo PlaneFireArmInfo 
+ObjectTemplate.setAsynchronyFire 1
+ObjectTemplate.aiTemplate AV8CBU87
+ObjectTemplate.projectileTemplate Snakeye
+ObjectTemplate.projectilePosition 0/0/0
+ObjectTemplate.visibleDummyProjectileTemplate SnakeyeDummy
+ObjectTemplate.magSize 4
+ObjectTemplate.numOfMag 8
+ObjectTemplate.reloadtime 4
+ObjectTemplate.roundOfFire 4
+ObjectTemplate.autoReload 1
+ObjectTemplate.velocity -5
+ObjectTemplate.setInputFire c_PIAltFire
+ObjectTemplate.AmmoType	8
+
+ObjectTemplate.addFireArmsPosition -4.233/-0.656/-1.428  1.593/0/0
+ObjectTemplate.addFireArmsPosition  4.233/-0.656/-1.428 -1.593/0/0
+ObjectTemplate.addFireArmsPosition -3.464/-0.406/-1.035  1.363/0/0
+ObjectTemplate.addFireArmsPosition  3.464/-0.406/-1.035 -1.363/0/0
+
+
+
+rem *** AV8BMissileRack ***
+ObjectTemplate.create FireArms AV8MMaverickRack
+ObjectTemplate.setNetworkableInfo PlaneFireArmInfo
+ObjectTemplate.aiTemplate AV8MMavericks
+ObjectTemplate.setAsynchronyFire 1
+ObjectTemplate.projectileTemplate Rocket_Maverick
+ObjectTemplate.visibleDummyProjectileTemplate MaverickDummy
+ObjectTemplate.autoReload 1
+ObjectTemplate.magSize 4
+ObjectTemplate.numOfMag 8
+ObjectTemplate.velocity 280
+ObjectTemplate.roundOfFire 2
+ObjectTemplate.reloadtime 4
+ObjectTemplate.setInputFire c_PIAltFire
+ObjectTemplate.AmmoType	8
+ObjectTemplate.addRootSpeed 0
+ObjectTemplate.addFireArmsPosition -4.233/-0.656/-1.428  1.593/0/0
+ObjectTemplate.addFireArmsPosition  4.233/-0.656/-1.428 -1.593/0/0
+ObjectTemplate.addFireArmsPosition -3.464/-0.406/-1.035  1.363/0/0
+ObjectTemplate.addFireArmsPosition  3.464/-0.406/-1.035 -1.363/0/0
+ObjectTemplate.visibleBarrelTemplate e_Hydrafirejet
+
+rem *** AV8HHydras ***
+ObjectTemplate.create FireArms AV8HHydraRack
+ObjectTemplate.setNetworkableInfo PlaneFireArmInfo
+ObjectTemplate.setAsynchronyFire 1
+ObjectTemplate.aiTemplate AV8Hydra
+ObjectTemplate.projectileTemplate FFAR_70mm
+ObjectTemplate.projectilePosition 0/0/1
+ObjectTemplate.magSize 32
+ObjectTemplate.numOfMag 8
+ObjectTemplate.velocity 250
+ObjectTemplate.autoReload 1
+ObjectTemplate.reloadtime 9
+ObjectTemplate.roundOfFire 8
+ObjectTemplate.fireingForce 1
+ObjectTemplate.setInputFire c_PIAltFire
+ObjectTemplate.AmmoType	8
+ObjectTemplate.addRootSpeed 0
+ObjectTemplate.addFireArmsPosition -4.233/-0.757/-1.117  1.2/0/0
+ObjectTemplate.addFireArmsPosition  4.233/-0.757/-1.117 -1.2/0/0
+ObjectTemplate.addFireArmsPosition -3.464/-0.508/-0.720  1.1/0/0
+ObjectTemplate.addFireArmsPosition  3.464/-0.508/-0.720 -1.1/0/0
+
+ObjectTemplate.visibleBarrelTemplate e_Hydrafirejet
+

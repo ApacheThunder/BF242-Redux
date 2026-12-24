@@ -1,0 +1,15 @@
+NetworkableInfo.createNewInfo JepParatrooperBodyInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo JepParatrooperEngineInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo JepParatrooperSteeringInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo JepParatrooperTurretInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo JepParatrooperWeaponInfo
+NetworkableInfo.setPredictionMode PMLinear
+

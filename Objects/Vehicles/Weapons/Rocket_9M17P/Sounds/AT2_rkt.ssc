@@ -1,0 +1,11 @@
+#templateLevel HIGH
+
+	#include AT2_rkt_High.ssc
+	
+#templateLevel MEDIUM
+
+	#include AT2_rkt_Medium.ssc
+	
+#templateLevel LOW
+
+	#include AT2_rkt_Medium.ssc

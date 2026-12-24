@@ -1,0 +1,11 @@
+#templateLevel HIGH
+
+	#include High/Shilka_TrackL.ssc
+	
+#templateLevel MEDIUM
+
+	#include Mid/Shilka_TrackL.ssc
+	
+#templateLevel LOW
+
+	#include Mid/Shilka_TrackL.ssc

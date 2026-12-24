@@ -1,0 +1,37 @@
+rem BF2 Engineer
+ObjectTemplate.create Kit SEAL_Engineer
+ObjectTemplate.setType Engineer
+ObjectTemplate.setKitTeam 2
+
+ObjectTemplate.geometry BF2_US_Kit6
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.setHasCollisionPhysics 1
+ObjectTemplate.networkableInfo KitInfo
+ObjectTemplate.addTemplate Seal_Helmet
+ObjectTemplate.addTemplate US_Medic_hippack
+ObjectTemplate.addTemplate US_Assault_Backpack
+
+ObjectTemplate.setHealthBarIcon "Ingame/Bars/empty.tga"
+ObjectTemplate.setHealthBarFullIcon "Ingame/Bars/longHealthSprintBar.tga"
+
+ObjectTemplate.addWeaponIcon "Weapon/KNI_KNIFE.tga"
+ObjectTemplate.addWeaponIcon "Weapon/USPIS_92FS.tga"
+ObjectTemplate.addWeaponIcon "Weapon/USRIF_Remington11-87.tga"
+ObjectTemplate.addWeaponIcon "Weapon/AT_mine.tga"
+ObjectTemplate.addWeaponIcon "Weapon/USHG_M67.tga"
+ObjectTemplate.addWeaponIcon "Weapon/wrench.tga"
+ObjectTemplate.addWeaponIcon "Weapon/SupplyDrop.tga"
+
+ObjectTemplate.setKitIcon 4 "kits/Icon_US_Engineer_selected.tga"
+ObjectTemplate.setKitName 4 "RESPAWN_ENGINEER"
+rem ObjectTemplate.setKitActiveName 4 "RESPAWN_ACTIVE_ENGINEER"
+
+ObjectTemplate.addTemplate Remington
+ObjectTemplate.addTemplate M9_beretta
+ObjectTemplate.addTemplate M67_Grenade
+ObjectTemplate.addTemplate KnifeAllies
+ObjectTemplate.addTemplate Landmine
+ObjectTemplate.addTemplate RepairPack
+ObjectTemplate.addTemplate RequestSupplyDrop
+
+ObjectTemplate.aitemplate Engineer

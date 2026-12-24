@@ -1,0 +1,11 @@
+#templateLevel HIGH
+
+	#include shells_heavy_High.ssc
+	
+#templateLevel MEDIUM
+
+	#include shells_heavy_MedLow.ssc
+	
+#templateLevel LOW
+
+	#include shells_heavy_MedLow.ssc

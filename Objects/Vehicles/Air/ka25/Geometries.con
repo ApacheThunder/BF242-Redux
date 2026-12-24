@@ -1,0 +1,112 @@
+renderer.beginGlobalCluster KA25
+
+GeometryTemplate.create StandardMesh KA25_FUS
+GeometryTemplate.file Vehicle/KA25/KA25_FUS
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+GeometryTemplate.setLodDistance 4 100
+GeometryTemplate.setLodDistance 5 100
+
+GeometryTemplate.create StandardMesh KA25_back_wheel
+GeometryTemplate.file Vehicle/KA25/KA25_back_wheel
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh KA25_GLASS
+GeometryTemplate.file Vehicle/KA25/KA25_GLASS
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh KA25_DOOR_GLASS
+GeometryTemplate.file Vehicle/KA25/KA25_DOOR_GLASS
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+
+
+GeometryTemplate.create StandardMesh KA25_DOOR
+GeometryTemplate.file Vehicle/KA25/KA25_DOOR
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh KA25_CAB
+GeometryTemplate.file Vehicle/KA25/KA25_interior
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh KA25_FRONT_WHEEL
+GeometryTemplate.file Vehicle/KA25/KA25_FRONT_WHEEL
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh KA25_UPPER_ROTORS
+GeometryTemplate.file Vehicle/KA25/KA25_UPPER_ROTORS
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+GeometryTemplate.setLodDistance 4 200
+
+GeometryTemplate.create StandardMesh KA25_UPPER_ROTORS_BLUR
+GeometryTemplate.file Vehicle/KA25/KA25_UPPER_ROTORS_BLUR
+GeometryTemplate.alphaLodDistance 750
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+GeometryTemplate.setLodDistance 4 200
+
+GeometryTemplate.create StandardMesh KA25_LOWER_ROTORS
+GeometryTemplate.file Vehicle/KA25/KA25_LOWER_ROTORS
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+GeometryTemplate.setLodDistance 4 200
+
+GeometryTemplate.create StandardMesh KA25_LOWER_ROTORS_BLUR
+GeometryTemplate.file Vehicle/KA25/KA25_LOWER_ROTORS_BLUR
+GeometryTemplate.alphaLodDistance 750
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+GeometryTemplate.setLodDistance 4 200
+
+renderer.endGlobalCluster
+
+GeometryTemplate.create StandardMesh KA25_Skid
+GeometryTemplate.file Vehicle/H-6/H6_Skid
+
+GeometryTemplate.create StandardMesh KA25_LOW
+GeometryTemplate.file Vehicle/KA25/KA25_FUS
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+GeometryTemplate.setLodDistance 4 200
+GeometryTemplate.setLodDistance 5 300
+
+GeometryTemplate.create StandardMesh KA25_WRECK
+GeometryTemplate.file Vehicle/KA25/KA25_WRECK
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 50
+GeometryTemplate.setLodDistance 2 100
+GeometryTemplate.setLodDistance 3 200
+GeometryTemplate.setLodDistance 4 300
+GeometryTemplate.setLodDistance 5 400

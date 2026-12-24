@@ -1,0 +1,62 @@
+#templateLevel HIGH
+
+newPatch
+load @ROOT/Sound/@RTD/BF2/Parachute/parachute_loop.wav
+loop
+stereo
+volume .6
+minDistance 5
+dopplerOff
+priority 8
+
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 150
+	param 250
+	param 1
+	param -1
+endEffect
+	
+#templateLevel MEDIUM
+
+newPatch
+load @ROOT/Sound/@RTD/BF2/Parachute/parachute_loop.wav
+loop
+stereo
+volume .6
+minDistance 5
+dopplerOff
+priority 8
+
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 150
+	param 250
+	param 1
+	param -1
+endEffect
+
+#templateLevel LOW
+
+newPatch
+load @ROOT/Sound/@RTD/BF2/Parachute/parachute_loop.wav
+loop
+stereo
+volume .6
+minDistance 5
+dopplerOff
+priority 8
+
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 150
+	param 250
+	param 1
+	param -1
+endEffect

@@ -1,0 +1,119 @@
+ObjectTemplate.create SimpleObject xp2_highwaybridge_01_bf2
+ObjectTemplate.geometry xp2_highwaybridge_01_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.aiTemplate bridge3AI
+
+ObjectTemplate.create SimpleObject xp2_highwaybridge_02_bf2
+ObjectTemplate.geometry xp2_highwaybridge_02_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.aiTemplate bridge5AI
+
+rem *** Convert to Destructible later ***
+ObjectTemplate.create SimpleObject lrg_stonebridge_bf2
+ObjectTemplate.geometry lrg_stonebridge_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.aiTemplate bridge9AI
+
+ObjectTemplate.create SimpleObject xp2_trainbridge_bf2
+ObjectTemplate.geometry xp2_trainbridge_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.aiTemplate bridge10AI
+
+ObjectTemplate.create SimpleObject xp2_coveredbridge_01_bf2
+ObjectTemplate.geometry xp2_coveredbridge_01_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_metalbridgesupport_bf2
+ObjectTemplate.geometry xp2_metalbridgesupport_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject lrg_stonebridge_head_bf2
+ObjectTemplate.geometry lrg_stonebridge_head_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_trainbridgesupport_bf2
+ObjectTemplate.geometry xp2_trainbridgesupport_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_coveredbridge_01_bf2
+ObjectTemplate.geometry xp2_coveredbridge_01_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_metalbridgesupport_bf2
+ObjectTemplate.geometry xp2_metalbridgesupport_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject lrg_stonebridge_head_bf2
+ObjectTemplate.geometry lrg_stonebridge_head_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_trainbridgesupport_bf2
+ObjectTemplate.geometry xp2_trainbridgesupport_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_interchange_01_bf2
+ObjectTemplate.geometry xp2_interchange_01_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.aiTemplate bridge6AI
+
+
+ObjectTemplate.create SimpleObject xp2_interchange_02_bf2
+ObjectTemplate.geometry xp2_interchange_02_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.aiTemplate bridge7AI
+
+ObjectTemplate.create SimpleObject xp2_interchange_03_bf2
+ObjectTemplate.geometry xp2_interchange_03_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.aiTemplate bridge8AI
+
+
+ObjectTemplate.create SimpleObject highway_bridge_low_head_bf2
+ObjectTemplate.geometry highway_bridge_low_head_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.aiTemplate bridge2AI
+
+ObjectTemplate.create SimpleObject highway_bridge_low_segment_bf2
+ObjectTemplate.geometry highway_bridge_low_segment_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.aiTemplate bridge2AI
+
+ObjectTemplate.create SimpleObject highway_bridge_support_bf2
+ObjectTemplate.geometry highway_bridge_support_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5

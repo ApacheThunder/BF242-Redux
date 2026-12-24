@@ -1,0 +1,5 @@
+NetworkableInfo.createNewInfo US_VehicleDropInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo MEC_VehicleDropInfo
+NetworkableInfo.setPredictionMode PMLinear

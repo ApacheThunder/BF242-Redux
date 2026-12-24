@@ -1,0 +1,188 @@
+
+
+rem *** e_MuzzHeavy ***
+ObjectTemplate.create EffectBundle e_MuzzAKS
+ObjectTemplate.saveInSeparateFile 1
+rem -------------------------------------
+rem ObjectTemplate.addTemplate em_MuzzHeavyAk
+rem ObjectTemplate.addTemplate em_1P_MuzzHeavyak
+
+rem ObjectTemplate.addTemplate Em_MuzzPanz_FlashA
+ObjectTemplate.addTemplate e_MuzzMachineGun
+ObjectTemplate.addTemplate Em_MuzzPanz_FlareA_fp
+ObjectTemplate.setPosition 0/-0.02/0.04
+ObjectTemplate.addTemplate Em_MuzzPanz_FlareA_tp
+ObjectTemplate.setPosition -0.08/-0.02/0.04
+rem ObjectTemplate.addTemplate em_MuzzHeavy_glowak
+ObjectTemplate.addTemplate Em_M16_Smoke2
+ObjectTemplate.setPosition 0.02/0.02/-0.3
+ObjectTemplate.timeToLive CRD_NONE/-1/0/0
+rem -------------------------------------
+
+
+rem *** em_MuzzHeavy ***
+ObjectTemplate.create Emitter em_MuzzHeavyak
+ObjectTemplate.template fx_MuzzHeavyak
+ObjectTemplate.lodDistance 500
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_NONE/10/0/0
+ObjectTemplate.startRotation CRD_UNIFORM/0/180/1
+ObjectTemplate.noPhysics 1
+ObjectTemplate.addChild 1
+ObjectTemplate.showInThirdPerson 1
+
+
+rem *** fx_MuzzHeavyak ***
+ObjectTemplate.create Particle fx_MuzzHeavyak
+ObjectTemplate.geometry MuzzHeavy_m1
+ObjectTemplate.timeToLive CRD_NONE/0.07/0/0
+ObjectTemplate.gravityModifier CRD_NONE/0/0/0
+ObjectTemplate.sizeOverTime 0/0.12009|100/9.40001
+
+rem *** em_MuzzHeavy_glowak ***
+ObjectTemplate.create Emitter em_MuzzHeavy_glowak
+ObjectTemplate.template fx_MuzzHeavy_glowak
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.relativePositionInDof CRD_NONE/0.2/0/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+ObjectTemplate.showInThirdPerson 1
+
+
+rem *** fx_MuzzHeavy_glowak ***
+ObjectTemplate.create SpriteParticle fx_MuzzHeavy_glowak
+ObjectTemplate.timeToLive CRD_NONE/0.07/0.07/0
+ObjectTemplate.size CRD_NONE/0.43/0/0
+ObjectTemplate.gravityModifier CRD_NONE/0/0/0
+ObjectTemplate.texture e_fire4
+ObjectTemplate.initRotation CRD_NONE/1/0/0
+ObjectTemplate.destBlendMode BMOne
+ObjectTemplate.colorRGBAOverTime 0/255/255/128/255|77/255/157/29/172|100/255/128/0/65
+
+rem *** em_1P_MuzzHeavyak ***
+ObjectTemplate.create Emitter em_1P_MuzzHeavyak
+ObjectTemplate.template FX_1P_MuzzHeavyak
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_NONE/10/0/0
+ObjectTemplate.startRotation CRD_UNIFORM/0/180/1
+ObjectTemplate.noPhysics 1
+ObjectTemplate.showInFirstPerson 1
+
+
+rem *** FX_1P_MuzzHeavyak ***
+ObjectTemplate.create SpriteParticle FX_1P_MuzzHeavyak
+ObjectTemplate.timeToLive CRD_UNIFORM/0.03/0.05/0
+ObjectTemplate.size CRD_NONE/0.18/0/0
+ObjectTemplate.texture e_MuzzAssult_o
+ObjectTemplate.initRotation CRD_UNIFORM/1/180/1
+ObjectTemplate.destBlendMode BMOne
+rem ObjectTemplate.sizeOverTime 0/0.12009|100/9.40001
+
+
+rem *** Em_MuzzHeavy_smoke ***
+ObjectTemplate.create Emitter Em_MuzzHeavy_smoke
+ObjectTemplate.template FX_MuzzHeavy_smoke
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/0/0.4/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+
+
+rem *** FX_MuzzHeavy_smoke ***
+ObjectTemplate.create SpriteParticle FX_MuzzHeavy_smoke
+ObjectTemplate.timeToLive CRD_UNIFORM/0.5/0.5/0
+ObjectTemplate.gravityModifier CRD_NONE/-0.2/0/0
+ObjectTemplate.drag CRD_NONE/0.2/0/0
+ObjectTemplate.sizeOverTime 0/0.039995|100/0.47
+ObjectTemplate.gravityModifierOverTime 0/0|100/0.990005
+ObjectTemplate.texture e_muzs1_I
+ObjectTemplate.initRotation CRD_NONE/1/180/1
+ObjectTemplate.XYSizeRatio CRD_NORMAL/1.4/0/0
+ObjectTemplate.rotationSpeed CRD_UNIFORM/15/75/1
+ObjectTemplate.rotationSpeedOverTime 0/0.100009|100/1
+ObjectTemplate.colorRGBAOverTime 0/192/192/192/204|87/33/33/33/51|100/0/0/0/0
+
+rem ***************************************************************************
+
+
+rem *** Em_MuzzPanz_FlareA_fp ***
+ObjectTemplate.create Emitter Em_MuzzPanz_FlareA_fp
+ObjectTemplate.template Fx_MuzzPanz_FlareA_fp
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 800
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+rem ObjectTemplate.intensity CRD_NONE/80/0/0
+ObjectTemplate.intensity CRD_UNIFORM/5/40/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/6/0/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+ObjectTemplate.addChild 1
+ObjectTemplate.showInFirstPerson 1
+
+
+rem *** Fx_MuzzPanz_FlareA_fp ***
+ObjectTemplate.create SpriteParticle Fx_MuzzPanz_FlareA_fp
+ObjectTemplate.timeToLive CRD_NONE/0.08/0.13/0
+ObjectTemplate.gravityModifier CRD_NONE/0/0/0
+ObjectTemplate.size CRD_UNIFORM/0.2/0.65/0
+ObjectTemplate.sizeOverTime 0/0.479995|9/0.8|28/0.380001|100/0.080004
+ObjectTemplate.texture e_muz1_I
+ObjectTemplate.initRotation CRD_UNIFORM/1/180/1
+ObjectTemplate.destBlendMode BMOne
+ObjectTemplate.XYSizeRatioOverTime 0/1|100/1
+ObjectTemplate.colorRGBAOverTime 0/255/205/108/205|1/255/30/54/250|53/168/0/0/119|60/100/0/0/101|100/0/0/0/0
+
+rem *** Em_MuzzPanz_FlareA_tp ***
+ObjectTemplate.create Emitter Em_MuzzPanz_FlareA_tp
+ObjectTemplate.template Fx_MuzzPanz_FlareA_tp
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 800
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+rem ObjectTemplate.intensity CRD_NONE/120/0/0
+ObjectTemplate.intensity CRD_UNIFORM/5/80/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/6/0/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+ObjectTemplate.addChild 1
+ObjectTemplate.showInThirdPerson 1
+
+
+rem *** Fx_MuzzPanz_FlareA_tp ***
+ObjectTemplate.create SpriteParticle Fx_MuzzPanz_FlareA_tp
+ObjectTemplate.timeToLive CRD_NONE/0.08/0.13/0
+ObjectTemplate.gravityModifier CRD_NONE/0/0/0
+ObjectTemplate.size CRD_UNIFORM/0.3/0.8/0
+ObjectTemplate.sizeOverTime 0/0.479995|9/0.8|28/0.380001|100/0.080004
+ObjectTemplate.texture e_muz1_I
+ObjectTemplate.initRotation CRD_UNIFORM/1/180/1
+ObjectTemplate.destBlendMode BMOne
+ObjectTemplate.XYSizeRatioOverTime 0/1|100/1
+ObjectTemplate.colorRGBAOverTime 0/255/205/108/205|1/255/30/54/250|53/168/0/0/119|60/100/0/0/101|100/0/0/0/0
+
+
+rem *** Em_MuzzPanz_FlashA ***
+ObjectTemplate.create Emitter Em_MuzzPanz_FlashA
+ObjectTemplate.template Fx_MuzzPanz_FlashA
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 800
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_NONE/10/0/0
+ObjectTemplate.positionalSpeedInDof CRD_NONE/1/0/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+ObjectTemplate.addChild 1
+
+
+rem *** Fx_MuzzPanz_FlashA ***
+ObjectTemplate.create SpriteParticle Fx_MuzzPanz_FlashA
+ObjectTemplate.timeToLive CRD_NONE/0.02/0.03/0
+ObjectTemplate.size CRD_UNIFORM/0.3/0.6/0
+ObjectTemplate.gravityModifier CRD_NONE/0/0/0
+ObjectTemplate.sizeOverTime 0/0.200018|30/0.659993|100/6.1e-005
+ObjectTemplate.texture e_muz2_I
+ObjectTemplate.initRotation CRD_NONE/1/180/1
+ObjectTemplate.destBlendMode BMOne
+ObjectTemplate.rotationSpeed CRD_NONE/0/0/0
+ObjectTemplate.colorRGBAOverTime 0/255/255/255/204|67/255/205/169/67|100/255/155/128/0

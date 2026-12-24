@@ -1,0 +1,6 @@
+GeometryTemplate.create StandardMesh Rocket_AT2
+GeometryTemplate.file Weapon/Rocket_AT2/AT2
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 25
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100

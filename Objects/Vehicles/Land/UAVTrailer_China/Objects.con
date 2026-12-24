@@ -1,0 +1,257 @@
+Rem **************************
+rem *** China Command Truck ***
+rem *** *********************
+rem *** 
+rem ----------------------------------------
+rem ObjectTemplate.create PlayerControlObject China_CommandVehicle
+ObjectTemplate.create PlayerControlObject aircontroltower_chi
+ObjectTemplate.setNetworkableInfo ChinaCVBodyInfo
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.cullRadiusScale 10
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.explosionRadius 8
+ObjectTemplate.explosionDamage 5
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.hasArmor 1
+ObjectTemplate.hitpoints 4500
+ObjectTemplate.Maxhitpoints 4500
+ObjectTemplate.material 54
+ObjectTemplate.criticalDamage 100
+ObjectTemplate.explosionForceMod 5
+ObjectTemplate.hpLostWhileCriticalDamage 1
+ObjectTemplate.addArmorEffect 60 e_KatyushaDamage 0/0.1/0
+ObjectTemplate.addArmorEffect 6 e_KatyushaFire 0/0.1/0
+ObjectTemplate.addArmorEffect 0 e_ExplGas 0/0/0
+ObjectTemplate.addArmorEffect 0 e_scrapmetal 0/0/0
+ObjectTemplate.addArmorEffect -1 WaterWaterExplosion 0/0/0
+ObjectTemplate.timetoliveafterdeath 40
+ObjectTemplate.fadeAtTimeToLiveAfterDeath 0
+ObjectTemplate.aiTemplate ChinaCommanderTruck
+ObjectTemplate.sonarPos 1
+rem -------------------------------------
+ObjectTemplate.addTemplate lodChinaCV
+rem -------------------------------------
+ObjectTemplate.loadSoundScript ../UAVTrailer_US/Sounds/CommandRadio.ssc
+rem -------------------------------------
+ObjectTemplate.setSoldierExitLocation 0/1.6/1.35 180/0/0
+ObjectTemplate.altSoldierExitLocation 0/1.6/-2
+ObjectTemplate.GUIIndex 20
+ObjectTemplate.setVehicleIcon "Vehicle/command.tga"
+ObjectTemplate.setMinimapIcon "Minimap/mini_Commander_small.dds"
+ObjectTemplate.setVehicleIconPos 1/2
+ObjectTemplate.setNumberOfWeaponIcons 2
+ObjectTemplate.setPrimaryAmmoIcon "Ammo/icon_deploy_UAV.dds"
+ObjectTemplate.setPrimaryAmmoBar ABReloadBarOnly
+ObjectTemplate.setSecondaryAmmoIcon "Ammo/icon_deploy_UAV.dds"
+ObjectTemplate.setSecondaryAmmoBar ABReloadBarOnly
+ObjectTemplate.setCrossHairType CHTIcon
+ObjectTemplate.setVehicleCategory VCLand
+ObjectTemplate.setVehicleType VTATGun
+ObjectTemplate.setToolTipType TTATGun
+rem ----------------------------------------
+ObjectTemplate.addTemplate CommanderAmbience
+ObjectTemplate.setPosition 0/1.6/0
+rem ----------------------------------------
+if v_arg1 == host
+ObjectTemplate.addTemplate UAVTrailerShadow
+endIf
+
+
+
+rem *** lodChinaCV ***
+ObjectTemplate.create LodObject lodChinaCV
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate ChinaCVComplex
+ObjectTemplate.addTemplate ChinaCVSimple
+ObjectTemplate.addTemplate ChinaCVWreck
+rem -------------------------------------
+ObjectTemplate.lodSelector ChinaCVLodSelector
+
+rem *** ChinaCVComplex ***
+ObjectTemplate.create Bundle ChinaCVComplex
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem ObjectTemplate.geometry ChinaCV_vehicle_m1
+ObjectTemplate.geometry UAVTrailer_CHI_m1
+rem ----------------------------------------
+ObjectTemplate.addTemplate RadarTowerRadarFacility
+ObjectTemplate.setPosition 0/15.0/0
+rem ----------------------------------------
+rem ObjectTemplate.addTemplate lodChinaCVCockpit
+rem ObjectTemplate.addTemplate ChinaCVExterior2
+ObjectTemplate.addTemplate ChinaCV_Entry
+ObjectTemplate.setPosition 0/-0.5/2.8
+ObjectTemplate.addTemplate ChinaCV_CommandTurret
+ObjectTemplate.setPosition 0/1.6/0
+ObjectTemplate.addTemplate ChinaCV_UAVLaunch
+ObjectTemplate.addTemplate ChinaCV_SupplyUAVLaunch
+ObjectTemplate.addTemplate ChinaCV_ArtilleryPCO
+ObjectTemplate.setPosition 0/1.23/-0.46
+ObjectTemplate.addTemplate CHNCVPCO1
+
+
+rem *** ChinaCV_Entry ***
+ObjectTemplate.create EntryPoint ChinaCV_Entry
+ObjectTemplate.setEntryRadius 3.5
+
+
+rem *** ChinaCV_commandturret ***
+ObjectTemplate.create RotationalBundle ChinaCV_CommandTurret
+ObjectTemplate.setNetworkableInfo ChinaCVTurretInfo
+rem ------------------------------------
+ObjectTemplate.addTemplate ChinaCV_Camera
+rem -------------------------------------
+ObjectTemplate.setMaxSpeed 90/0/0
+ObjectTemplate.setAcceleration 1000/0/0
+ObjectTemplate.setInputToYaw c_PIMouseLookX
+
+rem *** ChinaCV_Camera ***
+ObjectTemplate.create Camera ChinaCV_Camera
+ObjectTemplate.setMinRotation 0/-45/0
+ObjectTemplate.setMaxRotation 0/25/0
+ObjectTemplate.setMaxSpeed 0/90/0
+ObjectTemplate.setAcceleration 0/1000/0
+ObjectTemplate.setInputToPitch c_PIMouseLookY
+
+rem *** ArtilleryPCO ***
+ObjectTemplate.create PlayerControlObject ChinaCV_ArtilleryPCO
+ObjectTemplate.setNetworkableInfo ChinaCVBodyInfo
+ObjectTemplate.aiTemplate ChinaVRWS
+rem -------------------------------------
+rem *** don't adjust this postion!!!!!
+ObjectTemplate.addTemplate ChinaFXHowitzerBundle
+ObjectTemplate.setPosition -0.511/-2.130/-0.135
+rem -------------------------------------
+ObjectTemplate.addTemplate ChinaCVArtilleryBase
+ObjectTemplate.setPosition 0.0/130.0/50.0
+ObjectTemplate.addTemplate ChinaCV_Entry
+ObjectTemplate.setPosition 1/-1.2/-0.25
+rem -------------------------------------
+ObjectTemplate.setSoldierExitLocation 0/0/3 0/0/0
+ObjectTemplate.altSoldierExitLocation 0/0/-3
+ObjectTemplate.GUIIndex 107
+ObjectTemplate.setVehicleIcon "Vehicle/command.tga"
+ObjectTemplate.setVehicleIconPos 37/2
+ObjectTemplate.setNumberOfWeaponIcons 1
+ObjectTemplate.setPrimaryAmmoIcon "Ammo/Icon_howitz.tga"
+ObjectTemplate.setPrimaryAmmoBar ABReloadBarOnly
+ObjectTemplate.setCrossHairType CHTIcon
+Objecttemplate.setCrossHairIcon "HUD/ArtilleryHud.tga"
+ObjectTemplate.setVehicleCategory VCLand
+ObjectTemplate.setVehicleType VTATGun
+ObjectTemplate.setToolTipType TTATGun
+ObjectTemplate.artPos 1
+ObjectTemplate.DirBarXScale 25
+ObjectTemplate.DirBarYScaleAbove 85
+ObjectTemplate.DirBarYScaleBelow 0
+ObjectTemplate.DirBarYScaleMin -90
+ObjectTemplate.DirBarYScaleMax -5
+ObjectTemplate.hasRestrictedExit 1
+
+rem *** Weapon Drop ***
+ObjectTemplate.create PlayerControlObject CHNCVPCO1
+ObjectTemplate.setNetworkableInfo ChinaCVBodyInfo
+rem -------------------------------------
+rem *** removed to prevent bots from accidently entering it as this has no AI template ***
+rem ObjectTemplate.addTemplate ChinaCV_Entry
+rem ObjectTemplate.setPosition -0.614/0/-2.5
+ObjectTemplate.addTemplate ChinaCV_Camera
+ObjectTemplate.setPosition 0.4/1.4/0
+ObjectTemplate.setRotation 90/0/0
+ObjectTemplate.addTemplate ChinaCVSquadWeaponBundle
+rem -------------------------------------
+ObjectTemplate.setSoldierExitLocation 0/1.6/1.35 180/0/0
+ObjectTemplate.altSoldierExitLocation 0/1.6/-2
+ObjectTemplate.GUIIndex 53
+ObjectTemplate.setVehicleIcon "Vehicle/command.tga"
+ObjectTemplate.setVehicleIconPos 59/2
+ObjectTemplate.setNumberOfWeaponIcons 2
+ObjectTemplate.setPrimaryAmmoBar ABReloadBarOnly
+ObjectTemplate.setSecondaryAmmoBar ABReloadBarOnly
+ObjectTemplate.setCrossHairType CHTNone
+ObjectTemplate.setVehicleCategory VCLand
+ObjectTemplate.setVehicleType VTAPC
+ObjectTemplate.setToolTipType TTAPC
+ObjectTemplate.hasRestrictedExit 1
+
+rem *** USCVArtilleryBase ***
+ObjectTemplate.create RotationalBundle ChinaCVArtilleryBase
+ObjectTemplate.setNetworkableInfo ChinaCVTurretInfo
+rem -------------------------------------
+ObjectTemplate.addTemplate ChinaCVArtilleryPitch
+ObjectTemplate.setRotation 0/40/0
+rem -------------------------------------
+ObjectTemplate.setMaxSpeed 35/0/0
+ObjectTemplate.setAcceleration 1000/0/0
+ObjectTemplate.setInputToYaw c_PIMouseLookX
+
+
+rem *** ChinaCVArtilleryPitch
+ObjectTemplate.create RotationalBundle ChinaCVArtilleryPitch
+ObjectTemplate.setNetworkableInfo ChinaCVGunInfo
+rem -------------------------------------
+ObjectTemplate.addTemplate ChinaCVArtilleryCannon
+rem ObjectTemplate.setPosition 0/0/-10
+ObjectTemplate.addTemplate ChinaCVArtillery_Camera
+ObjectTemplate.setPosition 0/0/0
+rem ObjectTemplate.addTemplate lodUSCVArtillery_Cockpit
+rem ObjectTemplate.setPosition 0/0/0.3
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/-45/0
+ObjectTemplate.setMaxRotation 0/50/0
+ObjectTemplate.setMaxSpeed 0/45/0
+ObjectTemplate.setAcceleration 0/1000/0
+ObjectTemplate.setInputToPitch c_PIMouseLookY
+
+rem *** ChinaCVCamera ***
+ObjectTemplate.create Camera ChinaCVArtillery_Camera
+ObjectTemplate.setMaxSpeed 0/0/0
+ObjectTemplate.setAcceleration 0/0/0
+ObjectTemplate.setInputToYaw c_PIMouseLookX
+ObjectTemplate.setInputToPitch c_PIMouseLookY
+ObjectTemplate.CVMExternTrace 1
+
+
+ObjectTemplate.create Bundle ChinaFXHowitzerBundle
+rem ** adjust each guns world position from here!!!*****
+rem *** Addtemplated stuff remmed out. Each map will use active command to add them instead! ***
+rem ---------------------------------------------------
+rem ObjectTemplate.addTemplate 2a65DummyHowitzer
+rem ObjectTemplate.setPosition -10/0/0
+rem ObjectTemplate.addTemplate 2a65DummyHowitzer
+rem ObjectTemplate.setPosition 10/0/0
+rem ---------------------------------------------------
+
+ObjectTemplate.create Bundle ChinaCVSquadWeaponBundle
+rem ** adjust Squad kits spawned
+rem ---------------------------------------------------
+rem ObjectTemplate.addTemplate CHN_Armory_SA80
+ObjectTemplate.addTemplate CHNCV_SA80_Dropper
+ObjectTemplate.setPosition -3.11/-0.384/0
+ObjectTemplate.setRotation -90/0/0
+rem ObjectTemplate.addTemplate CHN_Armory_RG6
+ObjectTemplate.addTemplate CHNCV_RG6_Dropper
+ObjectTemplate.setPosition 3.11/-0.384/0
+ObjectTemplate.setRotation -90/0/0
+
+rem *** ChinaCVSimple ***
+ObjectTemplate.create SimpleObject ChinaCVSimple
+rem ObjectTemplate.geometry ChinaCV_vehicle_m1
+ObjectTemplate.geometry UAVTrailer_CHI_m1
+
+rem *** ChinaCVWreck ***
+ObjectTemplate.create Bundle ChinaCVWreck
+rem ObjectTemplate.geometry ChinaCV_vehicle_m1
+ObjectTemplate.geometry UAVTrailer_CHI_w_m1
+rem -----------------------------------------
+ObjectTemplate.addTemplate e_ExFumeFact
+ObjectTemplate.setPosition 0/-1.3/0
+ObjectTemplate.startOneffects 1
+
+rem *** ChinaCVLodSelector ***
+LodSelectorTemplate.create DistCompareSelector2 ChinaCVLodSelector
+LodSelectorTemplate.hasDestroyedLod 1
+LodSelectorTemplate.addLodDistance 400

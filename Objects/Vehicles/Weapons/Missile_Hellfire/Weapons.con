@@ -1,0 +1,58 @@
+rem ******************************************
+rem - BF242
+rem - Missile_Hellfire
+rem - Not really rockets anymore
+rem - 
+rem ******************************************
+
+rem *** HellfireDummy ***
+ObjectTemplate.create SimpleObject HellfireDummy
+ObjectTemplate.geometry Rocket_hellfire
+
+ObjectTemplate.create Projectile USHellfireRocket 
+ObjectTemplate.geometry Rocket_hellfire
+ObjectTemplate.timeToLive CRD_NONE/8/0/0
+ObjectTemplate.timeOnEndEffect 0.5
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.gravityModifier 0
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.invisibleAtEndEffect 1
+ObjectTemplate.damageType 1
+ObjectTemplate.material 418
+ObjectTemplate.material2 417
+ObjectTemplate.radius 14
+ObjectTemplate.ForceOnExplosion 22
+ObjectTemplate.loadSoundScript Sounds/hellfire_rkt.ssc
+ObjectTemplate.addTemplate e_Hellfire
+
+ObjectTemplate.create Projectile HeliHellfireMissile 
+ObjectTemplate.geometry Rocket_hellfire
+ObjectTemplate.timeToLive CRD_NONE/8/0/0
+ObjectTemplate.timeOnEndEffect 0.5
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.gravityModifier 0
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.invisibleAtEndEffect 1
+ObjectTemplate.damageType 1
+ObjectTemplate.material 418
+ObjectTemplate.material2 417
+ObjectTemplate.radius 15
+ObjectTemplate.ForceOnExplosion 22
+ObjectTemplate.loadSoundScript Sounds/hellfire_rkt.ssc
+ObjectTemplate.addTemplate e_Hellfire
+
+ObjectTemplate.create Projectile HellfireRocket
+ObjectTemplate.geometry Rocket_hellfire
+ObjectTemplate.timeToLive CRD_NONE/8/0/0
+ObjectTemplate.timeOnEndEffect 0.5
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.gravityModifier 0
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.invisibleAtEndEffect 1
+ObjectTemplate.damageType 1
+ObjectTemplate.material 418
+ObjectTemplate.material2 417
+ObjectTemplate.radius 15
+ObjectTemplate.ForceOnExplosion 22
+ObjectTemplate.loadSoundScript Sounds/hellfire_rkt.ssc
+ObjectTemplate.addTemplate e_Hellfire

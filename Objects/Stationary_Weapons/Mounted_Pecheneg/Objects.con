@@ -1,0 +1,87 @@
+rem *** Mounted_Pecheneg ***
+ObjectTemplate.create FireArms Mounted_Pecheneg
+ObjectTemplate.setnetworkableInfo Mounted_Pecheneg_Info
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.geometry Pecheneg_Mounted_m1
+ObjectTemplate.aiTemplate PechngAI
+ObjectTemplate.loadSoundScript ../PKM/Sounds/PKM.ssc
+rem ---------------------------------------
+ObjectTemplate.addTemplate e_Muzz_LMG
+ObjectTemplate.startoneffects 1
+ObjectTemplate.setPosition 0/0.04/0.40
+ObjectTemplate.setRotation 0/0/0
+ObjectTemplate.addTemplate e_Shell792mm
+ObjectTemplate.startoneffects 1
+ObjectTemplate.setPosition 0/0.05/-0.5
+ObjectTemplate.setRotation -180/0/-45
+rem ---------------------------------------
+ObjectTemplate.projectileTemplate 762x54_Projectile
+ObjectTemplate.setTracerTemplate 762x54_Tracer_Projectile CRD_NONE/4/0/0
+ObjectTemplate.projectilePosition 0/0/1
+ObjectTemplate.magSize 200
+ObjectTemplate.numOfMag 99
+ObjectTemplate.magType 0
+ObjectTemplate.reloadtime 5
+ObjectTemplate.recoilSpeed 50.0
+ObjectTemplate.roundOfFire 15
+ObjectTemplate.autoReload 1
+ObjectTemplate.fireInCameraDof 1
+ObjectTemplate.heatAddWhenFire 0.025
+ObjectTemplate.coolDownPerSec 0.3
+ObjectTemplate.timeDelayOnOverHeat 1
+ObjectTemplate.velocity 800
+
+Rem *** Deviation Begin *****
+
+ObjectTemplate.setFireDev 0.45 0.5 0.08
+ObjectTemplate.setMinDev 0.45
+
+ObjectTemplate.addSkeletonIK Bip01_R_Hand 0.03/-0.05/-0.45 -30/80/90
+ObjectTemplate.addSkeletonIK Bip01_L_Hand -0.035/0.0/-0.4 0/-160/-90
+
+
+
+
+
+Rem *** Side Mounted Pecheneg ***
+
+
+rem *** Side_Mounted_Pecheneg ***
+ObjectTemplate.create FireArms Side_Mounted_Pecheneg
+ObjectTemplate.setnetworkableInfo Mounted_Pecheneg_Info
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.geometry ve_7x62_barrel_m1
+ObjectTemplate.aiTemplate PechngAI
+ObjectTemplate.loadSoundScript ../PKM/Sounds/PKM.ssc
+rem --------------------------------------
+ObjectTemplate.addTemplate e_Muzz_LMG
+ObjectTemplate.startoneffects 1
+ObjectTemplate.setPosition 0/0/.6
+rem --------------------------------------
+ObjectTemplate.projectileTemplate 762x54_Projectile
+ObjectTemplate.setTracerTemplate 762x54_Tracer_Projectile CRD_NONE/4/0/0
+ObjectTemplate.projectilePosition 0/0/0
+ObjectTemplate.magSize 200
+ObjectTemplate.numOfMag 99
+ObjectTemplate.magType 0
+ObjectTemplate.recoilSpeed 35.0
+ObjectTemplate.recoilSize 1
+ObjectTemplate.reloadtime 5
+ObjectTemplate.roundOfFire 15
+ObjectTemplate.autoReload 1
+ObjectTemplate.fireInCameraDof 1
+ObjectTemplate.velocity 800
+
+Rem *** Deviation Begin *****
+
+ObjectTemplate.setFireDev 0.45 0.5 0.08
+ObjectTemplate.setMinDev 0.45
+
+Rem *** Deviation  End *****
+
+ObjectTemplate.fireInCameraDof 1
+objectTemplate.heatAddWhenFire 0.0238
+objectTemplate.coolDownPerSec 0.27
+objectTemplate.timeDelayOnOverHeat 1
+ObjectTemplate.setInputFire c_PIFire
+

@@ -1,0 +1,39 @@
+rem 2/5/04 Highway changed bullet whiz sounds for heavy bullets
+
+ObjectTemplate.create Projectile Tracer_Projectile
+ObjectTemplate.geometry TLight_m1
+ObjectTemplate.timeToLive CRD_NONE/3/0/0
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.gravityModifier 0.0
+ObjectTemplate.hasStartEffect 0
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.hasOnTimeEffect 0
+ObjectTemplate.invisibleAtEndEffect 1
+ObjectTemplate.dieAfterColl 1
+ObjectTemplate.stopAtEndEffect 1
+ObjectTemplate.material 225
+ObjectTemplate.tracerScaler 50
+ObjectTemplate.invisible 0
+ObjectTemplate.loadSoundScript ..\..\Common\Sounds/Projectile.ssc
+
+ObjectTemplate.create Projectile Minigun_Tracer_Projectile
+ObjectTemplate.geometry glow_tracer
+ObjectTemplate.timeToLive CRD_NONE/5/0/0
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.gravityModifier 0.0
+ObjectTemplate.hasStartEffect 0
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.hasOnTimeEffect 0
+ObjectTemplate.invisibleAtEndEffect 1
+ObjectTemplate.dieAfterColl 1
+ObjectTemplate.stopAtEndEffect 1
+ObjectTemplate.material 505
+ObjectTemplate.invisible 0
+ObjectTemplate.tracerScaler 50
+ObjectTemplate.loadSoundScript ..\..\Common\Sounds/Projectile_heavy.ssc
+
+
+ObjectTemplate.create SimpleObject MG_tripod
+ObjectTemplate.geometry tripod_m1
+
+

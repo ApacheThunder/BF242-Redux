@@ -1,0 +1,40 @@
+ObjectTemplate.create Projectile AxisAmmobagProjectile
+rem ObjectTemplate.networkableInfo ProjectileInfo
+ObjectTemplate.geometry Ammobag_m1
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.setHasMobilePhysics 1
+ObjectTemplate.setHasCollisionPhysics 1
+ObjectTemplate.setHasResponsePhysics 1
+ObjectTemplate.setHasPointPhysics 0
+ObjectTemplate.hasCollisionEffect 0
+ObjectTemplate.invisibleAtEndEffect 1
+ObjectTemplate.detonateOnWaterCollision 1
+ObjectTemplate.hasArmor 1
+ObjectTemplate.hitPoints 60
+ObjectTemplate.maxHitPoints 60
+ObjectTemplate.explosionDamage 0
+ObjectTemplate.timeToLive CRD_NONE/120/0/0
+ObjectTemplate.dieAfterColl 0
+ObjectTemplate.radius 0
+ObjectTemplate.ForceOnExplosion 0
+ObjectTemplate.DamageType 1
+ObjectTemplate.hasOnTimeEffect 1
+ObjectTemplate.mass 300
+ObjectTemplate.material 60
+ObjectTemplate.damageType 0
+ObjectTemplate.noFFSound 1
+ObjectTemplate.isSticky 1
+rem -------------------------------------
+ObjectTemplate.addTemplate AxisAmmobag_SupplyDepot
+
+ObjectTemplate.create SupplyDepot AxisAmmobag_SupplyDepot
+ObjectTemplate.radius 3
+ObjectTemplate.team 1
+ObjectTemplate.setHealth -1 0.0 0
+ObjectTemplate.addAmmoType 1 -1 15 0
+ObjectTemplate.addAmmoType 2 -1 1.2 0
+ObjectTemplate.addAmmoType 3 -1 1.2 0
+ObjectTemplate.addAmmoType 4 -1 0.6 0
+ObjectTemplate.workOnVehicles 0
+ObjectTemplate.workOnSoldiers 1
+ObjectTemplate.loadSoundScript ../../../Common/Sounds/SupplyDepot.ssc

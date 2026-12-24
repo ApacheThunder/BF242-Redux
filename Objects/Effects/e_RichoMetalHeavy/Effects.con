@@ -1,0 +1,39 @@
+
+
+rem *** e_RichoMetalHeavy ***
+ObjectTemplate.create EffectBundle e_RichoMetalHeavy
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.loadSoundScript Sounds/richometal.ssc
+rem -------------------------------------
+ObjectTemplate.addTemplate Em_richoMetalBase
+ObjectTemplate.addTemplate Em_richoMetal_Smoke
+ObjectTemplate.addTemplate Em_richoMetal_Glint1
+ObjectTemplate.addTemplate Em_Expl_sparks_metal
+ObjectTemplate.addTemplate Em_RichoBaseHeavy
+ObjectTemplate.setRotation 45/0/0.02
+ObjectTemplate.setStartOnEffects 1
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+rem -------------------------------------
+
+rem *** Em_Expl_sparks_metal ***
+ObjectTemplate.create Emitter Em_Expl_sparks_metal
+ObjectTemplate.template Fx_Expl_sparks_metal
+ObjectTemplate.lodDistance 900
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_UNIFORM/20/40/0
+ObjectTemplate.relativePositionInDof CRD_NONE/0/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/0/0/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/0.3/1/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/0.5/0.9/0
+ObjectTemplate.startRotation CRD_UNIFORM/1/180/0
+rem *** Fx_Expl_sparks_metal ***
+ObjectTemplate.create SpriteParticle Fx_Expl_sparks_metal
+ObjectTemplate.timeToLive CRD_NONE/0.3/0.55/0
+ObjectTemplate.size CRD_UNIFORM/0.5/0.8/0
+ObjectTemplate.gravityModifier CRD_NONE/0.5/0/0
+ObjectTemplate.sizeOverTime 0/0.040175|100/0.65
+ObjectTemplate.texture e_DirtAni03
+ObjectTemplate.initRotation CRD_UNIFORM/1/180/1
+ObjectTemplate.destBlendMode BMOne
+ObjectTemplate.rotationSpeed CRD_UNIFORM/1/30/1
+ObjectTemplate.colorRGBAOverTime 0/255/255/255/255|67/255/255/228/184|100/255/258/194/10

@@ -1,0 +1,26 @@
+rem *** e_ExplGranade_40mm ***
+ObjectTemplate.create EffectBundle e_ExplGranade_40mm
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.loadSoundScript Sounds/ExplGranade_40mm.ssc
+rem -------------------------------------
+ObjectTemplate.addTemplate Em_ExplGranade_flash
+ObjectTemplate.addTemplate Em_ExplGranade_Cloud
+ObjectTemplate.addTemplate Em_ExplGranade_Smoke
+ObjectTemplate.timeToLive CRD_NONE/1.8/0/0
+ObjectTemplate.addTemplate Em_ExplGranade_Smoke3
+ObjectTemplate.setRotation 90/0/0
+ObjectTemplate.addTemplate Em_ExplGranade_Smoke3
+ObjectTemplate.setRotation 180/0/0
+ObjectTemplate.addTemplate Em_ExplGranade_Smoke3
+ObjectTemplate.setRotation 20/0/0
+rem -------------------------------------
+
+ObjectTemplate.create EffectBundle GranadeExplDry_40mm
+ObjectTemplate.addTemplate e_explGranade_40mm
+ObjectTemplate.addTemplate em_DryDirtSmoke
+ObjectTemplate.timeToLive CRD_NONE/1.8/0/0
+
+ObjectTemplate.create EffectBundle GranadeExplDirt_40mm
+ObjectTemplate.addTemplate e_ExplGranade_40mm
+ObjectTemplate.addTemplate em_ExplGranade_Dirt
+ObjectTemplate.timeToLive CRD_NONE/1.8/0/0

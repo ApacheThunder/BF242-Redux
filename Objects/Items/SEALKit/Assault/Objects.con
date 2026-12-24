@@ -1,0 +1,36 @@
+ObjectTemplate.create Kit SEAL_Assault
+ObjectTemplate.setType Assault
+ObjectTemplate.setKitTeam 2
+
+ObjectTemplate.geometry BF2_US_Kit4
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.setHasCollisionPhysics 1
+ObjectTemplate.networkableInfo KitInfo
+ObjectTemplate.addTemplate Seal_Helmet
+ObjectTemplate.addTemplate US_Assault_Backpack
+ObjectTemplate.addTemplate US_Hip_Pack
+
+ObjectTemplate.setHealthBarIcon "Ingame/Bars/empty.tga"
+ObjectTemplate.setHealthBarFullIcon "Ingame/Bars/longHealthSprintBar.tga"
+
+ObjectTemplate.addWeaponIcon "Weapon/KNI_KNIFE.tga"
+ObjectTemplate.addWeaponIcon "Weapon/USPIS_92FS.tga"
+ObjectTemplate.addWeaponIcon "Weapon/USRIF_M203.tga"
+ObjectTemplate.addWeaponIcon "Weapon/USRGL_M203.tga"
+ObjectTemplate.addWeaponIcon "Weapon/Simrad.tga"
+ObjectTemplate.addWeaponIcon "Weapon/HGR_Smoke.tga"
+ObjectTemplate.addWeaponIcon "Weapon/SupplyDrop.tga"
+
+ObjectTemplate.setKitIcon 0 "kits/Icon_US_Assault_selected.tga"
+ObjectTemplate.setKitName 0 "RESPAWN_ASSAULT"
+ObjectTemplate.setKitActiveName 0 "RESPAWN_ALLIED_USMC"
+
+ObjectTemplate.addTemplate M16
+ObjectTemplate.addTemplate M203
+ObjectTemplate.addTemplate M9_beretta
+ObjectTemplate.addTemplate KnifeAllies
+ObjectTemplate.addTemplate binoculars
+ObjectTemplate.addTemplate SmokeGrenade
+ObjectTemplate.addTemplate RequestSupplyDrop
+
+ObjectTemplate.aitemplate Assault

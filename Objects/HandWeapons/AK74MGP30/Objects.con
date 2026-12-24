@@ -1,0 +1,97 @@
+ObjectTemplate.create HandFireArms Ak74MGP30
+ObjectTemplate.itemIndex 4
+ObjectTemplate.networkableInfo HandFireArmsInfo
+ObjectTemplate.projectileTemplate M203Projectile
+rem ObjectTemplate.setTracerTemplate Tracer_Projectile CRD_UNIFORM/2/4/0
+ObjectTemplate.projectilePosition 0/0/0
+ObjectTemplate.magSize 1
+ObjectTemplate.numOfMag 6
+ObjectTemplate.magType 0
+ObjectTemplate.reloadtime 4.8
+ObjectTemplate.roundOfFire 1
+ObjectTemplate.FireOnce 1
+objectTemplate.aiTemplate AK74MGP30AI
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.zoomFov 0.5
+ObjectTemplate.altFireOnce 1
+ObjectTemplate.soldierZoomFov 0.6 
+ObjectTemplate.soldierZoomPosition -0.04/-0.01/0
+ObjectTemplate.soldierCameraPosition -0.02/-0.04/0.03
+ObjectTemplate.addRootSpeed 0
+ObjectTemplate.ammoType 1
+
+ObjectTemplate.autoReload 1
+ObjectTemplate.changeWeaponWhenNoAmmo 1
+ObjectTemplate.cantSelectWhenNoAmmo 1
+ObjectTemplate.GUIIndex 3
+
+ObjectTemplate.setHudAmmoType ATAmmoBar
+rem ** BF242 Ammo HUD
+ObjectTemplate.setAmmoBar "Ingame/Bars/empty.tga"
+ObjectTemplate.setAmmoBarFill "Ingame/Bars/oneShotAmmoBar.tga"
+ObjectTemplate.setAmmoBarSize 78
+ObjectTemplate.setAmmoBarPosX 24
+ObjectTemplate.setAmmoBarPosY 9
+ObjectTemplate.setAmmoBarTextPosX 110
+ObjectTemplate.setAmmoBarTextPosY -8
+rem **
+ObjectTemplate.setCrossHairType CHTCrossHair
+
+Rem *** Deviation Begin *****
+
+ObjectTemplate.velocity 60
+ObjectTemplate.setRecoilForceUp CRD_UNIFORM/0.21/0.25/0
+ObjectTemplate.setRecoilForceLeftRight CRD_UNIFORM/-0.1/0.1/0
+ObjectTemplate.setHasRecoilForce 1
+ObjectTemplate.setGoBackOnRecoil 1
+
+ObjectTemplate.setFireDev 2.0 0.35 0.06
+ObjectTemplate.setDevMod 1.2 1.05 0.9
+ObjectTemplate.setMinDev 0.4
+ObjectTemplate.setTurnDev 0 0 0 0
+ObjectTemplate.setSpeedDev 0.8 0.2 0.2 0.1
+ObjectTemplate.setMiscDev 2.5 2.5 0.1
+
+Rem *** Deviation  End *****
+
+ObjectTemplate.fireInCameraDof 1
+ObjectTemplate.loadSoundScript Sounds/GP30.ssc
+
+ObjectTemplate.createSkeleton animations/Ak74MGP30.ske
+ObjectTemplate.useSkeletonPartAsMain Base
+
+rem *** LodObject must be located as first child to work on handweapons.
+ObjectTemplate.addTemplate Ak74MGP30Lod
+
+ObjectTemplate.addTemplate e_MuzzThomp
+ObjectTemplate.setInputId -1
+ObjectTemplate.startoneffects 0
+ObjectTemplate.setPosition 0/0.013/0.38
+ObjectTemplate.setRotation 0/0/0
+
+
+ObjectTemplate.create SimpleObject Ak74MGP30Simple
+ObjectTemplate.geometry Ak74MGP30Simple
+
+ObjectTemplate.create SimpleObject GP30Magasin
+ObjectTemplate.geometry GP30Magasin
+
+ObjectTemplate.create SimpleObject Ak74MGP30trigger
+ObjectTemplate.geometry Ak74MGP30trigger
+
+
+ObjectTemplate.create AnimatedBundle Ak74MGP30Complex
+ObjectTemplate.createSkeleton animations/Ak74MGP30.ske
+ObjectTemplate.geometry Ak74MGP30
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.addTemplate Ak74MGP30trigger
+ObjectTemplate.bindToSkeletonPart Trigger
+ObjectTemplate.addTemplate GP30Magasin
+ObjectTemplate.bindToSkeletonPart mag
+
+
+ObjectTemplate.create LodObject Ak74MGP30Lod
+ObjectTemplate.lodselector HandWeaponLodSelector
+ObjectTemplate.addTemplate Ak74MGP30Complex
+ObjectTemplate.addTemplate Ak74MGP30Simple
+

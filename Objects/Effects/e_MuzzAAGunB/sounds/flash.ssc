@@ -1,0 +1,46 @@
+newPatch
+################
+### SOUND 1 ###
+################
+load @ROOT/Sound/@RTD/Vehicle/shilka/flash1.wav
+minDistance 20
+randomStartPitch 0.05 / 0.08
+dopplerOff
+priority 3
+
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 5
+	param 90
+	param 1
+	param -1	
+endEffect
+
+################
+### SOUND 2 ###
+################
+load @ROOT/Sound/@RTD/Vehicle/shilka/flash2.wav
+minDistance 20
+randomStartPitch 0.05 / 0.05
+dopplerOff
+priority 3
+
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 5
+	param 90
+	param 1
+	param -1	
+endEffect
+
+
+#################
+### RANDOMIZE ###
+#################
+randomPlay 1

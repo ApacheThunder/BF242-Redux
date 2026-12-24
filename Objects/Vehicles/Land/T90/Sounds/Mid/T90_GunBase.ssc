@@ -1,0 +1,40 @@
+newPatch
+
+load @ROOT/Sound/@RTD/T90/T90_turretservo.wav
+loop
+minDistance 10
+dopplerOff
+priority -1
+
+*** Speed Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Default
+	envelope Ramp
+	param 0.1
+	param 20
+	param 0
+	param 1
+endEffect
+
+*** Speed Pitch ***
+beginEffect
+	controlDestination Pitch
+	controlSource Default
+	envelope Ramp
+	param 0
+	param 20
+	param 0.5
+	param 0.1
+endEffect
+
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 2
+	param 70
+	param 1
+	param -1
+endEffect

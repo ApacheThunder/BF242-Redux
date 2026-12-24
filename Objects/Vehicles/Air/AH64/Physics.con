@@ -1,0 +1,163 @@
+rem *** AH64DummyEngine ***
+ObjectTemplate.create Engine AH64DummyEngine
+ObjectTemplate.hasCollisionPhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate lodAH64Propeller
+ObjectTemplate.setPosition 0/0/0
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/0/1000
+ObjectTemplate.setMaxRotation 0/0/1000
+ObjectTemplate.setMaxSpeed 0/0/1000
+ObjectTemplate.setAcceleration 0/0/1000
+ObjectTemplate.setEngineType c_ETPlane
+ObjectTemplate.setTorque .001
+ObjectTemplate.setDifferential 0
+ObjectTemplate.setNoPropellerEffectAtSpeed 50
+
+
+rem *** AH64DummyRearEngine ***
+ObjectTemplate.create Engine AH64DummyRearEngine
+rem -------------------------------------
+ObjectTemplate.addTemplate lodAH64RearPropeller
+ObjectTemplate.setPosition 0/0/0
+ObjectTemplate.setRotation -90/0/0
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/0/500
+ObjectTemplate.setMaxRotation 0/0/500
+ObjectTemplate.setMaxSpeed 0/0/1000
+ObjectTemplate.setAcceleration 0/0/1000
+ObjectTemplate.setEngineType c_ETPlane
+ObjectTemplate.setTorque .001
+ObjectTemplate.setDifferential 0
+ObjectTemplate.setNoPropellerEffectAtSpeed 100
+
+rem *** AH64HoverEngine1 ***
+ObjectTemplate.create Engine AH64HoverEngine1
+ObjectTemplate.setNetworkableInfo AH64_engine_info
+ObjectTemplate.loadSoundScript Sounds/AH64Engine.ssc
+rem -------------------------------------
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/0/2250
+ObjectTemplate.setMaxRotation 0/0/5000
+ObjectTemplate.setMaxSpeed 0/0/9500
+ObjectTemplate.setAcceleration 0/0/20000
+ObjectTemplate.setInputToRoll c_PIThrottle
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setEngineType c_ETPlane
+ObjectTemplate.setTorque 19.6
+ObjectTemplate.setDifferential 6
+
+
+rem *** AH64HoverEngine2 ***
+ObjectTemplate.create Engine AH64HoverEngine2
+ObjectTemplate.setNetworkableInfo AH64_engine_info
+rem -------------------------------------
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/0/2250
+ObjectTemplate.setMaxRotation 0/0/5000
+ObjectTemplate.setMaxSpeed 0/0/9500
+ObjectTemplate.setAcceleration 0/0/20000
+ObjectTemplate.setInputToRoll c_PIThrottle
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setEngineType c_ETPlane
+ObjectTemplate.setTorque 19.6
+ObjectTemplate.setDifferential 6
+
+
+rem *** AH64HoverEngine3 ***
+ObjectTemplate.create Engine AH64HoverEngine3
+ObjectTemplate.setNetworkableInfo AH64_engine_info
+rem -------------------------------------
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/0/2250
+ObjectTemplate.setMaxRotation 0/0/5000
+ObjectTemplate.setMaxSpeed 0/0/9500
+ObjectTemplate.setAcceleration 0/0/20000
+ObjectTemplate.setInputToRoll c_PIThrottle
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setEngineType c_ETPlane
+ObjectTemplate.setTorque 19.6
+ObjectTemplate.setDifferential 6
+
+
+rem *** AH64RearFlap ***
+ObjectTemplate.create RotationalBundle AH64RearFlap
+ObjectTemplate.geometry AH64_Flap
+ObjectTemplate.setMinRotation 0/-35/0
+ObjectTemplate.setMaxRotation 0/35/0
+ObjectTemplate.setMaxSpeed 0/120/0
+ObjectTemplate.setAcceleration 0/-120/0
+ObjectTemplate.setInputToPitch c_PIPitch
+ObjectTemplate.setAutomaticReset 1
+
+
+rem *** AH64RearFlap ***
+ObjectTemplate.create Wing AH64DiveFlap
+ObjectTemplate.setNetworkableInfo AH64_wing_info
+ObjectTemplate.setMinRotation 0/-10/0
+ObjectTemplate.setMaxRotation 0/10/0
+ObjectTemplate.setMaxSpeed 0/90/0
+ObjectTemplate.setAcceleration 0/-90/0
+ObjectTemplate.setInputToPitch c_PIPitch
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setWingLift 0.45
+ObjectTemplate.setFlapLift 0.44
+
+rem *** AH1_Vertical_Wing ***
+ObjectTemplate.create Wing AH64_Wing_Front
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setPositionOffset 0/0/0
+ObjectTemplate.setWingLift 0.8
+ObjectTemplate.setFlapLift 0.0
+
+rem *** AH1_Vertical_Wing ***
+ObjectTemplate.create Wing AH64_Wing_Rear
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setPositionOffset 0/0/0
+ObjectTemplate.setWingLift 1.2
+ObjectTemplate.setFlapLift 0.0
+
+rem *** AH1_Body_Wing ***
+ObjectTemplate.create Wing AH64_Wing_Right
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setPositionOffset 0/0/0
+ObjectTemplate.setWingLift 1.4
+ObjectTemplate.setFlapLift 0.0
+
+rem *** AH1_Body_Wing ***
+ObjectTemplate.create Wing AH64_Wing_Left
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setPositionOffset 0/0/0
+ObjectTemplate.setWingLift 1.4
+ObjectTemplate.setFlapLift 0.0
+
+
+rem *** AH64WheelBackSpring ***
+ObjectTemplate.create Spring AH64WheelBackSpring
+ObjectTemplate.geometry ah64_whe_rear
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFRollGripWhenOccupied
+ObjectTemplate.setStrength 40
+ObjectTemplate.setDamping 6
+
+rem *** AH64WheelRightSpring ***
+ObjectTemplate.create Spring AH64WheelRightSpring
+ObjectTemplate.geometry ah64_whe_right
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFRollGripWhenOccupied
+ObjectTemplate.setStrength 20
+ObjectTemplate.setDamping 7
+
+rem *** AH64WheelLeftSpring ***
+ObjectTemplate.create Spring AH64WheelLeftSpring
+ObjectTemplate.geometry ah64_whe_left
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFRollGripWhenOccupied
+ObjectTemplate.setStrength 20
+ObjectTemplate.setDamping 7

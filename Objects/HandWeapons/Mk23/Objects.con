@@ -1,0 +1,107 @@
+ObjectTemplate.create HandFireArms Mk23
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.networkableInfo HandFireArmsInfo
+ObjectTemplate.itemIndex 2
+
+rem *** Tan changed to proper projectile ***
+
+ObjectTemplate.projectileTemplate 556_carbine_Projectile
+
+ObjectTemplate.projectilePosition 0/0/0
+ObjectTemplate.magSize 8
+ObjectTemplate.numOfMag 5
+ObjectTemplate.magType 0
+ObjectTemplate.reloadtime 3
+ObjectTemplate.roundOfFire 4
+ObjectTemplate.fireOnce 1
+objectTemplate.aiTemplate Mk23AI
+ObjectTemplate.zoomFov 0.7
+ObjectTemplate.altFireOnce 1
+ObjectTemplate.soldierZoomFov 0.5 
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.soldierZoomPosition -0.01/-0.01/0.1
+ObjectTemplate.soldierCameraPosition 0.025/0.0/0.06
+ObjectTemplate.addRootSpeed 0
+ObjectTemplate.AmmoType	1
+ObjectTemplate.autoReload 1
+
+
+ObjectTemplate.GUIIndex 16
+ObjectTemplate.setHudAmmoType ATAmmoBar
+rem ** BF242 Ammo HUD
+ObjectTemplate.setAmmoBar "Ingame/Bars/empty.tga"
+ObjectTemplate.setAmmoBarFill "Ingame/Bars/shortHealthSprintBar.tga"
+ObjectTemplate.setAmmoBarSize 78
+ObjectTemplate.setAmmoBarPosX 24
+ObjectTemplate.setAmmoBarPosY 9
+ObjectTemplate.setAmmoBarTextPosX 110
+ObjectTemplate.setAmmoBarTextPosY -8
+rem **
+ObjectTemplate.setCrossHairType CHTCrossHair
+
+Rem *** Deviation Begin *****
+
+ObjectTemplate.velocity 500
+ObjectTemplate.setRecoilForceUp CRD_UNIFORM/0.14/0.16/0
+ObjectTemplate.setRecoilForceLeftRight CRD_UNIFORM/-0.12/-0.12/0
+ObjectTemplate.setHasRecoilForce 1
+ObjectTemplate.setGoBackOnRecoil 1
+
+ObjectTemplate.setFireDev 1.0 0.6 0.1
+ObjectTemplate.setDevMod 1 0.6 0.35
+ObjectTemplate.setTurnDev 0 0 0 0
+ObjectTemplate.setSpeedDev 1 0.2 0.2 0.1
+ObjectTemplate.setMiscDev 1 1.2 0.1
+ObjectTemplate.setMinDev 0.45
+
+Rem *** Deviation  End *****
+
+
+ObjectTemplate.fireInCameraDof 1
+
+ObjectTemplate.loadSoundScript Sounds/Mk23.ssc
+
+ObjectTemplate.createSkeleton animations/Mk23.ske
+ObjectTemplate.useSkeletonPartAsMain Mk23
+ObjectTemplate.addTemplate Mk23Lod
+
+rem ObjectTemplate.addTemplate e_MuzzGun
+rem ObjectTemplate.setInputId -1
+rem ObjectTemplate.startoneffects 0
+rem ObjectTemplate.setPosition 0/0.001/0.14
+rem ObjectTemplate.setRotation 0/0/0
+
+ObjectTemplate.addTemplate e_Shell9mm
+ObjectTemplate.setInputId -1
+ObjectTemplate.startoneffects 0
+ObjectTemplate.setPosition 0/0.01/0.29
+ObjectTemplate.setRotation 0/0/0
+
+ObjectTemplate.create AnimatedBundle Mk23Complex
+ObjectTemplate.createSkeleton animations/Mk23.ske
+ObjectTemplate.geometry Mk23
+ObjectTemplate.addTemplate Mk23Trigger
+ObjectTemplate.bindToSkeletonPart Trigger
+rem ObjectTemplate.addTemplate Mk23Hane
+rem ObjectTemplate.bindToSkeletonPart hane
+rem ObjectTemplate.addTemplate Mk23Mantel
+rem ObjectTemplate.bindToSkeletonPart mantel
+ObjectTemplate.addTemplate Gunmag
+ObjectTemplate.bindToSkeletonPart mag
+
+ObjectTemplate.create SimpleObject Mk23Simple
+ObjectTemplate.geometry Shad_Mk23
+
+ObjectTemplate.create SimpleObject Mk23Trigger
+ObjectTemplate.geometry Mk23Trigger
+
+rem ObjectTemplate.create SimpleObject Mk23Mantel
+rem ObjectTemplate.geometry Mk23Mantel
+
+rem ObjectTemplate.create SimpleObject Mk23Hane
+rem ObjectTemplate.geometry Mk23Hane
+
+ObjectTemplate.create LodObject Mk23Lod
+ObjectTemplate.lodselector HandWeaponLodSelector
+ObjectTemplate.addTemplate Mk23Complex
+ObjectTemplate.addTemplate Mk23Simple

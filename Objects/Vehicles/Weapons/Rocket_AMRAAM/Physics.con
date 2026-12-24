@@ -1,0 +1,26 @@
+ObjectTemplate.create Engine AMRAAM_Engine
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.setMinRotation 0/0/0
+ObjectTemplate.setMaxRotation 0/0/5000
+ObjectTemplate.setMaxSpeed 0/0/100000
+ObjectTemplate.setAcceleration 0/0/100000
+ObjectTemplate.setInputToRoll c_PIThrottle
+ObjectTemplate.setEngineType c_ETRocket
+ObjectTemplate.setTorque 60.0
+ObjectTemplate.setNoPropellerEffectAtSpeed 1000
+ObjectTemplate.setDifferential 40.0
+
+rem *** Katyusha rocket engine sound ***
+ObjectTemplate.loadSoundScript Sounds/AMRAAMRocketEngine.ssc
+
+ObjectTemplate.create Wing AMRAAM_Wing
+ObjectTemplate.setPitchOffset 0
+ObjectTemplate.setPositionOffset 0/0/0
+ObjectTemplate.setWingLift 0.1
+ObjectTemplate.setFlapLift 0
+
+ObjectTemplate.create Wing AMRAAMH_Wing
+ObjectTemplate.setPitchOffset 0
+ObjectTemplate.setPositionOffset 0/0/0
+ObjectTemplate.setWingLift 0.05
+ObjectTemplate.setFlapLift 0

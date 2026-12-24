@@ -1,0 +1,14 @@
+NetworkableInfo.createNewInfo M1A1TurretInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo M1A1GunInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo M1A1MGInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo M1A1EngineInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo M1A1BodyInfo
+NetworkableInfo.setPredictionMode PMLinear

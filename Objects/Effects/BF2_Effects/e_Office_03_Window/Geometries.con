@@ -1,0 +1,23 @@
+GeometryTemplate.create StandardMesh office_03_window_01_w_bf2
+GeometryTemplate.file BF2/StaticObjects/office_03_window_01_w_bf2
+GeometryTemplate.alphaLodDistance 1024
+
+GeometryTemplate.create StandardMesh office_03_window_02_w_bf2
+GeometryTemplate.file BF2/StaticObjects/office_03_window_02_w_bf2
+GeometryTemplate.alphaLodDistance 1024
+
+GeometryTemplate.create StandardMesh office_03_window_03_w_bf2
+GeometryTemplate.file BF2/StaticObjects/office_03_window_03_w_bf2
+GeometryTemplate.alphaLodDistance 1024
+
+GeometryTemplate.create StandardMesh office_03_window_04_w_bf2
+GeometryTemplate.file BF2/StaticObjects/office_03_window_04_w_bf2
+GeometryTemplate.alphaLodDistance 1024
+
+GeometryTemplate.create StandardMesh office_03_window_05_w_bf2
+GeometryTemplate.file BF2/StaticObjects/office_03_window_05_w_bf2
+GeometryTemplate.alphaLodDistance 1024
+
+GeometryTemplate.create StandardMesh office_03_window_06_w_bf2
+GeometryTemplate.file BF2/StaticObjects/office_03_window_06_w_bf2
+GeometryTemplate.alphaLodDistance 1024

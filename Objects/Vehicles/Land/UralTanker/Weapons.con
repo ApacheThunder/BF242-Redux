@@ -1,0 +1,43 @@
+rem ------------------------------------------------
+rem *** TankerTruck Firearms                     ***
+rem ------------------------------------------------
+ObjectTemplate.create FireArms UralTankerFireArms
+ObjectTemplate.setNetworkableInfo TankFireArmInfo
+ObjectTemplate.setAsynchronyFire 1
+ObjectTemplate.aiTemplate UralBomb
+ObjectTemplate.projectileTemplate UralTankerBomb
+ObjectTemplate.projectilePosition 0/0.1/1.0
+ObjectTemplate.magSize 1
+ObjectTemplate.numOfMag 1
+ObjectTemplate.velocity 0
+ObjectTemplate.autoReload 0
+ObjectTemplate.reloadtime 30
+ObjectTemplate.roundOfFire 0.1
+ObjectTemplate.fireingForce 0
+ObjectTemplate.setInputFire c_PIAltFire
+ObjectTemplate.AmmoType	0
+ObjectTemplate.DestroyVehicleWhenNoAmmo 1
+
+rem ------------------------------------------------
+rem *** TankerTruck Bomb                         ***
+rem ------------------------------------------------
+ObjectTemplate.create Projectile UralTankerBomb
+ObjectTemplate.createNotInGrid 1
+ObjectTemplate.geometry Bomb_mk83
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+ObjectTemplate.damageType 1
+ObjectTemplate.material 701
+ObjectTemplate.material2 700
+ObjectTemplate.radius 60
+ObjectTemplate.ForceOnExplosion 50
+ObjectTemplate.stopAtEndEffect 1
+ObjectTemplate.dieAfterColl 1
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.mass 1000
+ObjectTemplate.drag 0.04
+ObjectTemplate.setHasPointPhysics 0
+ObjectTemplate.invisible 1
+ObjectTemplate.endEffectTemplate e_ExplArtillery_ground

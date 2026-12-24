@@ -1,0 +1,16 @@
+NetworkableInfo.createNewInfo ControlPointInfo
+NetworkableInfo.setPredictionMode PMNone
+NetworkableInfo.setBasePriority c_NIGhostAlways
+
+NetworkableInfo.createNewInfo DummyEngineInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo VehicleDropInfo
+NetworkableInfo.setHasOrientation 1
+NetworkableInfo.setBasePriority c_NIGhostAlways
+NetworkableInfo.setPredictionMode PMNone
+
+NetworkableInfo.createNewInfo SupplyDropInfo
+NetworkableInfo.setHasOrientation 1
+NetworkableInfo.setBasePriority c_NIGhostAlways
+NetworkableInfo.setPredictionMode PMNone

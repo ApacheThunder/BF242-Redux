@@ -1,0 +1,73 @@
+
+rem *** e_ScrapMetal_Btr80 ***
+ObjectTemplate.create EffectBundle e_ScrapMetal_Btr80
+ObjectTemplate.saveInSeparateFile 1
+rem -------------------------------------
+ObjectTemplate.addTemplate Em_ScrapMetal_Btr80LTire
+ObjectTemplate.setPosition -1.3/-.9/2.16
+ObjectTemplate.addTemplate Em_ScrapMetal_Btr80RTire
+ObjectTemplate.setPosition -1.3/-.9/-1.05
+ObjectTemplate.addTemplate Em_ScrapMetal_Btr80Turret
+ObjectTemplate.setPosition 0/.56/1
+ObjectTemplate.addTemplate Em_ScrapMetal_Btr80Cannon
+ObjectTemplate.setPosition .02/.788/1.36
+ObjectTemplate.timeToLive CRD_NONE/2.0/0/0
+rem -------------------------------------
+
+
+
+rem *** Em_ScrapMetal_Btr80LTire ***
+ObjectTemplate.create Emitter Em_ScrapMetal_Btr80LTire
+ObjectTemplate.template ve_Btr80_L_W_whl_m1
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 150
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_NONE/10/0/0
+ObjectTemplate.relativePositionInDof CRD_NONE/0.1/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/-3/8/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/5/7/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/-10/-4/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+
+rem *** Em_ScrapMetal_Btr80RTire ***
+ObjectTemplate.create Emitter Em_ScrapMetal_Btr80RTire
+ObjectTemplate.template ve_Btr80_R_W_whl_m1
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 150
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_NONE/10/0/0
+ObjectTemplate.relativePositionInDof CRD_NONE/0.1/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/-6/5/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/3/10/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/4/8/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+
+rem *** Em_ScrapMetal_Btr80Turret ***
+ObjectTemplate.create Emitter Em_ScrapMetal_Btr80Turret
+ObjectTemplate.template ve_Btr80_W_turret_m1
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 150
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_NONE/10/0/0
+ObjectTemplate.relativePositionInDof CRD_NONE/0.1/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/-2/2/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/10/10/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/-3/3/1
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+
+rem *** Em_ScrapMetal_Btr80Cannon ***
+ObjectTemplate.create Emitter Em_ScrapMetal_Btr80Cannon
+ObjectTemplate.template ve_btr80_W_Cannon_m1
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 150
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_NONE/10/0/0
+ObjectTemplate.relativePositionInDof CRD_NONE/0.1/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/8/-5/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/8/5/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/8/-5/0
+ObjectTemplate.startRotation CRD_NONE/0/0/0

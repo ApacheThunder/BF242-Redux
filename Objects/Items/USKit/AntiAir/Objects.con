@@ -1,0 +1,30 @@
+ObjectTemplate.create Kit US_AA
+ObjectTemplate.setType AT
+ObjectTemplate.setKitTeam 2
+ObjectTemplate.geometry Stinger_Kit
+ObjectTemplate.setHasCollisionPhysics 1
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.networkableInfo KitInfo
+ObjectTemplate.addTemplate Us_Helmet
+ObjectTemplate.addTemplate US_SMAW_Backpack
+ObjectTemplate.addTemplate US_Hip_Pack
+
+ObjectTemplate.setHealthBarIcon "Ingame/Bars/empty.tga"
+ObjectTemplate.setHealthBarFullIcon "Ingame/Bars/longHealthSprintBar.tga"
+
+ObjectTemplate.addWeaponIcon "Weapon/KNI_KNIFE.tga"
+ObjectTemplate.addWeaponIcon "Weapon/USPIS_92FS.tga"
+ObjectTemplate.addWeaponIcon "Weapon/USRIF_M16a2.tga"
+ObjectTemplate.addWeaponIcon "Weapon/USHG_M67.tga"
+ObjectTemplate.addWeaponIcon "Weapon/USAA_Stinger.tga"
+ObjectTemplate.addWeaponIcon "Empty.tga"
+ObjectTemplate.addWeaponIcon "Weapon/SupplyDrop.tga"
+
+ObjectTemplate.addTemplate Stinger
+ObjectTemplate.addTemplate M16A2
+ObjectTemplate.addTemplate M9_beretta
+ObjectTemplate.addTemplate GrenadeAllies
+ObjectTemplate.addTemplate KnifeAllies
+ObjectTemplate.addTemplate RequestSupplyDrop
+
+ObjectTemplate.aitemplate AT

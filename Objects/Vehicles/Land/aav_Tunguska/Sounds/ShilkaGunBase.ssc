@@ -1,0 +1,11 @@
+#templateLevel HIGH
+
+	#include High/ShilkaGunBase.ssc
+	
+#templateLevel MEDIUM
+
+	#include Mid/ShilkaGunBase.ssc
+	
+#templateLevel LOW
+
+	#include Mid/ShilkaGunBase.ssc

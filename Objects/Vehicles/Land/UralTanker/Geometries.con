@@ -1,0 +1,67 @@
+renderer.beginGlobalCluster UralTanker
+
+GeometryTemplate.create StandardMesh UralTanker_vehicle_m1
+GeometryTemplate.file Vehicle/Ural/Ural_Civilian
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 200
+GeometryTemplate.setLodDistance 2 300
+GeometryTemplate.setLodDistance 3 400
+GeometryTemplate.setLodDistance 4 500
+GeometryTemplate.setLodDistance 5 600
+
+GeometryTemplate.create StandardMesh Ural_OilTank_m1
+GeometryTemplate.file Vehicle/Ural/Ural_OilTank
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 200
+GeometryTemplate.setLodDistance 2 300
+GeometryTemplate.setLodDistance 3 400
+GeometryTemplate.setLodDistance 4 500
+GeometryTemplate.setLodDistance 5 600
+
+GeometryTemplate.create StandardMesh OilTank_Ladder_m1
+GeometryTemplate.file Vehicle/Ural/OilTank_Ladder
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 40
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+GeometryTemplate.setLodDistance 4 150
+GeometryTemplate.setLodDistance 5 200
+
+GeometryTemplate.create StandardMesh UralTanker_Whe1L_M1
+GeometryTemplate.file Vehicle/Ural/Ural_Whe1L_M1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh UralTanker_Whe1R_M1
+GeometryTemplate.file Vehicle/Ural/Ural_Whe1R_M1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh 1P_UralTanker_M1
+GeometryTemplate.file Vehicle/Ural/1P_BM21_M1
+
+GeometryTemplate.create StandardMesh 1P_UralTanker_Steer_M1
+GeometryTemplate.file Vehicle/Ural/1p_Ural_str_M1.rs
+GeometryTemplate.cullFactor 2
+
+renderer.endGlobalCluster
+
+GeometryTemplate.create StandardMesh UralTanker_main_L1
+GeometryTemplate.file Vehicle/Ural/Ural_low
+GeometryTemplate.hasDynamicShadow 1
+
+GeometryTemplate.create StandardMesh Wreck_UralTanker_m1
+GeometryTemplate.file Vehicle/Ural/Ural_Civilian
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 150
+GeometryTemplate.setLodDistance 2 200
+GeometryTemplate.setLodDistance 3 250
+GeometryTemplate.setLodDistance 4 300
+GeometryTemplate.setLodDistance 5 500
+

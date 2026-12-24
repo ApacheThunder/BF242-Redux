@@ -1,0 +1,54 @@
+
+rem *************************
+rem *** smoke effect ***
+rem *************************
+
+ObjectTemplate.create EffectBundle e_SmokeGrenade_RED
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.loadSoundScript ../e_smokegrenade/Sounds/SmokeGranade.ssc
+rem -------------------------------------
+ObjectTemplate.addTemplate DCX_RED_Em_SmokeGranade_Smoke
+ObjectTemplate.setPosition 0/0.1/0
+ObjectTemplate.addTemplate Em_SmokeSignal_Glow
+ObjectTemplate.setPosition 0/0.1/0
+rem -------------------------------------
+ObjectTemplate.timeToLive CRD_NONE/40/0/0
+
+rem *** Em_ExplGranade_Smoke ***
+ObjectTemplate.create Emitter DCX_RED_Em_SmokeGranade_Smoke
+ObjectTemplate.template DCX_RED_Fx_SmokeGranade_Smoke
+ObjectTemplate.looping 1
+ObjectTemplate.startAtCreation 1
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 0.5
+ObjectTemplate.lodDistance 180
+ObjectTemplate.delay CRD_NONE/3.7/3.7/0
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_NONE/100/150/0
+ObjectTemplate.relativePositionInDof CRD_NONE/-1.2/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/2/0/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/2/0/0
+ObjectTemplate.rotationalSpeedInDof CRD_NONE/0/0/0
+ObjectTemplate.rotationalSpeedInUp CRD_NONE/0/0/0
+ObjectTemplate.rotationalSpeedInRight CRD_NONE/0/0/0
+ObjectTemplate.startRotation CRD_UNIFORM/100/0/0
+
+rem *** Fx_ExplGranade_Smoke ***
+ObjectTemplate.create SpriteParticle DCX_RED_Fx_SmokeGranade_Smoke
+ObjectTemplate.texture Anim_smoke2
+ObjectTemplate.timeToLive CRD_UNIFORM/1.4/1.6/0
+ObjectTemplate.size CRD_UNIFORM/0.2/0.3/0
+ObjectTemplate.gravityModifier CRD_NONE/-1/0/0
+ObjectTemplate.drag CRD_UNIFORM/1/2/0
+ObjectTemplate.sizeOverTime 0/0|10/0|15/1|30/3|75/4|100/3.5
+ObjectTemplate.useMipMaps 0
+ObjectTemplate.initRotation CRD_UNIFORM/0/180/1
+ObjectTemplate.XYSizeRatio CRD_NONE/1/0/0
+ObjectTemplate.srcBlendMode BMSourceAlpha
+ObjectTemplate.destBlendMode BMInvSourceAlpha
+ObjectTemplate.rotationSpeed CRD_UNIFORM/10/50/1
+ObjectTemplate.colorRGBAOverTime 0/255/100/100/0|25/255/100/100/255|75/255/100/100/200|100/255/100/100/0
+ObjectTemplate.numAnimationFrames 4
+ObjectTemplate.initAnimationFrame CRD_NONE/2/0/0
+ObjectTemplate.animationSpeed CRD_NONE/0/0/0
+ObjectTemplate.drag 0.5

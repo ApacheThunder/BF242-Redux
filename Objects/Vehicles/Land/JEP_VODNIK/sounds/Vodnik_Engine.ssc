@@ -1,0 +1,11 @@
+#templateLevel HIGH
+
+	#include ALL/BRDM2Engine.ssc
+	
+#templateLevel MEDIUM
+
+	#include ALL/BRDM2Engine.ssc
+	
+#templateLevel LOW
+
+	#include ALL/BRDM2Engine.ssc

@@ -1,0 +1,2 @@
+NetworkableInfo.createNewInfo DropEngineInfo
+NetworkableInfo.setPredictionMode PMLinear

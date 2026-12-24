@@ -1,0 +1,81 @@
+rem *** The Supply UAV was painfully slow. Especially on large maps. ***
+rem *** Corrected engine settings for better speed and response. ***
+
+rem *** RCPitchEngine ***
+ObjectTemplate.create Engine RCPitchEngine
+ObjectTemplate.setNetworkableInfo RC_engine_info
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/0/-2000
+ObjectTemplate.setMaxRotation 0/0/2000
+ObjectTemplate.setMaxSpeed 0/0/2000
+ObjectTemplate.setAcceleration 0/0/5000
+ObjectTemplate.setInputToRoll c_PIPitch
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setEngineType c_ETPlane
+ObjectTemplate.setTorque 25
+ObjectTemplate.setDifferential 6
+
+rem *** RCRollEngine ***
+ObjectTemplate.create Engine RCRollEngine
+ObjectTemplate.setNetworkableInfo RC_engine_info
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/0/-2000
+ObjectTemplate.setMaxRotation 0/0/2000
+ObjectTemplate.setMaxSpeed 0/0/2000
+ObjectTemplate.setAcceleration 0/0/5000
+ObjectTemplate.setInputToRoll c_PIRoll
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setEngineType c_ETPlane
+ObjectTemplate.setTorque 25
+ObjectTemplate.setDifferential 6
+
+rem *** RCHoverEngine ***
+ObjectTemplate.create Engine RCHoverEngine
+ObjectTemplate.setNetworkableInfo RC_engine_info
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/0/725
+ObjectTemplate.setMaxRotation 0/0/1000
+ObjectTemplate.setMaxSpeed 0/0/7500
+ObjectTemplate.setAcceleration 0/0/7500
+ObjectTemplate.setInputToRoll c_PIThrottle
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setEngineType c_ETPlane
+ObjectTemplate.setTorque 64
+ObjectTemplate.setDifferential 4.5
+
+rem *** floaters ***
+ObjectTemplate.create FloatingBundle RC_Floater
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.setHullHeight 90
+ObjectTemplate.setFloatMaxLift 200
+ObjectTemplate.setFloatMinLift 200
+
+rem *** UAVWing_L ***
+ObjectTemplate.create Wing RC_WingLeft
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setFlapLift 6.2
+ObjectTemplate.setWingLift 6.2
+
+rem *** UAVWing_R ***
+ObjectTemplate.create Wing RC_WingRight
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setFlapLift 6.2
+ObjectTemplate.setWingLift 6.2
+
+rem *** UAVWing_L ***
+ObjectTemplate.create Wing RC_WingFront
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setFlapLift 6.2
+ObjectTemplate.setWingLift 6.2
+
+rem *** UAVWing_R ***
+ObjectTemplate.create Wing RC_WingCenter
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setFlapLift 6.2
+ObjectTemplate.setWingLift 6.2
+
+rem *** UAVWing_R ***
+ObjectTemplate.create Wing RC_WingRear
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setFlapLift 6.2
+ObjectTemplate.setWingLift 6.2

@@ -1,0 +1,11 @@
+NetworkableInfo.createNewInfo Type95TurretInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo Type95GunInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo Type95EngineInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo Type95BodyInfo
+NetworkableInfo.setPredictionMode PMLinear

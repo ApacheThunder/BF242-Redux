@@ -1,0 +1,11 @@
+#templateLevel HIGH
+
+	#include High/StingerMissEngine.ssc
+	
+#templateLevel MEDIUM
+
+	#include Mid/StingerMissEngine.ssc
+	
+#templateLevel LOW
+
+	#include Low/StingerMissEngine.ssc

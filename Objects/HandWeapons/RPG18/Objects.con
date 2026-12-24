@@ -1,0 +1,119 @@
+rem ******************************************
+rem - BF242
+rem - RPG-18 single shot made for Tan mod
+rem ******************************************
+
+ObjectTemplate.create HandFireArms RPG18
+ObjectTemplate.networkableInfo HandFireArmsInfo
+ObjectTemplate.aiTemplate RPG18ai
+ObjectTemplate.itemIndex 4
+ObjectTemplate.zoomFov 0.5
+rem ObjectTemplate.unZoomBetweenFireTime 3.0
+ObjectTemplate.projectileTemplate RPG18Projectile 
+ObjectTemplate.projectilePosition 0/0/0.5
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.ForceOnExplosion 2
+
+ObjectTemplate.magSize 1
+ObjectTemplate.numOfMag 6
+ObjectTemplate.magType 0
+ObjectTemplate.autoReload 1
+ObjectTemplate.reloadtime 3.1
+ObjectTemplate.roundOfFire 1
+ObjectTemplate.fireOnce 1
+ObjectTemplate.altFireOnce 1
+ObjectTemplate.AmmoType	3
+ObjectTemplate.cantSelectWhenNoAmmo 1
+ObjectTemplate.changeWeaponWhenNoAmmo 1
+ObjectTemplate.fireInCameraDof 1
+
+ObjectTemplate.soldierZoomFov .3 
+ObjectTemplate.soldierZoomPosition -0.05/-0.02/0
+ObjectTemplate.loadSoundScript Sounds/RPG18.ssc
+
+ObjectTemplate.useScope 1
+ObjectTemplate.setScopeIcon "Crosshairs/Weapon_scope.dds"
+ObjectTemplate.setSightIcon "Crosshairs/Eryx_sight.tga"
+ObjectTemplate.setSniperSight 0
+
+ObjectTemplate.GUIIndex 17
+ObjectTemplate.setHudAmmoType ATAmmoBar
+rem ** BF242 Ammo HUD
+ObjectTemplate.setAmmoBar "Ingame/Bars/empty.tga"
+ObjectTemplate.setAmmoBarFill "Ingame/Bars/oneShotAmmoBar.tga"
+ObjectTemplate.setAmmoBarSize 78
+ObjectTemplate.setAmmoBarPosX 24
+ObjectTemplate.setAmmoBarPosY 9
+ObjectTemplate.setAmmoBarTextPosX 110
+ObjectTemplate.setAmmoBarTextPosY -8
+rem **
+rem *** Tan mod added ***
+ObjectTemplate.setCrossHairType CHTCrossHair
+
+Rem *** Deviation Begin *****
+
+ObjectTemplate.velocity 190
+
+
+ObjectTemplate.setRecoilForceUp CRD_UNIFORM/0.25/0.3/0
+ObjectTemplate.setRecoilForceLeftRight CRD_UNIFORM/-0.15/0.15/0
+ObjectTemplate.setHasRecoilForce 1
+ObjectTemplate.setGoBackOnRecoil 0
+
+ObjectTemplate.setFireDev 1.4 0 0.09
+ObjectTemplate.setDevMod 2 1.4 0.5
+ObjectTemplate.setTurnDev 1.7 0.12 0.125 0.12
+ObjectTemplate.setSpeedDev 1.8 0.15 0.15 0.12
+ObjectTemplate.setMiscDev 3 3 0.12
+ObjectTemplate.setMinDev 0.45
+
+Rem *** Deviation End *****
+
+ObjectTemplate.createSkeleton animations/RPG7.ske
+ObjectTemplate.useSkeletonPartAsMain RPG18
+ObjectTemplate.addTemplate RPG18Lod
+
+rem ObjectTemplate.addTemplate e_rocketFumeBack
+ObjectTemplate.addTemplate e_RPG_Fire
+ObjectTemplate.setInputId -1
+ObjectTemplate.startoneffects 0
+ObjectTemplate.setPosition 0/0/0
+ObjectTemplate.setRotation 0/0/0
+
+
+
+rem ========================= OBJECTS ==============================
+rem ** Objects
+
+ObjectTemplate.create SimpleObject RPG18Trigger1
+ObjectTemplate.geometry RPG7Trigger1
+ObjectTemplate.createInvisible 1
+
+ObjectTemplate.create SimpleObject RPG18Trigger2
+ObjectTemplate.geometry RPG7Trigger2
+ObjectTemplate.createInvisible 1
+
+ObjectTemplate.create SimpleObject RPG18Rocket
+ObjectTemplate.geometry SMAWRocket
+
+ObjectTemplate.create SimpleObject RPG18Simple
+rem ObjectTemplate.geometry rpg18_wep_m1
+ObjectTemplate.geometry Eryx_Body
+
+ObjectTemplate.create AnimatedBundle RPG18Complex
+rem ObjectTemplate.geometry rpg18_wep_m1
+ObjectTemplate.geometry Eryx_Body
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.createSkeleton animations/RPG7.ske
+ObjectTemplate.addTemplate RPG18Trigger1
+ObjectTemplate.bindToSkeletonPart Trigger1
+ObjectTemplate.addTemplate RPG18Trigger2
+ObjectTemplate.bindToSkeletonPart Trigger2
+
+ObjectTemplate.create LodObject RPG18Lod
+ObjectTemplate.lodselector HandWeaponLodSelector
+ObjectTemplate.addTemplate RPG18Complex
+ObjectTemplate.addTemplate RPG18Simple
+
+rem ============= DISPOSAL EFFECT ================
+

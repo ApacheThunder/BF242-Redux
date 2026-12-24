@@ -1,0 +1,34 @@
+rem *** New BF2 Tunguska has main gun on primary fire now! Missles are on right click. AI updated accordingly ***
+rem *** 8/27/09
+
+rem *** Add gun ***
+weaponTemplate.create TunguskaMainGun
+weaponTemplate.burst 1
+weaponTemplate.indirect 0
+weaponTemplate.minRange 3.5
+weaponTemplate.maxRange 400
+weaponTemplate.weaponActivate PINone
+weaponTemplate.weaponFire PIFire
+weaponTemplate.setStrength Infantry     1.0
+weaponTemplate.setStrength LightArmour  3.0
+weaponTemplate.setStrength HeavyArmour  0.0
+weaponTemplate.setStrength NavalArmour  0.0
+weaponTemplate.setStrength Air          8.0
+weaponTemplate.precision 5.0
+
+rem * TunguskaSA19 *
+weaponTemplate.create TunguskaSA19
+weaponTemplate.burst 0
+weaponTemplate.indirect 0
+weaponTemplate.minRange 60
+weaponTemplate.maxRange 800
+weaponTemplate.useAimeronly 1
+weaponTemplate.exitVelocity 255
+weaponTemplate.weaponActivate PINone
+weaponTemplate.weaponFire PIAltFire
+weaponTemplate.setStrength Infantry    0.0
+weaponTemplate.setStrength LightArmour 0.0
+weaponTemplate.setStrength HeavyArmour 0.0
+weaponTemplate.setStrength NavalArmour 0.0
+weaponTemplate.setStrength Air         10.0
+weaponTemplate.precision 30.0

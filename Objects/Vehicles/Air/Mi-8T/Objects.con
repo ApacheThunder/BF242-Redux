@@ -1,0 +1,173 @@
+rem *** mi8 transport with weapons and no mobile spawn ***
+rem *** real mod added rockets and flares ***
+rem *** real mod added new rocket rack ***
+
+ObjectTemplate.create PlayerControlObject Mi8T
+ObjectTemplate.setNetworkableInfo Mi8_body_info
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasDynamicShadow 1
+objectTemplate.cullRadiusScale 5
+ObjectTemplate.drag 1.5
+ObjectTemplate.mass 3000
+ObjectTemplate.inertiaModifier 0.5/.6/.88
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.explosionRadius 8
+ObjectTemplate.explosionDamage 5
+ObjectTemplate.hasArmor 1
+ObjectTemplate.angleMod 1
+ObjectTemplate.speedMod 2
+ObjectTemplate.hitpoints 300
+ObjectTemplate.maxhitpoints 300
+ObjectTemplate.material 63
+ObjectTemplate.criticalDamage 20
+ObjectTemplate.hpLostWhileCriticalDamage 1.5
+ObjectTemplate.explosionForceMod 15
+ObjectTemplate.hpLostWhileUpSideDown 100
+ObjectTemplate.hpLostWhileDamageFromWater 10
+ObjectTemplate.addArmorEffect 100 em_StukaDamage .2/1/0
+ObjectTemplate.addArmorEffect 65 em_StukaDamage 0/0.102/0
+ObjectTemplate.addArmorEffect 65 em_PlaneDamage 0/0.103/0
+ObjectTemplate.addArmorEffect 40 e_warning_heli_iraqi 0/-1/2.7
+ObjectTemplate.addArmorEffect 40 em_StukaDamage 0/0.102/0
+ObjectTemplate.addArmorEffect 40 em_PlaneDamage 0/0.103/0
+ObjectTemplate.addArmorEffect 20 e_StukaFire 0/0.6/0
+ObjectTemplate.addArmorEffect 20 e_warning_heli_iraqi 0/-1/2.7
+ObjectTemplate.addArmorEffect 0 e_ExplGas_air 0/0/0
+ObjectTemplate.addArmorEffect -1 WaterWaterExplosion 0/0/0
+ObjectTemplate.damageFromWater 1
+ObjectTemplate.aiTemplate Mi8RocketT
+rem -------------------------------------
+ObjectTemplate.addTemplate lodMi8T
+rem -------------------------------------
+ObjectTemplate.setSoldierExitLocation -2/0/3.8 0/0/0
+ObjectTemplate.setPcoId 0
+ObjectTemplate.addPcoPosId 1
+ObjectTemplate.GUIIndex 108
+ObjectTemplate.setVehicleIcon "Vehicle/icon_Mi8.dds"
+ObjectTemplate.setVehicleIconPos  111/98
+ObjectTemplate.setNumberOfWeaponIcons 1
+ObjectTemplate.setPrimaryAmmoIcon "Ammo/Icon_crv7.dds"
+ObjectTemplate.setPrimaryAmmoBar ABAmmoBarReloadBar
+ObjectTemplate.setCrossHairType CHTIcon
+ObjectTemplate.setVehicleCategory VCAir
+ObjectTemplate.setVehicleType  VTBomber
+ObjectTemplate.setToolTipType  TTBomber
+ObjectTemplate.setMinimapIcon "Minimap/minimap_icon_heli1_16x16.tga"
+
+rem *** lodMi8 ***
+ObjectTemplate.create LodObject lodMi8T
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate Mi8TComplex
+ObjectTemplate.addTemplate Mi8Simple
+ObjectTemplate.addTemplate Mi8Wreck
+rem -------------------------------------
+ObjectTemplate.lodSelector Mi8LodSelector
+
+
+rem *** Mi8Complex ***
+ObjectTemplate.create Bundle Mi8TComplex
+ObjectTemplate.geometry Mi8_Fus_M1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -------------------------------------
+rem ESSENTIALS
+
+ObjectTemplate.addTemplate Mi8Camera
+ObjectTemplate.setPosition -0.5213/-0.64/3.5827
+ObjectTemplate.setRotation 0/2.5/0
+ObjectTemplate.addTemplate Mi8Entry
+ObjectTemplate.setPosition -0.521223/1.2/3.5827
+ObjectTemplate.addTemplate Mi8Seat
+ObjectTemplate.setPosition -0.5213/-1.2/3.5827
+ObjectTemplate.addTemplate Mi8DummyEngineRack
+ObjectTemplate.setPosition 0/2.2928/-0.6558
+ObjectTemplate.addTemplate Mi8DummyRearEngine
+ObjectTemplate.setPosition -0.155/2.0645/-13.6233
+ObjectTemplate.addTemplate Mi8EngineRack1
+ObjectTemplate.setPosition 0/2/3.5
+ObjectTemplate.addTemplate Mi8EngineRack2
+ObjectTemplate.setPosition 0/2/-3.5
+ObjectTemplate.addTemplate Mi8EngineRack3
+ObjectTemplate.setPosition 0/2/0
+
+rem *** new wings ***
+
+ObjectTemplate.addTemplate Mi8_Front_Wing
+ObjectTemplate.setPosition 0/0/1.75
+ObjectTemplate.setRotation 0/0/-90
+ObjectTemplate.addTemplate Mi8_Rear_Wing
+ObjectTemplate.setPosition 0/0.2/-5.5
+ObjectTemplate.setRotation 0/0/-90
+ObjectTemplate.addTemplate Mi8_Wing_Right
+ObjectTemplate.setPosition 3.4/0/0
+ObjectTemplate.addTemplate Mi8_Wing_Left
+ObjectTemplate.setPosition -3.4/0/0
+ObjectTemplate.addTemplate Mi8_Dive_Wing
+ObjectTemplate.setPosition 0/0/-4.5
+ObjectTemplate.setRotation 0/-8/0
+
+ObjectTemplate.addTemplate Mi8Back_Gear
+ObjectTemplate.setPosition 0/-1/0
+ObjectTemplate.addTemplate Mi8BackWheelSpring
+ObjectTemplate.setPosition 2.1199/-2.2871/-2.2376
+ObjectTemplate.addTemplate Mi8BackWheelSpring
+ObjectTemplate.setPosition -2.1199/-2.2871/-2.2376
+ObjectTemplate.addTemplate Mi8Front_Gear
+ObjectTemplate.setPosition 0/-1/0
+ObjectTemplate.addTemplate Mi8FrontWheelSpring
+ObjectTemplate.setPosition 0/-2.4715/2.5114
+ObjectTemplate.addTemplate Mi8TrainingWheelSpring
+ObjectTemplate.setPosition 1.6/-2.27/3.3
+ObjectTemplate.addTemplate Mi8TrainingWheelSpring
+ObjectTemplate.setPosition -1.6/-2.27/3.3
+
+rem PASSENGERS
+ObjectTemplate.addTemplate Mi8_CoPilot
+ObjectTemplate.setPosition .6501/-1.2/3.5827
+ObjectTemplate.addTemplate Mi8PassComp
+ObjectTemplate.setPosition 0/-1/-7
+
+ObjectTemplate.addTemplate Mi8Windshield
+ObjectTemplate.addTemplate Mi8Interior
+ObjectTemplate.addTemplate Mi8_Windows
+rem -------------------------------------
+rem *** Real mod gave rocket rack wings ***
+ObjectTemplate.addTemplate Mi8_Arms
+ObjectTemplate.setPosition 0/-1/-.5
+
+rem -------------------------------------
+
+rem *** Wing weapons for Mi8 ***
+ObjectTemplate.create Bundle Mi8_Arms
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate Mi8_rackR
+ObjectTemplate.setPosition 1.0/-0.04/-0.445
+ObjectTemplate.addTemplate Mi8_rackR
+ObjectTemplate.setPosition -0.9/-0.04/0.455
+ObjectTemplate.setRotation 180/0/0
+rem
+ObjectTemplate.addTemplate Mi24D_S5Pod
+ObjectTemplate.setPosition -2.55/-0.725/0.25
+ObjectTemplate.addTemplate Mi24D_S5Pod
+ObjectTemplate.setPosition 2.65/-0.725/0.25
+ObjectTemplate.addTemplate Mi24D_S5Pod
+ObjectTemplate.setPosition -3.35/-0.725/0.25
+ObjectTemplate.addTemplate Mi24D_S5Pod
+ObjectTemplate.setPosition 3.45/-0.725/0.25
+ObjectTemplate.addTemplate Mi8_FFAR_weps
+ObjectTemplate.setRotation 0/2.5/0
+rem ------------------------------------------
+
+rem *** 
+ObjectTemplate.create SimpleObject Mi8_rackR
+ObjectTemplate.geometry Mi8_rack_R_m1
+ObjectTemplate.hasCollisionPhysics 1

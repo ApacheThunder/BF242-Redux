@@ -1,0 +1,83 @@
+newPatch
+load @ROOT/Sound/@RTD/Shellwhine.wav
+loop
+minDistance 20
+
+priority 3
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 40
+	param 380
+	param 1
+	param -1
+endEffect
+
+load @ROOT/Sound/@RTD/Shellsound1.wav
+loop
+minDistance 30
+dopplerOff
+priority 3
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 40
+	param 380
+	param 1
+	param -1
+endEffect
+
+
+load @ROOT/Sound/@RTD/Shellsound2.wav
+loop
+minDistance 30
+dopplerOff
+priority 3
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 40
+	param 380
+	param 1
+	param -1
+endEffect
+
+load @ROOT/Sound/@RTD/Shellsound3.wav
+loop
+minDistance 30
+dopplerOff
+priority 3
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 40
+	param 380
+	param 1
+	param -1
+endEffect
+
+load @ROOT/Sound/@RTD/Shellsound4.wav
+loop
+minDistance 30
+dopplerOff
+priority 3
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 40
+	param 380
+	param 1
+	param -1
+endEffect
+
+randomPlay 1

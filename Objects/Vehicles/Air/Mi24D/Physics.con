@@ -1,0 +1,216 @@
+rem - added automatic dummy engines - sdc 
+rem -
+
+rem *** Mi24DDummyEngine ***
+ObjectTemplate.create Engine Mi24DDummyEngine
+ObjectTemplate.hasCollisionPhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate lodMi24DPropeller
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/0/500
+ObjectTemplate.setMaxRotation 0/0/500
+ObjectTemplate.setMaxSpeed 0/0/500
+ObjectTemplate.setAcceleration 0/0/1000
+ObjectTemplate.setEngineType c_ETPlane
+ObjectTemplate.setTorque .001
+ObjectTemplate.setDifferential 0
+ObjectTemplate.setNoPropellerEffectAtSpeed 150
+
+rem *** Mi24DDummyRearEngine ***
+ObjectTemplate.create Engine Mi24DDummyRearEngine
+rem -------------------------------------
+ObjectTemplate.addTemplate lodMi24DRearPropeller
+ObjectTemplate.setRotation -90/0/0
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/0/500
+ObjectTemplate.setMaxRotation 0/0/500
+ObjectTemplate.setMaxSpeed 0/0/1000
+ObjectTemplate.setAcceleration 0/0/1000
+ObjectTemplate.setEngineType c_ETPlane
+ObjectTemplate.setTorque .001
+ObjectTemplate.setDifferential 0
+ObjectTemplate.setNoPropellerEffectAtSpeed 150
+
+rem *** Mi24DLGEngine ***
+ObjectTemplate.create Engine Mi24DLGEngine
+ObjectTemplate.setNetworkableInfo Mi24D_engine_info
+rem -------------------------------------
+ObjectTemplate.addTemplate Mi24D_FrontLandingGear
+ObjectTemplate.setPosition 0/-1.298/2.601
+ObjectTemplate.addTemplate Mi24D_RearLandingGear_l
+ObjectTemplate.setPosition -2.051/0.375/-2.855
+ObjectTemplate.addTemplate Mi24D_RearLandingGear_r
+ObjectTemplate.setPosition 2.051/0.375/-2.855
+ObjectTemplate.addTemplate Mi24D_FrontHatch
+ObjectTemplate.setPosition 0/-1.298/2.601
+ObjectTemplate.addTemplate Mi24D_RearHatch_l
+ObjectTemplate.setPosition -1.066/-0.650/-2.865
+ObjectTemplate.addTemplate Mi24D_RearHatch_r
+ObjectTemplate.setPosition 1.066/-0.650/-2.865
+rem -------------------------------------
+ObjectTemplate.setMaxRotation 0/0/1000
+ObjectTemplate.setMaxSpeed 0/0/300
+ObjectTemplate.setAcceleration 0/0/10000
+ObjectTemplate.setInputToRoll c_PIThrottle
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setEngineType c_ETPlane
+ObjectTemplate.setTorque 2
+ObjectTemplate.setDifferential 1
+ObjectTemplate.setGearUp 0.7
+ObjectTemplate.setGearDown 0.3
+ObjectTemplate.setNoPropellerEffectAtSpeed 150
+
+rem *** Mi24DHoverEngine1 ***
+ObjectTemplate.create Engine Mi24DHoverEngine1
+ObjectTemplate.setNetworkableInfo Mi24D_engine_info
+ObjectTemplate.loadSoundScript Sounds/HindEngine.ssc
+rem -------------------------------------
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/0/2000
+ObjectTemplate.setMaxRotation 0/0/5000
+ObjectTemplate.setMaxSpeed 0/0/9500
+ObjectTemplate.setAcceleration 0/0/6000
+ObjectTemplate.setInputToRoll c_PIThrottle
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setEngineType c_ETPlane
+ObjectTemplate.setTorque 16
+ObjectTemplate.setDifferential 5.4
+
+
+rem *** Mi24DHoverEngine2 ***
+ObjectTemplate.create Engine Mi24DHoverEngine2
+ObjectTemplate.setNetworkableInfo Mi24D_engine_info
+rem -------------------------------------
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/0/2000
+ObjectTemplate.setMaxRotation 0/0/5000
+ObjectTemplate.setMaxSpeed 0/0/9500
+ObjectTemplate.setAcceleration 0/0/6000
+ObjectTemplate.setInputToRoll c_PIThrottle
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setEngineType c_ETPlane
+ObjectTemplate.setTorque 16
+ObjectTemplate.setDifferential 5.4
+
+
+rem *** Mi24DHoverEngine3 ***
+ObjectTemplate.create Engine Mi24DHoverEngine3
+ObjectTemplate.setNetworkableInfo Mi24D_engine_info
+rem -------------------------------------
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/0/2000
+ObjectTemplate.setMaxRotation 0/0/5000
+ObjectTemplate.setMaxSpeed 0/0/9500
+ObjectTemplate.setAcceleration 0/0/6000
+ObjectTemplate.setInputToRoll c_PIThrottle
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setEngineType c_ETPlane
+ObjectTemplate.setTorque 16
+ObjectTemplate.setDifferential 5.4
+
+
+rem *** lift_Body_Wing ***
+ObjectTemplate.create Wing Mi24D_Front_Wing
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setPositionOffset 0/0/0
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setWingLift 0.55
+ObjectTemplate.setFlapLift 0.0
+
+rem *** lift_Body_Wing ***
+ObjectTemplate.create Wing Mi24D_Rear_Wing
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setPositionOffset 0/0/0
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setWingLift 0.55
+ObjectTemplate.setFlapLift 0.0
+
+rem *** AH1_Body_Wing ***
+ObjectTemplate.create Wing Mi24D_Wing_Right
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setPositionOffset 0/0/0
+ObjectTemplate.setWingLift 0.75
+ObjectTemplate.setFlapLift 0.0
+
+rem *** AH1_Body_Wing ***
+ObjectTemplate.create Wing Mi24D_Wing_Left
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setPositionOffset 0/0/0
+ObjectTemplate.setWingLift 0.75
+ObjectTemplate.setFlapLift 0.0
+
+
+rem *** lift_from_Dive_Wing ***
+ObjectTemplate.create Wing Mi24D_Dive_Wing
+ObjectTemplate.setNetworkableInfo Mi24D_wing_info
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setPositionOffset 0/0/0
+ObjectTemplate.setMinRotation 0/-20/0
+ObjectTemplate.setMaxRotation 0/20/0
+ObjectTemplate.setMaxSpeed 0/90/0
+ObjectTemplate.setAcceleration 0/-90/0
+ObjectTemplate.setInputToPitch c_PIPitch
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setWingLift 0.245
+ObjectTemplate.setFlapLift 0.24
+
+
+rem *** Mi24D_FrontWheSpring_l ***
+ObjectTemplate.create Spring Mi24D_FrontWheSpring_l
+ObjectTemplate.geometry Mi24D_FrontWhe_l
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFRollGripWhenOccupied
+rem -------------------------------------
+ObjectTemplate.addTemplate e_WaterTouchPlane
+ObjectTemplate.addTemplate e_wdustChopper
+ObjectTemplate.addTemplate e_wdustChopperL
+rem -------------------------------------
+ObjectTemplate.setStrength 25
+ObjectTemplate.setDamping 10
+
+rem *** Mi24D_FrontWheSpring_r ***
+ObjectTemplate.create Spring Mi24D_FrontWheSpring_r
+ObjectTemplate.geometry Mi24D_FrontWhe_r
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFRollGripWhenOccupied
+rem -------------------------------------
+ObjectTemplate.addTemplate e_WaterTouchPlane
+ObjectTemplate.addTemplate e_wdustChopper
+ObjectTemplate.addTemplate e_wdustChopperL
+rem -------------------------------------
+ObjectTemplate.setStrength 25
+ObjectTemplate.setDamping 10
+
+rem *** Mi24D_RearWheSpring_l ***
+ObjectTemplate.create Spring Mi24D_RearWheSpring_l
+ObjectTemplate.geometry Mi24D_RearWhe_l
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFRollGripWhenOccupied
+rem -------------------------------------
+ObjectTemplate.addTemplate e_WaterTouchPlane
+ObjectTemplate.addTemplate e_wdustChopper
+ObjectTemplate.addTemplate e_wdustChopperL
+rem -------------------------------------
+ObjectTemplate.setStrength 25
+ObjectTemplate.setDamping 10
+
+rem *** Mi24D_RearWheSpring_r ***
+ObjectTemplate.create Spring Mi24D_RearWheSpring_r
+ObjectTemplate.geometry Mi24D_RearWhe_r
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFRollGripWhenOccupied
+rem -------------------------------------
+ObjectTemplate.addTemplate e_WaterTouchPlane
+ObjectTemplate.addTemplate e_wdustChopper
+ObjectTemplate.addTemplate e_wdustChopperL
+rem -------------------------------------
+ObjectTemplate.setStrength 25
+ObjectTemplate.setDamping 10

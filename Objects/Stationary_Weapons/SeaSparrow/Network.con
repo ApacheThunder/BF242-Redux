@@ -1,0 +1,8 @@
+NetworkableInfo.createNewInfo SeaSparrow_BodyInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo SeaSparrow_TurretInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo SeaSparrow_GunInfo
+NetworkableInfo.setPredictionMode PMLinear

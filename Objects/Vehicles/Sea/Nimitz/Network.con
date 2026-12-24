@@ -1,0 +1,11 @@
+NetworkableInfo.createNewInfo NimitzBodyInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo NimitzEngineInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo NimitzCannonInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo NimitzTurretInfo
+NetworkableInfo.setPredictionMode PMLinear

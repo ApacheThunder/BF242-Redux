@@ -1,0 +1,29 @@
+NetworkableInfo.createNewInfo DCX_T90TurretInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo DCX_T90TurretInfo2
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo DCX_T90TurretInfo3
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo DCX_T90GunInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo DCX_T90MGInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo DCX_T90EngineInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo DCX_T90BodyInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo DCX_T90SmokeInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo DCX_T90SpringInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo DCX_T90FirearmInfo
+NetworkableInfo.setPredictionMode PMLinear

@@ -1,0 +1,136 @@
+rem ******************************************
+rem - BF242
+rem ******************************************
+rem change material to use new M203 material, 707 and 708 - Frank D
+rem added AutoRedload = false, increased reload time - FD 8/6/2003
+rem reduced radius of blast -FD
+rem Reduced mag to one - FD 8/10/2003
+rem added, can't select when no ammo
+rem reduced blast force - Tan Oct 17 2003
+rem increased magcount to 3 - Tan Oct 17 2003
+
+ObjectTemplate.create HandFireArms M203
+ObjectTemplate.itemIndex 4
+ObjectTemplate.networkableInfo HandFireArmsInfo
+ObjectTemplate.projectileTemplate M203projectile
+ObjectTemplate.projectilePosition 0/0/0
+ObjectTemplate.magSize 1
+ObjectTemplate.numOfMag 6
+ObjectTemplate.magType 0
+ObjectTemplate.reloadtime 3.2
+ObjectTemplate.roundOfFire 1
+objectTemplate.aiTemplate M203AI
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.FireOnce 1
+ObjectTemplate.AltFireOnce 1
+ObjectTemplate.soldierZoomFov 0.6 
+ObjectTemplate.soldierZoomPosition -0.04/-0.01/0
+ObjectTemplate.soldierCameraPosition 0.025/0.0/0.06
+ObjectTemplate.addRootSpeed 0
+ObjectTemplate.ammoType 1
+
+ObjectTemplate.firedelay .15
+ObjectTemplate.autoReload 1
+ObjectTemplate.changeWeaponWhenNoAmmo 1
+ObjectTemplate.cantSelectWhenNoAmmo 1
+ObjectTemplate.GUIIndex 13
+ObjectTemplate.setHudAmmoType ATAmmoBar
+ObjectTemplate.setAmmoIcon "Ammo/Icon_m203.tga"
+rem ** BF242 Ammo HUD
+ObjectTemplate.setAmmoBar "Ingame/Bars/empty.tga"
+ObjectTemplate.setAmmoBarFill "Ingame/Bars/oneShotAmmoBar.tga"
+ObjectTemplate.setAmmoBarSize 78
+ObjectTemplate.setAmmoBarPosX 24
+ObjectTemplate.setAmmoBarPosY 9
+ObjectTemplate.setAmmoBarTextPosX 110
+ObjectTemplate.setAmmoBarTextPosY -8
+rem **
+ObjectTemplate.setCrossHairType CHTCrossHair
+
+rem *** added M203 Sight ***
+ObjectTemplate.useScope 1
+ObjectTemplate.setScopeIcon "Crosshairs/m203_sight.tga"
+ObjectTemplate.setSightIcon "scope_blank.tga"
+ObjectTemplate.setSniperSight 0
+ObjectTemplate.zoomFov 0.75
+
+Rem *** Deviation Begin *****
+
+ObjectTemplate.velocity 80
+
+
+ObjectTemplate.setRecoilForceUp CRD_UNIFORM/0.22/0.3/0
+ObjectTemplate.setRecoilForceLeftRight CRD_UNIFORM/-0.15/0.15/0
+ObjectTemplate.setHasRecoilForce 0
+ObjectTemplate.setGoBackOnRecoil 0
+ObjectTemplate.setFireDev 3 0 0.1
+ObjectTemplate.setDevMod 1.4 0.65 0.5
+ObjectTemplate.setTurnDev 1.1 0.125 0.12 0.12
+ObjectTemplate.setSpeedDev 1.1 0.2 0.2 0.12
+ObjectTemplate.setMiscDev 3 3 0.15
+ObjectTemplate.setMinDev 0.3
+
+Rem *** Deviation  End *****
+
+ObjectTemplate.fireInCameraDof 1
+ObjectTemplate.loadSoundScript Sounds/M203.ssc
+
+ObjectTemplate.createSkeleton animations/M203.ske
+ObjectTemplate.useSkeletonPartAsMain Base
+
+rem *** LodObject must be located as first child to work on handweapons.
+ObjectTemplate.addTemplate M203Lod
+
+ObjectTemplate.addTemplate e_rocketFumeBack
+ObjectTemplate.setInputId -1
+ObjectTemplate.startoneffects 0
+ObjectTemplate.setPosition 0/0.0556/0.1
+ObjectTemplate.setRotation -179.00/0/0
+
+ObjectTemplate.create SimpleObject M203Simple
+ObjectTemplate.geometry M203Simple
+
+ObjectTemplate.create SimpleObject M203Magasin
+ObjectTemplate.geometry M203Magasin
+
+ObjectTemplate.create SimpleObject M203trigger
+ObjectTemplate.geometry M203trigger
+
+ObjectTemplate.create SimpleObject M203nade
+ObjectTemplate.geometry M203nade
+
+ObjectTemplate.create AnimatedBundle M203Complex
+ObjectTemplate.createSkeleton animations/M203.ske
+ObjectTemplate.geometry M203
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.addTemplate M203trigger
+ObjectTemplate.bindToSkeletonPart Trigger
+ObjectTemplate.addTemplate M203Magasin
+ObjectTemplate.bindToSkeletonPart mag
+
+ObjectTemplate.addTemplate M203nade
+ObjectTemplate.bindToSkeletonPart nade
+
+ObjectTemplate.create LodObject M203Lod
+ObjectTemplate.lodselector HandWeaponLodSelector
+ObjectTemplate.addTemplate M203Complex
+ObjectTemplate.addTemplate M203Simple
+
+
+rem *** M203Projectile ***
+ObjectTemplate.create Projectile M203projectile
+ObjectTemplate.createNotInGrid 1
+ObjectTemplate.geometry projectile_m1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.timeToLive CRD_NONE/15/0/0
+ObjectTemplate.gravityModifier 0.7
+ObjectTemplate.damageType 1
+ObjectTemplate.material 708
+ObjectTemplate.material2 707
+ObjectTemplate.ForceOnExplosion 18
+ObjectTemplate.Radius 14
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.addTemplate e_SmallShootTrail
+ObjectTemplate.loadSoundScript ../Vehicles/air/common/Sounds/Bomb.ssc

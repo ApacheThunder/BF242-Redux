@@ -1,0 +1,104 @@
+ObjectTemplate.create HandFireArms M16
+ObjectTemplate.itemIndex 3
+ObjectTemplate.networkableInfo HandFireArmsInfo
+ObjectTemplate.projectileTemplate 556_Projectile
+ObjectTemplate.setTracerTemplate 556x45_Tracer CRD_UNIFORM/2/4/0
+ObjectTemplate.projectilePosition 0/0/0
+ObjectTemplate.magSize 30
+ObjectTemplate.numOfMag 5
+ObjectTemplate.magType 0
+ObjectTemplate.reloadtime 3.5
+ObjectTemplate.roundOfFire 8.5
+objectTemplate.aiTemplate M16AI
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.zoomFov 0.5
+ObjectTemplate.altFireOnce 1
+ObjectTemplate.soldierZoomFov 0.6 
+ObjectTemplate.soldierZoomPosition -0.04/-0.01/0
+ObjectTemplate.soldierCameraPosition 0.025/0.0/0.06
+
+rem *** BF242 Sights ***
+ObjectTemplate.useScope 1
+ObjectTemplate.setScopeIcon "Crosshairs/blurscope_04.dds"
+ObjectTemplate.setSightIcon "scope_blank.tga"
+ObjectTemplate.setSniperSight 0
+
+ObjectTemplate.addRootSpeed 0
+ObjectTemplate.ammoType 1
+ObjectTemplate.autoReload 1
+
+ObjectTemplate.GUIIndex 3
+ObjectTemplate.setHudAmmoType ATAmmoBar
+rem ** BF242 Ammo HUD
+ObjectTemplate.setAmmoBar "Ingame/Bars/empty.tga"
+ObjectTemplate.setAmmoBarFill "Ingame/Bars/shortHealthSprintBar.tga"
+ObjectTemplate.setAmmoBarSize 78
+ObjectTemplate.setAmmoBarPosX 24
+ObjectTemplate.setAmmoBarPosY 9
+ObjectTemplate.setAmmoBarTextPosX 110
+ObjectTemplate.setAmmoBarTextPosY -8
+rem **
+ObjectTemplate.setCrossHairType CHTCrossHair
+
+Rem *** Deviation Begin *****
+
+ObjectTemplate.velocity 990
+ObjectTemplate.setRecoilForceUp CRD_UNIFORM/0.38/0.48/0
+ObjectTemplate.setRecoilForceLeftRight CRD_UNIFORM/-0.15/0.15/0
+ObjectTemplate.setHasRecoilForce 1
+ObjectTemplate.setGoBackOnRecoil 0
+
+ObjectTemplate.setFireDev 2.3 0.5 0.08
+ObjectTemplate.setDevMod 1.4 0.75 0.5
+ObjectTemplate.setTurnDev 1.5 0.125 0.125 0.12
+ObjectTemplate.setSpeedDev 1.6 0.25 0.2 0.12
+ObjectTemplate.setMiscDev 3 2.5 0.15
+ObjectTemplate.setMinDev 0.45
+
+Rem *** Deviation  End *****
+
+ObjectTemplate.fireInCameraDof 1
+ObjectTemplate.loadSoundScript Sounds/M16.ssc
+
+ObjectTemplate.createSkeleton animations/M16.ske
+ObjectTemplate.useSkeletonPartAsMain Base
+
+rem *** LodObject must be located as first child to work on handweapons.
+ObjectTemplate.addTemplate M16Lod
+
+ObjectTemplate.addTemplate e_MuzzM16
+ObjectTemplate.setInputId -1
+ObjectTemplate.startoneffects 0
+rem ObjectTemplate.setPosition 0/0.0556/0.5204
+ObjectTemplate.setPosition 0/.0685/.4645
+ObjectTemplate.setRotation 0/0/0
+
+ObjectTemplate.addTemplate e_shell792mm
+ObjectTemplate.setInputId -1
+ObjectTemplate.startoneffects 1
+ObjectTemplate.setPosition 0/0.04/0.15
+ObjectTemplate.setRotation 0/0/0
+
+ObjectTemplate.create SimpleObject M16Simple
+ObjectTemplate.geometry M16Simple
+
+ObjectTemplate.create SimpleObject M16Magasin
+ObjectTemplate.geometry M16Magasin
+
+ObjectTemplate.create SimpleObject M16trigger
+ObjectTemplate.geometry M16trigger
+
+ObjectTemplate.create AnimatedBundle M16Complex
+ObjectTemplate.createSkeleton animations/M16.ske
+ObjectTemplate.geometry M16
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.addTemplate M16trigger
+ObjectTemplate.bindToSkeletonPart Trigger
+ObjectTemplate.addTemplate M16Magasin
+ObjectTemplate.bindToSkeletonPart mag
+
+ObjectTemplate.create LodObject M16Lod
+ObjectTemplate.lodselector HandWeaponLodSelector
+ObjectTemplate.addTemplate M16Complex
+ObjectTemplate.addTemplate M16Simple
+

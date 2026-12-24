@@ -1,0 +1,2 @@
+NetworkableInfo.createNewInfo RedSG_Projectile_Info
+NetworkableInfo.setPredictionMode PMLinear

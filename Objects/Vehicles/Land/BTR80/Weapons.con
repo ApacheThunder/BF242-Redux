@@ -1,0 +1,26 @@
+rem *** BTR80_14x5mmCannon ***
+ObjectTemplate.create FireArms BTR80_14x5mmCannon
+ObjectTemplate.setnetworkableInfo TankFireArmInfo
+ObjectTemplate.loadSoundScript Sounds/BTR80Cannon.ssc
+ObjectTemplate.geometry ve_Btr80_14x5Cannon_m1
+ObjectTemplate.aiTemplate BTR80_Cannon
+rem ----------------------------------
+ObjectTemplate.addTemplate e_MuzzM2A3
+ObjectTemplate.setPosition 0/.007/1.465
+rem ----------------------------------
+ObjectTemplate.projectileTemplate BMP2_20mmProjectile
+ObjectTemplate.setTracerTemplate 20mmHEDP_Tracer_Projectile CRD_NONE/6/0/0
+ObjectTemplate.projectilePosition 0/0/0
+ObjectTemplate.magSize 300
+ObjectTemplate.numOfMag 5
+ObjectTemplate.magType 0
+ObjectTemplate.reloadtime 4.5
+ObjectTemplate.recoilSpeed 35.0
+ObjectTemplate.recoilSize 2
+ObjectTemplate.roundOfFire 7.5
+ObjectTemplate.autoReload 1
+ObjectTemplate.velocity 700
+ObjectTemplate.setInputFire c_PIFire
+
+
+

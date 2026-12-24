@@ -1,0 +1,10 @@
+GeometryTemplate.create StandardMesh VSS_Kit
+GeometryTemplate.file soldier\kits\VSS_Kit
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 100
+
+
+
+
+

@@ -1,0 +1,139 @@
+ObjectTemplate.create Engine AH1_DummyEngine
+ObjectTemplate.hasCollisionPhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate lodAH1MainRotor
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/0/4000
+ObjectTemplate.setMaxRotation 0/0/5000
+ObjectTemplate.setMaxSpeed 0/0/500
+ObjectTemplate.setAcceleration 0/0/500
+ObjectTemplate.setEngineType c_ETPlane
+ObjectTemplate.setTorque .1
+ObjectTemplate.setDifferential 0
+ObjectTemplate.setNoPropellerEffectAtSpeed 1000
+
+rem *** H6DummyRearEngine ***
+ObjectTemplate.create Engine AH1_DummyRearEngine
+rem -------------------------------------
+ObjectTemplate.addTemplate lodAH1RearRotor
+ObjectTemplate.setPosition 0/0/0
+ObjectTemplate.setRotation 90/0/0
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/0/4000
+ObjectTemplate.setMaxRotation 0/0/5000
+ObjectTemplate.setMaxSpeed 0/0/1000
+ObjectTemplate.setAcceleration 0/0/1000
+ObjectTemplate.setEngineType c_ETPlane
+ObjectTemplate.setTorque .001
+ObjectTemplate.setDifferential 0
+ObjectTemplate.setNoPropellerEffectAtSpeed 1000
+
+rem **** new engines *****
+
+
+rem *** AH1HoverEngine1 ***
+ObjectTemplate.create Engine AH1HoverEngine1
+ObjectTemplate.setNetworkableInfo AH1_engine_info
+ObjectTemplate.loadSoundScript Sounds/AH1Engine.ssc
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/0/2250
+ObjectTemplate.setMaxRotation 0/0/5000
+ObjectTemplate.setMaxSpeed 0/0/9500
+ObjectTemplate.setAcceleration 0/0/22000
+ObjectTemplate.setInputToRoll c_PIThrottle
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setEngineType c_ETPlane
+ObjectTemplate.setTorque 19.6
+ObjectTemplate.setDifferential 6
+
+rem *** AH1HoverEngine2 ***
+ObjectTemplate.create Engine AH1HoverEngine2
+ObjectTemplate.setNetworkableInfo AH1_engine_info
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/0/2250
+ObjectTemplate.setMaxRotation 0/0/5000
+ObjectTemplate.setMaxSpeed 0/0/9500
+ObjectTemplate.setAcceleration 0/0/22000
+ObjectTemplate.setInputToRoll c_PIThrottle
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setEngineType c_ETPlane
+ObjectTemplate.setTorque 19.6
+ObjectTemplate.setDifferential 6
+
+rem *** AH1HoverEngine3 ***
+ObjectTemplate.create Engine AH1HoverEngine3
+ObjectTemplate.setNetworkableInfo AH1_engine_info
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/0/2250
+ObjectTemplate.setMaxRotation 0/0/5000
+ObjectTemplate.setMaxSpeed 0/0/9500
+ObjectTemplate.setAcceleration 0/0/22000
+ObjectTemplate.setInputToRoll c_PIThrottle
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setEngineType c_ETPlane
+ObjectTemplate.setTorque 19.6
+ObjectTemplate.setDifferential 6
+
+rem *** AH1_Dive_Wing ***
+ObjectTemplate.create Wing AH1_Dive_Wing
+ObjectTemplate.setNetworkableInfo AH1_Wing_info
+ObjectTemplate.setMinRotation 0/-10/0
+ObjectTemplate.setMaxRotation 0/10/0
+ObjectTemplate.setMaxSpeed 0/90/0
+ObjectTemplate.setAcceleration 0/-90/0
+ObjectTemplate.setInputToPitch c_PIPitch
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setWingLift 0.45
+ObjectTemplate.setFlapLift 0.44
+
+
+rem *** AH1_Vertical_Wing ***
+ObjectTemplate.create Wing AH1_Wing_Front
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setPositionOffset 0/0/0
+ObjectTemplate.setWingLift 0.85
+ObjectTemplate.setFlapLift 0.0
+
+rem *** AH1_Vertical_Wing ***
+ObjectTemplate.create Wing AH1_Wing_Rear
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setPositionOffset 0/0/0
+ObjectTemplate.setWingLift 1.0
+ObjectTemplate.setFlapLift 0.0
+
+rem *** AH1_Body_Wing ***
+ObjectTemplate.create Wing AH1_Wing_Right
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setPositionOffset 0/0/0
+ObjectTemplate.setWingLift 1.4
+ObjectTemplate.setFlapLift 0.0
+
+rem *** AH1_Body_Wing ***
+ObjectTemplate.create Wing AH1_Wing_Left
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setPositionOffset 0/0/0
+ObjectTemplate.setWingLift 1.4
+ObjectTemplate.setFlapLift 0.0
+
+
+rem *** H6Skid ***
+ObjectTemplate.create Spring AH1_Skid
+ObjectTemplate.geometry ah64_whe_rear
+rem ObjectTemplate.geometry AH1_Skid
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFDummyGrip
+ObjectTemplate.setStrength 20
+ObjectTemplate.setDamping 7
+ObjectTemplate.createInvisible 1
+
+
+ObjectTemplate.create Spring AH1_Skidplate
+ObjectTemplate.geometry AH1_Skidplate
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFDummyGrip
+ObjectTemplate.setStrength 18
+ObjectTemplate.setDamping 8

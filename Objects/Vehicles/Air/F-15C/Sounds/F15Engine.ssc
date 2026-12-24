@@ -1,0 +1,11 @@
+#templateLevel HIGH
+
+	#include F15EngineHigh.ssc
+	
+#templateLevel MEDIUM
+
+	#include F15EngineMedium.ssc
+	
+#templateLevel LOW
+
+	#include F15EngineLow.ssc

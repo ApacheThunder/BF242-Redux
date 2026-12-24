@@ -1,0 +1,115 @@
+
+
+rem *** e_MuzzPistol ***
+ObjectTemplate.create EffectBundle e_MuzzPistol
+ObjectTemplate.saveInSeparateFile 1
+rem -------------------------------------
+ObjectTemplate.addTemplate em_MuzzGunp
+ObjectTemplate.addTemplate em_1P_MuzzGunp
+ObjectTemplate.addTemplate em_MuzzGun_glowp
+ObjectTemplate.addTemplate Em_pistol_smoke2
+ObjectTemplate.setPosition 0.08/0/0
+ObjectTemplate.timeToLive CRD_NONE/-1/0/0
+rem -------------------------------------
+
+
+rem *** em_MuzzGunp ***
+ObjectTemplate.create Emitter em_MuzzGunp
+ObjectTemplate.template fx_MuzzGun2p
+ObjectTemplate.lodDistance 400
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_NONE/10/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/0/0/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/0/0/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/0/0/0
+ObjectTemplate.startRotation CRD_UNIFORM/0/180/1
+ObjectTemplate.noPhysics 1
+ObjectTemplate.addChild 1
+ObjectTemplate.showInThirdPerson 1
+
+
+rem *** fx_MuzzGun2p ***
+ObjectTemplate.create Particle fx_MuzzGun2p
+ObjectTemplate.geometry muzzGun_m1
+ObjectTemplate.timeToLive CRD_NONE/0.07/0/0
+ObjectTemplate.gravityModifier CRD_NONE/0/0/0
+
+
+rem *** em_1P_MuzzGunp ***
+ObjectTemplate.create Emitter em_1P_MuzzGunp
+ObjectTemplate.template FX_1P_MuzzGunp
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_NONE/10/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/0/0/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/0/0/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/0/0/0
+ObjectTemplate.startRotation CRD_UNIFORM/0/180/1
+ObjectTemplate.noPhysics 1
+ObjectTemplate.addChild 1
+ObjectTemplate.showInFirstPerson 1
+
+
+rem *** fx_1p_MuzzGunp ***
+ObjectTemplate.create Particle fx_1p_MuzzGunp
+ObjectTemplate.geometry e_muzzGun_m1
+ObjectTemplate.timeToLive CRD_NONE/0.07/0/0
+ObjectTemplate.size CRD_NONE/0.2/0/0
+ObjectTemplate.gravityModifier CRD_NONE/0/0/0
+ObjectTemplate.sizeModifier 1/1/1
+
+
+rem *** em_MuzzGun_glowp ***
+ObjectTemplate.create Emitter em_MuzzGun_glowp
+ObjectTemplate.template fx_MuzzGun_glowp
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.relativePositionInDof CRD_NONE/0.03/0/0
+ObjectTemplate.relativePositionInUp CRD_NONE/0.05/0/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+ObjectTemplate.showInThirdPerson 1
+
+
+rem *** fx_MuzzGun_glowp ***
+ObjectTemplate.create SpriteParticle fx_MuzzGun_glowp
+ObjectTemplate.timeToLive CRD_NONE/0.07/0.07/0
+ObjectTemplate.size CRD_NONE/0.12/0/0
+ObjectTemplate.gravityModifier CRD_NONE/0/0/0
+ObjectTemplate.texture e_fire4
+ObjectTemplate.initRotation CRD_NONE/1/0/0
+ObjectTemplate.destBlendMode BMOne
+ObjectTemplate.colorRGBAOverTime 0/255/255/128/255|77/255/157/29/172|100/255/128/0/65
+
+rem *** Em_pistol_smoke2 ***
+ObjectTemplate.create Emitter Em_pistol_smoke2
+ObjectTemplate.template Fx_pistol_smoke2
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 35
+ObjectTemplate.delay CRD_NONE/0.05/0/0
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_UNIFORM/10/20/0
+ObjectTemplate.relativePositionInUp CRD_NONE/-0.04/0/0
+ObjectTemplate.relativePositionInRight CRD_NONE/-0.03/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/0.35/0.5/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/0.1/0.5/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/-0.3/0.3/0
+ObjectTemplate.startRotation CRD_UNIFORM/360/0/1
+
+
+rem *** Fx_pistol_smoke2 ***
+ObjectTemplate.create SpriteParticle Fx_pistol_smoke2
+ObjectTemplate.timeToLive CRD_UNIFORM/0.6/0.7/0
+ObjectTemplate.size CRD_UNIFORM/0.3/0.45/0
+ObjectTemplate.gravityModifier CRD_NONE/-0.01/0/0
+ObjectTemplate.drag CRD_NONE/1/0/0
+ObjectTemplate.sizeOverTime 0/0.189993|39/0.479995|100/0.98999
+ObjectTemplate.gravityModifierOverTime 0/1|100/1
+ObjectTemplate.dragOverTime 0/1
+rem ObjectTemplate.texture effect\iggy-smokepuff1
+ObjectTemplate.texture e_difus1
+ObjectTemplate.initRotation CRD_UNIFORM/360/0/1
+ObjectTemplate.destBlendMode BMInvSourceAlpha
+ObjectTemplate.rotationSpeed CRD_NONE/15/0/0
+rem ObjectTemplate.colorRGBAOverTime 0/183/181/181/132|24/184/182/189/73|46/186/183/187/60|100/185/185/185/0
+ObjectTemplate.colorRGBAOverTime 0/113/111/111/82|24/114/112/119/60|46/106/103/107/40|100/95/95/95/0

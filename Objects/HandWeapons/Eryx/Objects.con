@@ -1,0 +1,120 @@
+rem ******************************************************************************************
+rem ** Edited using BFEdit Freeware --- http://www.gamedev.co.nz
+rem ** Last saved date: 02/06/2003 11:35:03
+rem ******************************************************************************************
+
+ObjectTemplate.create HandFireArms Eryx
+ObjectTemplate.networkableInfo HandFireArmsInfo
+ObjectTemplate.aiTemplate eryxAI
+ObjectTemplate.itemIndex 4
+ObjectTemplate.projectileTemplate eryxProjectile
+ObjectTemplate.projectilePosition 0/0/0
+ObjectTemplate.ForceOnExplosion 2
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.zoomFov 0.3
+ObjectTemplate.magSize 1
+ObjectTemplate.numOfMag 6
+ObjectTemplate.magType 0
+ObjectTemplate.autoReload 1
+ObjectTemplate.reloadtime 5.6
+ObjectTemplate.roundOfFire 1
+ObjectTemplate.fireOnce 1
+ObjectTemplate.zoomFov 0.5
+ObjectTemplate.altFireOnce 1
+ObjectTemplate.fireInCameraDof 1
+ObjectTemplate.soldierZoomFov 0.9 
+ObjectTemplate.soldierZoomPosition -0.05/-0.02/0
+ObjectTemplate.AmmoType	3
+
+ObjectTemplate.useScope 1
+ObjectTemplate.setScopeIcon "Crosshairs/Weapon_scope.dds"
+ObjectTemplate.setSightIcon "Crosshairs/Eryx_sight.tga"
+ObjectTemplate.setSniperSight 0
+
+ObjectTemplate.loadSoundScript Sounds/eryx.ssc
+
+
+ObjectTemplate.GUIIndex 17
+ObjectTemplate.setHudAmmoType ATAmmoBar
+rem ** BF242 Ammo HUD
+ObjectTemplate.setAmmoBar "Ingame/Bars/empty.tga"
+ObjectTemplate.setAmmoBarFill "Ingame/Bars/oneShotAmmoBar.tga"
+ObjectTemplate.setAmmoBarSize 78
+ObjectTemplate.setAmmoBarPosX 24
+ObjectTemplate.setAmmoBarPosY 9
+ObjectTemplate.setAmmoBarTextPosX 110
+ObjectTemplate.setAmmoBarTextPosY -8
+ObjectTemplate.setCrossHairType CHTCrossHair
+
+Rem *** Deviation Begin *****
+rem from AT4
+ObjectTemplate.setFireDev 3 0 0.09
+ObjectTemplate.setDevMod 1.9 1.2 0.5
+ObjectTemplate.setMinDev .45
+ObjectTemplate.setTurnDev 1.5 0.12 0.125 0.15
+ObjectTemplate.setSpeedDev 1.5 0.2 0.15 0.15
+ObjectTemplate.setMiscDev 3 2.5 0.15
+
+ObjectTemplate.velocity 100
+ObjectTemplate.minDeviation 0
+ObjectTemplate.maxDeviation 0.5
+
+ObjectTemplate.minDevStanding 0.6
+ObjectTemplate.minDevCrouching 0.1
+ObjectTemplate.minDevLying 0.05
+
+ObjectTemplate.subDevStanding 0.6
+ObjectTemplate.subDevCrouching 0.05
+ObjectTemplate.subDevLying 0.025
+
+ObjectTemplate.addDevWalk 9.9
+ObjectTemplate.addDevRun 9.9
+ObjectTemplate.addDevJump 9.9
+ObjectTemplate.addDevYaw 9.9
+ObjectTemplate.addDevPitch 9.9
+ObjectTemplate.addDevStrafe 9.9
+
+ObjectTemplate.addDevFire 0.08
+ObjectTemplate.subDev 0.01
+
+
+Rem *** Deviation  End *****
+
+ObjectTemplate.createSkeleton animations/eryx.ske
+ObjectTemplate.useSkeletonPartAsMain eryx
+ObjectTemplate.addTemplate eryxLod
+
+ObjectTemplate.addTemplate e_rocketFumeBack
+ObjectTemplate.setInputId -1
+ObjectTemplate.startoneffects 0
+ObjectTemplate.setPosition 0/0/0
+ObjectTemplate.setRotation 0/0/0
+
+rem ** Objects
+ObjectTemplate.create SimpleObject eryxTrigger
+ObjectTemplate.geometry eryxTrigger
+
+ObjectTemplate.create SimpleObject eryxRocket
+ObjectTemplate.geometry eryxRocket
+
+ObjectTemplate.create SimpleObject eryxSimple
+ObjectTemplate.geometry Shad_eryx
+
+ObjectTemplate.create AnimatedBundle eryxComplex
+ObjectTemplate.geometry eryx
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.createSkeleton animations/eryx.ske
+ObjectTemplate.addTemplate eryxTrigger
+ObjectTemplate.bindToSkeletonPart trigger
+ObjectTemplate.addTemplate eryxRocket
+ObjectTemplate.bindToSkeletonPart rocket
+
+ObjectTemplate.create LodObject eryxLod
+ObjectTemplate.lodselector HandWeaponLodSelector
+ObjectTemplate.addTemplate eryxComplex
+ObjectTemplate.setPosition 0.05/0.025/0.05
+ObjectTemplate.setRotation 0/0/0
+ObjectTemplate.addTemplate eryxSimple	
+
+
+

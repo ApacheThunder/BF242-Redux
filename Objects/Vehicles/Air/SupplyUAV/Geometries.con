@@ -1,0 +1,13 @@
+GeometryTemplate.create StandardMesh GreenSmokeGrenade_M1
+GeometryTemplate.file Handweapon\SmokeGrenade\DCX_GREENSmokeGrenade
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 5
+GeometryTemplate.setLodDistance 2 60
+
+GeometryTemplate.create StandardMesh YellowSmokeGrenade_M1
+GeometryTemplate.file Handweapon\SmokeGrenade\DCX_YELLOWSmokeGrenade
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 5
+GeometryTemplate.setLodDistance 2 60

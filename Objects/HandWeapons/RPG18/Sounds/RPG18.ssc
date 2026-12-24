@@ -1,0 +1,11 @@
+#templateLevel HIGH
+
+	#include RPG18_High.ssc
+	
+#templateLevel MEDIUM
+
+	#include RPG18_Medium.ssc
+	
+#templateLevel LOW
+
+	#include RPG18_Medium.ssc

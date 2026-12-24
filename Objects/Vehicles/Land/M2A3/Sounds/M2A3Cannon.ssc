@@ -1,0 +1,11 @@
+#templateLevel HIGH
+
+	#include ALL/FireHigh.ssc
+	
+#templateLevel MEDIUM
+
+	#include ALL/FireMedium.ssc
+	
+#templateLevel LOW
+
+	#include ALL/FireLow.ssc

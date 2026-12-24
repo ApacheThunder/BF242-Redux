@@ -1,0 +1,5 @@
+ObjectTemplate.create EffectBundle CommanderAmbience
+ObjectTemplate.loadSoundScript Sounds/CommanderAmbience.ssc
+ObjectTemplate.saveInSeparateFile 1
+rem ----------------------------------------------------
+ObjectTemplate.timeToLive CRD_NONE/-1/0/0

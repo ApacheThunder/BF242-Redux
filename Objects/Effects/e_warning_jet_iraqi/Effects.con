@@ -1,0 +1,10 @@
+
+rem *** e_warning ***
+ObjectTemplate.create EffectBundle e_warning_jet_iraqi
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.loadSoundScript Sounds/e_warning_jet_iraqi.ssc
+
+rem *** Em_Warning ***
+ObjectTemplate.addTemplate Em_SilentLoop
+ObjectTemplate.timeToLive CRD_NONE/-1/0/0
+

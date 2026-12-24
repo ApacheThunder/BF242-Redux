@@ -1,0 +1,84 @@
+rem 
+rem *** e_50cal_Impact_plane ***
+rem used for heavy bullets striking aircraft
+rem Includes flying smoking debris, small sparks, and a bright flash
+rem
+ObjectTemplate.create EffectBundle e_50cal_Impact_plane
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.loadSoundScript ../e_RichoCascadesMetal/Sounds/CascadesMetal.ssc
+rem -------------------------------------
+ObjectTemplate.addTemplate em_RichoCascadesPlane
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.addTemplate Em_50cal_Impact_flash
+rem -------------------------------------
+
+rem
+rem *** e_50cal_Impact_armor ***
+rem used for heavy bullets striking metal
+rem Includes richochet sprite, smoke, small sparks, and a bright flash
+rem
+ObjectTemplate.create EffectBundle e_50cal_Impact_armor
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.loadSoundScript ../e_RichoMetalHeavy/Sounds/richometal.ssc
+rem -------------------------------------
+ObjectTemplate.addTemplate Em_richoPHeavy
+ObjectTemplate.addTemplate Em_richoWBasic_smoke
+ObjectTemplate.addTemplate Em_richoPHeavy_Base
+ObjectTemplate.setRotation 45/0/0.02
+ObjectTemplate.setStartOnEffects 1
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+ObjectTemplate.addTemplate Em_50cal_Impact_flash
+rem -------------------------------------
+
+rem
+rem *** e_50cal_Impact_soil ***
+rem used for heavy bullets striking soil
+rem Includes rising dirt and smoke puffs 
+rem
+ObjectTemplate.create EffectBundle e_50cal_Impact_soil
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.loadSoundScript ../e_RichoGround/Sounds/Richoground.ssc
+rem -------------------------------------
+ObjectTemplate.addTemplate Em_20mmImpact_smoke
+rem ObjectTemplate.addTemplate Em_richoSand2
+ObjectTemplate.addTemplate Em_ExplAni01_Dirt_g
+rem -------------------------------------
+
+rem *** e_RichoStoneHeavy ***
+ObjectTemplate.create EffectBundle e_50cal_Impact_Stone
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.loadSoundScript ../e_RichoStoneHeavy/Sounds/richostone.ssc
+rem -------------------------------------
+ObjectTemplate.addTemplate Em_richoBasic
+ObjectTemplate.addTemplate Em_richoStone
+ObjectTemplate.addTemplate Em_richoStone1
+ObjectTemplate.addTemplate Em_richoStone2
+ObjectTemplate.addTemplate Em_RichoStoneMesh
+ObjectTemplate.addTemplate Em_richoStoneBase
+ObjectTemplate.addTemplate Em_RichoBaseHeavy
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+ObjectTemplate.addTemplate Em_DCR_concretesmoke
+rem -------------------------------------
+
+
+rem *** Em_50cal_Impact_flash ***
+ObjectTemplate.create Emitter Em_50cal_Impact_flash
+ObjectTemplate.template Fx_50cal_Impact_flash
+ObjectTemplate.lodDistance 1000
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_UNIFORM/10/20/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/1/1.75/0
+ObjectTemplate.relativePositionInUp CRD_UNIFORM/0/0.3/0
+ObjectTemplate.startRotation CRD_uniform/-10/20/0
+rem *** Fx_20mmImpact_flash ***
+ObjectTemplate.create SpriteParticle Fx_50cal_Impact_flash
+ObjectTemplate.timeToLive CRD_UNIFORM/0.1/0.2/0
+ObjectTemplate.size CRD_UNIFORM/0.1/0.2/0
+ObjectTemplate.sizeOverTime 0/0.2|20/1|100/0.6
+ObjectTemplate.gravityModifier CRD_NONE/0/0/0
+ObjectTemplate.sizeOverTime 0/0.5|3/1|28/2|100/2
+ObjectTemplate.texture E_muzzgun_o
+ObjectTemplate.UseMipMap 0
+ObjectTemplate.initRotation CRD_UNIFORM/1/2/0
+ObjectTemplate.destBlendMode BMOne
+ObjectTemplate.colorRGBAOverTime 0/255/215/159/245|49/255/235/192/150|100/255/105/108/0

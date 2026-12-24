@@ -1,0 +1,130 @@
+ObjectTemplate.create Engine NanjingEngine
+ObjectTemplate.setNetworkableInfo NanjingEngineInfo
+ObjectTemplate.setAttachToListener 1
+ObjectTemplate.loadSoundScript ../../Common/Sounds/PickupEngine.ssc
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate Nanjing_LeftSteeringRack
+ObjectTemplate.setPosition -0.735/-0.598/1.612
+ObjectTemplate.addTemplate Nanjing_RightSteeringRack
+ObjectTemplate.setPosition 0.72/-0.598/1.612
+rem -------------------------------------
+ObjectTemplate.addTemplate Nanjing_Spring_RearLeft
+ObjectTemplate.setPosition -0.935/-0.598/-1.273
+ObjectTemplate.addTemplate Nanjing_Spring_RearRight
+ObjectTemplate.setPosition 0.92/-0.598/-1.273
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/0/-100
+ObjectTemplate.setMaxRotation 0/0/100
+ObjectTemplate.setMaxSpeed 0/0/100
+ObjectTemplate.setAcceleration 0/0/3000
+ObjectTemplate.setInputToRoll c_PIThrottle
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setEngineType c_ETCar
+ObjectTemplate.setTorque 18
+ObjectTemplate.setDifferential 5
+ObjectTemplate.setNumberOfGears 4
+ObjectTemplate.setGearUp 0.95
+ObjectTemplate.setGearDown 0.4
+ObjectTemplate.setGearChangeTime 0.01
+
+rem ----------------------------------------
+rem - *** Wheels ***
+rem ----------------------------------------
+
+rem *** FrontSpringR ***
+ObjectTemplate.create Spring Nanjing_Spring_FrontLeft
+ObjectTemplate.setNetworkableInfo SpringInfo
+ObjectTemplate.geometry Jep_Nanjing_whl_LF_m1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFEngineGrip
+rem -------------------------------------
+ObjectTemplate.addTemplate e_wdustWheelFL
+ObjectTemplate.addTemplate e_wdustWheelF
+ObjectTemplate.addTemplate e_wheeldust
+ObjectTemplate.addTemplate e_wheelsand
+ObjectTemplate.addTemplate e_wheelgrass
+ObjectTemplate.addTemplate e_wheelmud
+ObjectTemplate.addTemplate e_wheelgravel
+ObjectTemplate.addTemplate e_wheelwetsand
+ObjectTemplate.addTemplate e_wheelwetgrass
+ObjectTemplate.addTemplate e_wheelwetdirt
+rem -------------------------------------
+ObjectTemplate.setStrength 12
+ObjectTemplate.setDamping 8
+
+
+rem *** FrontSpringL ***
+ObjectTemplate.create Spring Nanjing_Spring_FrontRight
+ObjectTemplate.setNetworkableInfo SpringInfo
+ObjectTemplate.geometry Jep_Nanjing_whl_RF_m1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFEngineGrip
+rem -------------------------------------
+ObjectTemplate.addTemplate e_wdustWheelFL
+ObjectTemplate.addTemplate e_wdustWheelF
+ObjectTemplate.addTemplate e_wheeldust
+ObjectTemplate.addTemplate e_wheelsand
+ObjectTemplate.addTemplate e_wheelgrass
+ObjectTemplate.addTemplate e_wheelmud
+ObjectTemplate.addTemplate e_wheelgravel
+ObjectTemplate.addTemplate e_wheelwetsand
+ObjectTemplate.addTemplate e_wheelwetgrass
+ObjectTemplate.addTemplate e_wheelwetdirt
+rem -------------------------------------
+ObjectTemplate.setStrength 12
+ObjectTemplate.setDamping 8
+
+
+rem *** BackSpringR ***
+ObjectTemplate.create Spring Nanjing_Spring_RearLeft
+ObjectTemplate.setNetworkableInfo SpringInfo
+ObjectTemplate.geometry Jep_Nanjing_whl_LR_m1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFEngineGrip
+rem -------------------------------------
+ObjectTemplate.addTemplate e_wdustWheelFL
+ObjectTemplate.addTemplate e_wdustWheelF
+ObjectTemplate.addTemplate e_wheeldust
+ObjectTemplate.addTemplate e_wheelsand
+ObjectTemplate.addTemplate e_wheelgrass
+ObjectTemplate.addTemplate e_wheelmud
+ObjectTemplate.addTemplate e_wheelgravel
+ObjectTemplate.addTemplate e_wheelwetsand
+ObjectTemplate.addTemplate e_wheelwetgrass
+ObjectTemplate.addTemplate e_wheelwetdirt
+rem -------------------------------------
+ObjectTemplate.setStrength 12
+ObjectTemplate.setDamping 8
+
+
+rem *** BackSpringL ***
+ObjectTemplate.create Spring Nanjing_Spring_RearRight
+ObjectTemplate.setNetworkableInfo SpringInfo
+ObjectTemplate.geometry Jep_Nanjing_whl_RR_m1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFEngineGrip
+rem -------------------------------------
+ObjectTemplate.addTemplate e_wdustWheelFL
+ObjectTemplate.addTemplate e_wdustWheelF
+ObjectTemplate.addTemplate e_wheeldust
+ObjectTemplate.addTemplate e_wheelsand
+ObjectTemplate.addTemplate e_wheelgrass
+ObjectTemplate.addTemplate e_wheelmud
+ObjectTemplate.addTemplate e_wheelgravel
+ObjectTemplate.addTemplate e_wheelwetsand
+ObjectTemplate.addTemplate e_wheelwetgrass
+ObjectTemplate.addTemplate e_wheelwetdirt
+rem -------------------------------------
+ObjectTemplate.setStrength 12
+ObjectTemplate.setDamping 8

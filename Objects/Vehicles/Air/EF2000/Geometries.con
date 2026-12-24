@@ -1,0 +1,284 @@
+renderer.beginGlobalCluster EF2000
+
+GeometryTemplate.create StandardMesh EF2000_fuselage
+GeometryTemplate.file Vehicle/EF2000/EF2000_fuselage
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 40
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 60
+GeometryTemplate.setLodDistance 4 75
+GeometryTemplate.setLodDistance 5 100
+rem ***************************************
+
+
+rem **** moveable canopy ****
+GeometryTemplate.create StandardMesh EF2000_canopy
+GeometryTemplate.file Vehicle/EF2000/EF2000_canopy
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 80
+GeometryTemplate.setLodDistance 4 90
+GeometryTemplate.setLodDistance 5 100
+rem ***************************************
+
+
+rem ****** flap ***************
+GeometryTemplate.create StandardMesh EF2000_left_airbrake
+GeometryTemplate.file Vehicle/EF2000/EF2000_left_flap
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 80
+GeometryTemplate.setLodDistance 4 90
+GeometryTemplate.setLodDistance 5 100
+
+GeometryTemplate.create StandardMesh EF2000_right_airbrake
+GeometryTemplate.file Vehicle/EF2000/EF2000_right_flap
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 80
+GeometryTemplate.setLodDistance 4 90
+GeometryTemplate.setLodDistance 5 100
+rem ***************************************
+
+rem **** canard ***********
+GeometryTemplate.create StandardMesh EF2000_left_canard
+GeometryTemplate.file Vehicle/EF2000/EF2000_left_canard
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 80
+GeometryTemplate.setLodDistance 4 90
+GeometryTemplate.setLodDistance 5 100
+
+GeometryTemplate.create StandardMesh EF2000_right_canard
+GeometryTemplate.file Vehicle/EF2000/EF2000_right_canard
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 80
+GeometryTemplate.setLodDistance 4 90
+GeometryTemplate.setLodDistance 5 100
+rem ***************************************
+
+rem **** left gear component **********
+GeometryTemplate.create StandardMesh EF2000_left_gear
+GeometryTemplate.file Vehicle/EF2000/EF2000_left_gear
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 80
+GeometryTemplate.setLodDistance 4 90
+GeometryTemplate.setLodDistance 5 100
+
+GeometryTemplate.create StandardMesh EF2000_left_gear_rear_door
+GeometryTemplate.file Vehicle/EF2000/EF2000_left_gear_rear_door
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 80
+GeometryTemplate.setLodDistance 4 90
+GeometryTemplate.setLodDistance 5 100
+
+GeometryTemplate.create StandardMesh EF2000_left_gear_front_door
+GeometryTemplate.file Vehicle/EF2000/EF2000_left_gear_front_door
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 80
+GeometryTemplate.setLodDistance 4 90
+GeometryTemplate.setLodDistance 5 100
+
+GeometryTemplate.create StandardMesh EF2000_left_gear_renfort_part
+GeometryTemplate.file Vehicle/EF2000/EF2000_left_gear_renfort_part
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+rem ***************************************
+
+rem **** right gear component **********
+GeometryTemplate.create StandardMesh EF2000_right_gear
+GeometryTemplate.file Vehicle/EF2000/EF2000_right_gear
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 80
+GeometryTemplate.setLodDistance 4 90
+GeometryTemplate.setLodDistance 5 100
+
+GeometryTemplate.create StandardMesh EF2000_right_gear_rear_door
+GeometryTemplate.file Vehicle/EF2000/EF2000_right_gear_rear_door
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 80
+GeometryTemplate.setLodDistance 4 90
+GeometryTemplate.setLodDistance 5 100
+
+GeometryTemplate.create StandardMesh EF2000_right_gear_front_door
+GeometryTemplate.file Vehicle/EF2000/EF2000_right_gear_front_door
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 80
+GeometryTemplate.setLodDistance 4 90
+GeometryTemplate.setLodDistance 5 100
+
+GeometryTemplate.create StandardMesh EF2000_right_gear_renfort_part
+GeometryTemplate.file Vehicle/EF2000/EF2000_right_gear_renfort_part
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+rem ***************************************
+
+rem **** front gear component **********
+GeometryTemplate.create StandardMesh EF2000_front_gear_top
+GeometryTemplate.file Vehicle/EF2000/EF2000_front_gear_top
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 80
+GeometryTemplate.setLodDistance 4 90
+GeometryTemplate.setLodDistance 5 100
+
+GeometryTemplate.create StandardMesh EF2000_front_gear_bottom
+GeometryTemplate.file Vehicle/EF2000/EF2000_front_gear_bottom
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 80
+GeometryTemplate.setLodDistance 4 90
+GeometryTemplate.setLodDistance 5 100
+
+GeometryTemplate.create StandardMesh EF2000_front_gear_front_door
+GeometryTemplate.file Vehicle/EF2000/EF2000_front_gear_front_door
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 80
+GeometryTemplate.setLodDistance 4 90
+GeometryTemplate.setLodDistance 5 100
+
+GeometryTemplate.create StandardMesh EF2000_front_gear_left_door
+GeometryTemplate.file Vehicle/EF2000/EF2000_front_gear_left_door
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10
+GeometryTemplate.setLodDistance 2 15
+GeometryTemplate.setLodDistance 3 30
+GeometryTemplate.setLodDistance 4 50
+GeometryTemplate.setLodDistance 5 100
+
+GeometryTemplate.create StandardMesh EF2000_front_gear_right_door
+GeometryTemplate.file Vehicle/EF2000/EF2000_front_gear_right_door
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10
+GeometryTemplate.setLodDistance 2 15
+GeometryTemplate.setLodDistance 3 30
+GeometryTemplate.setLodDistance 4 50
+GeometryTemplate.setLodDistance 5 100
+
+GeometryTemplate.create StandardMesh EF2000_front_gear_rear_door
+GeometryTemplate.file Vehicle/EF2000/EF2000_front_gear_rear_door
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+rem ***** rudder *******
+GeometryTemplate.create StandardMesh EF2000_rudder
+GeometryTemplate.file Vehicle/EF2000/EF2000_rudder
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10
+GeometryTemplate.setLodDistance 2 15
+GeometryTemplate.setLodDistance 3 30
+GeometryTemplate.setLodDistance 4 50
+GeometryTemplate.setLodDistance 5 100
+rem ***************************************
+
+rem ******stabilizer *********
+GeometryTemplate.create StandardMesh EF2000_left_stabilizer
+GeometryTemplate.file Vehicle/EF2000/EF2000_left_stabilizer
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10
+GeometryTemplate.setLodDistance 2 15
+GeometryTemplate.setLodDistance 3 30
+GeometryTemplate.setLodDistance 4 50
+GeometryTemplate.setLodDistance 5 100
+
+GeometryTemplate.create StandardMesh EF2000_right_stabilizer
+GeometryTemplate.file Vehicle/EF2000/EF2000_right_stabilizer
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10
+GeometryTemplate.setLodDistance 2 15
+GeometryTemplate.setLodDistance 3 30
+GeometryTemplate.setLodDistance 4 50
+GeometryTemplate.setLodDistance 5 100
+rem ***************************************
+
+rem **** wheel ****
+GeometryTemplate.create StandardMesh EF2000_main_wheel
+GeometryTemplate.file Vehicle/EF2000/EF2000_main_wheel
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh EF2000_front_wheel
+GeometryTemplate.file Vehicle/EF2000/EF2000_front_wheel
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10
+GeometryTemplate.setLodDistance 2 15
+GeometryTemplate.setLodDistance 3 30
+GeometryTemplate.setLodDistance 4 50
+GeometryTemplate.setLodDistance 5 100
+rem ***************************************
+
+rem **** aileron *****
+GeometryTemplate.create StandardMesh EF2000_left_aileron
+GeometryTemplate.file Vehicle/EF2000/EF2000_left_aileron
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+GeometryTemplate.setLodDistance 4 200
+GeometryTemplate.setLodDistance 5 500
+
+GeometryTemplate.create StandardMesh EF2000_right_aileron
+GeometryTemplate.file Vehicle/EF2000/EF2000_right_aileron
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+GeometryTemplate.setLodDistance 4 200
+GeometryTemplate.setLodDistance 5 500
+rem ***************************************
+
+renderer.endGlobalCluster
+
+rem ********** cockpit **********
+GeometryTemplate.create StandardMesh SU37_cockpit
+GeometryTemplate.file Vehicle/SU37/SU37_cockpit
+
+
+rem ********** miscenelious **********
+GeometryTemplate.create StandardMesh EF2000_fuselage_low
+GeometryTemplate.file Vehicle/EF2000/EF2000_fuselage_low
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 500
+GeometryTemplate.setLodDistance 2 600
+GeometryTemplate.setLodDistance 3 700
+
+
+GeometryTemplate.create StandardMesh EF2000_fuselage_wreck
+GeometryTemplate.file Vehicle/EF2000/EF2000_fuselage_wreck
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 200
+GeometryTemplate.setLodDistance 2 250
+GeometryTemplate.setLodDistance 3 300
+GeometryTemplate.setLodDistance 4 400
+GeometryTemplate.setLodDistance 5 500
+rem ***************************************
+

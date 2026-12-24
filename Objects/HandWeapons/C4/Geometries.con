@@ -1,0 +1,14 @@
+GeometryTemplate.create StandardMesh ExpPack
+GeometryTemplate.file Handweapon\C4\C4_explosives
+GeometryTemplate.hasDynamicShadow 0
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 80
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh Shad_ExpPack
+GeometryTemplate.file Handweapon\C4\C4_explosives
+GeometryTemplate.hasDynamicShadow 0
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 300
+

@@ -1,0 +1,16 @@
+GeometryTemplate.create StandardMesh oman_cross_intersection_bf2
+GeometryTemplate.file Roads/oman_cross_intersection_bf2
+
+GeometryTemplate.create StandardMesh oman_cross_intersection_markings_bf2
+GeometryTemplate.file Roads/oman_cross_intersection_markings_bf2
+GeometryTemplate.alphaLodDistance 1024
+
+GeometryTemplate.create StandardMesh oman_t_intersection_45degree_bf2
+GeometryTemplate.file Roads/oman_t_intersection_45degree_bf2
+
+GeometryTemplate.create StandardMesh oman_t_intersection_45degree_markings_bf2
+GeometryTemplate.file Roads/oman_t_intersection_45degree_markings_bf2
+GeometryTemplate.alphaLodDistance 1024
+
+GeometryTemplate.create StandardMesh t_intersection_bf2
+GeometryTemplate.file Roads/t_intersection_bf2

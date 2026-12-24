@@ -1,0 +1,14 @@
+NetworkableInfo.createNewInfo A10_wing_info
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo A10_engine_info
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo A10_engine2_info
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo A10_body_info
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo A10_weapon_info
+NetworkableInfo.setPredictionMode PMLinear

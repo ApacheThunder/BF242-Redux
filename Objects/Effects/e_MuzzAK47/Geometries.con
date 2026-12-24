@@ -1,0 +1,6 @@
+GeometryTemplate.create StandardMesh e_muzzak47_m1
+GeometryTemplate.file effect/e_muzzgun_ak
+
+
+GeometryTemplate.create StandardMesh muzzak47_m1
+GeometryTemplate.file effect/muzzak47_m1

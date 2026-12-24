@@ -1,0 +1,33 @@
+GeometryTemplate.create StandardMesh CAR-15
+GeometryTemplate.file Handweapon\CAR-15\Car15_body
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 3
+GeometryTemplate.setLodDistance 2 10
+GeometryTemplate.setLodDistance 3 20
+GeometryTemplate.setLodDistance 4 30
+GeometryTemplate.setLodDistance 5 100
+
+GeometryTemplate.create StandardMesh CAR-15Magasin
+GeometryTemplate.file Handweapon\CAR-15\Car15_mag
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 3
+GeometryTemplate.setLodDistance 2 10
+GeometryTemplate.setLodDistance 3 20
+GeometryTemplate.setLodDistance 4 50
+GeometryTemplate.setLodDistance 5 100
+
+GeometryTemplate.create StandardMesh CAR-15trigger
+GeometryTemplate.file sg44trigger
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 3
+GeometryTemplate.setLodDistance 2 30
+
+GeometryTemplate.create StandardMesh CAR-15Simple
+GeometryTemplate.file Handweapon\CAR-15\CAR15_body
+GeometryTemplate.hasDynamicShadow 0
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 300
+
+
+

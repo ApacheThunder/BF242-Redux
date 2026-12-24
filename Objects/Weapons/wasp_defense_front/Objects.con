@@ -1,0 +1,210 @@
+rem *** Stationary Sea Sparrow/Phalanx ***
+rem *** Ported From BF2 by Apache Thunder. ***
+
+
+ObjectTemplate.create PlayerControlObject Wasp_Defence_Front
+ObjectTemplate.setNetworkableInfo WaspDefenseInfo
+ObjectTemplate.aiTemplate WaspDefenceBackAI
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.hasArmor 1
+ObjectTemplate.maxHitPoints 300
+ObjectTemplate.hitPoints 300
+ObjectTemplate.material 45
+ObjectTemplate.explosionForce 15
+ObjectTemplate.explosionDamage 10
+ObjectTemplate.explosionRadius 20
+ObjectTemplate.damageFromWater 0
+ObjectTemplate.damageFromDeapWater 1
+ObjectTemplate.deepWaterDamageDelay 5
+ObjectTemplate.deepWaterLevel -0.3
+ObjectTempalte.hpLostWhileDamageFromDeepWater 5
+ObjectTemplate.addArmorEffect 0 e_scrapmetal -4.9311/-1.2551/1.3394
+ObjectTemplate.addArmorEffect 0 e_scrapmetal 4.9969/2.5093/-0.2016
+ObjectTemplate.addArmorEffect 0 e_ExplGas_tank -4.9311/-1.2551/1.3394
+ObjectTemplate.addArmorEffect 0 e_ExplGas_tank 4.9969/2.5093/-0.2016
+ObjectTemplate.fadeAtTimeToLiveAfterDeath 0
+ObjectTemplate.timeToLiveAfterDeath 30
+ObjectTemplate.setMiniMapIcon "Minimap/mini_airdefsmall.tga"
+ObjectTemplate.setVehicleIconPos 12/21
+ObjectTemplate.setVehicleIcon "Vehicle/Wasp_Defence.tga"
+ObjectTemplate.setNumberOfWeaponIcons 2
+ObjectTemplate.setPrimaryAmmoBar ABHeatBarOnly
+ObjectTemplate.setPrimaryAmmoIcon "Ammo/empty.tga"
+ObjectTemplate.setSecondaryAmmoBar ABReloadBarOnly
+ObjectTemplate.setSecondaryAmmoIcon "Ammo/empty.tga"
+ObjectTemplate.setCrossHairType CHTNone
+ObjectTemplate.setVehicleCategory VCLand
+ObjectTemplate.setVehicleType VTAAGun
+ObjectTemplate.setToolTipType TTAAGun
+ObjectTemplate.setSoldierExitLocation -12/-2/1 0/0/0
+ObjectTemplate.nameTagOffset 5/4/-0.2
+ObjectTemplate.vehicleFov 1.1
+rem ------------------------------------------------------
+ObjectTemplate.addTemplate lod_wasp_defense_front
+
+
+ObjectTemplate.create LodObject lod_wasp_defense_front
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.cullRadiusScale 5
+rem --------------------------------------
+ObjectTemplate.addTemplate wasp_defense_front_C
+ObjectTemplate.addTemplate wasp_defense_front_W
+rem --------------------------------------
+ObjectTemplate.lodSelector DestructibleSelector
+
+rem *** Normal Geometries ***
+ObjectTemplate.create Bundle wasp_defense_front_C
+ObjectTemplate.geometry wasp_defense_front_m1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.cullRadiusScale 5
+rem ------------------------------------------------------
+ObjectTemplate.addTemplate Wasp_Defense_EntryPoint
+ObjectTemplate.setPosition 1.75183/-0.868469/-6.44984
+ObjectTemplate.addTemplate Wasp_Defense_EntryPoint
+ObjectTemplate.setPosition -4.95893/-3.02758/1.26184
+rem ------------------------------------------------------
+ObjectTemplate.addTemplate Wasp_Defense_front_Phalanx_Sadle
+ObjectTemplate.setPosition 4.9969/2.5093/-0.2016
+ObjectTemplate.setRotation 65/0/0
+ObjectTemplate.addTemplate Wasp_Defense_front_SeaSparrow_Sadle
+ObjectTemplate.setPosition -4.9311/-1.2551/1.3394
+ObjectTemplate.setRotation 65/0/0
+
+
+ObjectTemplate.create RotationalBundle Wasp_Defense_front_Phalanx_Sadle
+ObjectTemplate.loadSoundScript ../Wasp_Defense_Back/Sounds/SadleRotation.ssc
+ObjectTemplate.geometry Front_Phalanx_Sadle_m1
+ObjectTemplate.setNetworkableInfo WaspRotationInfo
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.cullRadiusScale 5
+rem ----------------------------------------
+ObjectTemplate.setMaxSpeed 75/0/0
+ObjectTemplate.setAcceleration 5000/0/0
+ObjectTemplate.setInputToYaw c_PIMouseLookX
+rem ----------------------------------------
+ObjectTemplate.addTemplate Wasp_Defense_Front_Phalanx_BarrelBase
+ObjectTemplate.setPosition 0.002/1.1943/0.0392
+ObjectTemplate.setRotation 0/-25/0
+
+ObjectTemplate.create RotationalBundle Wasp_Defense_Front_Phalanx_BarrelBase
+ObjectTemplate.loadSoundScript ../Wasp_Defense_Back/Sounds/BarrelBaseRotation.ssc
+ObjectTemplate.geometry Front_Phalanx_BarrelBase_m1
+ObjectTemplate.setNetworkableInfo WaspRotationInfo
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.cullRadiusScale 5
+rem -------------------------------------
+ObjectTemplate.addTemplate Wasp_Defense_Camera
+ObjectTemplate.setPosition -0.65925/-0.195/1.178
+ObjectTemplate.addTemplate aas_phalanx
+ObjectTemplate.setPosition 0.0141429/-0.25211/3.21062
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/-45/0
+ObjectTemplate.setMaxRotation 0/35/0
+ObjectTemplate.setMaxSpeed 0/75/0
+ObjectTemplate.setAcceleration 0/5000/0
+ObjectTemplate.setInputToPitch c_PIMouseLookY
+rem --------------------------------------------
+ObjectTemplate.addTemplate Wasp_Defense_Front_Phalanx_Barrel
+ObjectTemplate.setPosition 0.0066/-0.3615/1.7441
+
+ObjectTemplate.create RotationalBundle Wasp_Defense_Front_Phalanx_Barrel
+ObjectTemplate.loadSoundScript ../Wasp_Defense_Back/Sounds/BarrelRotation.ssc
+ObjectTemplate.geometry Front_Phalanx_Barrel_m1
+ObjectTemplate.setNetworkableInfo WaspRotationInfo
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.cullRadiusScale 5
+rem -------------------------------------
+ObjectTemplate.setMaxSpeed 0/0/900
+ObjectTemplate.setAcceleration 0/0/5000
+ObjectTemplate.setDeAcceleration 0/0/750
+ObjectTemplate.setInputToRoll c_PIFire
+
+
+
+ObjectTemplate.create RotationalBundle Wasp_Defense_Front_SeaSparrow_Sadle
+ObjectTemplate.geometry Front_SeaSparrow_Sadle_m1
+ObjectTemplate.setNetworkableInfo WaspRotationInfo
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.cullRadiusScale 5
+rem ----------------------------------------------------------
+ObjectTemplate.setMaxSpeed 75/0/0
+ObjectTemplate.setAcceleration 5000/0/0
+ObjectTemplate.setInputToYaw c_PIMouseLookX
+rem ----------------------------------------------------------
+ObjectTemplate.addTemplate Wasp_Defense_Front_SeaSparrow_Barrel
+ObjectTemplate.setRotation 0/-25/0
+
+
+ObjectTemplate.create RotationalBundle Wasp_Defense_Front_SeaSparrow_Barrel
+ObjectTemplate.geometry Front_SeaSparrow_Barrel_m1
+ObjectTemplate.setNetworkableInfo WaspRotationInfo
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.cullRadiusScale 5
+rem -------------------------------------
+ObjectTemplate.addTemplate aas_seasparrow
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/-45/0
+ObjectTemplate.setMaxRotation 0/35/0
+ObjectTemplate.setMaxSpeed 0/75/0
+ObjectTemplate.setAcceleration 0/5000/08
+ObjectTemplate.setInputToPitch c_PIMouseLookY
+
+
+
+ObjectTemplate.create Bundle wasp_defense_Front_W
+ObjectTemplate.geometry wasp_defense_Front_w_m1
+ObjectTemplate.cullRadiusScale 5
+rem -------------------------------------------------
+ObjectTemplate.addTemplate Front_Phalanx_Sadle_W
+ObjectTemplate.setPosition 4.9969/2.5093/-0.2016
+ObjectTemplate.setRotation 65/0/0
+ObjectTemplate.addTemplate Front_SeaSparrow_Sadle_W
+ObjectTemplate.setPosition -4.9311/-1.2551/1.3394
+ObjectTemplate.setRotation 65/0/0
+
+rem *** Wreck Geometries ***
+ObjectTemplate.create Bundle Front_Phalanx_Sadle_W
+ObjectTemplate.geometry Front_Phalanx_Sadle_w_m1
+ObjectTemplate.cullRadiusScale 5
+rem --------------------------------------
+ObjectTemplate.addTemplate Front_Phalanx_BarrelBase_W
+ObjectTemplate.setPosition 0.002/1.1943/0.0392
+ObjectTemplate.setRotation 0/-25/0
+
+ObjectTemplate.create Bundle Front_Phalanx_BarrelBase_W
+ObjectTemplate.geometry Front_Phalanx_BarrelBase_w_m1
+ObjectTemplate.cullRadiusScale 5
+rem -------------------------------------
+ObjectTemplate.addTemplate Front_Phalanx_Barrel_W
+ObjectTemplate.setPosition 0.007/-0.362/1.744
+
+ObjectTemplate.create SimpleObject Front_Phalanx_Barrel_W
+ObjectTemplate.geometry Front_Phalanx_Barrel_w_m1
+ObjectTemplate.cullRadiusScale 5
+
+
+ObjectTemplate.create Bundle Front_SeaSparrow_Sadle_W
+ObjectTemplate.geometry Front_SeaSparrow_Sadle_w_m1
+ObjectTemplate.cullRadiusScale 5
+rem ------------------------------------------------
+ObjectTemplate.addTemplate Front_SeaSparrow_Barrel_W
+ObjectTemplate.setRotation 0/-25/0
+
+ObjectTemplate.create SimpleObject Front_SeaSparrow_Barrel_W
+ObjectTemplate.geometry Front_SeaSparrow_Barrel_W_m1
+ObjectTemplate.cullRadiusScale 5

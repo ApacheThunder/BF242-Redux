@@ -1,0 +1,5 @@
+NetworkableInfo.createNewInfo StatTOW_BodyInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo StatTOW_TurretInfo
+NetworkableInfo.setPredictionMode PMLinear

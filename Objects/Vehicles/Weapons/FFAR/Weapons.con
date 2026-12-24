@@ -1,0 +1,60 @@
+rem ******************************************
+rem - BF242
+rem - FFAR Projectiles
+rem - Not really rockets anymore
+rem - 
+rem ******************************************
+
+ObjectTemplate.create Projectile FFAR_53mm 
+ObjectTemplate.geometry Rocket_hydra
+ObjectTemplate.timeToLive CRD_NONE/6/0/0
+ObjectTemplate.timeOnEndEffect 0.5
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.gravityModifier 0
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.invisibleAtEndEffect 1
+ObjectTemplate.damageType 1
+ObjectTemplate.material 413
+ObjectTemplate.material2 412
+ObjectTemplate.radius 15
+ObjectTemplate.ForceOnExplosion 22
+ObjectTemplate.loadSoundScript Sounds/KatyushaRocketEngine.ssc
+ObjectTemplate.addTemplate e_HydraSmoke
+
+
+ObjectTemplate.create Projectile FFAR_70mm 
+ObjectTemplate.geometry Rocket_hydra
+ObjectTemplate.timeToLive CRD_NONE/6/0/0
+ObjectTemplate.timeOnEndEffect 0.5
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.gravityModifier 0
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.invisibleAtEndEffect 1
+ObjectTemplate.damageType 1
+ObjectTemplate.material 403
+ObjectTemplate.material2 401
+ObjectTemplate.radius 15
+ObjectTemplate.ForceOnExplosion 22
+ObjectTemplate.loadSoundScript Sounds/KatyushaRocketEngine.ssc
+ObjectTemplate.addTemplate e_HydraSmoke
+
+
+ObjectTemplate.create Projectile FFAR_80mm 
+ObjectTemplate.geometry Rocket_hydra
+ObjectTemplate.timeToLive CRD_NONE/6/0/0
+ObjectTemplate.timeOnEndEffect 0.5
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.gravityModifier 0
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.invisibleAtEndEffect 1
+ObjectTemplate.damageType 1
+ObjectTemplate.material 403
+ObjectTemplate.material2 402
+ObjectTemplate.radius 19
+ObjectTemplate.ForceOnExplosion 20
+ObjectTemplate.loadSoundScript Sounds/KatyushaRocketEngine.ssc
+ObjectTemplate.addTemplate e_HydraSmoke
+
+rem *** HydraDummy ***
+ObjectTemplate.create SimpleObject HydraDummy
+ObjectTemplate.geometry Rocket_hydra

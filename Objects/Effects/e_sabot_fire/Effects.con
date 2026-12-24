@@ -1,0 +1,175 @@
+rem *** e_sabotfire ***
+ObjectTemplate.create EffectBundle e_sabotfire
+ObjectTemplate.saveInSeparateFile 1
+rem -------------------------------------
+ObjectTemplate.addTemplate Em_sabotfire_Flare
+ObjectTemplate.addTemplate Em_sabotfire_debris
+ObjectTemplate.addTemplate Em_sabotfire_debris
+ObjectTemplate.setPosition 0.02/-0.022/-1.142
+ObjectTemplate.addTemplate Em_sabotfire_muzzlesmoke1
+ObjectTemplate.setPosition 0.5/0/0
+ObjectTemplate.setRotation 15/0/0.02
+ObjectTemplate.addTemplate Em_MuzzPanz_Shock1
+ObjectTemplate.timeToLive CRD_NONE/-1/0/0
+beginrem
+ObjectTemplate.addTemplate Em_sabotfire_grounddust1
+ObjectTemplate.setPosition 0/-1.5/-5
+ObjectTemplate.addTemplate Em_sabotfire_grounddust1
+ObjectTemplate.setPosition 0/-1.5/-7.5
+ObjectTemplate.addTemplate Em_sabotfire_grounddust2
+ObjectTemplate.setPosition 0/-1.5/-10
+ObjectTemplate.addTemplate Em_sabotfire_grounddust3
+ObjectTemplate.setPosition 0/-1.5/-12.5
+ObjectTemplate.addTemplate Em_sabotfire_grounddust3
+ObjectTemplate.setPosition 0/-1.5/-15
+endrem
+rem -------------------------------------
+
+
+rem *** Em_sabotfire_Flare ***
+ObjectTemplate.create Emitter Em_sabotfire_Flare
+ObjectTemplate.template Fx_sabotfire_Flare
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 800
+ObjectTemplate.timeToLive CRD_NONE/0.2/0/0
+ObjectTemplate.intensity CRD_NONE/200/0/0
+ObjectTemplate.relativePositionInDof CRD_UNIFORM/-4/-2/0
+ObjectTemplate.positionalSpeedInDof CRD_NONE/-60/0/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+rem *** Fx_sabotfire_Flare ***
+ObjectTemplate.create SpriteParticle Fx_sabotfire_Flare
+ObjectTemplate.timeToLive CRD_NONE/0.2/0.2/0
+ObjectTemplate.size CRD_NONE/1/0/0
+ObjectTemplate.gravityModifier CRD_NONE/0/0/0
+ObjectTemplate.drag CRD_NONE/5/0/0
+ObjectTemplate.sizeOverTime 0/3|21/0.760048|100/0.420148
+ObjectTemplate.texture e_muz1_I
+ObjectTemplate.initRotation CRD_UNIFORM/1/180/1
+ObjectTemplate.destBlendMode BMOne
+ObjectTemplate.rotationSpeed CRD_UNIFORM/1/180/1
+ObjectTemplate.XYSizeRatioOverTime 0/1|100/3
+ObjectTemplate.colorRGBAOverTime 0/255/255/128/255|21/255/177/0/200|53/200/64/0/119|60/0/0/0/101|100/0/0/0/0
+
+rem *** Em_sabotfire_debris **
+ObjectTemplate.create Emitter Em_sabotfire_debris
+ObjectTemplate.template Gibb_Mroof15_m1
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.startProbability 1
+ObjectTemplate.lodDistance 300
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_UNIFORM/11/0/0
+ObjectTemplate.relativePositionInDof CRD_NONE/0.1/0/0
+ObjectTemplate.positionalSpeedInDof CRD_NONE/-35/0/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/4/-4/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/5/-5/0
+ObjectTemplate.rotationalSpeedInDof CRD_UNIFORM/40/0/0
+ObjectTemplate.rotationalSpeedInUp CRD_UNIFORM/1/10/0
+ObjectTemplate.rotationalSpeedInRight CRD_UNIFORM/1/50/0
+ObjectTemplate.startRotation CRD_UNIFORM/1/20/0
+
+
+rem *** Em_sabotfire_muzzlesmoke1 ***
+ObjectTemplate.create Emitter Em_sabotfire_muzzlesmoke1
+ObjectTemplate.template Fx_sabotfire_muzzlesmoke1
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 500
+ObjectTemplate.timeToLive CRD_NONE/0.2/0/0
+ObjectTemplate.intensity CRD_NONE/10/0/0
+ObjectTemplate.relativePositionInDof CRD_NONE/-0.4/0/0
+ObjectTemplate.positionalSpeedInDof CRD_NONE/15/0/0
+ObjectTemplate.positionalSpeedInUp CRD_NONE/1/0/0
+ObjectTemplate.rotationalSpeedInDof CRD_UNIFORM/2/0/1
+ObjectTemplate.startRotation CRD_UNIFORM/10/0/1
+rem *** Fx_sabotfire_muzzlesmoke1 ***
+ObjectTemplate.create SpriteParticle Fx_sabotfire_muzzlesmoke1
+ObjectTemplate.timeToLive CRD_NONE/1/1/0
+ObjectTemplate.drag CRD_NONE/2/0/0
+ObjectTemplate.sizeOverTime 0/1.04001|100/4
+ObjectTemplate.gravityModifierOverTime 0/0.200003|100/0.940001
+ObjectTemplate.dragOverTime 0/0.800012|38/2|100/2
+ObjectTemplate.texture e_muzs1_I
+ObjectTemplate.initRotation CRD_UNIFORM/1/10/1
+ObjectTemplate.destBlendMode BMInvSourceAlpha
+ObjectTemplate.rotationSpeed CRD_UNIFORM/0/10/1
+ObjectTemplate.rotationSpeedOverTime 0/2.28001|22/2.94003|41/3.60015|64/5.03995|100/6
+ObjectTemplate.colorRGBAOverTime 0/192/192/192/255|47/255/255/255/135|100/0/0/0/0
+ObjectTemplate.alphaTestRefOverTime 
+
+
+rem *** Em_sabotfire_grounddust1 ***
+ObjectTemplate.create Emitter Em_sabotfire_grounddust1
+ObjectTemplate.template Fx_sabotfire_grounddust1
+ObjectTemplate.lodDistance 600
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_NONE/20/0/0
+ObjectTemplate.relativePositionInDof CRD_UNIFORM/1/-1/0
+ObjectTemplate.relativePositionInRight CRD_NONE/0/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/2/3/0
+ObjectTemplate.positionalSpeedInUp CRD_NONE/0.1/0/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/0.7/0.3/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+rem *** Fx_sabotfire_grounddust1 ***
+ObjectTemplate.create SpriteParticle Fx_sabotfire_grounddust1
+ObjectTemplate.timeToLive CRD_UNIFORM/3/4/0
+ObjectTemplate.size CRD_UNIFORM/0.5/1.5/0
+ObjectTemplate.gravityModifier CRD_NONE/0/0/0
+ObjectTemplate.drag CRD_NONE/0.1/0/0
+ObjectTemplate.sizeOverTime 0/0.279977|37/1|100/2
+ObjectTemplate.texture E_dustwind_I
+ObjectTemplate.initRotation CRD_NONE/1/0/0
+ObjectTemplate.destBlendMode BMInvSourceAlpha
+ObjectTemplate.rotationSpeed CRD_NONE/0/0/0
+ObjectTemplate.colorRGBAOverTime 0/192/192/192/255|28/214/206/180/225|72/239/236/225/67|100/255/255/255/0
+
+rem *** Em_sabotfire_grounddust2 ***
+ObjectTemplate.create Emitter Em_sabotfire_grounddust2
+ObjectTemplate.template Fx_sabotfire_grounddust2
+ObjectTemplate.lodDistance 600
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_NONE/20/0/0
+ObjectTemplate.relativePositionInDof CRD_UNIFORM/1/-1/0
+ObjectTemplate.relativePositionInRight CRD_NONE/0/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/2/3/0
+ObjectTemplate.positionalSpeedInUp CRD_NONE/0.1/0/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/0.7/0.3/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+rem *** Fx_sabotfire_grounddust2 ***
+ObjectTemplate.create SpriteParticle Fx_sabotfire_grounddust2
+ObjectTemplate.timeToLive CRD_UNIFORM/5/5/0
+ObjectTemplate.size CRD_UNIFORM/1/3/0
+ObjectTemplate.gravityModifier CRD_NONE/0/0/0
+ObjectTemplate.drag CRD_NONE/0.1/0/0
+ObjectTemplate.sizeOverTime 0/0.279977|37/1|100/2
+ObjectTemplate.texture E_dustwind_I
+ObjectTemplate.initRotation CRD_NONE/1/0/0
+ObjectTemplate.destBlendMode BMInvSourceAlpha
+ObjectTemplate.rotationSpeed CRD_NONE/0/0/0
+ObjectTemplate.colorRGBAOverTime 0/192/192/192/225|28/214/206/180/200|72/239/236/225/67|100/255/255/255/0
+
+rem *** Em_sabotfire_grounddust3 ***
+ObjectTemplate.create Emitter Em_sabotfire_grounddust3
+ObjectTemplate.template Fx_sabotfire_grounddust3
+ObjectTemplate.lodDistance 600
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_NONE/20/0/0
+ObjectTemplate.relativePositionInDof CRD_UNIFORM/1/-1/0
+ObjectTemplate.relativePositionInRight CRD_NONE/0/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/1/2/0
+ObjectTemplate.positionalSpeedInUp CRD_NONE/0.1/0/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/0.7/0.3/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+rem *** Fx_sabotfire_grounddust3 ***
+ObjectTemplate.create SpriteParticle Fx_sabotfire_grounddust3
+ObjectTemplate.timeToLive CRD_UNIFORM/4/4/0
+ObjectTemplate.size CRD_UNIFORM/1/3/0
+ObjectTemplate.gravityModifier CRD_NONE/0/0/0
+ObjectTemplate.drag CRD_NONE/0.1/0/0
+ObjectTemplate.sizeOverTime 0/0.279977|37/1|100/2
+ObjectTemplate.texture E_dustwind_I
+ObjectTemplate.initRotation CRD_NONE/1/0/0
+ObjectTemplate.destBlendMode BMInvSourceAlpha
+ObjectTemplate.rotationSpeed CRD_NONE/0/0/0
+ObjectTemplate.colorRGBAOverTime 0/192/192/192/225|28/214/206/180/180|72/239/236/225/67|100/255/255/255/0

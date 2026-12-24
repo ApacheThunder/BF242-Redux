@@ -1,0 +1,9 @@
+GeometryTemplate.create StandardMesh Wreck_Blades
+GeometryTemplate.file vehicle/Wrecks/Wreck_Blades
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 100
+GeometryTemplate.setLodDistance 3 200
+GeometryTemplate.setLodDistance 4 300
+GeometryTemplate.setLodDistance 5 400
+

@@ -1,0 +1,47 @@
+weaponTemplate.create A10MachineGun
+weaponTemplate.burst 1
+weaponTemplate.indirect 0
+weaponTemplate.minRange 10
+weaponTemplate.maxRange 580
+weaponTemplate.deviation 5
+weaponTemplate.deviationCorrectionTime 0.4
+weaponTemplate.useAimerOnly 1
+weaponTemplate.weaponActivate PINone
+weaponTemplate.weaponFire PIFire
+weaponTemplate.setStrength Infantry 5
+weaponTemplate.setStrength LightArmour 8
+weaponTemplate.setStrength HeavyArmour 7
+weaponTemplate.setStrength NavalArmour 0
+weaponTemplate.setStrength Submarine 0
+weaponTemplate.setStrength Air 1
+
+weaponTemplate.create A10ClusterBombs
+weaponTemplate.burst 0
+weaponTemplate.indirect 1
+weaponTemplate.minRange 40
+weaponTemplate.maxRange 600
+weaponTemplate.weaponActivate PINone
+weaponTemplate.weaponFire PIAltFire
+weaponTemplate.setStrength Infantry	4
+weaponTemplate.setStrength LightArmour 9
+weaponTemplate.setStrength HeavyArmour 10
+weaponTemplate.setStrength NavalArmour 3
+weaponTemplate.setStrength Submarine 0
+weaponTemplate.setStrength Air 0
+
+beginRem
+weaponTemplate.create A10Bombs
+weaponTemplate.burst 1
+weaponTemplate.indirect 0 
+weaponTemplate.minRange 40.0 
+weaponTemplate.maxRange 480.0 
+weaponTemplate.useAimerOnly 1
+weaponTemplate.weaponActivate PINone 
+weaponTemplate.weaponFire PIAltFire 
+weaponTemplate.setStrength Infantry    0.0 
+weaponTemplate.setStrength LightArmour 2.0 
+weaponTemplate.setStrength HeavyArmour 9.0 
+weaponTemplate.setStrength NavalArmour 4.0 
+weaponTemplate.setStrength Submarine   0.0 
+weaponTemplate.setStrength Air         0.0
+endRem

@@ -1,0 +1,23 @@
+GeometryTemplate.create StandardMesh Supply_Crate_BF2
+GeometryTemplate.file BF2/Weapons/Supply_Crate/Supply_Crate_BF2
+GeometryTemplate.hasDynamicShadow 1
+
+GeometryTemplate.create StandardMesh SupplyCrateSpring_m1
+GeometryTemplate.file Vehicle\dummy_wheel_m1
+GeometryTemplate.hasDynamicShadow 0
+geometryTemplate.cullFactor 0.2
+GeometryTemplate.setLodDistance 0 0
+
+rem ** Pallet model with coll mesh holders
+GeometryTemplate.create StandardMesh supplycratebase_m1
+GeometryTemplate.file Weapon/Supplycrate/supplycratebase_m1
+GeometryTemplate.hasDynamicShadow 1
+
+GeometryTemplate.create StandardMesh O_USdropcrate01_m1
+GeometryTemplate.file BFV/O_USdropcrate01_m1
+GeometryTemplate.hasDynamicShadow 1
+
+GeometryTemplate.create StandardMesh ve_nullwheel_m1
+GeometryTemplate.file BFV/ve_nullwheel_m1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10

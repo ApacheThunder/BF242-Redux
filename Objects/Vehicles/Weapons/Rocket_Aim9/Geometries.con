@@ -1,0 +1,9 @@
+GeometryTemplate.create StandardMesh Rocket_Aim9
+GeometryTemplate.file Weapon/Rocket_Aim9/aim9
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10
+GeometryTemplate.setLodDistance 2 20
+GeometryTemplate.setLodDistance 3 50
+GeometryTemplate.setLodDistance 4 100
+GeometryTemplate.setLodDistance 5 200
+GeometryTemplate.setLodDistance 6 500

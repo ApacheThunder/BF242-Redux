@@ -1,0 +1,11 @@
+#templateLevel HIGH
+
+	#include High/BTR80Turret.ssc
+	
+#templateLevel MEDIUM
+
+	#include Mid/BTR80Turret.ssc
+	
+#templateLevel LOW
+
+	#include Low/BTR80Turret.ssc

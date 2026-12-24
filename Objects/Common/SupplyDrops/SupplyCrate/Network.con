@@ -1,0 +1,8 @@
+NetworkableInfo.createNewInfo US_SupplyCrateInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo MEC_SupplyCrateInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo DummyCrateEngineInfo
+NetworkableInfo.setPredictionMode PMLinear

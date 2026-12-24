@@ -1,0 +1,154 @@
+rem *** LAV25_RudderStern ***
+ObjectTemplate.create Wing LAV25_RudderStern
+ObjectTemplate.setMinRotation 0/-25/0
+ObjectTemplate.setMaxRotation 0/25/0
+ObjectTemplate.setMaxSpeed 0/18/0
+ObjectTemplate.setAcceleration 0/-26/0
+ObjectTemplate.setInputToPitch c_PIYaw
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setPositionOffset 0/0/0
+ObjectTemplate.setWingLift 0
+ObjectTemplate.setFlapLift 2.7
+
+rem *** LAV25_RudderAft *** 
+ObjectTemplate.create Wing LAV25_RudderAft 
+ObjectTemplate.setMinRotation 0/-25/0 
+ObjectTemplate.setMaxRotation 0/25/0 
+ObjectTemplate.setMaxSpeed 0/18/0 
+ObjectTemplate.setAcceleration 0/26/0 
+ObjectTemplate.setInputToPitch c_PIYaw 
+ObjectTemplate.setAutomaticReset 1 
+ObjectTemplate.setPositionOffset 0/0/0 
+ObjectTemplate.setWingLift 0
+ObjectTemplate.setFlapLift 2.7
+
+rem *** Lav_Floater *** 
+ObjectTemplate.create FloatingBundle Lav_Floater
+ObjectTemplate.setHullHeight 2.8
+ObjectTemplate.setFloatMaxLift 3.0
+ObjectTemplate.setFloatMinLift 2.6
+ObjectTemplate.setSinkingSpeedMod 5
+ObjectTemplate.SetDragModifier 0
+
+rem *** M113WaterEngine *** 
+ObjectTemplate.create Engine LAV25_WaterEngine 
+ObjectTemplate.setNetworkableInfo Lav25WaterEngineInfo
+ObjectTemplate.loadSoundScript Sounds/LAVEngine_Water.ssc 
+ObjectTemplate.setMinRotation 0/0/-5
+ObjectTemplate.setMaxRotation 0/0/10
+ObjectTemplate.setMaxSpeed 0/0/10
+ObjectTemplate.setAcceleration 0/0/5
+ObjectTemplate.setInputToRoll c_PIThrottle
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setEngineType c_ETShip
+ObjectTemplate.setTorque 3.5
+ObjectTemplate.setDifferential 3
+ObjectTemplate.setNoPropellerEffectAtSpeed 10
+
+rem *** LAV25Engine ***
+ObjectTemplate.create Engine LAV25Engine
+ObjectTemplate.setNetworkableInfo LAV25EngineInfo
+ObjectTemplate.setAttachToListener 1
+ObjectTemplate.loadSoundScript Sounds/LAVEngine.ssc
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate LAV25Steering1_L
+ObjectTemplate.setPosition -1.27/-0.48/-0.3
+ObjectTemplate.addTemplate LAV25Steering1_R
+ObjectTemplate.setPosition 1.27/-0.48/-0.3
+ObjectTemplate.addTemplate LAV25Steering2_L
+ObjectTemplate.setPosition -1.27/-0.48/-1.6
+ObjectTemplate.addTemplate LAV25Steering2_R
+ObjectTemplate.setPosition 1.27/-0.48/-1.6
+ObjectTemplate.addTemplate LAV25Spring_Lf
+ObjectTemplate.setPosition -1.26/-0.48/-3.2
+ObjectTemplate.addTemplate LAV25Spring_Rf
+ObjectTemplate.setPosition 1.26/-0.48/-3.2
+ObjectTemplate.addTemplate LAV25Spring_L
+ObjectTemplate.setPosition -1.26/-0.48/-4.4
+ObjectTemplate.addTemplate LAV25Spring_R
+ObjectTemplate.setPosition 1.26/-0.48/-4.4
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/0/-1
+ObjectTemplate.setMaxRotation 0/0/1
+ObjectTemplate.setMaxSpeed 0/0/20
+ObjectTemplate.setAcceleration 0/0/20
+ObjectTemplate.setInputToRoll c_PIThrottle
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setEngineType c_ETCar
+ObjectTemplate.setTorque 9.5
+ObjectTemplate.setDifferential 4
+ObjectTemplate.setNumberOfGears 4
+ObjectTemplate.setGearUp 0.8
+ObjectTemplate.setGearDown 0.4
+ObjectTemplate.setGearChangeTime 0.05
+
+
+rem *** LAV25Spring_L ***
+ObjectTemplate.create Spring LAV25Spring_L
+ObjectTemplate.setNetworkableInfo SpringInfo
+ObjectTemplate.geometry Lav25_Whe_L
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFEngineGrip
+rem -------------------------------------
+ObjectTemplate.addTemplate e_wdustWheelFL
+ObjectTemplate.addTemplate e_wdustWheelF
+ObjectTemplate.addTemplate e_wheeldust
+ObjectTemplate.addTemplate e_wheelsand
+ObjectTemplate.addTemplate e_wheelgrass
+ObjectTemplate.addTemplate e_wheelmud
+ObjectTemplate.addTemplate e_wheelgravel
+ObjectTemplate.addTemplate e_wheelwetsand
+ObjectTemplate.addTemplate e_wheelwetgrass
+ObjectTemplate.addTemplate e_wheelwetdirt
+rem -------------------------------------
+ObjectTemplate.setStrength 11
+rem ObjectTemplate.setDamping 5
+ObjectTemplate.setDamping 6
+
+rem *** LAV25Spring_Lf ***
+ObjectTemplate.create Spring LAV25Spring_Lf
+ObjectTemplate.geometry Lav25_Whe_L
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFEngineDummyGrip
+ObjectTemplate.setStrength 11
+ObjectTemplate.setDamping 6
+
+rem *** LAV25Spring_R ***
+ObjectTemplate.create Spring LAV25Spring_R
+ObjectTemplate.setNetworkableInfo SpringInfo
+ObjectTemplate.geometry Lav25_Whe_R
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFEngineGrip
+rem -------------------------------------
+ObjectTemplate.addTemplate e_wdustWheelFL
+ObjectTemplate.addTemplate e_wdustWheelF
+ObjectTemplate.addTemplate e_wheeldust
+ObjectTemplate.addTemplate e_wheelsand
+ObjectTemplate.addTemplate e_wheelgrass
+ObjectTemplate.addTemplate e_wheelmud
+ObjectTemplate.addTemplate e_wheelgravel
+ObjectTemplate.addTemplate e_wheelwetsand
+ObjectTemplate.addTemplate e_wheelwetgrass
+ObjectTemplate.addTemplate e_wheelwetdirt
+rem -------------------------------------
+ObjectTemplate.setStrength 11
+ObjectTemplate.setDamping 6
+
+rem *** LAV25Spring_Rf ***
+ObjectTemplate.create Spring LAV25Spring_Rf
+ObjectTemplate.geometry Lav25_Whe_R
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFEngineDummyGrip
+ObjectTemplate.setStrength 11
+ObjectTemplate.setDamping 6

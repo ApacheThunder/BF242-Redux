@@ -1,0 +1,114 @@
+newPatch
+load @ROOT/Sound/@RTD/GlassShatter01.wav
+minDistance 25
+volume 1
+dopplerOff
+priority 10
+
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 50
+	param 1
+	param -1
+endEffect
+
+load @ROOT/Sound/@RTD/GlassShatter02.wav
+minDistance 25
+volume 1
+dopplerOff
+priority 10
+
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 50
+	param 1
+	param -1
+endEffect
+
+load @ROOT/Sound/@RTD/GlassShatter03.wav
+minDistance 25
+volume 1
+dopplerOff
+priority 10
+
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 50
+	param 1
+	param -1
+endEffect
+
+load @ROOT/Sound/@RTD/GlassShatter04.wav
+minDistance 25
+volume 1
+dopplerOff
+priority 10
+
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 50
+	param 1
+	param -1
+endEffect
+
+load @ROOT/Sound/@RTD/GlassShatter05.wav
+minDistance 25
+volume 1
+dopplerOff
+priority 10
+
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 50
+	param 1
+	param -1
+endEffect
+
+load @ROOT/Sound/@RTD/GlassShatter06.wav
+minDistance 25
+volume 1
+dopplerOff
+priority 10
+
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 50
+	param 1
+	param -1
+endEffect
+
+load @ROOT/Sound/@RTD/GlassShatter07.wav
+minDistance 25
+volume 1
+dopplerOff
+priority 10
+
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 50
+	param 1
+	param -1
+endEffect
+
+randomPlay 1

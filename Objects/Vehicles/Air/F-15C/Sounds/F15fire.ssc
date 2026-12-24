@@ -1,0 +1,11 @@
+#templateLevel HIGH
+
+	#include F15FireHigh.ssc
+	
+#templateLevel MEDIUM
+
+	#include F15FireMedium.ssc
+	
+#templateLevel LOW
+
+	#include F15FireLow.ssc

@@ -1,0 +1,21 @@
+
+
+rem *** e_MuzzPriest ***
+ObjectTemplate.create EffectBundle e_MuzzPriest_how
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.loadSoundScript Sounds/howitzer.ssc
+rem -------------------------------------
+ObjectTemplate.addTemplate Em_MuzzPriest_Flare
+ObjectTemplate.addTemplate Em_MuzzPriest_Glint
+ObjectTemplate.setPosition 0.02/-0.024/-1.144
+ObjectTemplate.addTemplate Em_MuzzPriest_Smoke
+ObjectTemplate.setPosition -0.494/0/0
+ObjectTemplate.setRotation 15/0/0.02
+ObjectTemplate.addTemplate Em_MuzzPriest_Smoke
+ObjectTemplate.setPosition 0.5/0/0
+ObjectTemplate.setRotation 15/0/0.02
+ObjectTemplate.addTemplate Em_MuzzPanz_Shock1
+ObjectTemplate.addTemplate Em_MuzzPriest_WSmoke
+ObjectTemplate.timeToLive CRD_NONE/-1/0/0
+rem -------------------------------------
+

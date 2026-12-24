@@ -1,0 +1,19 @@
+newPatch
+
+load @ROOT/Sound/@RTD/Bunker.wav
+minDistance 1000
+relativePosition 0/0/50
+dopplerOff
+priority -2
+
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 300
+	param 1000
+	param 1
+	param -1	
+endEffect
+

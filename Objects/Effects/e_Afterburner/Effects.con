@@ -1,0 +1,52 @@
+rem
+rem *** e_Afterburner ***
+rem
+ObjectTemplate.create EffectBundle e_Afterburner
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.timeToLive CRD_NONE/-1/0/0
+rem -------------------------------------
+ObjectTemplate.addTemplate Em_Afterburner
+ObjectTemplate.setPosition 0/0/0
+rem -------------------------------------
+
+rem *** Em_Afterburner ***
+ObjectTemplate.create Emitter Em_Afterburner
+ObjectTemplate.template Fx_Afterburner
+ObjectTemplate.looping 1
+ObjectTemplate.startAtCreation 1
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.startProbability 1
+ObjectTemplate.lodDistance 500
+ObjectTemplate.delay CRD_NONE/0/0/0
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+ObjectTemplate.intensity CRD_NONE/110/0/0
+ObjectTemplate.IntensityAtSpeed 300
+ObjectTemplate.intensityOverTime 
+ObjectTemplate.relativePositionInDof CRD_NONE/0/0/0
+ObjectTemplate.relativePositionInUp CRD_NONE/0/0/0
+ObjectTemplate.relativePositionInRight CRD_NONE/0/0/0
+ObjectTemplate.positionalSpeedInDof CRD_NONE/-70/0/0
+ObjectTemplate.positionalSpeedInUp CRD_NONE/0/0/0
+ObjectTemplate.positionalSpeedInRight CRD_NONE/0/0/0
+ObjectTemplate.rotationalSpeedInDof CRD_NONE/1/0/0
+ObjectTemplate.rotationalSpeedInUp CRD_NONE/1/0/0
+ObjectTemplate.rotationalSpeedInRight CRD_NONE/1/0/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+
+rem *** Fx_Afterburner ***
+ObjectTemplate.create SpriteParticle Fx_Afterburner
+ObjectTemplate.timeToLive CRD_NONE/0.10/0/0
+ObjectTemplate.size CRD_NONE/1.6/0/0
+ObjectTemplate.gravityModifier CRD_NONE/0/0/0
+ObjectTemplate.sizeOverTime 0/0.5|10/0.8|50/0.6
+ObjectTemplate.texture e_fire4
+ObjectTemplate.useMipMaps 1
+ObjectTemplate.initRotation CRD_UNIFORM/1/180/1
+ObjectTemplate.XYSizeRatio CRD_NONE/1/0/0
+ObjectTemplate.srcBlendMode BMSourceAlpha
+ObjectTemplate.destBlendMode BMOne
+ObjectTemplate.rotationSpeed CRD_UNIFORM/200/300/1
+ObjectTemplate.colorRGBAOverTime 0/64/64/255/80|15/255/128/128/100|55/255/64/64/80|100/255/32/0/50
+
+

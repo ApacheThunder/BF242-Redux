@@ -1,0 +1,11 @@
+#templateLevel HIGH
+
+	#include SatchelSmoke_MedHigh.ssc
+	
+#templateLevel MEDIUM
+
+	#include SatchelSmoke_MedHigh.ssc
+	
+#templateLevel LOW
+
+	#include SatchelSmoke_Low.ssc

@@ -1,0 +1,41 @@
+ObjectTemplate.create FireArms NSVT
+ObjectTemplate.setNetworkableInfo Vehicle_NSVT_Info
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.geometry NSVT_m1
+ObjectTemplate.loadSoundScript ../../HandWeapons/RPK74/Sounds/RPK74.ssc
+ObjectTemplate.aiTemplate NSVT
+ObjectTemplate.projectileTemplate 50cal_Projectile
+ObjectTemplate.setTracerTemplate Tracer_Projectile_iraqi CRD_NONE/2/0/0
+ObjectTemplate.projectilePosition 0/0/1
+ObjectTemplate.magSize 200
+ObjectTemplate.numOfMag 99
+ObjectTemplate.magType 0
+ObjectTemplate.reloadtime 3.8
+ObjectTemplate.recoilSpeed 50.0
+ObjectTemplate.roundOfFire 8.3
+ObjectTemplate.autoReload 1
+ObjectTemplate.addDevFire 0
+ObjectTemplate.setFireCameraShakeAnimationState FireMachineGunShake
+ObjectTemplate.velocity 700
+ObjectTemplate.setFireDev 0.5 0.5 0.08
+ObjectTemplate.setMinDev 0.45
+ObjectTemplate.fireInCameraDof 1
+objectTemplate.heatAddWhenFire 0.0242
+objectTemplate.coolDownPerSec 0.27
+objectTemplate.timeDelayOnOverHeat 1
+ObjectTemplate.addSkeletonIK Bip01_R_Hand 0.1226/-0.0264/-0.6185 -30/80/140
+ObjectTemplate.addSkeletonIK Bip01_L_Hand -0.1226/-0.0264/-0.6185 30/-100/-140
+rem --------------------------------------------------------------------------
+ObjectTemplate.addTemplate e_MuzzHeavy
+ObjectTemplate.startOnEffects 1
+ObjectTemplate.setPosition 0/0.0743/0.8078
+ObjectTemplate.setRotation 0/0/0
+ObjectTemplate.addTemplate e_Shell1250mm
+ObjectTemplate.startOnEffects 1
+ObjectTemplate.setPosition 0/0.0694/-.1765
+ObjectTemplate.setRotation 0/0/0
+ObjectTemplate.addTemplate e_link_50cal
+ObjectTemplate.startOnEffects 1
+ObjectTemplate.setPosition 0.02/0.10/0.16
+ObjectTemplate.setRotation 0/0/0
+

@@ -1,0 +1,52 @@
+ObjectTemplate.create FireArms EF2000MissileRack
+ObjectTemplate.setNetworkableInfo PlaneFireArmInfo
+ObjectTemplate.aiTemplate EF2000Bombs
+ObjectTemplate.setAsynchronyFire 1
+ObjectTemplate.projectileTemplate Aim9sidewinder
+ObjectTemplate.projectilePosition 0/0/10
+ObjectTemplate.visibleDummyProjectileTemplate Aim9Dummy
+ObjectTemplate.autoReload 1
+ObjectTemplate.magSize 8
+ObjectTemplate.numOfMag 2
+ObjectTemplate.velocity 500
+ObjectTemplate.roundOfFire 3
+ObjectTemplate.reloadtime 5
+ObjectTemplate.setInputFire c_PIAltFire
+ObjectTemplate.AmmoType	7
+
+ObjectTemplate.addFireArmsPosition -3.882/0.352/-2.153 0.5/0/0
+ObjectTemplate.addFireArmsPosition  3.882/0.352/-2.153 -0.5/0/0
+
+ObjectTemplate.addFireArmsPosition -4.166/0.352/-2.000 0.5/0/0
+ObjectTemplate.addFireArmsPosition  4.166/0.352/-2.000 -0.5/0/0
+
+ObjectTemplate.addFireArmsPosition -4.458/0.352/-2.153 0.5/0/0
+ObjectTemplate.addFireArmsPosition  4.458/0.352/-2.153 -0.5/0/0
+
+ObjectTemplate.addFireArmsPosition -5.280/0.658/-2.474 0.5/0/0
+ObjectTemplate.addFireArmsPosition  5.280/0.658/-2.474 -0.5/0/0
+
+
+
+rem *** f16Gun ***
+ObjectTemplate.create FireArms EF2000Guns
+ObjectTemplate.setAsynchronyFire 0
+ObjectTemplate.setNetworkableInfo PlaneFireArmInfo
+ObjectTemplate.loadSoundScript Sounds/EF2000fire.ssc
+ObjectTemplate.aiTemplate EF2000MachineGun
+rem -------------------------------------
+ObjectTemplate.visibleBarrelTemplate e_MuzzHeavy
+rem -------------------------------------
+ObjectTemplate.projectileTemplate 30mm_Projectile
+ObjectTemplate.projectilePosition 0/0/2
+ObjectTemplate.setTracerTemplate 20mm_Tracer_Projectile CRD_NONE/4/0/0
+ObjectTemplate.magSize 2200
+ObjectTemplate.numOfMag 1
+ObjectTemplate.velocity 1000
+ObjectTemplate.roundOfFire 20
+ObjectTemplate.reloadtime 0.1
+ObjectTemplate.autoReload 1
+ObjectTemplate.addFireArmsPosition -0.793/0.769/2.238 0/0/0
+ObjectTemplate.addFireArmsPosition 0.793/0.769/2.238 0/0/0
+ObjectTemplate.AmmoType	8
+ObjectTemplate.setInputFire c_PIFire

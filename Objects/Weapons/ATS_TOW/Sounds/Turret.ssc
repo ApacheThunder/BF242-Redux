@@ -1,0 +1,35 @@
+newPatch
+load @ROOT/Sound/@RTD/BF2/Weapons/turret.wav
+loop
+volume 0.48
+minDistance 10
+dopplerOn
+priority 10
+
+beginEffect
+	controlDestination Pitch
+	controlSource Default
+	envelope Linear
+	param 1
+	param 0
+endEffect
+
+beginEffect
+	controlDestination Volume
+	controlSource Default
+	envelope Ramp
+	param 0.001
+	param 35
+	param 0
+	param 1
+endEffect
+
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 20
+	param 30
+	param 1
+	param -1	
+endEffect

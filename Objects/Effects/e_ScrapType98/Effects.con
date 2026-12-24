@@ -1,0 +1,26 @@
+
+
+rem *** e_ScrapType98turret ***
+ObjectTemplate.create EffectBundle e_ScrapType98turret
+ObjectTemplate.saveInSeparateFile 1
+rem -------------------------------------
+ObjectTemplate.addTemplate Em_ScrapType98turret_1
+ObjectTemplate.timeToLive CRD_NONE/1.2/0/0
+rem -------------------------------------
+
+
+rem *** Em_ScrapT72turret_1 ***
+ObjectTemplate.create Emitter Em_ScrapType98turret_1
+ObjectTemplate.template Type98_turret_Toss
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 250
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_NONE/1/0/0
+ObjectTemplate.relativePositionInDof CRD_NONE/0.1/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/8/0/1
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/5/5/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/5/0/1
+ObjectTemplate.startRotation CRD_UNIFORM/1/100/0
+
+

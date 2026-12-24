@@ -1,0 +1,11 @@
+#templateLevel HIGH
+
+	#include hydrafireHigh.ssc
+	
+#templateLevel MEDIUM
+
+	#include hydraFireMedium.ssc
+	
+#templateLevel LOW
+
+	#include hydraFireLow.ssc

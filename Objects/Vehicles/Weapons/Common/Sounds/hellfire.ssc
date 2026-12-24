@@ -1,0 +1,11 @@
+#templateLevel HIGH
+
+	#include hellFireHigh.ssc
+	
+#templateLevel MEDIUM
+
+	#include hellFireMedium.ssc
+	
+#templateLevel LOW
+
+	#include hellFireLow.ssc

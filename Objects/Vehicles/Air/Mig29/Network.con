@@ -1,0 +1,9 @@
+NetworkableInfo.createNewInfo Mig29_wing_info
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo Mig29_engine_info
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo Mig29_body_info
+NetworkableInfo.setPredictionMode PMLinear
+

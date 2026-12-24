@@ -1,0 +1,35 @@
+ObjectTemplate.create Kit SEAL_AT_Nvg
+ObjectTemplate.setType AT
+ObjectTemplate.setKitTeam 2
+ObjectTemplate.geometry BF2_US_Kit7
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.setHasCollisionPhysics 1
+ObjectTemplate.networkableInfo KitInfo
+ObjectTemplate.addTemplate Seal_Helmet
+ObjectTemplate.addTemplate US_Nvg2
+ObjectTemplate.addTemplate US_SMAW_Backpack
+ObjectTemplate.addTemplate US_Hip_Pack
+
+ObjectTemplate.setHealthBarIcon "Ingame/Bars/empty.tga"
+ObjectTemplate.setHealthBarFullIcon "Ingame/Bars/longHealthSprintBar.tga"
+
+ObjectTemplate.addWeaponIcon "Weapon/KNI_KNIFE.tga"
+ObjectTemplate.addWeaponIcon "Weapon/USPIS_92FS.tga"
+ObjectTemplate.addWeaponIcon "Weapon/USRIF_MP5_A3.tga"
+ObjectTemplate.addWeaponIcon "Weapon/USATP_Predator.tga"
+ObjectTemplate.addWeaponIcon "Empty.tga"
+ObjectTemplate.addWeaponIcon "Empty.tga"
+ObjectTemplate.addWeaponIcon "Weapon/SupplyDrop.tga"
+
+ObjectTemplate.setKitIcon 2 "kits/Icon_US_AT_selected.tga"
+ObjectTemplate.setKitName 2 "RESPAWN_AT"
+ObjectTemplate.setKitActiveName 2 "RESPAWN_ACTIVE_AT"
+
+rem ObjectTemplate.addTemplate AT4
+ObjectTemplate.addTemplate usatp_predator
+ObjectTemplate.addTemplate MP5
+ObjectTemplate.addTemplate M9_beretta
+ObjectTemplate.addTemplate KnifeAllies
+ObjectTemplate.addTemplate RequestSupplyDrop
+
+ObjectTemplate.aitemplate AT

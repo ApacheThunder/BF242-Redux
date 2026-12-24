@@ -1,0 +1,14 @@
+GeometryTemplate.create StandardMesh Minigun_Barrel
+GeometryTemplate.file Weapon/Minigun/Minigun_Barrel
+geometryTemplate.cullFactor 0.15
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh Minigun_Base
+GeometryTemplate.file Weapon/Minigun/UH-60_Mini_Base
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 100
+GeometryTemplate.setLodDistance 3 200

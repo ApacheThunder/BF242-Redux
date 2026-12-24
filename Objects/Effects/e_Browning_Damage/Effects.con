@@ -1,0 +1,169 @@
+
+
+rem *** e_Browning_Damage Coded by Highway ***
+ObjectTemplate.create EffectBundle e_Browning_Damage
+ObjectTemplate.saveInSeparateFile 1
+rem -------------------------------------
+ObjectTemplate.addTemplate Em_Barrel_smoke
+ObjectTemplate.timeToLive CRD_NONE/10/0/0
+ObjectTemplate.setPosition 0/0/-0.93
+rem -------------------------------------
+
+
+rem *** Em_Barrel_smoke ***
+ObjectTemplate.create Emitter Em_Barrel_smoke
+ObjectTemplate.template FX_Barrel_smoke
+ObjectTemplate.looping 1
+ObjectTemplate.lodDistance 350
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.timeToLive CRD_NONE/0.7/0/0
+ObjectTemplate.intensity CRD_UNIFORM/11/20/0
+ObjectTemplate.relativePositionInDof CRD_UNIFORM/0/0.1/1
+ObjectTemplate.relativePositionInRight CRD_UNIFORM/0.1/-0.1/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/0/0.4/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+
+
+rem *** FX_Barrel_smoke ***
+ObjectTemplate.create SpriteParticle FX_Barrel_smoke
+ObjectTemplate.timeToLive CRD_UNIFORM/1/2/0
+ObjectTemplate.gravityModifier CRD_NONE/-0.2/0/0
+ObjectTemplate.drag CRD_NONE/0.2/0/0
+ObjectTemplate.sizeOverTime 0/0.039995|100/0.47
+rem ObjectTemplate.gravityModifierOverTime 0/0|100/0.990005
+ObjectTemplate.texture e_difus1
+ObjectTemplate.initRotation CRD_EXPONENTIAL/1/180/1
+rem ObjectTemplate.XYSizeRatio CRD_NORMAL/1.4/0/0
+ObjectTemplate.srcBlendMode BMSourceAlpha
+ObjectTemplate.destBlendMode BMInvSourceAlpha
+ObjectTemplate.rotationSpeed CRD_UNIFORM/15/75/1
+ObjectTemplate.rotationSpeedOverTime 0/0|100/1
+ObjectTemplate.colorRGBAOverTime 0/255/255/255/204|50/255/233/233/51|100/0/0/0/0
+
+
+
+rem *** e_Browning_Destroy ***
+ObjectTemplate.create EffectBundle e_Browning_Destroy
+ObjectTemplate.saveInSeparateFile 1
+rem -------------------------------------
+ObjectTemplate.addTemplate Em_Browning_Destroy
+ObjectTemplate.timeToLive CRD_NONE/-1/0/0
+ObjectTemplate.setPosition 0/0/-0.93
+ObjectTemplate.addTemplate Em_Barrel_smoke2
+ObjectTemplate.timeToLive CRD_NONE/-1/0/0
+ObjectTemplate.setPosition 0/0/-0.93
+ObjectTemplate.addTemplate Em_MuzzAAgunB_mesh
+ObjectTemplate.timeToLive CRD_NONE/-1/0/0
+ObjectTemplate.setPosition 0/0/-0.93
+ObjectTemplate.addTemplate Em_Barrel_Flare
+ObjectTemplate.timeToLive CRD_NONE/-1/0/0
+ObjectTemplate.setPosition 0/0/-0.93
+rem -------------------------------------
+
+rem *** Em_Browning_Destroy ***
+ObjectTemplate.create Emitter Em_Browning_Destroy
+ObjectTemplate.template Fx_Browning_Destroy
+rem ObjectTemplate.looping 1
+rem ObjectTemplate.startAtCreation 1
+ObjectTemplate.lodDistance 700
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+ObjectTemplate.intensity CRD_NONE/10/0/0
+ObjectTemplate.relativePositionInDof CRD_UNIFORM/0/0.05/1
+ObjectTemplate.relativePositionInUp CRD_UNIFORM/0/0.05/1
+ObjectTemplate.relativePositionInRight CRD_UNIFORM/0/0.05/1
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/0.5/1/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/3/3.1/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/-0.5/-2/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+
+rem *** Fx_Browning_Destroy ***
+ObjectTemplate.create SpriteParticle Fx_Browning_Destroy
+ObjectTemplate.timeToLive CRD_UNIFORM/2/2/0
+ObjectTemplate.size CRD_UNIFORM/2/2.5/0
+ObjectTemplate.gravityModifier CRD_UNIFORM/-0.6/-0.8/0
+ObjectTemplate.sizeOverTime 0/0.540239|67/1.72002|100/2.15998
+ObjectTemplate.drag CRD_NONE/1/0/0
+ObjectTemplate.gravityModifierOverTime 0/0.460005|39/0.490005|100/1
+ObjectTemplate.texture e_difus1
+ObjectTemplate.initRotation CRD_UNIFORM/0/360/0
+ObjectTemplate.destBlendMode BMInvSourceAlpha
+ObjectTemplate.srcBlendMode BMSourceAlpha
+ObjectTemplate.rotationSpeed CRD_NORMAL/15/30/1
+ObjectTemplate.rotationSpeedOverTime 0/0.209998|100/1
+ObjectTemplate.colorRGBAOverTime 0/255/255/255/133|40/41/38/36/133||100/26/23/19/0
+
+rem *** Em_Barrel_smoke2 ***
+ObjectTemplate.create Emitter Em_Barrel_smoke2
+ObjectTemplate.template FX_Barrel_smoke2
+ObjectTemplate.looping 1
+ObjectTemplate.lodDistance 350
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.timeToLive CRD_NONE/0.7/0/0
+ObjectTemplate.intensity CRD_UNIFORM/11/20/0
+ObjectTemplate.relativePositionInDof CRD_UNIFORM/0/0.1/1
+ObjectTemplate.relativePositionInRight CRD_UNIFORM/0.1/-0.1/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/0/0.4/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+
+
+rem *** FX_Barrel_smoke2 ***
+ObjectTemplate.create SpriteParticle FX_Barrel_smoke2
+ObjectTemplate.timeToLive CRD_UNIFORM/1/2/0
+ObjectTemplate.gravityModifier CRD_NONE/-0.2/0/0
+ObjectTemplate.drag CRD_NONE/0.2/0/0
+ObjectTemplate.sizeOverTime 0/0.039995|100/0.47
+rem ObjectTemplate.gravityModifierOverTime 0/0|100/0.990005
+ObjectTemplate.texture e_muzs1_I
+ObjectTemplate.initRotation CRD_EXPONENTIAL/1/180/1
+rem ObjectTemplate.XYSizeRatio CRD_NORMAL/1.4/0/0
+ObjectTemplate.destBlendMode BMInvSourceAlpha
+ObjectTemplate.rotationSpeed CRD_UNIFORM/15/75/1
+ObjectTemplate.rotationSpeedOverTime 0/0|100/1
+ObjectTemplate.colorRGBAOverTime 0/255/255/255/204|50/255/233/233/51|100/0/0/0/0
+
+rem *** Em_Barrel_mesh ***
+ObjectTemplate.create Emitter Em_Barrel_mesh
+ObjectTemplate.template Fx_Barrel__mesh
+ObjectTemplate.lodDistance 500
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_NONE/11/0/0
+ObjectTemplate.startRotation CRD_UNIFORM/0/180/1
+ObjectTemplate.noPhysics 1
+ObjectTemplate.addChild 1
+
+rem *** Fx_Barrel_mesh ***
+ObjectTemplate.create Particle fx_Barrel_mesh
+ObjectTemplate.geometry muzzSG44_m1
+ObjectTemplate.timeToLive CRD_NONE/0.15/0/0
+ObjectTemplate.size CRD_NONE/2/0/0
+ObjectTemplate.gravityModifier CRD_NONE/0/0/0
+ObjectTemplate.sizeModifier 4/4/4
+ObjectTemplate.sizeOverTime 0/0.100024|100/1
+ObjectTemplate.alphaOverTime 0/0.6|70/6|100/0
+
+rem *** Em_Barrel_Flare ***
+ObjectTemplate.create Emitter Em_Barrel_Flare
+ObjectTemplate.template Fx_MuzzAAgunB_Flare
+ObjectTemplate.lodDistance 800
+ObjectTemplate.timeToLive CRD_NONE/0.3/0/0
+ObjectTemplate.intensity CRD_NONE/11/0/0
+ObjectTemplate.positionalSpeedInDof CRD_NONE/4/0/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+
+rem *** Fx_Barrel_Flare ***
+ObjectTemplate.create SpriteParticle Fx_Barrel_Flare
+ObjectTemplate.timeToLive CRD_NONE/0.6/0.6/0
+ObjectTemplate.size CRD_NONE/0.8/0/0
+ObjectTemplate.gravityModifier CRD_NONE/0/0/0
+ObjectTemplate.sizeOverTime 0/0.280007|18/0.629582|100/0
+ObjectTemplate.texture e_Muzzgun_o
+ObjectTemplate.initRotation CRD_UNIFORM/1/180/1
+ObjectTemplate.destBlendMode BMOne
+ObjectTemplate.XYSizeRatioOverTime 0/1|100/1
+ObjectTemplate.colorRGBAOverTime 0/255/255/255/51|18/255/255/128/114|36/255/187/60/177|52/255/128/0/51|100/0/0/0/0
+
+
+
+

@@ -1,0 +1,11 @@
+#templateLevel HIGH
+
+	#include MaverickEngine_High.ssc
+	
+#templateLevel MEDIUM
+
+	#include MaverickEngine_Medium.ssc
+	
+#templateLevel LOW
+
+	#include MaverickEngine_Low.ssc

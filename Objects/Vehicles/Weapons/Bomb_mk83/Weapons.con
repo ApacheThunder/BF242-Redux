@@ -1,0 +1,35 @@
+rem *** MK83 Weapons.con: Version 2 ***
+
+ObjectTemplate.create Projectile MK83Bomb
+ObjectTemplate.createNotInGrid 1
+ObjectTemplate.loadSoundScript ../Common/Sounds/Bomb.ssc
+ObjectTemplate.geometry Bomb_mk83
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.timeToLive CRD_NONE/20/0/0
+ObjectTemplate.damageType 1
+ObjectTemplate.material 711
+ObjectTemplate.material2 710
+ObjectTemplate.radius 20
+ObjectTemplate.stopAtEndEffect 1
+ObjectTemplate.dieAfterColl 0
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.mass 1000
+ObjectTemplate.drag 0.04
+ObjectTemplate.setHasPointPhysics 0
+ObjectTemplate.YModOnExplosion 2.0
+
+rem -------------------------------------------------
+
+ObjectTemplate.addTemplate MK83_wing
+ObjectTemplate.setPosition 0/0/-1.0
+
+ObjectTemplate.addTemplate MK83_wing
+ObjectTemplate.setPosition 0/0/-1.0
+ObjectTemplate.setRotation 0/0/-90
+
+rem -------------------------------------------------
+
+ObjectTemplate.create Wing MK83_wing
+ObjectTemplate.setWingLift 0.1

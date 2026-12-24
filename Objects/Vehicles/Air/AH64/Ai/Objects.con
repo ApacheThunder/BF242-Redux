@@ -1,0 +1,125 @@
+rem *** Plugins ***
+aiTemplatePlugIn.create Cover AH64Cover
+aiTemplatePlugIn.coverValue 2.0
+
+aiTemplatePlugIn.create Physical AH64Physical
+aiTemplatePlugIn.setStrType Air
+
+aiTemplatePlugIn.create Unit AH64Unit
+aiTemplatePlugIn.equipmentType 18
+aiTemplatePlugIn.setStrategicStrength 0 7
+aiTemplatePlugIn.setStrategicStrength 1 3
+
+aiTemplatePlugIn.create ControlInfo3d AH64Ctrl
+aiTemplatePlugIn.driveTurnControl     PIYaw
+aiTemplatePlugIn.driveThrottleControl PIThrottle
+aiTemplatePlugIn.aimHorizontalControl PIYaw
+aiTemplatePlugIn.aimVerticalControl   PIPitch
+aiTemplatePlugIn.driveRollControl     PIRoll
+aiTemplatePlugIn.drivePitchControl    PIPitch
+aiTemplatePlugIn.aimRollControl       PIRoll
+aiTemplatePlugIn.aimThrottleControl  PIThrottle
+aiTemplatePlugIn.throttleSensitivity -0.3
+aiTemplatePlugIn.pitchSensitivity     0.16
+aiTemplatePlugIn.rollSensitivity      0.28
+aiTemplatePlugIn.yawSensitivity       0.198
+aiTemplatePlugIn.throttleLookAhead    1.8
+aiTemplatePlugIn.pitchLookAhead       0.6
+aiTemplatePlugIn.rollLookAhead        0.3
+aiTemplatePlugIn.yawLookAhead         0.5
+aiTemplatePlugIn.throttleScale        5.0
+rem *** Angle in radians ***
+aiTemplatePlugIn.pitchScale           5.0
+aiTemplatePlugIn.rollScale            5.0
+aiTemplatePlugIn.yawScale             5.0
+aiTemplatePlugIn.maxRollAngle         0.0133
+aiTemplatePlugIn.maxClimbAngle        0.0001
+
+aiTemplatePlugIn.create Mobile AH64Mobile
+aiTemplatePlugIn.vehicleNumber -1
+aiTemplatePlugIn.maxSpeed 60.0
+aiTemplatePlugIn.turnRadius 55.0
+rem aiTemplatePlugIn.coverSearchRadius 650.0
+aiTemplatePlugIn.avoidCollisionLookAhead 160.0
+
+aiTemplatePlugIn.create Armament AH64Arms
+
+
+rem *** AITemplate ***
+aiTemplate.create AH64
+aiTemplate.addType ITUnit
+aiTemplate.addType ITMobile
+aiTemplate.addType ITAir
+aiTemplate.degeneration 5
+aiTemplate.allowedTimeDiff 0.5
+aiTemplate.basicTemp 18
+aiTemplate.commonKnowledge 0
+aiTemplate.addPlugIn AH64Unit
+aiTemplate.addPlugIn AH64Cover
+aiTemplate.addPlugIn AH64Physical
+aiTemplate.addPlugIn AH64Ctrl
+aiTemplate.addPlugIn AH64Mobile
+aiTemplate.addPlugIn AH64Arms
+
+
+rem  *** The M230 Machine Cannon
+rem *********************************************************************
+
+rem sdc removed anitair to make ai focus down
+
+rem *** Plugins ***
+aiTemplatePlugIn.create Armament AH64CannonArms
+aiTemplatePlugIn.setIsAntiAircraft 1
+
+aiTemplatePlugIn.create Unit AH64ArmsUnit
+aiTemplatePlugIn.equipmentType 4
+aiTemplatePlugIn.setStrategicStrength 0 9
+aiTemplatePlugIn.setStrategicStrength 1 7
+aiTemplatePlugIn.setSelectKey PIMenuSelect2
+
+aiTemplatePlugIn.create ControlInfo AH64CannonCtrl
+aiTemplatePlugIn.driveTurnControl           PIYaw
+aiTemplatePlugIn.driveThrottleControl       PIThrottle
+aiTemplatePlugIn.aimHorizontalControl       PIMouseLookX
+aiTemplatePlugIn.aimVerticalControl         PIMouseLookY
+aiTemplatePlugIn.lookHorizontalControl      PIMouseLookX
+aiTemplatePlugIn.lookVerticalControl        PIMouseLookY
+aiTemplatePlugIn.throttleSensitivity       -1.0
+aiTemplatePlugIn.pitchSensitivity           1.21817
+aiTemplatePlugIn.rollSensitivity           -0.21817
+aiTemplatePlugIn.yawSensitivity            -1.0
+aiTemplatePlugIn.lookVerticalSensitivity    1.21817
+aiTemplatePlugIn.lookHorizontalSensitivity -0.21817
+aiTemplatePlugIn.throttleLookAhead          1.0
+aiTemplatePlugIn.pitchLookAhead             2.0
+aiTemplatePlugIn.rollLookAhead              2.0
+aiTemplatePlugIn.yawLookAhead               2.0
+aiTemplatePlugIn.lookVerticalLookAhead      2.0
+aiTemplatePlugIn.lookHorizontalLookAhead    2.0
+aiTemplatePlugIn.throttleScale              1.0
+rem *** Angle in radians ***
+aiTemplatePlugIn.pitchScale                 7.5
+aiTemplatePlugIn.rollScale                  5.0
+aiTemplatePlugIn.yawScale                   2.020
+aiTemplatePlugIn.lookVerticalScale          2.0
+aiTemplatePlugIn.lookHorizontalScale        2.0
+rem *** adjust Turret Rotation
+aiTemplatePlugIn.setCameraRelativeMinRotationDeg -90/-7/0
+aiTemplatePlugIn.setCameraRelativeMaxRotationDeg 90/45/0
+
+rem *** AITemplate ***
+aiTemplate.create AH64Cannon
+aiTemplate.addType ITUnit
+aiTemplate.addType ITAir
+aiTemplate.degeneration 5
+aiTemplate.allowedTimeDiff 0.5
+aiTemplate.basicTemp 24
+aiTemplate.secondary 1
+aiTemplate.commonKnowledge 0
+aiTemplate.addPlugIn AH64CannonArms
+aiTemplate.addPlugIn AH64ArmsUnit
+aiTemplate.addPlugIn AH64CannonCtrl
+
+
+rem *********************************************************
+rem *********************************************************

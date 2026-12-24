@@ -1,0 +1,299 @@
+ObjectTemplate.create ObjectSpawner office_03_window_01_spawner
+ObjectTemplate.setObjectTemplate 0 office_03_window_01_bf2
+ObjectTemplate.minSpawnDelay 30
+ObjectTemplate.maxSpawnDelay 40
+ObjectTemplate.timeToLive 10
+ObjectTemplate.distance 10
+ObjectTemplate.setTeam 0
+ObjectTemplate.maxNrOfObjectSpawned 1
+ObjectTemplate.damageWhenLost 0
+ObjectTemplate.radius 1
+
+ObjectTemplate.create ObjectSpawner office_03_window_02_spawner
+ObjectTemplate.setObjectTemplate 0 office_03_window_02_bf2
+ObjectTemplate.minSpawnDelay 30
+ObjectTemplate.maxSpawnDelay 40
+ObjectTemplate.timeToLive 10
+ObjectTemplate.distance 10
+ObjectTemplate.setTeam 0
+ObjectTemplate.maxNrOfObjectSpawned 1
+ObjectTemplate.damageWhenLost 0
+ObjectTemplate.radius 1
+
+ObjectTemplate.create ObjectSpawner office_03_window_03_spawner
+ObjectTemplate.setObjectTemplate 0 office_03_window_03_bf2
+ObjectTemplate.minSpawnDelay 30
+ObjectTemplate.maxSpawnDelay 40
+ObjectTemplate.timeToLive 10
+ObjectTemplate.distance 10
+ObjectTemplate.setTeam 0
+ObjectTemplate.maxNrOfObjectSpawned 1
+ObjectTemplate.damageWhenLost 0
+ObjectTemplate.radius 1
+
+ObjectTemplate.create ObjectSpawner office_03_window_04_spawner
+ObjectTemplate.setObjectTemplate 0 office_03_window_04_bf2
+ObjectTemplate.minSpawnDelay 30
+ObjectTemplate.maxSpawnDelay 40
+ObjectTemplate.timeToLive 10
+ObjectTemplate.distance 10
+ObjectTemplate.setTeam 0
+ObjectTemplate.maxNrOfObjectSpawned 1
+ObjectTemplate.damageWhenLost 0
+ObjectTemplate.radius 1
+
+ObjectTemplate.create ObjectSpawner office_03_window_05_spawner
+ObjectTemplate.setObjectTemplate 0 office_03_window_05_bf2
+ObjectTemplate.minSpawnDelay 30
+ObjectTemplate.maxSpawnDelay 40
+ObjectTemplate.timeToLive 10
+ObjectTemplate.distance 10
+ObjectTemplate.setTeam 0
+ObjectTemplate.maxNrOfObjectSpawned 1
+ObjectTemplate.damageWhenLost 0
+ObjectTemplate.radius 1
+
+ObjectTemplate.create ObjectSpawner office_03_window_06_spawner
+ObjectTemplate.setObjectTemplate 0 office_03_window_06_bf2
+ObjectTemplate.minSpawnDelay 30
+ObjectTemplate.maxSpawnDelay 40
+ObjectTemplate.timeToLive 10
+ObjectTemplate.distance 10
+ObjectTemplate.setTeam 0
+ObjectTemplate.maxNrOfObjectSpawned 1
+ObjectTemplate.damageWhenLost 0
+ObjectTemplate.radius 1
+
+
+ObjectTemplate.create PlayerControlObject office_03_window_01_bf2
+ObjectTemplate.setNetworkableInfo Window01Info
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.explosionRadius 0
+ObjectTemplate.explosionDamage 0
+ObjectTemplate.hasArmor 1
+ObjectTemplate.hitpoints 2
+ObjectTemplate.maxhitpoints 2
+ObjectTemplate.criticalDamage 1
+ObjectTemplate.hpLostWhileCriticalDamage 0.1
+ObjectTemplate.material 43
+ObjectTemplate.hpLostWhileUpSideDown 0
+ObjectTemplate.hpLostWhileDamageFromWater 1
+ObjectTemplate.fadeAtTimeToLiveAfterDeath 0
+ObjectTemplate.damageFromWater 0
+ObjectTemplate.timeToLiveAfterDeath 1
+ObjectTemplate.noCollisionAsDestroyed c_True
+ObjectTemplate.setMinimapIcon "Empty.tga"
+ObjectTemplate.addArmorEffect 0 e_office_03_window_01 0/0/0
+rem -----------------------------------------------
+ObjectTemplate.addTemplate lodoffice_03_window_01
+
+ObjectTemplate.create LodObject lodoffice_03_window_01
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -----------------------------------
+ObjectTemplate.addTemplate office_03_window_01_complex
+ObjectTemplate.addTemplate NULL
+rem -----------------------------------
+ObjectTemplate.lodSelector DestructibleSelector
+
+ObjectTemplate.create SimpleObject office_03_window_01_complex
+ObjectTemplate.geometry office_03_window_01_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+
+
+ObjectTemplate.create PlayerControlObject office_03_window_02_bf2
+ObjectTemplate.setNetworkableInfo Window02Info
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.explosionRadius 0
+ObjectTemplate.explosionDamage 0
+ObjectTemplate.hasArmor 1
+ObjectTemplate.hitpoints 2
+ObjectTemplate.maxhitpoints 2
+ObjectTemplate.criticalDamage 1
+ObjectTemplate.hpLostWhileCriticalDamage 0.1
+ObjectTemplate.material 43
+ObjectTemplate.hpLostWhileUpSideDown 0
+ObjectTemplate.hpLostWhileDamageFromWater 1
+ObjectTemplate.fadeAtTimeToLiveAfterDeath 0
+ObjectTemplate.damageFromWater 0
+ObjectTemplate.timeToLiveAfterDeath 1
+ObjectTemplate.noCollisionAsDestroyed c_True
+ObjectTemplate.setMinimapIcon "Empty.tga"
+ObjectTemplate.addArmorEffect 0 e_office_03_window_02 0/0/0
+rem -----------------------------------------------
+ObjectTemplate.addTemplate lodoffice_03_window_02
+
+ObjectTemplate.create LodObject lodoffice_03_window_02
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -----------------------------------
+ObjectTemplate.addTemplate office_03_window_02_complex
+ObjectTemplate.addTemplate NULL
+rem -----------------------------------
+ObjectTemplate.lodSelector DestructibleSelector
+
+ObjectTemplate.create SimpleObject office_03_window_02_complex
+ObjectTemplate.geometry office_03_window_02_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+
+
+ObjectTemplate.create PlayerControlObject office_03_window_03_bf2
+ObjectTemplate.setNetworkableInfo Window03Info
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.explosionRadius 0
+ObjectTemplate.explosionDamage 0
+ObjectTemplate.hasArmor 1
+ObjectTemplate.hitpoints 2
+ObjectTemplate.maxhitpoints 2
+ObjectTemplate.criticalDamage 1
+ObjectTemplate.hpLostWhileCriticalDamage 0.1
+ObjectTemplate.material 43
+ObjectTemplate.hpLostWhileUpSideDown 0
+ObjectTemplate.hpLostWhileDamageFromWater 1
+ObjectTemplate.fadeAtTimeToLiveAfterDeath 0
+ObjectTemplate.damageFromWater 0
+ObjectTemplate.timeToLiveAfterDeath 1
+ObjectTemplate.noCollisionAsDestroyed c_True
+ObjectTemplate.setMinimapIcon "Empty.tga"
+ObjectTemplate.addArmorEffect 0 e_office_03_window_03 0/0/0
+rem -----------------------------------------------
+ObjectTemplate.addTemplate lodoffice_03_window_03
+
+ObjectTemplate.create LodObject lodoffice_03_window_03
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -----------------------------------
+ObjectTemplate.addTemplate office_03_window_03_complex
+ObjectTemplate.addTemplate NULL
+rem -----------------------------------
+ObjectTemplate.lodSelector DestructibleSelector
+
+ObjectTemplate.create SimpleObject office_03_window_03_complex
+ObjectTemplate.geometry office_03_window_03_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+
+
+ObjectTemplate.create PlayerControlObject office_03_window_04_bf2
+ObjectTemplate.setNetworkableInfo Window04Info
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.explosionRadius 0
+ObjectTemplate.explosionDamage 0
+ObjectTemplate.hasArmor 1
+ObjectTemplate.hitpoints 2
+ObjectTemplate.maxhitpoints 2
+ObjectTemplate.criticalDamage 1
+ObjectTemplate.hpLostWhileCriticalDamage 0.1
+ObjectTemplate.material 43
+ObjectTemplate.hpLostWhileUpSideDown 0
+ObjectTemplate.hpLostWhileDamageFromWater 1
+ObjectTemplate.fadeAtTimeToLiveAfterDeath 0
+ObjectTemplate.damageFromWater 0
+ObjectTemplate.timeToLiveAfterDeath 1
+ObjectTemplate.noCollisionAsDestroyed c_True
+ObjectTemplate.setMinimapIcon "Empty.tga"
+ObjectTemplate.addArmorEffect 0 e_office_03_window_04 0/0/0
+rem -----------------------------------------------
+ObjectTemplate.addTemplate lodoffice_03_window_04
+
+ObjectTemplate.create LodObject lodoffice_03_window_04
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -----------------------------------
+ObjectTemplate.addTemplate office_03_window_04_complex
+ObjectTemplate.addTemplate NULL
+rem -----------------------------------
+ObjectTemplate.lodSelector DestructibleSelector
+
+ObjectTemplate.create SimpleObject office_03_window_04_complex
+ObjectTemplate.geometry office_03_window_04_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+
+
+ObjectTemplate.create PlayerControlObject office_03_window_05_bf2
+ObjectTemplate.setNetworkableInfo Window05Info
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.explosionRadius 0
+ObjectTemplate.explosionDamage 0
+ObjectTemplate.hasArmor 1
+ObjectTemplate.hitpoints 2
+ObjectTemplate.maxhitpoints 2
+ObjectTemplate.criticalDamage 1
+ObjectTemplate.hpLostWhileCriticalDamage 0.1
+ObjectTemplate.material 43
+ObjectTemplate.hpLostWhileUpSideDown 0
+ObjectTemplate.hpLostWhileDamageFromWater 1
+ObjectTemplate.fadeAtTimeToLiveAfterDeath 0
+ObjectTemplate.damageFromWater 0
+ObjectTemplate.timeToLiveAfterDeath 1
+ObjectTemplate.noCollisionAsDestroyed c_True
+ObjectTemplate.setMinimapIcon "Empty.tga"
+ObjectTemplate.addArmorEffect 0 e_office_03_window_05 0/0/0
+rem -----------------------------------------------
+ObjectTemplate.addTemplate lodoffice_03_window_05
+
+ObjectTemplate.create LodObject lodoffice_03_window_05
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -----------------------------------
+ObjectTemplate.addTemplate office_03_window_05_complex
+ObjectTemplate.addTemplate NULL
+rem -----------------------------------
+ObjectTemplate.lodSelector DestructibleSelector
+
+ObjectTemplate.create SimpleObject office_03_window_05_complex
+ObjectTemplate.geometry office_03_window_05_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+
+
+ObjectTemplate.create PlayerControlObject office_03_window_06_bf2
+ObjectTemplate.setNetworkableInfo Window06Info
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.explosionRadius 0
+ObjectTemplate.explosionDamage 0
+ObjectTemplate.hasArmor 1
+ObjectTemplate.hitpoints 2
+ObjectTemplate.maxhitpoints 2
+ObjectTemplate.criticalDamage 1
+ObjectTemplate.hpLostWhileCriticalDamage 0.1
+ObjectTemplate.material 43
+ObjectTemplate.hpLostWhileUpSideDown 0
+ObjectTemplate.hpLostWhileDamageFromWater 1
+ObjectTemplate.fadeAtTimeToLiveAfterDeath 0
+ObjectTemplate.damageFromWater 0
+ObjectTemplate.timeToLiveAfterDeath 1
+ObjectTemplate.noCollisionAsDestroyed c_True
+ObjectTemplate.setMinimapIcon "Empty.tga"
+ObjectTemplate.addArmorEffect 0 e_office_03_window_06 0/0/0
+rem -----------------------------------------------
+ObjectTemplate.addTemplate lodoffice_03_window_01
+
+ObjectTemplate.create LodObject lodoffice_03_window_06
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -----------------------------------
+ObjectTemplate.addTemplate office_03_window_06_complex
+ObjectTemplate.addTemplate NULL
+rem -----------------------------------
+ObjectTemplate.lodSelector DestructibleSelector
+
+ObjectTemplate.create SimpleObject office_03_window_06_complex
+ObjectTemplate.geometry office_03_window_06_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1

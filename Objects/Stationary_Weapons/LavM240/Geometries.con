@@ -1,0 +1,10 @@
+GeometryTemplate.create StandardMesh Lav_Coax_m1
+GeometryTemplate.file flak38_gun_barrel_m1
+GeometryTemplate.scale 0.5
+geometryTemplate.cullFactor 0.05
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10
+GeometryTemplate.setLodDistance 2 15
+GeometryTemplate.setLodDistance 3 30
+GeometryTemplate.setLodDistance 4 50
+GeometryTemplate.setLodDistance 5 100

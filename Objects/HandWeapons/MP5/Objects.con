@@ -1,0 +1,104 @@
+ObjectTemplate.create HandFireArms MP5
+ObjectTemplate.itemIndex 3
+ObjectTemplate.networkableInfo HandFireArmsInfo
+ObjectTemplate.projectileTemplate 9mm_MPProjectile
+ObjectTemplate.projectilePosition 0/0/0
+ObjectTemplate.magSize 30
+ObjectTemplate.unZoomBetweenFireTime 0
+ObjectTemplate.numOfMag 5
+ObjectTemplate.magType 0
+ObjectTemplate.reloadtime 3.8
+ObjectTemplate.roundOfFire 12.5
+objectTemplate.aiTemplate MP5AI
+
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.zoomFov 0.5
+ObjectTemplate.altFireOnce 1
+ObjectTemplate.soldierZoomFov 0.4 
+ObjectTemplate.soldierZoomPosition -0.04/-0.01/0
+ObjectTemplate.soldierCameraPosition -0.02/-0.04/0.03
+ObjectTemplate.addRootSpeed 0
+ObjectTemplate.ammoType 1
+ObjectTemplate.autoReload 1
+
+rem *** BF242 Sights ***
+ObjectTemplate.useScope 1
+ObjectTemplate.setScopeIcon "Crosshairs/blurscope_05.dds"
+ObjectTemplate.setSightIcon "scope_blank.tga"
+ObjectTemplate.setSniperSight 0
+
+ObjectTemplate.GUIIndex 3
+ObjectTemplate.setHudAmmoType ATAmmoBar
+rem ** BF242 Ammo HUD
+ObjectTemplate.setAmmoBar "Ingame/Bars/empty.tga"
+ObjectTemplate.setAmmoBarFill "Ingame/Bars/shortHealthSprintBar.tga"
+ObjectTemplate.setAmmoBarSize 78
+ObjectTemplate.setAmmoBarPosX 24
+ObjectTemplate.setAmmoBarPosY 9
+ObjectTemplate.setAmmoBarTextPosX 110
+ObjectTemplate.setAmmoBarTextPosY -8
+rem **
+ObjectTemplate.setCrossHairType CHTCrossHair
+
+Rem *** Deviation Begin *****
+
+ObjectTemplate.velocity 500
+ObjectTemplate.setRecoilForceUp CRD_UNIFORM/0.2/0.3/0
+ObjectTemplate.setRecoilForceLeftRight CRD_UNIFORM/-0.15/0.2/0
+ObjectTemplate.setHasRecoilForce 1
+ObjectTemplate.setGoBackOnRecoil 0
+
+ObjectTemplate.setFireDev 2.1 0.6 0.1
+ObjectTemplate.setDevMod 1.6 1.3 0.75
+ObjectTemplate.setTurnDev 1.5 0.125 0.125 0.15
+ObjectTemplate.setSpeedDev 1.5 0.125 0.2 0.15
+ObjectTemplate.setMiscDev 3 2.5 0.1
+ObjectTemplate.setMinDev 0.5
+
+Rem *** Deviation  End *****
+
+ObjectTemplate.fireInCameraDof 1
+ObjectTemplate.loadSoundScript Sounds/MP5.ssc
+
+ObjectTemplate.createSkeleton animations/MP5.ske
+ObjectTemplate.useSkeletonPartAsMain Base
+
+rem *** LodObject must be located as first child to work on handweapons.
+ObjectTemplate.addTemplate MP5Lod
+
+ObjectTemplate.addTemplate e_shell9mm
+ObjectTemplate.setInputId -1
+ObjectTemplate.startoneffects 1
+ObjectTemplate.setPosition 0/0.04/0.30
+ObjectTemplate.setRotation 0/0/0
+
+ObjectTemplate.addTemplate e_MuzzSG44
+ObjectTemplate.setInputId -1
+ObjectTemplate.startoneffects 0
+ObjectTemplate.setPosition 0/0.0631/0.2903
+ObjectTemplate.setRotation 0/0/0
+
+ObjectTemplate.create SimpleObject MP5Simple
+ObjectTemplate.geometry MP5Simple
+
+ObjectTemplate.create SimpleObject MP5Magasin
+ObjectTemplate.geometry MP5Magasin
+
+ObjectTemplate.create SimpleObject MP5trigger
+ObjectTemplate.geometry MP5trigger
+
+ObjectTemplate.create AnimatedBundle MP5Complex
+ObjectTemplate.createSkeleton animations/MP5.ske
+ObjectTemplate.geometry mp5base
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.addTemplate MP5trigger
+ObjectTemplate.bindToSkeletonPart Trigger
+ObjectTemplate.addTemplate MP5Magasin
+ObjectTemplate.bindToSkeletonPart mag
+
+
+ObjectTemplate.create LodObject MP5Lod
+ObjectTemplate.lodselector HandWeaponLodSelector
+ObjectTemplate.addTemplate MP5Complex
+ObjectTemplate.addTemplate MP5Simple
+

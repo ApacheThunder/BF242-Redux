@@ -1,0 +1,11 @@
+#templateLevel HIGH
+
+	#include High/Pantsyr_missile.ssc
+	
+#templateLevel MEDIUM
+
+	#include Mid/Pantsyr_missile.ssc
+	
+#templateLevel LOW
+
+	#include Mid/Pantsyr_missile.ssc

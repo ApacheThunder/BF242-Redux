@@ -1,0 +1,3 @@
+GeometryTemplate.create StandardMesh barrel_blue_bf2_w
+GeometryTemplate.file BF2/StaticObjects/barrel_blue_bf2
+GeometryTemplate.hasDynamicShadow 1

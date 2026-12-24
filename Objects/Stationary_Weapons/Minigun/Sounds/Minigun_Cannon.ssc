@@ -1,0 +1,11 @@
+#templateLevel HIGH
+
+	#include High/M163Cannon.ssc
+	
+#templateLevel MEDIUM
+
+	#include Mid/M163Cannon.ssc
+	
+#templateLevel LOW
+
+	#include Mid/M163Cannon.ssc

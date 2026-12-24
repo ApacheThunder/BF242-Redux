@@ -1,0 +1,11 @@
+#templateLevel HIGH
+
+	#include High/ShilkaTower.ssc
+	
+#templateLevel MEDIUM
+
+	#include Mid/ShilkaTower.ssc
+	
+#templateLevel LOW
+
+	#include Mid/ShilkaTower.ssc

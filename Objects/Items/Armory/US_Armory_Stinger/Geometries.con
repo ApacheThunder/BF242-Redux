@@ -1,0 +1,6 @@
+
+GeometryTemplate.create StandardMesh Stinger_Case
+GeometryTemplate.file Armory\Stinger_Case
+GeometryTemplate.textureFadeMaxDist 70
+
+

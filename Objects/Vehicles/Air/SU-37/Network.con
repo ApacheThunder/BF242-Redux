@@ -1,0 +1,8 @@
+NetworkableInfo.createNewInfo SU37_wing_info
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo SU37_engine_info
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo SU37_body_info
+NetworkableInfo.setPredictionMode PMLinear

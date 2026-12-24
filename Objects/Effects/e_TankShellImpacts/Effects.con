@@ -1,0 +1,79 @@
+
+rem this is incomplete do not use
+
+rem *** e_TankShellLightRicochet ***
+ObjectTemplate.create EffectBundle e_TankShellLightRicochet
+ObjectTemplate.saveInSeparateFile 1
+
+rem -------------------------------------
+ObjectTemplate.addTemplate e_TankShellImpactBase
+ObjectTemplate.addTemplate e_TankShellBounce
+ObjectTemplate.lodDistance 900
+ObjectTemplate.timeToLive CRD_NONE/1.8/0/0
+rem -------------------------------------
+
+
+rem *** e_TankShellMediumRicochet ***
+ObjectTemplate.create EffectBundle e_TankShellMediumRicochet
+ObjectTemplate.saveInSeparateFile 1
+
+rem -------------------------------------
+ObjectTemplate.addTemplate e_TankShellImpactBase
+ObjectTemplate.addTemplate e_TankShellBounce
+ObjectTemplate.addTemplate e_TankShellExtraSparks
+ObjectTemplate.lodDistance 900
+ObjectTemplate.timeToLive CRD_NONE/1.8/0/0
+rem -------------------------------------
+
+
+rem *** e_TankShellHeavyRicochet ***
+ObjectTemplate.create EffectBundle e_TankShellHeavyRicochet
+ObjectTemplate.saveInSeparateFile 1
+
+rem -------------------------------------
+ObjectTemplate.addTemplate e_TankShellImpactBase
+ObjectTemplate.addTemplate e_TankShellBounce
+ObjectTemplate.addTemplate e_TankShellExtraSparks
+ObjectTemplate.lodDistance 900
+ObjectTemplate.timeToLive CRD_NONE/1.8/0/0
+rem -------------------------------------
+
+
+rem *** e_TankShellLightDamage ***
+ObjectTemplate.create EffectBundle e_TankShellLightDamage
+ObjectTemplate.saveInSeparateFile 1
+
+rem -------------------------------------
+ObjectTemplate.addTemplate e_TankShellImpactBase
+ObjectTemplate.addTemplate e_TankShellDamageBase 
+ObjectTemplate.lodDistance 900
+ObjectTemplate.timeToLive CRD_NONE/1.8/0/0
+rem -------------------------------------
+
+
+rem *** e_TankShellMediumDamage ***
+ObjectTemplate.create EffectBundle e_TankShellMediumDamage
+ObjectTemplate.saveInSeparateFile 1
+
+rem -------------------------------------
+ObjectTemplate.addTemplate e_TankShellImpactBase
+ObjectTemplate.addTemplate e_TankShellDamageBase
+ObjectTemplate.addTemplate e_TankShellExtraShrapnel
+ObjectTemplate.lodDistance 900
+ObjectTemplate.timeToLive CRD_NONE/1.8/0/0
+rem -------------------------------------
+
+
+rem *** e_TankShellHeavyDamage ***
+ObjectTemplate.create EffectBundle e_TankShellHeavyDamage
+ObjectTemplate.saveInSeparateFile 1
+
+rem -------------------------------------
+ObjectTemplate.addTemplate e_TankShellImpactBase
+ObjectTemplate.addTemplate e_TankShellDamageBase
+ObjectTemplate.addTemplate e_TankShellExtraShrapnel
+ObjectTemplate.lodDistance 900
+ObjectTemplate.timeToLive CRD_NONE/1.8/0/0
+rem -------------------------------------
+
+

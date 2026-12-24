@@ -1,0 +1,11 @@
+#templateLevel HIGH
+
+	#include tunguska_missile_all.ssc
+	
+#templateLevel MEDIUM
+
+	#include tunguska_missile_all.ssc
+	
+#templateLevel LOW
+
+	#include tunguska_missile_all.ssc

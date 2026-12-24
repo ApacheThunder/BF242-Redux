@@ -1,0 +1,11 @@
+#templateLevel HIGH
+
+	#include BarrelHIGH.ssc
+	
+#templateLevel MEDIUM
+
+	#include BarrelMID.ssc
+	
+#templateLevel LOW
+
+	#include BarrelMID.ssc

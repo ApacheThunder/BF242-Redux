@@ -1,0 +1,11 @@
+#templateLevel HIGH
+
+	#include LAVEngine_WaterHigh.ssc
+	
+#templateLevel MEDIUM
+
+	#include LAVEngine_WaterMid.ssc
+	
+#templateLevel LOW
+
+	#include LAVEngine_WaterMid.ssc

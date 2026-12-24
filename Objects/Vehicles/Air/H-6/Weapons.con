@@ -1,0 +1,161 @@
+rem ******************************************
+rem - H6 BF242
+rem ******************************************
+rem *** Tan set MD-500 20mm cannon to not fire 25mmHEDP and instead fire 30mm non-explosive
+
+rem ---------------------------------------------------------------------
+rem AH-6 MINIGUNS
+rem ---------------------------------------------------------------------
+ObjectTemplate.create FireArms AH6MinigunFirearms
+ObjectTemplate.setNetworkableInfo PlaneFireArmInfo
+ObjectTemplate.loadSoundScript ../../../Stationary_weapons/minigun/Sounds/Minigun_Cannon.ssc
+ObjectTemplate.setAsynchronyFire 0
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.aiTemplate AH6Minigun
+ObjectTemplate.projectileTemplate Minigun_Projectile
+ObjectTemplate.setTracerTemplate Minigun_Tracer CRD_NONE/6/0/0
+ObjectTemplate.projectilePosition 0/0/1
+ObjectTemplate.magSize 1800
+ObjectTemplate.numOfMag 1
+ObjectTemplate.magType 0
+ObjectTemplate.reloadtime 0.001
+ObjectTemplate.recoilSpeed 50.0
+ObjectTemplate.roundOfFire 18
+ObjectTemplate.autoReload 1
+ObjectTemplate.AmmoType	8
+ObjectTemplate.addDevFire 1
+ObjectTemplate.setInputFire c_PIFire
+
+Rem *** Deviation Begin *****
+ObjectTemplate.velocity 1000
+ObjectTemplate.setFireDev .75 0.175 0.06
+ObjectTemplate.setMinDev 0.4
+Rem *** Deviation  End *****
+
+rem ObjectTemplate.fireInCameraDof 1
+
+ObjectTemplate.addTemplate e_MuzzMinigun
+ObjectTemplate.startoneffects 1
+ObjectTemplate.setPosition -1.075/-0.932/1.111
+ObjectTemplate.setRotation 0/0/0
+
+ObjectTemplate.addTemplate e_Shell1250mm
+ObjectTemplate.startoneffects 1
+ObjectTemplate.setPosition -1.175/-0.930/0.45
+ObjectTemplate.setRotation 0/0/-30
+
+ObjectTemplate.addTemplate e_MuzzMinigun
+ObjectTemplate.startoneffects 1
+ObjectTemplate.setPosition  1.075/-0.932/1.111
+ObjectTemplate.setRotation 0/0/0
+
+ObjectTemplate.addTemplate e_Shell1250mm
+ObjectTemplate.startoneffects 1
+ObjectTemplate.setPosition 1.175/-0.930/0.45
+ObjectTemplate.setRotation 0/0/-30
+
+ObjectTemplate.addFireArmsPosition -1.075/-0.932/1.111 0.35/0/0
+ObjectTemplate.addFireArmsPosition  1.075/-0.932/1.111 -0.35/0/0
+
+rem ---------------------------------------------------------------------
+rem AH-6 ROCKET PODS
+rem ---------------------------------------------------------------------
+rem *** AH6RocketFirearms ***
+ObjectTemplate.create FireArms AH6RocketFirearms
+ObjectTemplate.setNetworkableInfo PlaneFireArmInfo
+ObjectTemplate.setAsynchronyFire 1
+ObjectTemplate.aiTemplate AH6Hydra
+ObjectTemplate.projectileTemplate FFAR_70mm
+ObjectTemplate.projectilePosition 0/0/2
+ObjectTemplate.magSize 14
+ObjectTemplate.numOfMag 8
+ObjectTemplate.velocity 250
+ObjectTemplate.autoReload 1
+ObjectTemplate.reloadtime 5.5
+ObjectTemplate.roundOfFire 6
+ObjectTemplate.fireingForce 1
+ObjectTemplate.setInputFire c_PIAltFire
+
+ObjectTemplate.visibleBarrelTemplate e_Hydrafire
+ObjectTemplate.addRootSpeed 0
+ObjectTemplate.AmmoType	8
+
+ObjectTemplate.addFireArmsPosition -1.581/-0.993/1.073 0.75/0/0
+ObjectTemplate.addFireArmsPosition  1.581/-0.993/1.073 -0.75/0/0
+
+rem ---------------------------------------------------------------------
+rem MD-500 ROCKETS
+rem ---------------------------------------------------------------------
+rem *** MD500RocketFirearms ***
+ObjectTemplate.create FireArms MD500RocketFirearms
+ObjectTemplate.setNetworkableInfo PlaneFireArmInfo
+ObjectTemplate.loadSoundScript ../../../Stationary_weapons/TOW/Sounds/TOW.ssc
+ObjectTemplate.setAsynchronyFire 1
+ObjectTemplate.aiTemplate MD500Rocket
+ObjectTemplate.projectileTemplate GunnerTow_Missile
+ObjectTemplate.projectilePosition 0/0/1.5
+ObjectTemplate.visibleDummyProjectileTemplate TowDummy
+ObjectTemplate.magSize 4
+ObjectTemplate.numOfMag 12
+ObjectTemplate.velocity 350
+ObjectTemplate.autoReload 1
+ObjectTemplate.reloadtime 4
+ObjectTemplate.roundOfFire 0.75
+ObjectTemplate.fireingForce 1
+ObjectTemplate.fireOnce 1
+ObjectTemplate.AmmoType	8
+ObjectTemplate.setInputFire c_PIFire
+
+ObjectTemplate.addFireArmsPosition -1.790/-0.852/-0.276 0.75/0/0
+ObjectTemplate.addFireArmsPosition  1.790/-0.852/-0.276 -0.75/0/0
+ObjectTemplate.addFireArmsPosition -1.518/-0.852/-0.276 0.75/0/0
+ObjectTemplate.addFireArmsPosition  1.518/-0.852/-0.276 -0.75/0/0
+ObjectTemplate.fireInCameraDof 0
+ObjectTemplate.addRootSpeed 0
+
+rem ---------------------------------------------------------------------
+rem MH-500 GUNPODS
+rem ---------------------------------------------------------------------
+rem changed to 30mm AP damage w minigun splash
+
+ObjectTemplate.create FireArms MH500GunPodFirearms
+ObjectTemplate.setNetworkableInfo PlaneFireArmInfo
+ObjectTemplate.loadSoundScript Sounds/H500Fire.ssc
+ObjectTemplate.setAsynchronyFire 0
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.aiTemplate MH500GunPods
+ObjectTemplate.projectileTemplate 30mmGP_Projectile
+ObjectTemplate.setTracerTemplate Minigun_Tracer CRD_NONE/3/3/0
+ObjectTemplate.projectilePosition 0/0/1
+ObjectTemplate.magSize 2800
+ObjectTemplate.numOfMag 1
+ObjectTemplate.magType 0
+ObjectTemplate.reloadtime 0.1
+ObjectTemplate.recoilSpeed 50.0
+ObjectTemplate.roundOfFire 9
+ObjectTemplate.autoReload 1
+ObjectTemplate.AmmoType	8
+ObjectTemplate.addDevFire 1
+ObjectTemplate.setInputFire c_PIFire
+
+Rem *** Deviation Begin *****
+ObjectTemplate.velocity 990
+ObjectTemplate.setFireDev 0.2 0.25 0.05
+ObjectTemplate.setMinDev 0.2
+Rem *** Deviation  End *****
+
+rem ObjectTemplate.fireInCameraDof 1
+
+ObjectTemplate.addTemplate e_MuzzHeavy
+ObjectTemplate.startoneffects 1
+ObjectTemplate.setPosition -1.647/-0.776/0.393
+ObjectTemplate.setRotation 0/0/0
+
+ObjectTemplate.addTemplate e_MuzzHeavy
+ObjectTemplate.startoneffects 1
+ObjectTemplate.setPosition  1.647/-0.776/0.393
+ObjectTemplate.setRotation 0/0/0
+
+ObjectTemplate.addFireArmsPosition -1.647/-0.776/0.393 0.35/0/0
+ObjectTemplate.addFireArmsPosition 1.647/-0.776/0.393 -0.35/0/0
+

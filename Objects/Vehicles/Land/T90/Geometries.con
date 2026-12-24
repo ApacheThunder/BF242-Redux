@@ -1,0 +1,148 @@
+renderer.beginGlobalCluster T90
+
+GeometryTemplate.create StandardMesh t90_TurretShadow_M1
+GeometryTemplate.file Vehicle/dcx_t90/t90_TurretShadow_M1
+GeometryTemplate.hasDynamicShadow 1
+
+GeometryTemplate.create StandardMesh DCX_T90_BARREL
+GeometryTemplate.file Vehicle/dcx_t90/t90_barl
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 30
+GeometryTemplate.setLodDistance 3 60
+GeometryTemplate.setLodDistance 5 100
+GeometryTemplate.setLodDistance 6 150
+
+GeometryTemplate.create StandardMesh DCX_T90_CANNON_BASE
+GeometryTemplate.file Vehicle/dcx_t90/t90_base
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 30
+GeometryTemplate.setLodDistance 3 60
+GeometryTemplate.setLodDistance 5 100
+GeometryTemplate.setLodDistance 6 150
+
+GeometryTemplate.create StandardMesh DCX_T90_FUEL_DRUM
+GeometryTemplate.file Vehicle/dcx_t90/t90_DRUM
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 30
+GeometryTemplate.setLodDistance 3 60
+GeometryTemplate.setLodDistance 5 100
+GeometryTemplate.setLodDistance 6 150
+
+GeometryTemplate.create StandardMesh DCX_T90_HULL
+GeometryTemplate.file Vehicle/dcx_t90/t90_hull
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 30
+GeometryTemplate.setLodDistance 3 60
+GeometryTemplate.setLodDistance 5 100
+GeometryTemplate.setLodDistance 6 150
+
+GeometryTemplate.create StandardMesh DCX_T90_DRIVE_WHEELL
+GeometryTemplate.file Vehicle/dcx_t90/t90_DrWl
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 30
+GeometryTemplate.setLodDistance 3 60
+GeometryTemplate.setLodDistance 5 100
+GeometryTemplate.setLodDistance 6 150
+
+GeometryTemplate.create StandardMesh DCX_T90_DRIVE_WHEELR
+GeometryTemplate.file Vehicle/dcx_t90/t90_DrWl
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 30
+GeometryTemplate.setLodDistance 3 60
+GeometryTemplate.setLodDistance 5 100
+GeometryTemplate.setLodDistance 6 150
+
+GeometryTemplate.create StandardMesh DCX_T90_IDLER_WHEEL
+GeometryTemplate.file Vehicle/dcx_t90/t90_IdWl
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 30
+GeometryTemplate.setLodDistance 3 60
+GeometryTemplate.setLodDistance 5 100
+GeometryTemplate.setLodDistance 6 150
+
+GeometryTemplate.create StandardMesh DCX_T90_ROAD_WHEELR
+GeometryTemplate.file Vehicle/dcx_t90/t90_RdWl
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 30
+GeometryTemplate.setLodDistance 3 60
+GeometryTemplate.setLodDistance 5 100
+GeometryTemplate.setLodDistance 6 150
+
+GeometryTemplate.create StandardMesh DCX_T90_ROAD_WHEELL
+GeometryTemplate.file Vehicle/dcx_t90/t90_RdWl
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 30
+GeometryTemplate.setLodDistance 3 60
+GeometryTemplate.setLodDistance 5 100
+GeometryTemplate.setLodDistance 6 150
+
+GeometryTemplate.create StandardMesh DCX_T90_PLOW
+GeometryTemplate.file Vehicle/dcx_t90/t90_plow
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 30
+GeometryTemplate.setLodDistance 3 60
+GeometryTemplate.setLodDistance 5 100
+GeometryTemplate.setLodDistance 6 150
+
+
+GeometryTemplate.create StandardMesh DCX_T90_TURRET
+GeometryTemplate.file Vehicle/dcx_t90/t90_tur
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 30
+GeometryTemplate.setLodDistance 3 60
+GeometryTemplate.setLodDistance 5 100
+GeometryTemplate.setLodDistance 6 150
+
+GeometryTemplate.create StandardMesh DCX_T90_COMMANDER_HATCH
+GeometryTemplate.file Vehicle/dcx_t90/t90-hach
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 30
+GeometryTemplate.setLodDistance 3 60
+GeometryTemplate.setLodDistance 5 100
+GeometryTemplate.setLodDistance 6 150
+
+GeometryTemplate.create AnimatedMesh DCX_T90_TRACK_LEFT
+GeometryTemplate.file Vehicle/dcx_t90/t90_trck
+GeometryTemplate.setSkin animations/t90_trk.skn
+
+GeometryTemplate.create AnimatedMesh DCX_T90_TRACK_RIGHT
+GeometryTemplate.file Vehicle/dcx_t90/t90_trck
+GeometryTemplate.setSkin animations/t90_trk.skn
+
+renderer.endGlobalCluster
+
+
+GeometryTemplate.create StandardMesh 1p_T90_Gunner_m1
+GeometryTemplate.file Vehicle/DCX_T90/1p_Vehicle_Crosshairs_m1
+GeometryTemplate.scale 0.085
+
+GeometryTemplate.create StandardMesh DCX_T90_Hull_L1
+GeometryTemplate.file Vehicle/dcx_t90/t90_low
+GeometryTemplate.hasDynamicShadow 1
+
+GeometryTemplate.create StandardMesh Wreck_DCX_T90_M1
+GeometryTemplate.file Vehicle/dcx_t90/T90_Wreck
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 150
+GeometryTemplate.setLodDistance 2 200
+GeometryTemplate.setLodDistance 3 300
+GeometryTemplate.setLodDistance 4 400
+GeometryTemplate.setLodDistance 5 500

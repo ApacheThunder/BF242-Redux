@@ -1,0 +1,98 @@
+rem *** Weaponry ***
+
+rem * Machine gun *
+weaponTemplate.create AV8Gun
+weaponTemplate.burst 1
+weaponTemplate.indirect 0
+weaponTemplate.minRange 20.0
+weaponTemplate.maxRange 550.0
+weaponTemplate.weaponActivate PINone
+weaponTemplate.weaponFire PIFire
+weaponTemplate.setStrength Infantry    5.0
+weaponTemplate.setStrength LightArmour 4.0
+weaponTemplate.setStrength HeavyArmour 3.0
+weaponTemplate.setStrength NavalArmour 2.0
+weaponTemplate.setStrength Submarine   0.0
+weaponTemplate.setStrength Air         6.0
+
+
+rem * AV8BBombs *
+weaponTemplate.create AV8BBombs
+weaponTemplate.burst 0
+weaponTemplate.indirect 1
+weaponTemplate.minRange 20.0
+weaponTemplate.maxRange 400.0
+weaponTemplate.weaponActivate PINone
+weaponTemplate.weaponFire PIAltFire
+weaponTemplate.setStrength Infantry     7.0
+weaponTemplate.setStrength LightArmour  8.0
+weaponTemplate.setStrength HeavyArmour  9.0
+weaponTemplate.setStrength NavalArmour  5.0
+weaponTemplate.setStrength Submarine    0.0
+weaponTemplate.setStrength Air          0.0
+
+
+rem * AV8AAim9s *
+weaponTemplate.create AV8AAim9s
+weaponTemplate.burst 1
+weaponTemplate.indirect 0
+weaponTemplate.minRange 20.0
+weaponTemplate.maxRange 600.0
+weaponTemplate.weaponActivate PINone
+weaponTemplate.weaponFire PIAltFire
+weaponTemplate.setStrength Infantry    4.0
+weaponTemplate.setStrength LightArmour 3.0
+weaponTemplate.setStrength HeavyArmour 2.0
+weaponTemplate.setStrength NavalArmour 1.0
+weaponTemplate.setStrength Submarine   0.0
+weaponTemplate.setStrength Air         9.0
+
+
+rem * AV8CBU87 *
+weaponTemplate.create AV8CBU87
+weaponTemplate.burst 0
+weaponTemplate.indirect 1
+weaponTemplate.minRange 20.0
+weaponTemplate.maxRange 380.0
+weaponTemplate.weaponActivate PINone
+weaponTemplate.weaponFire PIAltFire
+weaponTemplate.setStrength Infantry     5.0
+weaponTemplate.setStrength LightArmour  9.0
+weaponTemplate.setStrength HeavyArmour  7.0
+weaponTemplate.setStrength NavalArmour  6.0
+weaponTemplate.setStrength Submarine    0.0
+weaponTemplate.setStrength Air          0.0
+
+
+rem * AV8MMavericks *
+weaponTemplate.create AV8MMavericks
+weaponTemplate.burst 1
+weaponTemplate.indirect 0
+weaponTemplate.minRange 20.0
+weaponTemplate.maxRange 600.0
+weaponTemplate.weaponActivate PINone
+weaponTemplate.weaponFire PIAltFire
+weaponTemplate.setStrength Infantry     2.0
+weaponTemplate.setStrength LightArmour  9.0
+weaponTemplate.setStrength HeavyArmour  8.0
+weaponTemplate.setStrength NavalArmour  7.0
+weaponTemplate.setStrength Submarine    0.0
+weaponTemplate.setStrength Air          1.0
+
+
+rem * AV8Hydra *
+weaponTemplate.create AV8Hydra
+weaponTemplate.burst 1
+weaponTemplate.indirect 0
+weaponTemplate.minRange 20.0
+weaponTemplate.maxRange 700.0
+weaponTemplate.deviation 7.0
+weaponTemplate.deviationCorrectionTime 0.4
+weaponTemplate.weaponActivate PINone
+weaponTemplate.weaponFire PIAltFire
+weaponTemplate.setStrength Infantry     7.0
+weaponTemplate.setStrength LightArmour  6.5
+weaponTemplate.setStrength HeavyArmour  3.0
+weaponTemplate.setStrength NavalArmour  2.0
+weaponTemplate.setStrength Submarine    0.0
+weaponTemplate.setStrength Air          4.0

@@ -1,0 +1,179 @@
+rem ******************************************
+rem - BF242
+rem ******************************************
+
+renderer.beginGlobalCluster T72
+
+GeometryTemplate.create StandardMesh T72_Mgun_con_m1
+GeometryTemplate.file Tank_Mgun_console_m1
+GeometryTemplate.scale 1.00
+geometryTemplate.cullFactor 0.05
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10
+GeometryTemplate.setLodDistance 2 15
+GeometryTemplate.setLodDistance 3 30
+GeometryTemplate.setLodDistance 4 50
+GeometryTemplate.setLodDistance 5 100
+
+GeometryTemplate.create StandardMesh T72_Mgun_Mount_m1
+GeometryTemplate.file Tank_Mgun_Mount_m1
+geometryTemplate.cullFactor 0.05
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10
+GeometryTemplate.setLodDistance 2 15
+GeometryTemplate.setLodDistance 3 30
+GeometryTemplate.setLodDistance 4 50
+GeometryTemplate.setLodDistance 5 100
+
+GeometryTemplate.create StandardMesh T72_Canon1_M1
+GeometryTemplate.file Vehicle\T72\T72_Cannon_Base
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 15
+GeometryTemplate.setLodDistance 2 30
+GeometryTemplate.setLodDistance 3 80
+
+GeometryTemplate.create StandardMesh T72_Canon2_M1
+GeometryTemplate.file Vehicle\T72\T72_Cannon
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 15
+GeometryTemplate.setLodDistance 2 40
+GeometryTemplate.setLodDistance 3 100
+
+
+
+GeometryTemplate.create StandardMesh T72_Hull_M1
+GeometryTemplate.file Vehicle\T72\T72_Hull
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 15
+GeometryTemplate.setLodDistance 2 25
+GeometryTemplate.setLodDistance 3 40
+GeometryTemplate.setLodDistance 4 70
+GeometryTemplate.setLodDistance 5 100
+
+GeometryTemplate.create StandardMesh T72_Tower_M1
+GeometryTemplate.file Vehicle\T72\T72_Turret
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 15
+GeometryTemplate.setLodDistance 2 25
+GeometryTemplate.setLodDistance 3 40
+GeometryTemplate.setLodDistance 4 70
+GeometryTemplate.setLodDistance 5 100
+
+GeometryTemplate.create AnimatedMesh T72_TrackL_M1
+GeometryTemplate.file Vehicle\T72\T72_TrackL_M1
+GeometryTemplate.setSkin animations/T72/T72_TrackL_M1.skn
+
+GeometryTemplate.create AnimatedMesh T72_TrackR_M1
+GeometryTemplate.file T-34_TrackR_M1
+GeometryTemplate.setSkin animations/T-34_TrackR_M1.skn
+
+GeometryTemplate.create StandardMesh T72_whe1R_M1
+GeometryTemplate.file Vehicle\T72\T72_Right_Whe1_m1
+geometryTemplate.cullFactor 0.05
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh T72_whe1L_M1
+GeometryTemplate.file Vehicle\T72\T72_Left_Whe1_m1
+geometryTemplate.cullFactor 0.05
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh T72_whe2R_M1
+GeometryTemplate.file Vehicle\T72\T72_Right_Whe2_m1
+geometryTemplate.cullFactor 0.05
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh T72_whe2L_M1
+GeometryTemplate.file Vehicle\T72\T72_Left_Whe2_m1
+geometryTemplate.cullFactor 0.05
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh T72_whe3L_M1
+GeometryTemplate.file Vehicle\T72\T72_Left_Whe3_m1
+GeometryTemplate.cullFactor 0.05
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh T72_whe3R_M1
+GeometryTemplate.file Vehicle\T72\T72_Right_Whe3_m1
+geometryTemplate.cullFactor 0.05
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh T72_Sight_m1
+GeometryTemplate.file Vehicle\T72\T72_sight
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+renderer.endGlobalCluster
+
+
+GeometryTemplate.create StandardMesh 1p_T72_Gunner_m1
+GeometryTemplate.file Vehicle\T72\1p_Vehicle_Crosshairs_m1
+GeometryTemplate.scale 0.085
+
+
+rem ** Jan14 2004  **-->BrianB LOD edits **
+
+GeometryTemplate.create StandardMesh T72_Hull_L1
+GeometryTemplate.file Vehicle\T72\T72_L1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 150
+GeometryTemplate.setLodDistance 2 200
+GeometryTemplate.setLodDistance 3 300
+GeometryTemplate.setLodDistance 4 400
+GeometryTemplate.setLodDistance 5 500
+GeometryTemplate.hasDynamicShadow 1
+
+GeometryTemplate.create StandardMesh T72_FuelTanks_M1
+GeometryTemplate.file Vehicle\T72\T72_FuelTanks
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10
+GeometryTemplate.setLodDistance 2 20
+GeometryTemplate.setLodDistance 3 60
+
+GeometryTemplate.create StandardMesh Wreck_T72_M1
+GeometryTemplate.file Vehicle\T72\T72_Wreck
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 25
+GeometryTemplate.setLodDistance 2 45
+GeometryTemplate.setLodDistance 3 80
+GeometryTemplate.setLodDistance 4 110
+GeometryTemplate.setLodDistance 5 140
+
+GeometryTemplate.create StandardMesh Wreck_T72_Turret
+GeometryTemplate.file Vehicle\T72\T72_Wreck_Turret
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 25
+GeometryTemplate.setLodDistance 2 45
+GeometryTemplate.setLodDistance 3 80
+GeometryTemplate.setLodDistance 4 110
+GeometryTemplate.setLodDistance 5 140
+
+GeometryTemplate.create StandardMesh projectile_Tank
+GeometryTemplate.file Vehicle\T72\projectile_Tank_m1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+GeometryTemplate.setLodDistance 4 200
+GeometryTemplate.setLodDistance 5 500

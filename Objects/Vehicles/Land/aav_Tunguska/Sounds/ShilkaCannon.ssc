@@ -1,0 +1,11 @@
+#templateLevel HIGH
+
+	#include High/ShilkaCannon.ssc
+	
+#templateLevel MEDIUM
+
+	#include Mid/ShilkaCannon.ssc
+	
+#templateLevel LOW
+
+	#include Mid/ShilkaCannon.ssc

@@ -1,0 +1,38 @@
+newPatch
+############
+### Main ###
+############
+
+load @ROOT/Sound/@RTD/MEC/COMMSL_UAV_uavonline.wav
+minDistance 30
+dopplerOff
+priority -2
+relativePosition 0/0/0.5
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 50
+	param 1
+	param -1	
+endEffect
+
+load @ROOT/Sound/@RTD/MEC/COMMSL_UAV_uavonline_alt.wav
+minDistance 30
+dopplerOff
+priority -2
+relativePosition 0/0/0.5
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 50
+	param 1
+	param -1	
+endEffect
+
+randomPlay 1

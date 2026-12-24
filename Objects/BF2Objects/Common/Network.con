@@ -1,0 +1,38 @@
+NetworkableInfo.createNewInfo DestructibleObjectInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo DestructibleObject2Info
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo DestructibleObject3Info
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo DestructibleObject3Info
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo DestructibleObject4Info
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo DestructibleObject5Info
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo DestructibleObject6Info
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo DestructibleObject7Info
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo DestructibleObject8Info
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo DestructibleObject9Info
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo DestructibleObject10Info
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo DestructibleObject11Info
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo DestructibleObject12Info
+NetworkableInfo.setPredictionMode PMLinear

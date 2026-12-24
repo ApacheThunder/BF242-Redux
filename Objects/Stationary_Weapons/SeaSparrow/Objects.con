@@ -1,0 +1,97 @@
+
+rem *** SeaSparrow ***
+ObjectTemplate.create Bundle SeaSparrow
+ObjectTemplate.saveInSeparateFile 1
+rem ---------------------------------------------------
+ObjectTemplate.addTemplate SeaSparrow_Entry
+ObjectTemplate.setPosition 0/0/0
+ObjectTemplate.setRotation 0/0/0
+ObjectTemplate.addTemplate SeaSparrow_Turret
+ObjectTemplate.setPosition 0/0/0
+ObjectTemplate.setRotation 0/0/0
+ObjectTemplate.addTemplate SeaSparrowBase2
+ObjectTemplate.setPosition 0/-1.5229/0
+rem ---------------------------------------------------
+
+
+rem *** SeaSparrow_Camera ***
+ObjectTemplate.create Camera SeaSparrow_Camera
+ObjectTemplate.setMinRotation 0/0/0
+ObjectTemplate.setMaxRotation 0/0/0
+ObjectTemplate.setPivotPosition 0/0/0
+ObjectTemplate.setMaxSpeed 0/0/0
+ObjectTemplate.setAcceleration 0/0/0
+ObjectTemplate.setContinousRotationSpeed 0/0/0
+ObjectTemplate.setInputToYaw c_PIMouseLookX
+ObjectTemplate.setInputToPitch c_PIMouseLookY
+ObjectTemplate.setInputToRoll c_PINone
+ObjectTemplate.setHasTarget 0
+
+
+rem *** SeaSparrow_Entry ***
+ObjectTemplate.create EntryPoint SeaSparrow_Entry
+ObjectTemplate.setEntryRadius 9.2
+
+
+rem *** SeaSparrow_Turret ***
+ObjectTemplate.create RotationalBundle SeaSparrow_Turret
+ObjectTemplate.setNetworkableInfo SeaSparrow_TurretInfo
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.geometry SeaSparrowBase
+ObjectTemplate.setMinRotation -90/0/0
+ObjectTemplate.setMaxRotation 90/0/0
+ObjectTemplate.setPivotPosition 0/0/0
+ObjectTemplate.setMaxSpeed 80/0/0
+ObjectTemplate.setAcceleration 1000/0/0
+ObjectTemplate.setInputToYaw c_PIMouseLookX
+rem -------------------------------------
+ObjectTemplate.addTemplate SeaSparrow_Gun
+ObjectTemplate.setPosition 0/.8894/0
+rem -------------------------------------
+ObjectTemplate.setAttachToListener 1
+ObjectTemplate.loadSoundScript Sounds/Sparrow_Tower.ssc
+
+rem *** SeaSparrow_Gun ***
+ObjectTemplate.create RotationalBundle SeaSparrow_Gun
+ObjectTemplate.setNetworkableInfo SeaSparrow_GunInfo
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.geometry SeaSparrowTubes
+ObjectTemplate.setAttachToListener 1
+ObjectTemplate.loadSoundScript Sounds/Sparrow_Tower.ssc
+rem -------------------------------------
+ObjectTemplate.addTemplate lodSeaSparrow_Cockpit
+ObjectTemplate.addTemplate SeaSparrow_Camera
+rem ObjectTemplate.setPosition 0/.5/.3
+ObjectTemplate.setPosition 0/0/2.5
+ObjectTemplate.addTemplate SeaSparrowMissileRack
+ObjectTemplate.addTemplate RocketBlast
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/-49/0
+rem ObjectTemplate.setMaxRotation 0/20/0
+ObjectTemplate.setMaxRotation 0/18/0
+ObjectTemplate.setMaxSpeed 0/60/0
+ObjectTemplate.setAcceleration 0/1000/0
+ObjectTemplate.setInputToPitch c_PIMouseLookY
+
+rem *** SeaSparrowBase2 ***
+ObjectTemplate.create SimpleObject SeaSparrowBase2
+ObjectTemplate.geometry SeaSparrowBase2
+ObjectTemplate.setHasCollisionPhysics 1
+
+rem *** SeaSparrow_Seat ***
+ObjectTemplate.create SeatObject SeaSparrow_Seat
+ObjectTemplate.seatFlags c_SeatShowHalfBodySoldier
+ObjectTemplate.seatFlags c_SeatIsOutside
+
+rem *** lodSeaSparrow_Cockpit ***
+ObjectTemplate.create LodObject lodSeaSparrow_Cockpit
+rem -------------------------------------
+ObjectTemplate.addTemplate CIWS_CockpitExternal
+rem ObjectTemplate.setPosition 0/0/0
+ObjectTemplate.addTemplate CIWS_CockpitExternal
+rem ObjectTemplate.setPosition 0/0/0
+rem -------------------------------------
+ObjectTemplate.lodSelector CIWS_cockpitSelector
+

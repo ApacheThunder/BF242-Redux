@@ -1,0 +1,198 @@
+rem *** US Squad Spawners ***
+
+ObjectTemplate.create SpawnPoint US_SquadSpawn1
+ObjectTemplate.setSpawnRotation 0/0/0
+ObjectTemplate.setSpawnPositionOffset 2/1/0
+ObjectTemplate.setSpawnPreventionDelay 0
+ObjectTemplate.setSpawnId 0
+ObjectTemplate.setGroup 90
+ObjectTemplate.setEnterOnSpawn 0
+ObjectTemplate.setAIEnterOnSpawn 0
+ObjectTemplate.setSpawnAsParaTroper 0
+
+ObjectTemplate.create SpawnPoint US_SquadSpawn2
+ObjectTemplate.setSpawnRotation 0/0/0
+ObjectTemplate.setSpawnPositionOffset 0/1/2
+ObjectTemplate.setSpawnPreventionDelay 0
+ObjectTemplate.setSpawnId 0
+ObjectTemplate.setGroup 91
+ObjectTemplate.setEnterOnSpawn 0
+ObjectTemplate.setAIEnterOnSpawn 0
+ObjectTemplate.setSpawnAsParaTroper 0
+
+ObjectTemplate.create SpawnPoint US_SquadSpawn3
+ObjectTemplate.setSpawnRotation 0/0/0
+ObjectTemplate.setSpawnPositionOffset 2/1/0
+ObjectTemplate.setSpawnPreventionDelay 0
+ObjectTemplate.setSpawnId 0
+ObjectTemplate.setGroup 92
+ObjectTemplate.setEnterOnSpawn 0
+ObjectTemplate.setAIEnterOnSpawn 0
+ObjectTemplate.setSpawnAsParaTroper 0
+
+ObjectTemplate.create SpawnPoint US_SquadSpawnALT1
+ObjectTemplate.setSpawnRotation 0/0/0
+ObjectTemplate.setSpawnPositionOffset 0/1/2
+ObjectTemplate.setSpawnPreventionDelay 0
+ObjectTemplate.setSpawnId 0
+ObjectTemplate.setGroup 93
+ObjectTemplate.setEnterOnSpawn 0
+ObjectTemplate.setAIEnterOnSpawn 0
+ObjectTemplate.setSpawnAsParaTroper 0
+
+ObjectTemplate.create SpawnPoint US_SquadSpawnALT2
+ObjectTemplate.setSpawnRotation 0/0/0
+ObjectTemplate.setSpawnPositionOffset 0/1/2
+ObjectTemplate.setSpawnPreventionDelay 0
+ObjectTemplate.setSpawnId 0
+ObjectTemplate.setGroup 94
+ObjectTemplate.setEnterOnSpawn 0
+ObjectTemplate.setAIEnterOnSpawn 0
+ObjectTemplate.setSpawnAsParaTroper 0
+
+ObjectTemplate.create SpawnPoint US_SquadSpawnALT3
+ObjectTemplate.setSpawnRotation 0/0/0
+ObjectTemplate.setSpawnPositionOffset 0/1/2
+ObjectTemplate.setSpawnPreventionDelay 0
+ObjectTemplate.setSpawnId 0
+ObjectTemplate.setGroup 95
+ObjectTemplate.setEnterOnSpawn 0
+ObjectTemplate.setAIEnterOnSpawn 0
+ObjectTemplate.setSpawnAsParaTroper 0
+
+rem *** MEC/China Squad Spawners ***
+
+ObjectTemplate.create SpawnPoint MEC_SquadSpawn1
+ObjectTemplate.setSpawnRotation 0/0/0
+ObjectTemplate.setSpawnPositionOffset 2/1/0
+ObjectTemplate.setSpawnPreventionDelay 0
+ObjectTemplate.setSpawnId 0
+ObjectTemplate.setGroup 96
+ObjectTemplate.setEnterOnSpawn 0
+ObjectTemplate.setAIEnterOnSpawn 0
+ObjectTemplate.setSpawnAsParaTroper 0
+
+ObjectTemplate.create SpawnPoint MEC_SquadSpawn2
+ObjectTemplate.setSpawnRotation 0/0/0
+ObjectTemplate.setSpawnPositionOffset 2/1/0
+ObjectTemplate.setSpawnPreventionDelay 0
+ObjectTemplate.setSpawnId 0
+ObjectTemplate.setGroup 97
+ObjectTemplate.setEnterOnSpawn 0
+ObjectTemplate.setAIEnterOnSpawn 0
+ObjectTemplate.setSpawnAsParaTroper 0
+
+ObjectTemplate.create SpawnPoint MEC_SquadSpawn3
+ObjectTemplate.setSpawnRotation 0/0/0
+ObjectTemplate.setSpawnPositionOffset 2/1/0
+ObjectTemplate.setSpawnPreventionDelay 0
+ObjectTemplate.setSpawnId 0
+ObjectTemplate.setGroup 98
+ObjectTemplate.setEnterOnSpawn 0
+ObjectTemplate.setAIEnterOnSpawn 0
+ObjectTemplate.setSpawnAsParaTroper 0
+
+ObjectTemplate.create SpawnPoint MEC_SquadSpawnALT1
+ObjectTemplate.setSpawnRotation 0/0/0
+ObjectTemplate.setSpawnPositionOffset 0/1/2
+ObjectTemplate.setSpawnPreventionDelay 0
+ObjectTemplate.setSpawnId 0
+ObjectTemplate.setGroup 99
+ObjectTemplate.setEnterOnSpawn 0
+ObjectTemplate.setAIEnterOnSpawn 0
+ObjectTemplate.setSpawnAsParaTroper 0
+
+ObjectTemplate.create SpawnPoint MEC_SquadSpawnALT2
+ObjectTemplate.setSpawnRotation 0/0/0
+ObjectTemplate.setSpawnPositionOffset 2/1/0
+ObjectTemplate.setSpawnPreventionDelay 0
+ObjectTemplate.setSpawnId 0
+ObjectTemplate.setGroup 100
+ObjectTemplate.setEnterOnSpawn 0
+ObjectTemplate.setAIEnterOnSpawn 0
+ObjectTemplate.setSpawnAsParaTroper 0
+
+ObjectTemplate.create SpawnPoint MEC_SquadSpawnALT3
+ObjectTemplate.setSpawnRotation 0/0/0
+ObjectTemplate.setSpawnPositionOffset 0/1/2
+ObjectTemplate.setSpawnPreventionDelay 0
+ObjectTemplate.setSpawnId 0
+ObjectTemplate.setGroup 101
+ObjectTemplate.setEnterOnSpawn 0
+ObjectTemplate.setAIEnterOnSpawn 0
+ObjectTemplate.setSpawnAsParaTroper 0
+
+
+rem
+rem *** Odd Common Stuff not really used anywhere ***
+rem
+
+ObjectTemplate.create KitPart USSoldierHelmet
+ObjectTemplate.geometry Soldier/USHelmet
+ObjectTemplate.setBoneName A
+ObjectTemplate.setCopyLinksCount 0
+
+ObjectTemplate.create KitPart JapSoldierHelmet
+ObjectTemplate.geometry Soldier/JapHelmet
+ObjectTemplate.setBoneName A
+ObjectTemplate.setCopyLinksCount 0
+
+ObjectTemplate.create KitPart GerSoldierHelmet
+ObjectTemplate.geometry Soldier/GerHelmet
+ObjectTemplate.setBoneName A
+ObjectTemplate.setCopyLinksCount 0
+
+ObjectTemplate.create KitPart BritSoldierHelmet
+ObjectTemplate.geometry Soldier/BritHelmet
+ObjectTemplate.setBoneName A
+ObjectTemplate.setCopyLinksCount 0
+
+ObjectTemplate.create KitPart RussSoldierHelmet
+ObjectTemplate.geometry Soldier/RussHelmet
+ObjectTemplate.setBoneName A
+ObjectTemplate.setCopyLinksCount 0
+
+rem *** Not sure what these would be for, they are blank. Disabled for now. ***
+beginRem
+ObjectTemplate.create Kit JapKit
+ObjectTemplate.networkableInfo KitInfo
+ObjectTemplate.addTemplate JapSoldierHelmet
+ObjectTemplate.addTemplate Backpack
+ObjectTemplate.addTemplate HipPack
+ObjectTemplate.addTemplate Thompson
+
+ObjectTemplate.create Kit GerKit
+ObjectTemplate.networkableInfo KitInfo
+ObjectTemplate.addTemplate GerSoldierHelmet
+ObjectTemplate.addTemplate Backpack
+ObjectTemplate.addTemplate HipPack
+ObjectTemplate.addTemplate Thompson
+
+ObjectTemplate.create Kit IraqKit
+ObjectTemplate.networkableInfo KitInfo
+ObjectTemplate.addTemplate GerSoldierHelmet
+ObjectTemplate.addTemplate Backpack
+ObjectTemplate.addTemplate HipPack
+ObjectTemplate.addTemplate Thompson
+
+ObjectTemplate.create Kit BritKit
+ObjectTemplate.networkableInfo KitInfo
+ObjectTemplate.addTemplate BritSoldierHelmet
+ObjectTemplate.addTemplate Backpack
+ObjectTemplate.addTemplate HipPack
+ObjectTemplate.addTemplate Thompson
+
+ObjectTemplate.create Kit RussKit
+ObjectTemplate.networkableInfo KitInfo
+ObjectTemplate.addTemplate RussSoldierHelmet
+ObjectTemplate.addTemplate Backpack
+ObjectTemplate.addTemplate HipPack
+ObjectTemplate.addTemplate Thompson
+
+ObjectTemplate.create Kit USKit
+ObjectTemplate.networkableInfo KitInfo
+ObjectTemplate.addTemplate UsSoldierHelmet
+ObjectTemplate.addTemplate Backpack
+ObjectTemplate.addTemplate HipPack
+ObjectTemplate.addTemplate mp40
+endRem

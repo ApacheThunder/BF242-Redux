@@ -1,0 +1,127 @@
+ObjectTemplate.create Engine JepParatrooperEngine
+ObjectTemplate.setNetworkableInfo JepParatrooperEngineInfo
+ObjectTemplate.setAttachToListener 1
+ObjectTemplate.loadSoundScript Sounds/ParatrooperEngine.ssc
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.hasDynamicShadow 1
+rem -------------------------------------
+ObjectTemplate.addTemplate JepParatrooper_LeftSteeringRack
+ObjectTemplate.setPosition -0.864/-0.478/1.352
+ObjectTemplate.addTemplate JepParatrooper_RightSteeringRack
+ObjectTemplate.setPosition 0.867/-0.478/1.352
+rem -------------------------------------
+ObjectTemplate.addTemplate JepParatrooper_Spring_RearLeft
+ObjectTemplate.setPosition -0.944/-0.478/-1.649
+ObjectTemplate.addTemplate JepParatrooper_Spring_RearRight
+ObjectTemplate.setPosition 0.947/-0.478/-1.649
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/0/-100
+ObjectTemplate.setMaxRotation 0/0/100
+ObjectTemplate.setMaxSpeed 0/0/100
+ObjectTemplate.setAcceleration 0/0/1000
+ObjectTemplate.setInputToRoll c_PIThrottle
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setEngineType c_ETCar
+ObjectTemplate.setTorque 11
+ObjectTemplate.setDifferential 10
+ObjectTemplate.setNumberOfGears 5
+ObjectTemplate.setGearUp 0.95
+ObjectTemplate.setGearDown 0.65
+ObjectTemplate.setGearChangeTime 0.99
+
+
+ObjectTemplate.create Spring JepParatrooper_Spring_FrontLeft
+ObjectTemplate.setNetworkableInfo SpringInfo
+ObjectTemplate.geometry Jep_Paratrooper_whl_L_m1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.Grip c_PGFEngineGrip
+rem -------------------------------------
+ObjectTemplate.addTemplate e_wdustWheelF
+ObjectTemplate.addTemplate e_wdirtWheel
+ObjectTemplate.addTemplate e_wheeldust
+ObjectTemplate.addTemplate e_wheelsand
+ObjectTemplate.addTemplate e_wheelgrass
+ObjectTemplate.addTemplate e_wheelmud
+ObjectTemplate.addTemplate e_wheelgravel
+ObjectTemplate.addTemplate e_wheelwetsand
+ObjectTemplate.addTemplate e_wheelwetgrass
+ObjectTemplate.addTemplate e_wheelwetdirt
+rem -------------------------------------
+ObjectTemplate.setStrength 25
+ObjectTemplate.setDamping 5
+
+ObjectTemplate.create Spring JepParatrooper_Spring_FrontRight
+ObjectTemplate.setNetworkableInfo SpringInfo
+ObjectTemplate.geometry Jep_Paratrooper_whl_R_m1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.Grip c_PGFEngineGrip
+rem -------------------------------------
+ObjectTemplate.addTemplate e_wdustWheelF
+ObjectTemplate.addTemplate e_wdirtWheel
+ObjectTemplate.addTemplate e_wheeldust
+ObjectTemplate.addTemplate e_wheelsand
+ObjectTemplate.addTemplate e_wheelgrass
+ObjectTemplate.addTemplate e_wheelmud
+ObjectTemplate.addTemplate e_wheelgravel
+ObjectTemplate.addTemplate e_wheelwetsand
+ObjectTemplate.addTemplate e_wheelwetgrass
+ObjectTemplate.addTemplate e_wheelwetdirt
+rem -------------------------------------
+ObjectTemplate.setStrength 25
+ObjectTemplate.setDamping 5
+
+
+ObjectTemplate.create Spring JepParatrooper_Spring_RearLeft
+ObjectTemplate.setNetworkableInfo SpringInfo
+ObjectTemplate.geometry Jep_Paratrooper_whl_L_m1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.Grip c_PGFEngineGrip
+rem -------------------------------------
+ObjectTemplate.addTemplate e_wdustWheelF
+ObjectTemplate.addTemplate e_wdirtWheel
+ObjectTemplate.addTemplate e_wheeldust
+ObjectTemplate.addTemplate e_wheelsand
+ObjectTemplate.addTemplate e_wheelgrass
+ObjectTemplate.addTemplate e_wheelmud
+ObjectTemplate.addTemplate e_wheelgravel
+ObjectTemplate.addTemplate e_wheelwetsand
+ObjectTemplate.addTemplate e_wheelwetgrass
+ObjectTemplate.addTemplate e_wheelwetdirt
+rem -------------------------------------
+ObjectTemplate.setStrength 21
+ObjectTemplate.setDamping 5
+
+
+ObjectTemplate.create Spring JepParatrooper_Spring_RearRight
+ObjectTemplate.setNetworkableInfo SpringInfo
+ObjectTemplate.geometry Jep_Paratrooper_whl_R_m1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.Grip c_PGFEngineGrip
+rem -------------------------------------
+ObjectTemplate.addTemplate e_wdustWheelF
+ObjectTemplate.addTemplate e_wdirtWheel
+ObjectTemplate.addTemplate e_wheeldust
+ObjectTemplate.addTemplate e_wheelsand
+ObjectTemplate.addTemplate e_wheelgrass
+ObjectTemplate.addTemplate e_wheelmud
+ObjectTemplate.addTemplate e_wheelgravel
+ObjectTemplate.addTemplate e_wheelwetsand
+ObjectTemplate.addTemplate e_wheelwetgrass
+ObjectTemplate.addTemplate e_wheelwetdirt
+rem -------------------------------------
+ObjectTemplate.setStrength 21
+ObjectTemplate.setDamping 5

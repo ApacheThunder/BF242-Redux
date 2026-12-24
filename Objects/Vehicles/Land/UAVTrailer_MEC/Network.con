@@ -1,0 +1,10 @@
+
+NetworkableInfo.createNewInfo MECCVBodyInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo MECCVTurretInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo MECCVGunInfo
+NetworkableInfo.setPredictionMode PMLinear
+

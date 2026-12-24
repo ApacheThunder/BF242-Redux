@@ -1,0 +1,67 @@
+
+
+rem *** e_shellslug ***
+ObjectTemplate.create EffectBundle e_shellslug
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.loadSoundScript Sounds/slugshells.ssc
+rem -------------------------------------
+ObjectTemplate.addTemplate Em_shellslug
+ObjectTemplate.setPosition 0/0.01/-0.264
+ObjectTemplate.setRotation -9.993/-4.994/0.034
+ObjectTemplate.rotationalSpeed 120/0/0
+ObjectTemplate.timeToLive CRD_NONE/-1/0/0
+
+ObjectTemplate.addTemplate Em_shellslug_1p
+ObjectTemplate.setPosition 0/-0.005/-0.264
+ObjectTemplate.setRotation -9.993/-4.994/0.034
+ObjectTemplate.rotationalSpeed 120/0/0
+ObjectTemplate.timeToLive CRD_NONE/-1/0/0
+rem -------------------------------------
+
+
+rem *** Em_shellslug ***
+ObjectTemplate.create Emitter Em_shellslug
+ObjectTemplate.template Fx_shellslug
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 45
+ObjectTemplate.delay CRD_UNIFORM/0.3/0.4/0
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_NONE/10/0/0
+ObjectTemplate.relativePositionInRight CRD_UNIFORM/0/0.01/1
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/0/0.5/1
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/0/0.4/1
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/0.9/1.1/0
+ObjectTemplate.rotationalSpeedInDof CRD_EXPONENTIAL/-20/0/1
+ObjectTemplate.rotationalSpeedInUp CRD_UNIFORM/10/0/1
+ObjectTemplate.rotationalSpeedInRight CRD_UNIFORM/4/0/1
+ObjectTemplate.startRotation CRD_NONE/150/0/0
+ObjectTemplate.showInThirdPerson 1
+
+
+rem *** Fx_shellslug ***
+ObjectTemplate.create Particle Fx_shellslug
+ObjectTemplate.geometry shellslugHI_m1
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+ObjectTemplate.size CRD_NONE/1.7/0/0
+ObjectTemplate.gravityModifier CRD_NONE/0.5/0/0
+
+
+rem *** Em_shellslug_1p ***
+ObjectTemplate.create Emitter Em_shellslug_1p
+ObjectTemplate.template Fx_shellslug
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 45
+ObjectTemplate.delay CRD_UNIFORM/0.3/0.4/0
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_NONE/10/0/0
+ObjectTemplate.relativePositionInRight CRD_UNIFORM/0/0.01/1
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/0/0.5/1
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/0/0.4/1
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/0.9/1.1/0
+ObjectTemplate.rotationalSpeedInDof CRD_EXPONENTIAL/-20/0/1
+ObjectTemplate.rotationalSpeedInUp CRD_UNIFORM/10/0/1
+ObjectTemplate.rotationalSpeedInRight CRD_UNIFORM/4/0/1
+ObjectTemplate.startRotation CRD_NONE/150/0/0
+ObjectTemplate.showInFirstPerson 1

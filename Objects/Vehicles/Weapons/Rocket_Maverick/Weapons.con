@@ -1,0 +1,19 @@
+rem *** MaverickDummy ***
+ObjectTemplate.create SimpleObject MaverickDummy
+ObjectTemplate.geometry Rocket_Maverick
+
+ObjectTemplate.create Projectile Rocket_Maverick 
+ObjectTemplate.geometry Rocket_Maverick
+ObjectTemplate.timeToLive CRD_NONE/8/0/0
+ObjectTemplate.timeOnEndEffect 0.5
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.gravityModifier 0
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.invisibleAtEndEffect 1
+ObjectTemplate.damageType 1
+ObjectTemplate.material 455
+ObjectTemplate.material2 454
+ObjectTemplate.radius 15
+ObjectTemplate.ForceOnExplosion 50
+ObjectTemplate.loadSoundScript Sounds/MaverickEngine.ssc
+ObjectTemplate.addTemplate e_missilesmoke

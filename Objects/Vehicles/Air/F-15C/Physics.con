@@ -1,0 +1,212 @@
+rem ******************************************
+rem - BF242
+rem ******************************************
+
+rem *** F15CEngine_L ***
+ObjectTemplate.create Engine F15CEngine_L
+ObjectTemplate.setNetworkableInfo F15C_engine_info
+ObjectTemplate.loadSoundScript Sounds/F15Engine.ssc
+rem -------------------------------------
+ObjectTemplate.addTemplate lodF15CAfterburner_L
+ObjectTemplate.setPosition 0.241/-1.030/-3.890
+
+rem *** Landing gear ***
+ObjectTemplate.addTemplate F15CFrontGearArm
+ObjectTemplate.setPosition 1.000/-1.453/7.640
+ObjectTemplate.addTemplate F15CFrontGear
+ObjectTemplate.setPosition 1.000/-1.087/6.711
+ObjectTemplate.addTemplate F15CRearGear_L
+ObjectTemplate.setPosition 0.433/-1.588/1.362
+ObjectTemplate.addTemplate F15CRearGear_R
+ObjectTemplate.setPosition 1.567/-1.588/1.362
+
+rem *** Landing Gear Doors ***
+ObjectTemplate.addTemplate F15CFrontDoor
+ObjectTemplate.setPosition 1.254/-1.547/7.614
+ObjectTemplate.addTemplate F15CRearDoor_L
+ObjectTemplate.setPosition 0.482/-1.798/1.835
+ObjectTemplate.addTemplate F15CRearDoor_R
+ObjectTemplate.setPosition 1.519/-1.798/1.835
+rem -------------------------------------
+ObjectTemplate.setMinRotation -0.3/0/-200
+ObjectTemplate.setMaxRotation 0.3/0/750
+ObjectTemplate.setMaxSpeed 1500/0/950
+ObjectTemplate.setAcceleration 1000/0/950
+ObjectTemplate.setInputToRoll c_PIThrottle
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setEngineType c_ETPlane
+ObjectTemplate.setTorque 36
+ObjectTemplate.setDifferential 5.2
+ObjectTemplate.setGearUp 0.2
+ObjectTemplate.setGearDown 0.2
+ObjectTemplate.setNoPropellerEffectAtSpeed 70
+
+rem *** F15CEngine_R ***
+ObjectTemplate.create Engine F15CEngine_R
+ObjectTemplate.setNetworkableInfo F15C_engine_info
+rem -------------------------------------
+ObjectTemplate.addTemplate lodF15CAfterburner_R
+ObjectTemplate.setPosition -0.241/-1.030/-3.890
+rem -------------------------------------
+ObjectTemplate.setMinRotation -0.3/0/-200
+ObjectTemplate.setMaxRotation 0.3/0/750
+ObjectTemplate.setMaxSpeed 1500/0/950
+ObjectTemplate.setAcceleration 1000/0/950
+ObjectTemplate.setInputToRoll c_PIThrottle
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setEngineType c_ETPlane
+ObjectTemplate.setTorque 36
+ObjectTemplate.setDifferential 5.2
+ObjectTemplate.setGearUp 0.2
+ObjectTemplate.setGearDown 0.2
+ObjectTemplate.setNoPropellerEffectAtSpeed 150
+
+rem *** F15CWing_L
+ObjectTemplate.create Wing F15CWing_L
+ObjectTemplate.setNetworkableInfo F15C_wing_info
+ObjectTemplate.setMinRotation 0/-2/0
+ObjectTemplate.setMaxRotation 0/2/0
+ObjectTemplate.setMaxSpeed 0/30/0
+ObjectTemplate.setAcceleration 0/120/0
+ObjectTemplate.setPitchOffset 0.5
+ObjectTemplate.setPositionOffset 0/0/0
+ObjectTemplate.setFlapLift 4
+ObjectTemplate.setRegulateToLift 4.91
+ObjectTemplate.setWingToRegulatorRatio 1
+
+rem *** F15CRollWing_L
+ObjectTemplate.create Wing F15CRollWing_L
+ObjectTemplate.setNetworkableInfo F15C_wing_info
+ObjectTemplate.loadSoundScript ../Common/Sounds/HullLeft.ssc
+ObjectTemplate.setMinRotation 0/-20/0
+ObjectTemplate.setMaxRotation 0/20/0
+ObjectTemplate.setMaxSpeed 0/150/0
+ObjectTemplate.setAcceleration 0/-150/0
+ObjectTemplate.setInputToPitch c_PIRoll
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setPitchOffset 0.5
+ObjectTemplate.setPositionOffset 1.5/0/-0.4
+ObjectTemplate.setWingLift 3
+ObjectTemplate.setFlapLift 3
+
+
+rem *** F15CWing_R ***
+ObjectTemplate.create Wing F15CWing_R
+ObjectTemplate.setNetworkableInfo F15C_wing_info
+ObjectTemplate.setMinRotation 0/-2/0
+ObjectTemplate.setMaxRotation 0/2/0
+ObjectTemplate.setMaxSpeed 0/30/0
+ObjectTemplate.setAcceleration 0/120/0
+ObjectTemplate.setPitchOffset 0.5
+ObjectTemplate.setPositionOffset 0/0/0
+ObjectTemplate.setFlapLift 5
+ObjectTemplate.setRegulateToLift 4.91
+ObjectTemplate.setWingToRegulatorRatio 1
+
+rem *** F15CRollWing_R ***
+ObjectTemplate.create Wing F15CRollWing_R
+ObjectTemplate.setNetworkableInfo F15C_wing_info
+ObjectTemplate.loadSoundScript ../Common/Sounds/HullRight.ssc
+ObjectTemplate.setMinRotation 0/-20/0
+ObjectTemplate.setMaxRotation 0/20/0
+ObjectTemplate.setMaxSpeed 0/150/0
+ObjectTemplate.setAcceleration 0/150/0
+ObjectTemplate.setInputToPitch c_PIRoll
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setPitchOffset 0.5
+ObjectTemplate.setPositionOffset -1.5/0/-0.4
+ObjectTemplate.setWingLift 3
+ObjectTemplate.setFlapLift 3
+
+rem *** F15CPitchWing_L ***
+ObjectTemplate.create Wing F15CPitchWing_L
+ObjectTemplate.setNetworkableInfo F15C_wing_info
+ObjectTemplate.setMinRotation 0/-20/0
+ObjectTemplate.setMaxRotation 0/20/0
+ObjectTemplate.setMaxSpeed 0/0/0
+ObjectTemplate.setAcceleration 0/-60/0
+ObjectTemplate.setInputToPitch c_PIPitch
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setPositionOffset 0.5/0/0
+ObjectTemplate.rememberExcessInput 1
+ObjectTemplate.setWingLift 1
+ObjectTemplate.setFlapLift 0.8
+
+rem *** F15CPitchWing_R ***
+ObjectTemplate.create Wing F15CPitchWing_R
+ObjectTemplate.setNetworkableInfo F15C_wing_info
+ObjectTemplate.setMinRotation 0/-20/0
+ObjectTemplate.setMaxRotation 0/20/0
+ObjectTemplate.setMaxSpeed 0/60/0
+ObjectTemplate.setAcceleration 0/-60/0
+ObjectTemplate.setInputToPitch c_PIPitch
+ObjectTemplate.setAutomaticReset 1
+rem ObjectTemplate.setPositionOffset -0.5/0/0
+ObjectTemplate.rememberExcessInput 1
+ObjectTemplate.setWingLift 1
+ObjectTemplate.setFlapLift 0.8
+
+rem *** F15CYawWing ***
+ObjectTemplate.create Wing F15CYawWing
+ObjectTemplate.setNetworkableInfo F15C_wing_info
+ObjectTemplate.setMinRotation 0/-12/0
+ObjectTemplate.setMaxRotation 0/12/0
+ObjectTemplate.setMaxSpeed 0/60/0
+ObjectTemplate.setAcceleration 0/60/0
+ObjectTemplate.setInputToPitch c_PIYaw
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setPositionOffset 0/-0.5/0
+ObjectTemplate.setWingLift 2
+ObjectTemplate.setFlapLift 2
+
+rem *** F15CRearWhe_L ***
+ObjectTemplate.create Spring F15CRearWhe_L
+ObjectTemplate.geometry F15C_RearWhe
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFRollGripWhenOccupied
+rem -------------------------------------
+ObjectTemplate.addTemplate e_WaterTouchPlane
+ObjectTemplate.addTemplate e_wdustPlane
+ObjectTemplate.addTemplate e_wdustPlaneL
+rem -------------------------------------
+ObjectTemplate.setStrength 24
+ObjectTemplate.setDamping 12
+
+rem *** F15CRearWhe_R ***
+ObjectTemplate.create Spring F15CRearWhe_R
+ObjectTemplate.geometry F15C_RearWhe
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFRollGripWhenOccupied
+rem -------------------------------------
+ObjectTemplate.addTemplate e_WaterTouchPlane
+ObjectTemplate.addTemplate e_wdustPlane
+ObjectTemplate.addTemplate e_wdustPlaneL
+rem -------------------------------------
+ObjectTemplate.setStrength 24
+ObjectTemplate.setDamping 12
+
+rem *** F15CFrontWhe ***
+ObjectTemplate.create Spring F15CFrontWhe
+ObjectTemplate.geometry F15C_FrontWhe
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFRollGripWhenOccupied
+rem -------------------------------------
+ObjectTemplate.addTemplate e_WaterTouchPlane
+ObjectTemplate.addTemplate e_wdustPlane
+ObjectTemplate.addTemplate e_wdustPlaneL
+rem -------------------------------------
+ObjectTemplate.setStrength 24
+ObjectTemplate.setDamping 12
+
+rem *** F15CBodyWingVertical ***
+ObjectTemplate.create Wing F15CBodyWingVertical
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setPositionOffset 0/0/0
+ObjectTemplate.setWingLift 4
+ObjectTemplate.setFlapLift 0

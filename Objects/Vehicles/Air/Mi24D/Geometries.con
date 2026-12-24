@@ -1,0 +1,154 @@
+renderer.beginGlobalCluster Mi24D
+
+GeometryTemplate.create StandardMesh Mi24D_Fus_M1
+GeometryTemplate.file Vehicle/Mi24D/Mi24D_Fus_m1
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+
+rem ----------------------------------------------------------
+
+GeometryTemplate.create StandardMesh Mi24D_Prop
+GeometryTemplate.file Vehicle/Mi24D/Mi24D_Prop
+
+GeometryTemplate.create StandardMesh Mi24D_Prop_Blur
+GeometryTemplate.file Vehicle/Mi24D/Mi24D_Prop_Blur
+GeometryTemplate.alphaLodDistance 750
+
+GeometryTemplate.create StandardMesh Mi24D_RearProp
+GeometryTemplate.file Vehicle/Mi24D/Mi24D_RearProp
+
+GeometryTemplate.create StandardMesh Mi24D_RearProp_Blur
+GeometryTemplate.file Vehicle/Mi24D/Mi24D_RearProp_Blur
+GeometryTemplate.alphaLodDistance 750
+
+rem ----------------------------------------------------------
+
+GeometryTemplate.create StandardMesh Mi24D_DoorBot_l
+GeometryTemplate.file Vehicle/Mi24D/Mi24D_DoorBot_l
+
+GeometryTemplate.create StandardMesh Mi24D_DoorBot_r
+GeometryTemplate.file Vehicle/Mi24D/Mi24D_DoorBot_r
+
+GeometryTemplate.create StandardMesh Mi24D_DoorTop_l
+GeometryTemplate.file Vehicle/Mi24D/Mi24D_DoorTop_l
+
+GeometryTemplate.create StandardMesh Mi24D_DoorTop_r
+GeometryTemplate.file Vehicle/Mi24D/Mi24D_DoorTop_r
+
+GeometryTemplate.create StandardMesh Mi24D_FrontWheHatch
+GeometryTemplate.file Vehicle/Mi24D/Mi24D_FrontWheHatch
+
+GeometryTemplate.create StandardMesh Mi24D_FrontWheGear
+GeometryTemplate.file Vehicle/Mi24D/Mi24D_FrontWheGear
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 50
+GeometryTemplate.setLodDistance 2 100
+
+GeometryTemplate.create StandardMesh Mi24D_FrontWhe_l
+GeometryTemplate.file Vehicle/Mi24D/Mi24D_FrontWhe_l
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh Mi24D_FrontWhe_r
+GeometryTemplate.file Vehicle/Mi24D/Mi24D_FrontWhe_r
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh Mi24D_GGun_Turret
+GeometryTemplate.file Vehicle/Mi24D/Mi24D_GGun_Turret
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh Mi24D_GGun_Mount
+GeometryTemplate.file Vehicle/Mi24D/Mi24D_GGun_Mount
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 50
+GeometryTemplate.setLodDistance 2 100
+
+GeometryTemplate.create StandardMesh Mi24D_GGun_Barrel
+GeometryTemplate.file Vehicle/Mi24D/Mi24D_GGun_Barrel
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 50
+GeometryTemplate.setLodDistance 2 100
+
+GeometryTemplate.create StandardMesh Mi24D_RcktPod
+GeometryTemplate.file Vehicle/Mi24D/Mi24D_RcktPod
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 50
+GeometryTemplate.setLodDistance 2 100
+
+GeometryTemplate.create StandardMesh Mi24D_RcktTray
+GeometryTemplate.file Vehicle/Mi24D/Mi24D_RcktTray
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 50
+GeometryTemplate.setLodDistance 2 100
+
+GeometryTemplate.create StandardMesh Mi24D_RearWheGear_l
+GeometryTemplate.file Vehicle/Mi24D/Mi24D_RearWheGear_l
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 50
+GeometryTemplate.setLodDistance 2 100
+
+GeometryTemplate.create StandardMesh Mi24D_RearWheGear_r
+GeometryTemplate.file Vehicle/Mi24D/Mi24D_RearWheGear_r
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 50
+GeometryTemplate.setLodDistance 2 100
+
+GeometryTemplate.create StandardMesh Mi24D_RearWhe_l
+GeometryTemplate.file Vehicle/Mi24D/Mi24D_RearWhe_l
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh Mi24D_RearWhe_r
+GeometryTemplate.file Vehicle/Mi24D/Mi24D_RearWhe_r
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh Mi24D_RearWheHatch_l
+GeometryTemplate.file Vehicle/Mi24D/Mi24D_RearWheHatch_l
+
+GeometryTemplate.create StandardMesh Mi24D_RearWheHatch_r
+GeometryTemplate.file Vehicle/Mi24D/Mi24D_RearWheHatch_r
+
+GeometryTemplate.create StandardMesh Mi24D_RearStand
+GeometryTemplate.file Vehicle/Mi24D/Mi24D_RearStand
+
+renderer.endGlobalCluster
+
+rem ----------------------------------------------------------
+
+GeometryTemplate.create StandardMesh Mi24D_Fus_L1
+GeometryTemplate.file Vehicle/Mi24D/Mi24D_Fus_l1
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+GeometryTemplate.setLodDistance 4 200
+GeometryTemplate.setLodDistance 5 300
+GeometryTemplate.setLodDistance 6 400
+
+
+GeometryTemplate.create StandardMesh Mi24D_Wreck
+GeometryTemplate.file Vehicle/Mi24D/Mi24D_Wreck
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 100
+GeometryTemplate.setLodDistance 2 250
+GeometryTemplate.setLodDistance 3 300
+
+GeometryTemplate.create StandardMesh Mi24d_Cockpit
+GeometryTemplate.file Vehicle/Mi24d/Mi24d_Cockpit

@@ -1,0 +1,104 @@
+rem ** ChinaSoldier
+rem ** based on JapaneseSoldier
+ObjectTemplate.create BFSoldier ChinaSoldier
+ObjectTemplate.createSkeleton animations/UsSoldier.ske
+
+include ../Common/CommonSoldierData.inc
+game.addLanguageRunTimeDirectory Chinese
+include ../Common/Sounds/SoldierSound.inc
+
+ObjectTemplate.addArmorEffect 0 e_soldierdeath_Ch 0/1/0
+
+ObjectTemplate.setSoldierStandingIcon "Soldier/Icon_soldier_standing.dds"
+ObjectTemplate.setSoldierCrouchIcon "Soldier/Icon_soldier_crouching.dds"
+ObjectTemplate.setSoldierProneIcon "Soldier/Icon_soldier_lying.dds"
+
+ObjectTemplate.setMinimapIcon "flag_chn.tga"
+ObjectTemplate.setControlPointIcon "conp_chn.tga"
+ObjectTemplate.setTicketIcon "flag_ticket_chn.tga"
+rem ** TEST Team Name
+ObjectTemplate.setTeamFlagIcon "RESPAWN_AXIS_CHINA"
+rem ** /TEST
+ObjectTemplate.setRadioLanguage "Chinese"
+
+ObjectTemplate.addTemplate ChinaSoldierComplexHead
+ObjectTemplate.setRandomGeometries 3
+ObjectTemplate.setIsFirstPersonPart 0
+ObjectTemplate.setLodValue 0.01
+ObjectTemplate.bindToSkeletonPart Bip01_Spine3 3
+
+ObjectTemplate.addTemplate ChinaSoldierHead
+ObjectTemplate.setIsFirstPersonPart 0
+ObjectTemplate.setLodValue -0.01
+
+ObjectTemplate.addTemplate ChinaSoldier3PBody
+ObjectTemplate.setIsFirstPersonPart 0
+
+ObjectTemplate.addTemplate ChinaSoldier1PBody
+ObjectTemplate.setIsFirstPersonPart 1
+
+ObjectTemplate.addTemplate ChinaSoldierRightHand
+ObjectTemplate.setIsFirstPersonPart 0
+ObjectTemplate.setLodValue 0.03
+
+ObjectTemplate.addTemplate ChinaSoldierLeftHand
+ObjectTemplate.setIsFirstPersonPart 0
+ObjectTemplate.setLodValue 0.03
+
+ObjectTemplate.addTemplate 1PChinaSoldierRightHand
+ObjectTemplate.setIsFirstPersonPart 1
+ObjectTemplate.setLodValue 0.03
+
+ObjectTemplate.addTemplate 1PChinaSoldierLeftHand
+ObjectTemplate.setIsFirstPersonPart 1
+ObjectTemplate.setLodValue 0.03
+
+rem *** New APMine Trigger System. No more death bubbles! :D ***
+if v_arg1 == host
+ObjectTemplate.addTemplate SoldierMineTrigger
+ObjectTemplate.setPosition 0/2/0
+else
+endIf
+
+ObjectTemplate.create SimpleObject ChinaSoldier1PBody
+ObjectTemplate.geometry Soldier/1PChinaBody
+
+ObjectTemplate.create SimpleObject ChinaSoldier3PBody
+ObjectTemplate.geometry Soldier/3PChinaBody
+ObjectTemplate.hasDynamicShadow 1
+
+ObjectTemplate.create AnimatedBundle ChinaSoldierComplexHead1
+rem *** SHOULD BE UsFace.Ske on every nationality.
+ObjectTemplate.createSkeleton animations/UsFace.ske
+ObjectTemplate.geometry Soldier/ChinaComplexHead1
+ObjectTemplate.hasDynamicShadow 1
+
+ObjectTemplate.create AnimatedBundle ChinaSoldierComplexHead2
+rem *** SHOULD BE UsFace.Ske on every nationality.
+ObjectTemplate.createSkeleton animations/UsFace.ske
+ObjectTemplate.geometry Soldier/ChinaComplexHead2
+ObjectTemplate.hasDynamicShadow 1
+
+ObjectTemplate.create AnimatedBundle ChinaSoldierComplexHead3
+rem *** SHOULD BE UsFace.Ske on every nationality.
+ObjectTemplate.createSkeleton animations/UsFace.ske
+ObjectTemplate.geometry Soldier/ChinaComplexHead3
+ObjectTemplate.hasDynamicShadow 1
+
+ObjectTemplate.create SimpleObject ChinaSoldierHead
+ObjectTemplate.geometry Soldier/ChinaHead
+ObjectTemplate.hasDynamicShadow 1
+
+ObjectTemplate.create SimpleObject ChinaSoldierLeftHand
+ObjectTemplate.geometry Soldier/ChinaLeftHand
+
+ObjectTemplate.create SimpleObject ChinaSoldierRightHand
+ObjectTemplate.geometry Soldier/ChinaRightHand
+
+ObjectTemplate.create SimpleObject 1PChinaSoldierLeftHand
+ObjectTemplate.geometry Soldier/1PChinaLeftHand
+
+ObjectTemplate.create SimpleObject 1PChinaSoldierRightHand
+ObjectTemplate.geometry Soldier/1PChinaRightHand
+
+	

@@ -1,0 +1,75 @@
+renderer.beginGlobalCluster Forklift
+
+GeometryTemplate.create StandardMesh Forklift_Hull
+GeometryTemplate.file Vehicle/Forklift/Forklift_Hull_m1
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10
+GeometryTemplate.setLodDistance 2 15
+GeometryTemplate.setLodDistance 3 30
+GeometryTemplate.setLodDistance 4 50
+GeometryTemplate.setLodDistance 5 100
+
+GeometryTemplate.create StandardMesh Forklift_WheelFR_M1
+GeometryTemplate.file Vehicle/Forklift/Forklift_WheFR_M1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh Forklift_WheelFL_M1
+GeometryTemplate.file Vehicle/Forklift/Forklift_WheFL_M1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh Forklift_WheelRR_M1
+GeometryTemplate.file Vehicle/Forklift/Forklift_WheRR_M1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh Forklift_WheelRL_M1
+GeometryTemplate.file Vehicle/Forklift/Forklift_WheRL_M1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh Forklift_Steering_M1
+GeometryTemplate.file Vehicle/Forklift/Forklift_str_M1
+geometryTemplate.cullFactor 0.4
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh Forklift_Fork_M1
+GeometryTemplate.file Vehicle/Forklift/Forklift_Fork
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10
+GeometryTemplate.setLodDistance 2 15
+GeometryTemplate.setLodDistance 3 30
+GeometryTemplate.setLodDistance 4 50
+GeometryTemplate.setLodDistance 5 100
+
+renderer.endGlobalCluster
+
+GeometryTemplate.create StandardMesh 1P_Forklift_str_M1
+GeometryTemplate.file Vehicle/Forklift/1P_Forklift_str_M1
+GeometryTemplate.cullFactor 2
+
+GeometryTemplate.create StandardMesh Forklift_Hull_L1
+GeometryTemplate.file Vehicle/Forklift/Forklift_Hul_L1
+GeometryTemplate.hasDynamicShadow 1
+
+GeometryTemplate.create StandardMesh Wreck_Forklift_M1
+GeometryTemplate.file Vehicle/Forklift/Wreck_Forklift_M1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 150
+GeometryTemplate.setLodDistance 2 200
+GeometryTemplate.setLodDistance 3 250
+GeometryTemplate.setLodDistance 4 300
+GeometryTemplate.setLodDistance 5 500

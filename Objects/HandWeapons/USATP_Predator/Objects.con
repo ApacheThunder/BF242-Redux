@@ -1,0 +1,83 @@
+ObjectTemplate.create HandFireArms usatp_predator
+ObjectTemplate.networkableInfo HandFireArmsInfo
+ObjectTemplate.aiTemplate AT4ai
+ObjectTemplate.itemIndex 4
+ObjectTemplate.projectileTemplate AT4Projectile
+ObjectTemplate.projectilePosition 0/0/0.5
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.ForceOnExplosion 2
+ObjectTemplate.magSize 1
+ObjectTemplate.numOfMag 6
+ObjectTemplate.magType 0
+ObjectTemplate.autoReload 1
+ObjectTemplate.reloadtime 4
+ObjectTemplate.roundOfFire 1
+ObjectTemplate.fireOnce 1
+ObjectTemplate.soldierZoomFov 0.3
+ObjectTemplate.soldierZoomPosition -0.05/-0.02/0
+ObjectTemplate.soldierCameraPosition 0.1/0/0
+ObjectTemplate.cantSelectWhenNoAmmo 1
+ObjectTemplate.changeWeaponWhenNoAmmo 1
+ObjectTemplate.ammoType 3
+ObjectTemplate.altFireOnce 1
+ObjectTemplate.zoomFov 0.75
+ObjectTemplate.unZoomBetweenFireTime 2.0
+ObjectTemplate.useScope 1
+ObjectTemplate.setScopeIcon "Crosshairs/Weapon_scope.tga"
+ObjectTemplate.setSightIcon "Crosshairs/AT_Crosshair.tga"
+ObjectTemplate.setSniperSight 0
+ObjectTemplate.fireInCameraDof 1
+ObjectTemplate.GUIIndex 17
+ObjectTemplate.setHudAmmoType ATIcon
+ObjectTemplate.setAmmoIcon "Ammo/Icon_bazooka_64x32.tga"
+ObjectTemplate.setCrossHairType CHTCrossHair
+rem ------------------------------------------------------------
+ObjectTemplate.setAmmoBar "Ingame/Bars/empty.tga"
+ObjectTemplate.setAmmoBarFill "Ingame/Bars/oneShotAmmoBar.tga"
+ObjectTemplate.setAmmoBarSize 78
+ObjectTemplate.setAmmoBarPosX 24
+ObjectTemplate.setAmmoBarPosY 9
+ObjectTemplate.setAmmoBarTextPosX 110
+ObjectTemplate.setAmmoBarTextPosY -8
+rem -----------------------------------------------------------
+ObjectTemplate.velocity 190
+ObjectTemplate.setRecoilForceUp CRD_UNIFORM/0.2/0.3/0
+ObjectTemplate.setRecoilForceLeftRight CRD_UNIFORM/-0.15/0.15/0
+ObjectTemplate.setHasRecoilForce 1
+ObjectTemplate.setGoBackOnRecoil 0
+ObjectTemplate.setFireDev 3 0 0.09
+ObjectTemplate.setDevMod 1.9 1.2 0.5
+ObjectTemplate.setMinDev .45
+ObjectTemplate.setTurnDev 1.5 0.12 0.125 0.15
+ObjectTemplate.setSpeedDev 1.5 0.2 0.15 0.15
+ObjectTemplate.setMiscDev 3 2.5 0.15
+rem ---------------------------------------------
+ObjectTemplate.loadSoundScript ../AT4/Sounds/AT4.ssc
+rem ---------------------------------------------
+ObjectTemplate.createSkeleton animations/SA-7.ske
+ObjectTemplate.useSkeletonPartAsMain SA-7
+ObjectTemplate.addtemplate ATPredatorLod
+rem ---------------------------------------------
+ObjectTemplate.addtemplate e_rocketFumeBack
+ObjectTemplate.setInputId -1
+ObjectTemplate.startoneffects 0
+ObjectTemplate.addTemplate e_PredatorCap
+ObjectTemplate.setPosition 0.033/0/0
+ObjectTemplate.setInputId -1
+ObjectTemplate.startOnEffects 1
+
+
+ObjectTemplate.create LodObject ATPredatorLod
+rem ---------------------------------------------
+ObjectTemplate.addtemplate ATPredatorComplex
+ObjectTemplate.setPosition 0.033/0/0
+ObjectTemplate.addtemplate ATPredatorComplex
+ObjectTemplate.setPosition 0.033/0/0
+rem ---------------------------------------------
+ObjectTemplate.lodselector HandWeaponLodSelector
+
+
+ObjectTemplate.create AnimatedBundle ATPredatorComplex
+ObjectTemplate.createSkeleton animations/SA-7.ske
+ObjectTemplate.geometry USATP_Predator_m1
+ObjectTemplate.hasDynamicShadow 1

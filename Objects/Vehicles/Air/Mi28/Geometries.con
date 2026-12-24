@@ -1,0 +1,112 @@
+renderer.beginGlobalCluster Mi28
+
+GeometryTemplate.create StandardMesh Mi28_Fus_M1
+GeometryTemplate.file Vehicle/Mi28/Mi28_fus_M1
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh Mi28_Prop
+GeometryTemplate.file Vehicle/Mi28/Mi28_Prop
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh Mi28_Prop_Blur
+GeometryTemplate.file Vehicle/Mi28/Mi28_Prop_blur
+GeometryTemplate.alphaLodDistance 750
+
+GeometryTemplate.create StandardMesh Mi28_RearProp
+GeometryTemplate.file Vehicle/Mi28/Mi28_RearProp
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh Mi28_RearProp_blur
+GeometryTemplate.file Vehicle/Mi28/Mi28_RearProp_blur
+GeometryTemplate.alphaLodDistance 750
+
+GeometryTemplate.create StandardMesh Mi28_rightwheel 
+GeometryTemplate.file Vehicle/Mi28/Mi28_leftwheel
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh Mi28_leftwheel
+GeometryTemplate.file Vehicle/Mi28/Mi28_leftwheel
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh Mi28_tailwheel
+GeometryTemplate.file Vehicle/Mi28/Mi28_tailwheel
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+
+GeometryTemplate.create StandardMesh Mi28_tailwheelhousing
+GeometryTemplate.file Vehicle/Mi28/Mi28_tailwheelhousing
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+
+GeometryTemplate.create StandardMesh Mi28_gunbase
+GeometryTemplate.file Vehicle/Mi28/Mi28_gunbase
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+
+GeometryTemplate.create StandardMesh Mi28_gunbarrel
+GeometryTemplate.file Vehicle/Mi28/Mi28_gunbarrel
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+
+GeometryTemplate.create StandardMesh mi28_FFARrackl
+GeometryTemplate.file Vehicle/Mi28/mi28_FFARrackl
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh mi28_Hydrapodl
+GeometryTemplate.file Vehicle/Mi28/mi28_Hydrapodl
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh mi28_FARRpod
+GeometryTemplate.file Vehicle/Mi28/mi28_FARRpod
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+renderer.endGlobalCluster
+
+GeometryTemplate.create StandardMesh MI28_dash
+GeometryTemplate.file Vehicle/Mi28/MI28_dash
+
+GeometryTemplate.create StandardMesh Mi28_Fus_L1
+GeometryTemplate.file Vehicle/Mi28/mi28_Fus_L1
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 150
+GeometryTemplate.setLodDistance 2 200
+GeometryTemplate.setLodDistance 3 250
+GeometryTemplate.setLodDistance 4 300
+GeometryTemplate.setLodDistance 5 500
+
+GeometryTemplate.create StandardMesh mi28_wreck
+GeometryTemplate.file Vehicle/Mi28/mi28_wreck
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 150
+GeometryTemplate.setLodDistance 2 350
+GeometryTemplate.setLodDistance 3 500

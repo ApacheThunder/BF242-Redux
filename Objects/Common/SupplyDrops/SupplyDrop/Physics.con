@@ -1,0 +1,8 @@
+rem *** SupplyDropWing ***
+ObjectTemplate.create Wing SupplyDropWing
+ObjectTemplate.setPitchOffset 0
+ObjectTemplate.setPositionOffset 0/0/0
+ObjectTemplate.setWingLift 15
+ObjectTemplate.setFlapLift 15
+
+

@@ -1,0 +1,34 @@
+ObjectTemplate.create Kit CHN_Squad_Kit2
+ObjectTemplate.setType AT
+ObjectTemplate.setKitTeam 1
+ObjectTemplate.geometry Kit_RG6
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.setHasCollisionPhysics 1
+ObjectTemplate.networkableInfo KitInfo
+ObjectTemplate.addTemplate China_Helmet
+ObjectTemplate.addTemplate Jap_Hip_Pack
+
+ObjectTemplate.setHealthBarIcon "Ingame/Bars/empty.tga"
+ObjectTemplate.setHealthBarFullIcon "Ingame/Bars/longHealthSprintBar.tga"
+
+ObjectTemplate.addWeaponIcon "Weapon/KNI_KNIFE.tga"
+ObjectTemplate.addWeaponIcon "Weapon/CHPIS_QSZ92.tga"
+ObjectTemplate.addWeaponIcon "Weapon/CHRIF_type85.tga"
+ObjectTemplate.addWeaponIcon "Weapon/RUGL_RG6.tga"
+ObjectTemplate.addWeaponIcon "Weapon/Simrad.tga"
+ObjectTemplate.addWeaponIcon "Weapon/Paraspawn.tga"
+ObjectTemplate.addWeaponIcon "Weapon/SupplyDrop.tga"
+
+ObjectTemplate.setKitIcon 2 "kits/Icon_MEC_AT_selected.tga"
+ObjectTemplate.setKitName 2 "RESPAWN_AT"
+ObjectTemplate.setKitActiveName 2 "RESPAWN_ACTIVE_AT"
+
+ObjectTemplate.addTemplate RG-6
+ObjectTemplate.addTemplate AK74
+ObjectTemplate.addTemplate BrowningHipo
+ObjectTemplate.addTemplate KnifeAxis
+ObjectTemplate.addTemplate Binoculars
+ObjectTemplate.addTemplate CHI_SmokeGrenade_VehicleDrop
+ObjectTemplate.addTemplate RequestSupplyDrop_Axis
+
+ObjectTemplate.aiTemplate AT

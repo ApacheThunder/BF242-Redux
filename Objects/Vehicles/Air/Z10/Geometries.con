@@ -1,0 +1,146 @@
+renderer.beginGlobalCluster z10
+
+rem ** z10
+GeometryTemplate.create StandardMesh z10_fan_cone
+GeometryTemplate.file Vehicle/z10/ah64_fan_cone
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh z10_ffar
+GeometryTemplate.file Vehicle/z10/ah64_ffar
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh z10_HULL
+GeometryTemplate.file Vehicle/z10/z10_fus
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh z10_glass
+GeometryTemplate.file Vehicle/z10/ah64_glass
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh z10_gun_mount
+GeometryTemplate.file Vehicle/z10/ah64_gun_mount
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh z10_chain_gun
+GeometryTemplate.file Vehicle/z10/ah64_cannon
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh z10_hellfire_rail
+GeometryTemplate.file Vehicle/z10/ah64_hellfire_rail
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh z10_optics
+GeometryTemplate.file Vehicle/z10/ah64_optics
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh z10_optics_mount
+GeometryTemplate.file Vehicle/z10/ah64_optics_mount
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh z10_rotors
+GeometryTemplate.file Vehicle/z10/z10_prop
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh z10_rotors_shadow
+GeometryTemplate.file Vehicle/z10/z10_prop_shadow
+GeometryTemplate.hasDynamicShadow 1
+
+GeometryTemplate.create StandardMesh z10_tail_rotors
+GeometryTemplate.file Vehicle/z10/ah64_tail_rot
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+
+
+GeometryTemplate.create StandardMesh z10_tail_wheel
+GeometryTemplate.file Vehicle/z10/ah64_tail_wheel
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh z10_wheel
+GeometryTemplate.file Vehicle/z10/ah64_wheel
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh z10_tail_flap
+GeometryTemplate.file Vehicle/z10/ah64_tailflap
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh z10_Prop_Blur
+GeometryTemplate.file Vehicle/Mi24D/Mi24D_Prop_Blur
+GeometryTemplate.alphaLodDistance 750
+
+GeometryTemplate.create StandardMesh z10_RearProp_Blur
+GeometryTemplate.file Vehicle/AH64/AH64_RearProp_Blur
+GeometryTemplate.alphaLodDistance 750
+
+GeometryTemplate.create StandardMesh z10_1p
+GeometryTemplate.file Vehicle/z10/AH64_1p
+
+renderer.endGlobalCluster
+
+GeometryTemplate.create StandardMesh z10_Fus_L1
+GeometryTemplate.file Vehicle/z10/AH64_Fus_L1
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh z10_Wreck
+GeometryTemplate.file Vehicle/z10/z10_Wreck
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 200
+GeometryTemplate.setLodDistance 2 250
+GeometryTemplate.setLodDistance 3 300

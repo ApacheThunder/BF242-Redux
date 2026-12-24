@@ -1,0 +1,88 @@
+renderer.beginGlobalCluster Nimitz
+
+GeometryTemplate.create StandardMesh N_Hull
+GeometryTemplate.file Vehicle/Nimitz/N_Hull
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 200
+GeometryTemplate.setLodDistance 2 300
+GeometryTemplate.setLodDistance 3 400
+GeometryTemplate.setLodDistance 4 500
+GeometryTemplate.setLodDistance 5 600
+
+GeometryTemplate.create StandardMesh N_Parts_L
+GeometryTemplate.file Vehicle/Nimitz/N_Parts_L
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 200
+GeometryTemplate.setLodDistance 2 300
+GeometryTemplate.setLodDistance 3 400
+GeometryTemplate.setLodDistance 4 500
+GeometryTemplate.setLodDistance 5 600
+
+GeometryTemplate.create StandardMesh N_Parts_R
+GeometryTemplate.file Vehicle/Nimitz/N_Parts_R
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 200
+GeometryTemplate.setLodDistance 2 300
+GeometryTemplate.setLodDistance 3 400
+GeometryTemplate.setLodDistance 4 500
+GeometryTemplate.setLodDistance 5 600
+
+GeometryTemplate.create StandardMesh N_Runway
+GeometryTemplate.file Vehicle/Nimitz/N_Runway
+GeometryTemplate.setLodDistance 0 0
+
+GeometryTemplate.create StandardMesh N_Walkways
+GeometryTemplate.file Vehicle/Nimitz/N_Walkways
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 200
+GeometryTemplate.setLodDistance 2 300
+GeometryTemplate.setLodDistance 3 400
+GeometryTemplate.setLodDistance 4 500
+GeometryTemplate.setLodDistance 5 600
+
+GeometryTemplate.create StandardMesh N_Port_Elev
+GeometryTemplate.file Vehicle/Nimitz/N_Port_Elev
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+GeometryTemplate.setLodDistance 4 200
+GeometryTemplate.setLodDistance 5 500
+
+GeometryTemplate.create StandardMesh N_Starboard_Elev
+GeometryTemplate.file Vehicle/Nimitz/N_Starboard_Elev
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+GeometryTemplate.setLodDistance 4 200
+GeometryTemplate.setLodDistance 5 500
+
+GeometryTemplate.create StandardMesh N_Tower
+GeometryTemplate.file Vehicle/Nimitz/N_Tower
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 100
+GeometryTemplate.setLodDistance 2 200
+GeometryTemplate.setLodDistance 3 300
+GeometryTemplate.setLodDistance 4 400
+GeometryTemplate.setLodDistance 5 500
+
+renderer.endGlobalCluster
+
+GeometryTemplate.create StandardMesh N_Wreck
+GeometryTemplate.file Vehicle/Nimitz/N_Wreck
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 200
+GeometryTemplate.setLodDistance 2 300
+GeometryTemplate.setLodDistance 3 400
+GeometryTemplate.setLodDistance 4 500
+GeometryTemplate.setLodDistance 5 600
+
+GeometryTemplate.create StandardMesh short_nimitz_ladder
+GeometryTemplate.file Vehicle/Nimitz/short_nimitz_ladder
+
+GeometryTemplate.create StandardMesh long_nimitz_ladder
+GeometryTemplate.file Vehicle/Nimitz/long_nimitz_ladder
+
+GeometryTemplate.create StandardMesh NimitzSimple
+GeometryTemplate.file Vehicle/Nimitz/LOD_N_HullDeck

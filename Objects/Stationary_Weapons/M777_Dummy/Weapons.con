@@ -1,0 +1,47 @@
+rem *** M-109Cannon ***
+ObjectTemplate.create FireArms M777Dummy_FX_Cannon
+rem ***********************************
+rem ***********************************
+ObjectTemplate.setNetworkableInfo TankFireArmInfo
+ObjectTemplate.loadSoundScript Sounds/M777Cannon.ssc
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.geometry M777_Barrel_m1
+rem -------------------------------------
+ObjectTemplate.addTemplate e_Muzzartillery_smoke
+ObjectTemplate.setPosition 0/0/7.7
+ObjectTemplate.setRotation -179.999/0/0
+ObjectTemplate.addTemplate e_Muzzartillery_flare
+ObjectTemplate.setPosition -.5/0/7.7
+ObjectTemplate.setRotation -90.999/0/0
+ObjectTemplate.addTemplate e_Muzzartillery_flare
+ObjectTemplate.setPosition .5/0/7.7
+ObjectTemplate.setRotation 90.999/0/0
+rem -------------------------------------
+ObjectTemplate.projectileTemplate M777DummyProjectile
+ObjectTemplate.projectilePosition 0/0/7
+ObjectTemplate.magSize 4
+ObjectTemplate.numOfMag -1
+ObjectTemplate.magType 0
+ObjectTemplate.autoReload 1
+ObjectTemplate.reloadtime 5.4
+ObjectTemplate.roundOfFire .7
+rem ObjectTemplate.fireOnce 1
+ObjectTemplate.velocity 100
+ObjectTemplate.AmmoType	0
+ObjectTemplate.recoilSpeed 10
+ObjectTemplate.recoilSize 20
+
+
+rem *** M777DummyProjectile ***
+ObjectTemplate.create projectile M777DummyProjectile
+ObjectTemplate.createNotInGrid 1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 0
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.timeToLive CRD_NONE/.1/0/0
+ObjectTemplate.gravityModifier 0.0
+ObjectTemplate.damageType 1
+ObjectTemplate.material 0
+ObjectTemplate.material2 0
+ObjectTemplate.radius 1
+ObjectTemplate.hasCollisionEffect 0

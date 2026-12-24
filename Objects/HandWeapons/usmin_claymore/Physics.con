@@ -1,0 +1,11 @@
+rem *** H6Skid ***
+ObjectTemplate.create Spring Claymore_Spring
+rem ObjectTemplate.geometry ClaymoreSpring_m1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFDummyGrip
+ObjectTemplate.setStrength 6
+ObjectTemplate.setDamping 5
+
+

@@ -1,0 +1,37 @@
+renderer.beginGlobalCluster M6_Linebacker
+
+GeometryTemplate.create StandardMesh M6L_AA_Rack_m1
+GeometryTemplate.file BF2/Vehicles/M6L/M6L_AARack
+GeometryTemplate.hasDynamicShadow 1
+
+GeometryTemplate.create StandardMesh M6_TOW_Barrel_m1
+GeometryTemplate.file Vehicle/M6L/M6_TOW
+GeometryTemplate.hasDynamicShadow 1
+
+GeometryTemplate.create StandardMesh M6BotTOW_Barrel_m1
+GeometryTemplate.file Vehicle/M6L/M6_BotTOW
+
+GeometryTemplate.create StandardMesh M6_Stinger_M1
+GeometryTemplate.file Vehicle/M6L/Stinger_Dummy
+
+renderer.endGlobalCluster
+
+
+GeometryTemplate.create StandardMesh M6LStingerDummy_m1
+GeometryTemplate.file BF2/Vehicles/M6L/Stinger_Dummy
+
+GeometryTemplate.create StandardMesh 1p_M6_Gunner_m1
+GeometryTemplate.file Vehicle/M6L/1p_Vehicle_Crosshairs_m2
+GeometryTemplate.scale 0.085
+
+TextureManager.mipmaps 0
+
+GeometryTemplate.create StandardMesh M6L_Hud_m1
+GeometryTemplate.file BF2/Vehicles/M6L/m6l_hud_m1
+GeometryTemplate.scale 1.4
+
+GeometryTemplate.create StandardMesh M6L_Crosshair_m1
+GeometryTemplate.file BF2/Vehicles/M6L/m6l_crosshair_m1
+GeometryTemplate.scale 0.4
+
+TextureManager.mipmaps 1

@@ -1,0 +1,120 @@
+rem ******************************************
+rem - BF242
+rem ******************************************
+rem Added more deviation per SW request - FD 7/25/2003
+
+ObjectTemplate.create HandFireArms RPG7
+ObjectTemplate.itemIndex 4
+ObjectTemplate.networkableInfo HandFireArmsInfo
+ObjectTemplate.projectileTemplate RPG7Projectile
+
+rem *** added Dummy projectile
+ObjectTemplate.visibleDummyProjectileTemplate RPGDummy
+ObjectTemplate.addFireArmsPosition .01/-.017/.73 0/0/0
+
+ObjectTemplate.ForceOnExplosion 2
+ObjectTemplate.magSize 1
+ObjectTemplate.numOfMag 6
+ObjectTemplate.magType 0
+ObjectTemplate.autoReload 1
+ObjectTemplate.AutomaticReset 1
+ObjectTemplate.reloadtime 3.8
+ObjectTemplate.roundOfFire 1
+ObjectTemplate.fireOnce 1
+objectTemplate.aiTemplate RPG7ai
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.zoomFov 0.5
+ObjectTemplate.altFireOnce 1
+ObjectTemplate.soldierZoomFov 0.6 
+ObjectTemplate.soldierZoomPosition -0.05/-0.02/0
+ObjectTemplate.cantSelectWhenNoAmmo 1
+ObjectTemplate.changeWeaponWhenNoAmmo 1
+ObjectTemplate.AmmoType	3
+
+rem *** added optic ***
+ObjectTemplate.UseScope 1
+ObjectTemplate.setScopeIcon "Crosshairs/rpg_sight.tga"
+ObjectTemplate.setSightIcon "scope_blank.tga"
+ObjectTemplate.setSniperSight 0
+
+ObjectTemplate.loadSoundScript Sounds/RPG7.ssc
+ObjectTemplate.GUIIndex 5
+ObjectTemplate.setHudAmmoType ATAmmoBar
+rem ** BF242 Ammo HUD
+ObjectTemplate.setAmmoBar "Ingame/Bars/empty.tga"
+ObjectTemplate.setAmmoBarFill "Ingame/Bars/oneShotAmmoBar.tga"
+ObjectTemplate.setAmmoBarSize 78
+ObjectTemplate.setAmmoBarPosX 24
+ObjectTemplate.setAmmoBarPosY 9
+ObjectTemplate.setAmmoBarTextPosX 110
+ObjectTemplate.setAmmoBarTextPosY -8
+rem **
+ObjectTemplate.setCrossHairType CHTCrossHair
+
+Rem *** Deviation Begin *****
+
+ObjectTemplate.velocity 155
+ObjectTemplate.setRecoilForceUp CRD_UNIFORM/0.25/0.35/0
+ObjectTemplate.setRecoilForceLeftRight CRD_UNIFORM/-0.15/0.15/0
+ObjectTemplate.setHasRecoilForce 1
+ObjectTemplate.setGoBackOnRecoil 0
+
+ObjectTemplate.setFireDev 1.8 0 0.08
+ObjectTemplate.setDevMod 1.9 1.5 0.8
+ObjectTemplate.setMinDev 0.5
+ObjectTemplate.setTurnDev 1.8 0.125 0.125 0.12
+ObjectTemplate.setSpeedDev 1.9 0.25 0.25 0.12
+ObjectTemplate.setMiscDev 3.5 2.5 0.12
+
+Rem *** Deviation End *****
+
+ObjectTemplate.createSkeleton animations/RPG7.ske
+ObjectTemplate.useSkeletonPartAsMain RPG7
+ObjectTemplate.addTemplate RPG7Lod
+
+ObjectTemplate.addTemplate e_rocketFumeBack
+ObjectTemplate.setInputId -1
+ObjectTemplate.startoneffects 0
+ObjectTemplate.setPosition 0/0/0
+ObjectTemplate.setRotation 0/0/0
+ObjectTemplate.fireInCameraDof 1
+
+
+rem ** Objects
+
+ObjectTemplate.create SimpleObject RPG7Trigger1
+ObjectTemplate.geometry RPG7Trigger1
+
+ObjectTemplate.create SimpleObject RPG7Trigger2
+ObjectTemplate.geometry RPG7Trigger2
+
+ObjectTemplate.create SimpleObject RPG7Rocket
+ObjectTemplate.geometry RPG7Rocket
+
+ObjectTemplate.create SimpleObject RPG7Simple
+ObjectTemplate.geometry Shad_RPG7
+
+rem *** added Dummy Object
+ObjectTemplate.create SimpleObject RPG7RocketDummy
+ObjectTemplate.geometry RPG7Rocket
+
+
+ObjectTemplate.create AnimatedBundle RPG7Complex
+ObjectTemplate.geometry RPG7
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.createSkeleton animations/RPG7.ske
+ObjectTemplate.addTemplate RPG7Trigger1
+ObjectTemplate.bindToSkeletonPart Trigger1
+ObjectTemplate.addTemplate RPG7Trigger2
+ObjectTemplate.bindToSkeletonPart Trigger2
+rem ObjectTemplate.addTemplate RPG7Rocket
+rem ObjectTemplate.bindToSkeletonPart rocket
+
+ObjectTemplate.create LodObject RPG7Lod
+ObjectTemplate.lodselector HandWeaponLodSelector
+ObjectTemplate.addTemplate RPG7Complex
+ObjectTemplate.addTemplate RPG7Simple
+
+rem ** Visible RPG Projectile
+ObjectTemplate.create SimpleObject RPGDummy
+ObjectTemplate.geometry Rpg_Projectile

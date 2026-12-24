@@ -1,0 +1,274 @@
+
+
+rem *** e_Explani03 ***
+ObjectTemplate.create EffectBundle e_Explani03
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.loadSoundScript Sounds/Explani03.ssc
+ObjectTemplate.timeToLive CRD_NONE/10/0/0
+rem -------------------------------------
+ObjectTemplate.addTemplate Em_Explani03
+ObjectTemplate.setRotation 90/0/0
+ObjectTemplate.addTemplate Em_Explani03_flash
+ObjectTemplate.addTemplate Em_Explani03_Cloud
+ObjectTemplate.addTemplate Em_Explani03_Fire
+ObjectTemplate.addTemplate Em_ExplAni_Smoke3
+ObjectTemplate.addTemplate Em_Explani03_ShockW
+
+ObjectTemplate.addTemplate Em_drifting_embers1
+ObjectTemplate.addTemplate Em_drifting_embers2
+ObjectTemplate.addTemplate Em_drifting_embers3
+
+rem -------------------------------------
+
+rem *** e_Explani03 ***
+ObjectTemplate.create EffectBundle e_Explani03_noshock
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.loadSoundScript Sounds/Explani03.ssc
+ObjectTemplate.timeToLive CRD_NONE/10/0/0
+rem -------------------------------------
+ObjectTemplate.addTemplate Em_Explani03
+ObjectTemplate.setRotation 90/0/0
+ObjectTemplate.addTemplate Em_Explani03_flash
+ObjectTemplate.addTemplate Em_Explani03_Cloud
+ObjectTemplate.addTemplate Em_Explani03_Fire
+ObjectTemplate.addTemplate Em_ExplAni_Smoke3
+rem ObjectTemplate.addTemplate Em_Explani03_ShockW
+
+ObjectTemplate.addTemplate Em_drifting_embers1
+ObjectTemplate.addTemplate Em_drifting_embers2
+ObjectTemplate.addTemplate Em_drifting_embers3
+
+rem -------------------------------------
+
+
+rem *** Em_Explani03 ***
+ObjectTemplate.create Emitter Em_Explani03
+ObjectTemplate.template Fx_Explani03
+ObjectTemplate.startAtCreation 1
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 700
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_NONE/30/0/0
+ObjectTemplate.relativePositionInUp CRD_NONE/1/0/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/-5/5/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/2/10/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+rem *** Fx_Explani03 ***
+ObjectTemplate.create SpriteParticle Fx_Explani03
+rem ObjectTemplate.timeToLive CRD_NONE/2/2.6/0
+ObjectTemplate.timeToLive CRD_NONE/1.3/1.7/0
+rem ObjectTemplate.size CRD_UNIFORM/9/18/0
+ObjectTemplate.size CRD_UNIFORM/13/28/0
+ObjectTemplate.gravityModifier CRD_NONE/-0.1/0/0
+ObjectTemplate.sizeOverTime 0/0.560045|3/1|100/1
+ObjectTemplate.texture e_explani06
+ObjectTemplate.initRotation CRD_UNIFORM/0/180/1
+ObjectTemplate.destBlendMode BMInvSourceAlpha
+ObjectTemplate.useMipMaps 0
+ObjectTemplate.rotationSpeed CRD_UNIFORM/0/30/1
+ObjectTemplate.rotationSpeedOverTime 0/0.209998|100/1
+ObjectTemplate.colorRGBAOverTime 0/255/255/255/0|46/255/255/255/255|65/205/205/205/129|100/155/155/155/0
+rem ObjectTemplate.colorRGBAOverTime 0/255/255/255/0|46/255/155/155/122|65/205/85/85/159|100/255/255/255/0
+ObjectTemplate.numAnimationFrames 16
+ObjectTemplate.initAnimationFrame CRD_NONE/0/0/0
+ObjectTemplate.animationSpeed CRD_NONE/90/0/0
+
+
+rem *** Em_Explani03_flash ***
+ObjectTemplate.create Emitter Em_Explani03_flash
+ObjectTemplate.template Fx_Explani03_flash
+ObjectTemplate.lodDistance 900
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_NONE/20/0/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+rem *** Fx_Explani03_flash ***
+ObjectTemplate.create SpriteParticle Fx_Explani03_flash
+ObjectTemplate.timeToLive CRD_NONE/1.6/0/0
+ObjectTemplate.size CRD_NONE/20/0/0
+ObjectTemplate.gravityModifier CRD_NONE/0.5/0/0
+ObjectTemplate.sizeOverTime 0/0|6/1|100/2.7
+ObjectTemplate.texture e_fire4
+ObjectTemplate.useMipMaps 0
+ObjectTemplate.initRotation CRD_NONE/1/0/0
+ObjectTemplate.destBlendMode BMOne
+ObjectTemplate.colorRGBAOverTime 0/254/232/156/255|73/255/255/162/193|100/255/155/128/0
+
+
+rem *** Em_Explani03_Cloud ***
+ObjectTemplate.create Emitter Em_Explani03_Cloud
+ObjectTemplate.template Fx_Explani03_Cloud
+ObjectTemplate.delay CRD_UNIFORM/0.15/0.25/0
+ObjectTemplate.timeToLive CRD_NONE/0.3/0/0
+ObjectTemplate.intensity CRD_NONE/25/0/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/0/8/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+rem *** Fx_Explani03_Cloud ***
+ObjectTemplate.create SpriteParticle Fx_Explani03_Cloud
+ObjectTemplate.timeToLive CRD_UNIFORM/3/3.9/0
+ObjectTemplate.size CRD_UNIFORM/10/17/0
+ObjectTemplate.gravityModifier CRD_UNIFORM/-0.05/-0.15/0
+ObjectTemplate.sizeOverTime 0/0.720115|28/1.35002|100/1.55003
+ObjectTemplate.texture e_muzs3_I
+ObjectTemplate.initRotation CRD_UNIFORM/1/180/1
+ObjectTemplate.destBlendMode BMInvSourceAlpha
+ObjectTemplate.colorRGBAOverTime 0/37/36/24/144|27/139/125/101/120|100/181/167/147/0
+
+
+rem *** Em_Explani03_Fire ***
+ObjectTemplate.create Emitter Em_Explani03_Fire
+ObjectTemplate.template Fx_Explani03_Fire
+ObjectTemplate.lodDistance 500
+ObjectTemplate.timeToLive CRD_NONE/0.2/0/0
+ObjectTemplate.intensity CRD_NONE/30/0/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/0/8/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/-5/5/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+rem *** Fx_Explani03_Fire ***
+ObjectTemplate.create SpriteParticle Fx_Explani03_Fire
+ObjectTemplate.timeToLive CRD_UNIFORM/1/1.9/0
+ObjectTemplate.size CRD_NONE/3.4/0/0
+ObjectTemplate.gravityModifier CRD_NONE/0/0/0
+ObjectTemplate.sizeOverTime 0/0.900082|58/1.61998|100/1.70998
+ObjectTemplate.gravityModifierOverTime 0/0.550005
+ObjectTemplate.texture e_fire1
+ObjectTemplate.initRotation CRD_UNIFORM/0/180/1
+ObjectTemplate.destBlendMode BMInvSourceAlpha
+ObjectTemplate.rotationSpeed CRD_NONE/0/0/0
+ObjectTemplate.XYSizeRatioOverTime 0/0|13/8.99991|100/10
+ObjectTemplate.colorRGBAOverTime 0/104/79/60/248|15/102/78/59/210|100/95/75/56/0
+
+rem *** Em_Explani03_ShockW ***
+ObjectTemplate.create Emitter Em_Explani03_ShockW
+ObjectTemplate.template Fx_Explani03_ShockW
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_NONE/10/0/0
+ObjectTemplate.relativePositionInUp CRD_UNIFORM/0/2/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+rem *** Fx_Explani03_ShockW ***
+ObjectTemplate.create Particle Fx_Explani03_ShockW
+ObjectTemplate.geometry shockwave_m1
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+ObjectTemplate.gravityModifier CRD_NONE/0/0/0
+ObjectTemplate.sizeModifier 10/2/10
+ObjectTemplate.sizeOverTime 0/0.900296|100/5
+ObjectTemplate.gravityModifierOverTime 0/0.800195|73/5.91983|100/10
+ObjectTemplate.alphaOverTime 0/1|100/0
+
+rem *** Em_ExplAni_Smoke3 ***
+ObjectTemplate.create Emitter Em_ExplAni_Smoke3
+ObjectTemplate.template Fx_ExplAni_Smoke3
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 800
+ObjectTemplate.delay CRD_NONE/0.2/0/0
+ObjectTemplate.timeToLive CRD_NONE/0.3/0/0
+ObjectTemplate.intensity CRD_NONE/11/20/0
+ObjectTemplate.relativePositionInDof CRD_NONE/-1.2/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/2/0/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/2/0/0
+ObjectTemplate.rotationalSpeedInDof CRD_NONE/0/0/0
+ObjectTemplate.rotationalSpeedInUp CRD_NONE/0/0/0
+ObjectTemplate.rotationalSpeedInRight CRD_NONE/0/0/0
+ObjectTemplate.startRotation CRD_UNIFORM/100/0/0
+rem *** Fx_ExplAni_Smoke3 ***
+ObjectTemplate.create SpriteParticle Fx_ExplAni_Smoke3
+ObjectTemplate.timeToLive CRD_UNIFORM/4/5/0
+ObjectTemplate.size CRD_UNIFORM/4.5/5.9/0
+ObjectTemplate.gravityModifier CRD_NONE/-0.3/0/0
+ObjectTemplate.sizeOverTime 0/2.39976|100/6
+ObjectTemplate.gravityModifierOverTime 0/0.199988|100/0.199988
+ObjectTemplate.texture e_muzs3_I
+ObjectTemplate.initRotation CRD_UNIFORM/1/180/0
+ObjectTemplate.XYSizeRatio CRD_NONE/1.1/0/0
+ObjectTemplate.destBlendMode BMInvSourceAlpha
+ObjectTemplate.rotationSpeed CRD_NONE/0/0/0
+ObjectTemplate.rotationSpeedOverTime 0/2.04004|26/3.36|64/3.84002|100/6
+ObjectTemplate.colorRGBAOverTime 0/214/185/141/102|55/255/255/255/45|100/0/0/0/0
+
+
+rem *** Em_big_flash2 ***
+ObjectTemplate.create Emitter Em_big_flash2
+ObjectTemplate.template Fx_big_flash2
+ObjectTemplate.lodDistance 900
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_NONE/20/0/0
+ObjectTemplate.relativePositionInUp CRD_UNIFORM/0/1/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+rem *** Fx_big_flash2 ***
+ObjectTemplate.create SpriteParticle Fx_big_flash2
+ObjectTemplate.timeToLive CRD_UNIFORM/0.4/0.6/0
+ObjectTemplate.size CRD_UNIFORM/350/440/0
+rem ObjectTemplate.size CRD_UNIFORM/1.5/3.8/0
+ObjectTemplate.gravityModifier CRD_NONE/0/0/0
+ObjectTemplate.sizeOverTime 0/0|10/1|80/1|100/0.2
+ObjectTemplate.texture e_fire4
+ObjectTemplate.useMipMaps 0
+ObjectTemplate.initRotation CRD_NONE/1/0/0
+ObjectTemplate.destBlendMode BMOne
+ObjectTemplate.colorRGBAOverTime 0/255/224/159/225|49/255/255/182/150|100/255/255/128/0
+
+
+
+
+rem flying embers
+rem *** Em_drifting_embers1 ***
+ObjectTemplate.create Emitter Em_drifting_embers1
+ObjectTemplate.template Fx_drifting_embers1
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 450
+ObjectTemplate.timeToLive CRD_NONE/0.2/0/0
+rem ObjectTemplate.intensity CRD_UNIFORM/90/10/0
+ObjectTemplate.intensity CRD_UNIFORM/20/40/0
+ObjectTemplate.relativePositionInDof CRD_NONE/0.1/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/10/-5/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/7/12/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/15/-15/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+
+rem *** Em_drifting_embers2 ***
+ObjectTemplate.create Emitter Em_drifting_embers2
+ObjectTemplate.template Fx_drifting_embers1
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 450
+ObjectTemplate.timeToLive CRD_NONE/0.2/0/0
+ObjectTemplate.intensity CRD_UNIFORM/10/40/0
+rem ObjectTemplate.intensity CRD_UNIFORM/9/10/0
+ObjectTemplate.relativePositionInDof CRD_NONE/0.1/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/5/-7/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/2/15/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/17/-15/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+
+rem *** Em_drifting_embers3 ***
+ObjectTemplate.create Emitter Em_drifting_embers3
+ObjectTemplate.template Fx_drifting_embers1
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 450
+ObjectTemplate.timeToLive CRD_NONE/0.2/0/0
+ObjectTemplate.intensity CRD_UNIFORM/10/20/0
+rem ObjectTemplate.intensity CRD_UNIFORM/10/20/0
+ObjectTemplate.relativePositionInDof CRD_NONE/0.1/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/5/-7/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/30/10/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/15/-15/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+
+rem *** Fx_drifting_embers1 ***
+ObjectTemplate.create SpriteParticle Fx_drifting_embers1
+ObjectTemplate.timeToLive CRD_UNIFORM/2/5/0
+ObjectTemplate.size CRD_UNIFORM/0.04/0.06/0
+ObjectTemplate.sizeOverTime 0/0.2|20/1|100/0.6
+ObjectTemplate.drag CRD_NONE/0.8/0/0
+ObjectTemplate.dragOverTime 0/0.5|38/2|100/0.8
+ObjectTemplate.gravityModifier CRD_NONE/0.5/0/0
+ObjectTemplate.gravityModifierOverTime 0/0.2|30/5|60/0.8|100/0.4
+ObjectTemplate.sizeOverTime 0/0.5|3/1|28/2|100/2
+ObjectTemplate.texture E_muzzgun_o
+ObjectTemplate.initRotation CRD_UNIFORM/1/2/0
+ObjectTemplate.destBlendMode BMOne
+ObjectTemplate.colorRGBAOverTime 0/255/215/159/0|10/255/215/159/185|49/255/235/192/220|90/255/235/192/180|100/255/255/10/0
+rem ObjectTemplate.colorRGBAOverTime 0/255/215/159/245|49/255/235/192/190|100/255/205/208/20

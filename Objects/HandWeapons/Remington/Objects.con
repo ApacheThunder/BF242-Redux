@@ -1,0 +1,131 @@
+rem ----------------------------------------------------------
+rem Firearm: Remington
+rem ----------------------------------------------------------
+ObjectTemplate.create HandFireArms Remington
+ObjectTemplate.networkableInfo HandFireArmsInfo
+ObjectTemplate.itemIndex 3
+rem *** Tan changed projectile to stop damage to armor ***
+rem ObjectTemplate.projectileTemplate RemingtonProjectile
+ObjectTemplate.projectileTemplate Shotgun_Projectile
+ObjectTemplate.projectilePosition 0/0/0
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.magSize 8
+ObjectTemplate.numOfMag 6
+ObjectTemplate.magType 0
+ObjectTemplate.reloadtime 3.3
+ObjectTemplate.roundOfFire 1.5
+ObjectTemplate.fireOnce 1
+objectTemplate.aiTemplate RemingtonAI
+rem *** Tan reduced zoom ***
+rem ObjectTemplate.zoomFov 0.4
+ObjectTemplate.zoomFov 0.9
+ObjectTemplate.altFireOnce 1
+
+objectTemplate.GUIIndex 2
+
+ObjectTemplate.setHudAmmoType ATAmmoBar
+rem ** BF242 Ammo HUD
+ObjectTemplate.setAmmoBar "Ingame/Bars/empty.tga"
+ObjectTemplate.setAmmoBarFill "Ingame/Bars/shortHealthSprintBar.tga"
+ObjectTemplate.setAmmoBarSize 78
+ObjectTemplate.setAmmoBarPosX 24
+ObjectTemplate.setAmmoBarPosY 9
+ObjectTemplate.setAmmoBarTextPosX 110
+ObjectTemplate.setAmmoBarTextPosY -8
+rem **
+
+
+ObjectTemplate.setCrossHairType CHTCrossHair
+ObjectTemplate.soldierZoomFov 0.6
+ObjectTemplate.soldierZoomPosition -0.075/0.01/0.15
+ObjectTemplate.soldierCameraPosition 0.04/-0.04/0.15
+ObjectTemplate.addRootSpeed 0
+ObjectTemplate.AmmoType	1
+ObjectTemplate.autoReload 1
+
+rem *** Tan reduced the choke some, before it was really spread out ***
+
+ObjectTemplate.addFireArmsPosition 0/0/0 1.25/-0.8/0
+ObjectTemplate.addFireArmsPosition 0/0/0 0.5/-0.7/0
+ObjectTemplate.addFireArmsPosition 0/0/0 -0.35/1.25/0
+ObjectTemplate.addFireArmsPosition 0/0/0 0.4/0.26/0
+ObjectTemplate.addFireArmsPosition 0/0/0 -0.22/1/0
+ObjectTemplate.addFireArmsPosition 0/0/0 -1.5/0.35/0
+ObjectTemplate.addFireArmsPosition 0/0/0 1/0.22/0
+ObjectTemplate.addFireArmsPosition 0/0/0 -0.85/-1.25/0
+
+ObjectTemplate.setBlastAmmoCount 1
+
+Rem *** Deviation Begin *****
+ObjectTemplate.velocity 300
+ObjectTemplate.setRecoilForceUp CRD_UNIFORM/.2/.4/0
+ObjectTemplate.setRecoilForceLeftRight CRD_UNIFORM/-1/1/0
+ObjectTemplate.setHasRecoilForce 1
+ObjectTemplate.setGoBackOnRecoil 0
+
+ObjectTemplate.setFireDev 2 0.9 0.08
+ObjectTemplate.setDevMod  1.2 1.3 1.25
+ObjectTemplate.setMinDev 0.1
+ObjectTemplate.setTurnDev 1.0 0.125 0.125 0.15
+ObjectTemplate.setSpeedDev 1.0 0.2 0.25 0.15
+ObjectTemplate.setMiscDev 3 2.5 0.15
+
+Rem *** Deviation  End *****
+
+ObjectTemplate.fireInCameraDof 1
+ObjectTemplate.loadSoundScript Sounds/Remington.ssc
+ObjectTemplate.createSkeleton animations/Remington.ske
+ObjectTemplate.useSkeletonPartAsMain Remington
+ObjectTemplate.addTemplate RemingtonLod
+
+ObjectTemplate.addTemplate e_MuzzGun
+ObjectTemplate.setInputId -1
+ObjectTemplate.startoneffects 0
+ObjectTemplate.setPosition 0/0.045/0.745
+ObjectTemplate.setRotation 0/0/0
+
+ObjectTemplate.addTemplate e_ShellSlug
+ObjectTemplate.setInputId -1
+ObjectTemplate.startoneffects 1
+ObjectTemplate.setPosition 0/0.03/0.39
+ObjectTemplate.setRotation 0/0/0
+
+ObjectTemplate.addTemplate e_MuzzSmoke
+ObjectTemplate.setInputId -1
+ObjectTemplate.startoneffects 0
+ObjectTemplate.setPosition 0/0.045/0.745
+ObjectTemplate.setRotation 0/0/0
+
+rem
+rem ** Objects
+rem
+
+ObjectTemplate.create SimpleObject RemingtonBase
+ObjectTemplate.geometry RemingtonBase
+
+ObjectTemplate.create SimpleObject RemingtonTrigger
+ObjectTemplate.geometry RemingtonTrigger
+
+ObjectTemplate.create SimpleObject RemingtonSimple
+ObjectTemplate.geometry Shad_Remington
+
+ObjectTemplate.create AnimatedBundle RemingtonComplex1
+ObjectTemplate.geometry Remington1
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.createSkeleton animations/Remington.ske
+
+ObjectTemplate.create AnimatedBundle RemingtonComplex2
+ObjectTemplate.geometry Remington2
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.createSkeleton animations/Remington.ske
+
+ObjectTemplate.create AnimatedBundle RemingtonComplex3
+ObjectTemplate.geometry Remington3
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.createSkeleton animations/Remington.ske
+
+ObjectTemplate.create LodObject RemingtonLod
+ObjectTemplate.lodselector HandWeaponLodSelector
+ObjectTemplate.addTemplate RemingtonComplex
+ObjectTemplate.setRandomGeometries 3
+ObjectTemplate.addTemplate RemingtonSimple

@@ -1,0 +1,9 @@
+NetworkableInfo.createNewInfo ChinaCVBodyInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo ChinaCVTurretInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo ChinaCVGunInfo
+NetworkableInfo.setPredictionMode PMLinear
+

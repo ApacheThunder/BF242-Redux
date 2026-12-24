@@ -1,0 +1,11 @@
+#templateLevel HIGH
+
+	#include High/M1A1TrackL.ssc
+	
+#templateLevel MEDIUM
+
+	#include Mid/M1A1TrackL.ssc
+	
+#templateLevel LOW
+
+	#include Low/M1A1TrackL.ssc

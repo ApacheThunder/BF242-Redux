@@ -1,0 +1,53 @@
+
+rem *** 9/11/09 **
+rem *** Apache Thunder ***
+rem *** Added springs to Landscape Collision group!
+rem *** Contrary to what the MDT says, this prevents the homing springs from colliding with the terrain! ***
+
+ObjectTemplate.create Spring DCX_Homies_SpringL
+ObjectTemplate.geometry DCX_Homies_Spring_M1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFDummyGrip
+ObjectTemplate.setStrength 5
+ObjectTemplate.setDamping 2
+ObjectTemplate.addToCollisionGroup c_CGLandscape
+ObjectTemplate.addToCollisionGroup c_CGProjectiles 
+rem ObjectTemplate.createInvisible 1
+
+ObjectTemplate.create Spring DCX_Homies_SpringR
+ObjectTemplate.geometry DCX_Homies_Spring_M1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFDummyGrip
+ObjectTemplate.setStrength 5
+ObjectTemplate.setDamping 2
+ObjectTemplate.addToCollisionGroup c_CGLandscape
+ObjectTemplate.addToCollisionGroup c_CGProjectiles 
+rem ObjectTemplate.createInvisible 1
+
+ObjectTemplate.create Spring DCX_Homies_SpringU
+ObjectTemplate.geometry DCX_Homies_Spring_M1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFDummyGrip
+ObjectTemplate.setStrength 5
+ObjectTemplate.setDamping 2
+ObjectTemplate.addToCollisionGroup c_CGLandscape
+ObjectTemplate.addToCollisionGroup c_CGProjectiles 
+rem ObjectTemplate.createInvisible 1
+
+ObjectTemplate.create Spring DCX_Homies_SpringD
+ObjectTemplate.geometry DCX_Homies_Spring_M1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFDummyGrip
+ObjectTemplate.setStrength 5
+ObjectTemplate.setDamping 2
+ObjectTemplate.addToCollisionGroup c_CGLandscape
+ObjectTemplate.addToCollisionGroup c_CGProjectiles 
+rem ObjectTemplate.createInvisible 1

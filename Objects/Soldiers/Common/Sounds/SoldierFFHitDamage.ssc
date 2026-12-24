@@ -1,0 +1,34 @@
+newPatch
+load @ROOT/Sound/@RTD/@Language/AUTO_MOODGP_TM_friendlyfire.wav
+minDistance 2
+randomStartPitch 0.09 / 0.0
+dopplerOff
+priority 11
+
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 8
+	param 30
+	param 1
+	param -1
+endEffect
+
+load @ROOT/Sound/@RTD/@Language/AUTO_MOODGP_TM_friendlyfire_alt.wav
+minDistance 2
+dopplerOff
+priority 11
+randomStartPitch 0.09 / 0.0
+
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 8
+	param 30
+	param 1
+	param -1
+endEffect
+
+randomPlay 1

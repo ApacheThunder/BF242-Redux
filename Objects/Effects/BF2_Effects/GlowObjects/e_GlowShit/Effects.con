@@ -1,0 +1,46 @@
+ObjectTemplate.create Bundle glowshit
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.cullRadiusScale 5
+rem ----------------------------------
+ObjectTemplate.addTemplate NULL
+ObjectTemplate.setPosition 0/-256/0
+ObjectTemplate.addTemplate NULL
+ObjectTemplate.setPosition 0/256/0
+ObjectTemplate.addTemplate NULL
+ObjectTemplate.setPosition -256/0/-256
+ObjectTemplate.addTemplate NULL
+ObjectTemplate.setPosition 256/0/256
+rem -----------------------------------
+ObjectTemplate.addTemplate e_glowshit
+
+
+ObjectTemplate.create EffectBundle e_glowshit
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.cullRadiusScale 5
+rem ------------------------------------
+ObjectTemplate.addTemplate Em_glowshit
+rem ------------------------------------
+ObjectTemplate.timeToLive CRD_NONE/-1/0/0
+
+ObjectTemplate.create Emitter Em_glowshit
+ObjectTemplate.template Fx_glowshit
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.lodDistance 450
+ObjectTemplate.timeToLive CRD_NONE/1.001/0/0
+ObjectTemplate.intensity CRD_NONE/1/0/0
+ObjectTemplate.looping 1
+ObjectTemplate.noPhysics 1
+ObjectTemplate.startProbability 1
+ObjectTemplate.startAtCreation 1
+
+ObjectTemplate.create SpriteParticle Fx_glowshit
+ObjectTemplate.texture glow_shit
+ObjectTemplate.useMipMaps 0
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.timeToLive CRD_NONE/1.001/0/0
+ObjectTemplate.size CRD_NONE/1/0/0
+ObjectTemplate.gravityModifier CRD_NONE/0/0/0
+ObjectTemplate.rotationSpeed CRD_NONE/0/0
+ObjectTemplate.destBlendMode BMOne
+ObjectTemplate.hasStaticColor 1
+

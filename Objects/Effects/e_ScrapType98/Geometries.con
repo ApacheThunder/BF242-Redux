@@ -1,0 +1,8 @@
+GeometryTemplate.create StandardMesh Wreck_Type98_Turret
+GeometryTemplate.file BF2/Vehicles/tnk_type98/Type98_TurretWreck_M1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 150
+GeometryTemplate.setLodDistance 2 200
+GeometryTemplate.setLodDistance 3 300
+GeometryTemplate.setLodDistance 4 400
+GeometryTemplate.setLodDistance 5 500

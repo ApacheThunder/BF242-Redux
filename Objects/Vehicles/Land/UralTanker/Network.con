@@ -1,0 +1,10 @@
+
+NetworkableInfo.createNewInfo UralTankerEngineInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo UralTankerBodyInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo UralTankerSteeringInfo
+NetworkableInfo.setPredictionMode PMLinear
+

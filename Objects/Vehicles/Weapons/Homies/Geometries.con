@@ -1,0 +1,6 @@
+GeometryTemplate.create StandardMesh DCX_Homies_Spring_M1
+GeometryTemplate.file Weapon/Homing/missile_tri
+
+GeometryTemplate.create StandardMesh DCX_Homies_SpringDebug_M1
+GeometryTemplate.file Weapon/Homing/missile_tri_vis
+

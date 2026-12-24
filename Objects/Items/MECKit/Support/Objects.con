@@ -1,0 +1,34 @@
+rem ** BF2 Support (HeavyAssault)
+ObjectTemplate.create Kit MEC_Support
+ObjectTemplate.setType Assault
+ObjectTemplate.setKitTeam 1
+objectTemplate.geometry BF2_MEC_Kit5
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.setHasCollisionPhysics 1
+ObjectTemplate.networkableInfo KitInfo
+ObjectTemplate.addTemplate MEC_Helmet
+ObjectTemplate.addTemplate German_hippack
+ObjectTemplate.addTemplate Bacpac_Big_ger
+
+ObjectTemplate.setHealthBarIcon "Ingame/Bars/empty.tga"
+ObjectTemplate.setHealthBarFullIcon "Ingame/Bars/longHealthSprintBar.tga"
+ObjectTemplate.addWeaponIcon "Weapon/KNI_KNIFE.tga"
+ObjectTemplate.addWeaponIcon "Weapon/RUPIS_Baghira.tga"
+ObjectTemplate.addWeaponIcon "Weapon/RULMG_RPK74.tga"
+ObjectTemplate.addWeaponIcon "Weapon/USHG_M67.tga"
+ObjectTemplate.addWeaponIcon "Weapon/Ammokit.tga"
+ObjectTemplate.addWeaponIcon "Empty.tga"
+ObjectTemplate.addWeaponIcon "Weapon/SupplyDrop.tga"
+
+ObjectTemplate.setKitIcon 1 "kits/Icon_MEC_Support_selected.tga"
+ObjectTemplate.setKitName 1 "RESPAWN_SUPPORT"
+ObjectTemplate.setKitActiveName 1 "RESPAWN_ACTIVE_SUPPORT"
+
+ObjectTemplate.addTemplate RPK
+ObjectTemplate.addTemplate Browninghipo
+ObjectTemplate.addTemplate KnifeAxis
+ObjectTemplate.addTemplate GrenadeAllies
+ObjectTemplate.addTemplate AmmokitAxis
+ObjectTemplate.addTemplate RequestSupplyDrop_Axis
+
+ObjectTemplate.aiTemplate Engineer

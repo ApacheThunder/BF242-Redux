@@ -1,0 +1,15 @@
+ObjectTemplate.create Projectile eryxProjectile 
+ObjectTemplate.geometry projectile_SMAW
+ObjectTemplate.timeToLive CRD_NONE/15/0/0
+ObjectTemplate.timeOnEndEffect 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.gravityModifier 0.0
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.invisibleAtEndEffect 1
+ObjectTemplate.damageType 1
+ObjectTemplate.material 421
+ObjectTemplate.material2 420
+ObjectTemplate.radius 9
+ObjectTemplate.ForceOnExplosion 18
+ObjectTemplate.addTemplate e_SMAWSmoke
+ObjectTemplate.loadSoundScript ..\..\common\Sounds\bazookaprojectile.ssc

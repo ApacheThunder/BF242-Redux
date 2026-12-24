@@ -1,0 +1,8 @@
+GeometryTemplate.create StandardMesh AT-4_m1
+GeometryTemplate.file Handweapon/AT4/dcr_AT4
+rem GeometryTemplate.scale 0.8/0.8/1.7
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 5
+GeometryTemplate.setLodDistance 2 15
+GeometryTemplate.setLodDistance 3 30

@@ -1,0 +1,10 @@
+
+rem *** e_Browning_Damage Coded by Highway ***
+ObjectTemplate.create EffectBundle e_Tripod_Damage
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.loadSoundScript Sounds/tripod_damage.ssc
+rem -------------------------------------
+ObjectTemplate.addTemplate Em_Barrel_smoke
+ObjectTemplate.timeToLive CRD_NONE/10/0/0
+ObjectTemplate.setPosition 0/0/0
+rem -------------------------------------

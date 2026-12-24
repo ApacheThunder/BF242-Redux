@@ -1,0 +1,126 @@
+ObjectTemplate.create HandFireArms PSS
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.networkableInfo HandFireArmsInfo
+ObjectTemplate.itemIndex 2
+
+rem *** Tan changed to proper projectile ***
+rem ObjectTemplate.projectileTemplate coltProjectile
+ObjectTemplate.projectileTemplate 9mm_Projectile
+
+ObjectTemplate.projectilePosition 0/0/0
+ObjectTemplate.magSize 8
+ObjectTemplate.numOfMag 5
+ObjectTemplate.magType 0
+ObjectTemplate.reloadtime 4
+ObjectTemplate.roundOfFire 6
+ObjectTemplate.fireOnce 1
+objectTemplate.aiTemplate PSSAI
+ObjectTemplate.zoomFov 0.7
+ObjectTemplate.altFireOnce 1
+ObjectTemplate.soldierZoomFov 0.5 
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.soldierZoomPosition -0.01/-0.01/0.1
+ObjectTemplate.soldierCameraPosition 0.025/0.0/0.06
+ObjectTemplate.addRootSpeed 0
+ObjectTemplate.AmmoType	1
+ObjectTemplate.autoReload 1
+ObjectTemplate.GUIIndex 16
+ObjectTemplate.setHudAmmoType ATAmmoBar
+rem ** BF242 Ammo HUD
+ObjectTemplate.setAmmoBar "Ingame/Bars/empty.tga"
+ObjectTemplate.setAmmoBarFill "Ingame/Bars/shortHealthSprintBar.tga"
+ObjectTemplate.setAmmoBarSize 78
+ObjectTemplate.setAmmoBarPosX 24
+ObjectTemplate.setAmmoBarPosY 9
+ObjectTemplate.setAmmoBarTextPosX 110
+ObjectTemplate.setAmmoBarTextPosY -8
+rem **
+ObjectTemplate.setCrossHairType CHTCrossHair
+
+Rem *** Deviation Begin *****
+
+ObjectTemplate.velocity 400
+ObjectTemplate.setRecoilForceUp CRD_UNIFORM/0.4/0.6/0
+ObjectTemplate.setRecoilForceLeftRight CRD_UNIFORM/-0.2/-0.2/0
+ObjectTemplate.setHasRecoilForce 1
+ObjectTemplate.setGoBackOnRecoil 1
+
+ObjectTemplate.setFireDev 2.5 0.9 0.1
+ObjectTemplate.setDevMod 1 0.85 0.75
+ObjectTemplate.setTurnDev 0 0 0 0
+ObjectTemplate.setSpeedDev 1 0.2 0.2 0.1
+ObjectTemplate.setMiscDev 1 1.5 0.1
+ObjectTemplate.setMinDev 0.75
+
+Rem *** Deviation  End *****
+
+
+ObjectTemplate.fireInCameraDof 1
+
+ObjectTemplate.loadSoundScript Sounds/PSS.ssc
+
+ObjectTemplate.createSkeleton animations/PSS.ske
+ObjectTemplate.useSkeletonPartAsMain PSS
+ObjectTemplate.addTemplate PSSLod
+
+ObjectTemplate.addTemplate e_MuzzGun
+ObjectTemplate.setInputId -1
+ObjectTemplate.startoneffects 0
+ObjectTemplate.setPosition 0/0.001/0.14
+ObjectTemplate.setRotation 0/0/0
+
+ObjectTemplate.addTemplate e_Shell9mm
+ObjectTemplate.setInputId -1
+ObjectTemplate.startoneffects 0
+ObjectTemplate.setPosition 0/0.01/0.22
+ObjectTemplate.setRotation 0/0/0
+
+ObjectTemplate.create AnimatedBundle PSSComplex
+ObjectTemplate.createSkeleton animations/PSS.ske
+ObjectTemplate.geometry PSS
+ObjectTemplate.addTemplate PSSTrigger
+ObjectTemplate.bindToSkeletonPart Trigger
+rem ObjectTemplate.addTemplate PSSHane
+rem ObjectTemplate.bindToSkeletonPart hane
+rem ObjectTemplate.addTemplate PSSMantel
+rem ObjectTemplate.bindToSkeletonPart mantel
+ObjectTemplate.addTemplate PSSmag
+ObjectTemplate.bindToSkeletonPart mag
+
+ObjectTemplate.create SimpleObject PSSSimple
+ObjectTemplate.geometry Shad_PSS
+
+ObjectTemplate.create SimpleObject PSSTrigger
+ObjectTemplate.geometry PSSTrigger
+
+ObjectTemplate.create SimpleObject PSSmag
+ObjectTemplate.geometry PSSmag
+
+rem ObjectTemplate.create SimpleObject PSSMantel
+rem ObjectTemplate.geometry PSSMantel
+
+rem ObjectTemplate.create SimpleObject PSSHane
+rem ObjectTemplate.geometry PSSHane
+
+ObjectTemplate.create LodObject PSSLod
+ObjectTemplate.lodselector HandWeaponLodSelector
+ObjectTemplate.addTemplate PSSComplex
+ObjectTemplate.addTemplate PSSSimple
+
+ObjectTemplate.create Projectile PSSProjectile
+ObjectTemplate.geometry bullet_m1
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.gravityModifier 0
+ObjectTemplate.hasStartEffect 0
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.hasOnTimeEffect 0
+ObjectTemplate.invisibleAtEndEffect 1
+ObjectTemplate.dieAfterColl 1
+ObjectTemplate.stopAtEndEffect 1
+ObjectTemplate.invisible 1
+ObjectTemplate.material 214
+ObjectTemplate.minDamage 0.5
+ObjectTemplate.distToStartLoseDamage 20
+ObjectTemplate.distToMinDamage 40
+ObjectTemplate.loadSoundScript ..\..\common\Sounds\projectile.ssc

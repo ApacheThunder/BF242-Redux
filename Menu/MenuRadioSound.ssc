@@ -1,0 +1,221 @@
+###################################
+### RogerThat			###
+###################################
+newPatch
+load @ROOT/Sound/@RTD/@Language/PLAYER_CONFIRM_SL_rogerthat.wav
+load @ROOT/Sound/@RTD/@Language/PLAYER_CONFIRM_SL_rogerthat_alt.wav
+load @ROOT/Sound/@RTD/@Language/PLAYER_CONFIRM_TM_rogerthat.wav
+load @ROOT/Sound/@RTD/@Language/PLAYER_CONFIRM_TM_rogerthat_alt.wav
+
+randomPlay 1
+priority 11
+
+###################################
+### Negative			###
+###################################
+newPatch
+load @ROOT/Sound/@RTD/@Language/PLAYER_CONFIRM_SL_negative.wav
+load @ROOT/Sound/@RTD/@Language/PLAYER_CONFIRM_SL_negative_alt.wav
+load @ROOT/Sound/@RTD/@Language/PLAYER_CONFIRM_TM_negative.wav
+load @ROOT/Sound/@RTD/@Language/PLAYER_CONFIRM_TM_negative_alt.wav
+
+randomPlay 1
+priority 11
+
+###################################
+### GoForTheEnemyFlag		###
+###################################
+newPatch
+load @ROOT/Sound/@RTD/@Language/COMMSL_SLORDERS_attackthispos.wav
+priority 11
+
+###################################
+### ProtectOurFlag		###
+###################################
+newPatch
+load @ROOT/Sound/@RTD/@Language/COMMSL_SLORDERS_defendthispos.wav
+priority 11
+
+###################################
+### ProtectTheFlagCarrier	###
+###################################
+newPatch
+load @ROOT/Sound/@RTD/@Language/COMMSL_SLORDERS_defendthispos_alt.wav
+priority 11
+
+###################################
+### GetOurFlagBack		###
+###################################
+newPatch
+load @ROOT/Sound/@RTD/@Language/COMMSL_SLORDERS_attackthispos_alt.wav
+priority 11
+
+###################################
+### Pickup			###
+###################################
+newPatch
+load @ROOT/Sound/@RTD/@Language/PLAYER_REQUEST_TM_requestpickup.wav
+load @ROOT/Sound/@RTD/@Language/PLAYER_REQUEST_SL_requestpickup_alt.wav
+
+randomPlay 1
+priority 11
+
+###################################
+### Reinforcements		###
+###################################
+newPatch
+load @ROOT/Sound/@RTD/@Language/PLAYER_REQUEST_SL_requestreinforcements.wav
+load @ROOT/Sound/@RTD/@Language/PLAYER_REQUEST_TM_requestreinforcements_alt.wav
+
+randomPlay 1
+priority 11
+
+###################################
+### ATSupport			###
+###################################
+newPatch
+load @ROOT/Sound/@RTD/@Language/PLAYER_SPOTTED_TM_enemytankspotted.wav
+priority 11
+
+
+###################################
+### NavalSupport  		###
+###################################
+*** Air Defense
+newPatch
+load @ROOT/Sound/@RTD/@Language/PLAYER_SPOTTED_TM_enemyjetspotted.wav
+priority 11
+
+
+###################################
+### AirSupport			###
+###################################
+newPatch
+load @ROOT/Sound/@RTD/@Language/PLAYER_REQUEST_TM_requestreinforcements.wav
+priority 11
+
+###################################
+### ArtilleryReadyForBarrage	###
+###################################
+newPatch
+load @ROOT/Sound/@RTD/@Language/COMMSL_COMRADIO_artilleryavailable.wav
+priority 11
+
+
+###################################
+### ArtilleryBarrageNeeded	###
+###################################
+newPatch
+load @ROOT/Sound/@RTD/@Language/PLAYER_REQUEST_SL_requestartillery.wav
+load @ROOT/Sound/@RTD/@Language/PLAYER_REQUEST_TM_requestartillery.wav
+
+randomPlay 1
+priority 11
+
+###################################
+### APCSupport			###
+###################################
+*** Supply Drop ***
+newPatch
+load @ROOT/Sound/@RTD/@Language/PLAYER_REQUEST_SL_requestsupplies.wav
+load @ROOT/Sound/@RTD/@Language/PLAYER_REQUEST_SL_requestsupplies_alt.wav
+
+randomPlay 1
+priority 11
+
+###################################
+### Armor			###
+###################################
+newPatch
+load @ROOT/Sound/@RTD/@Language/PLAYER_SPOTTED_SL_enemytankspotted.wav
+load @ROOT/Sound/@RTD/@Language/PLAYER_SPOTTED_SL_enemytankspotted_alt.wav
+load @ROOT/Sound/@RTD/@Language/PLAYER_SPOTTED_TM_enemytankspotted_alt.wav
+
+randomPlay 1
+priority 11
+
+
+###################################
+### Infantry			###
+###################################
+newPatch
+load @ROOT/Sound/@RTD/@Language/PLAYER_SPOTTED_SL_enemyinfantryspotted.wav
+load @ROOT/Sound/@RTD/@Language/PLAYER_SPOTTED_SL_enemyinfantryspotted_alt.wav
+load @ROOT/Sound/@RTD/@Language/PLAYER_SPOTTED_TM_enemyinfantryspotted.wav
+load @ROOT/Sound/@RTD/@Language/PLAYER_SPOTTED_TM_enemyinfantryspotted_alt.wav
+
+randomPlay 1
+priority 11
+
+###################################
+### Unit			###
+###################################
+*** helicopters spotted
+newPatch
+load @ROOT/Sound/@RTD/@Language/PLAYER_SPOTTED_SL_enemyhelicopterspotted.wav
+load @ROOT/Sound/@RTD/@Language/PLAYER_SPOTTED_SL_enemyhelicopterspotted_alt.wav
+load @ROOT/Sound/@RTD/@Language/PLAYER_SPOTTED_TM_enemyhelicopterspotted.wav
+
+randomPlay 1
+priority 11
+
+###################################
+### Ships			###
+###################################
+newPatch
+load @ROOT/Sound/@RTD/@Language/PLAYER_SPOTTED_SL_enemyboatspotted.wav
+load @ROOT/Sound/@RTD/@Language/PLAYER_SPOTTED_TM_enemyboatspotted.wav
+
+randomPlay 1
+priority 11
+
+###################################
+### Submarine           	###
+###################################
+newPatch
+load @ROOT/Sound/@RTD/@Language/PLAYER_SPOTTED_SL_enemycarspotted_alt.wav
+load @ROOT/Sound/@RTD/@Language/PLAYER_SPOTTED_TM_enemycarspotted.wav
+
+randomPlay 1
+priority 11
+
+###################################
+### Airplanes			###
+###################################
+newPatch
+load @ROOT/Sound/@RTD/@Language/PLAYER_SPOTTED_TM_enemyjetspotted_alt.wav
+load @ROOT/Sound/@RTD/@Language/PLAYER_SPOTTED_SL_enemyjetspotted.wav
+
+randomPlay 1
+priority 11
+
+###################################
+### Scout			###
+###################################
+*** Mines spotted
+newPatch
+load @ROOT/Sound/@RTD/@Language/PLAYER_SPOTTED_SL_enemyminespotted.wav
+load @ROOT/Sound/@RTD/@Language/PLAYER_SPOTTED_TM_enemyminespotted.wav
+
+randomPlay 1
+priority 11
+
+###################################
+### Attack			###
+###################################
+newPatch
+load @ROOT/Sound/@RTD/@Language/COMMSL_COMORDERS_attackthispos.wav
+load @ROOT/Sound/@RTD/@Language/COMMSL_COMORDERS_attackthispos_alt.wav
+
+randomPlay 1
+priority 11
+
+###################################
+### Defend			###
+###################################
+newPatch
+load @ROOT/Sound/@RTD/@Language/COMMSL_COMORDERS_defendthispos.wav
+load @ROOT/Sound/@RTD/@Language/COMMSL_COMORDERS_defendthispos_alt.wav
+
+randomPlay 1
+priority 11

@@ -1,0 +1,11 @@
+#templateLevel HIGH
+
+	#include high/H500Fire.ssc
+	
+#templateLevel MEDIUM
+
+	#include mid/H500Fire.ssc
+	
+#templateLevel LOW
+
+	#include low/H500Fire.ssc

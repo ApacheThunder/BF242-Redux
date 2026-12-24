@@ -1,0 +1,80 @@
+
+
+rem *** e_ScrapMetal_Willy ***
+ObjectTemplate.create EffectBundle e_ScrapMetal_Willy
+ObjectTemplate.saveInSeparateFile 1
+rem -------------------------------------
+ObjectTemplate.addTemplate Em_ScrapMetal_1
+ObjectTemplate.addTemplate Em_ScrapMetal_2
+ObjectTemplate.addTemplate Em_ScrapMetal_willy
+ObjectTemplate.timeToLive CRD_NONE/1.8/0/0
+rem -------------------------------------
+
+
+rem *** e_ScrapMetal_Willy ***
+ObjectTemplate.create EffectBundle e_ScrapMetal_Willys
+ObjectTemplate.saveInSeparateFile 1
+rem -------------------------------------
+ObjectTemplate.addTemplate Em_ScrapMetal_1s
+ObjectTemplate.addTemplate Em_ScrapMetal_2s
+ObjectTemplate.addTemplate Em_ScrapMetal_willys
+ObjectTemplate.timeToLive CRD_NONE/1.8/0/0
+rem -------------------------------------
+
+
+
+rem *** Em_ScrapMetal_1 ***
+ObjectTemplate.create Emitter Em_ScrapMetal_1s
+ObjectTemplate.template scrap_metal1_m1
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 450
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_NONE/20/30/0
+ObjectTemplate.relativePositionInDof CRD_NONE/0.1/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/20/-5/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/10/10/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/20/-5/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+
+rem *** Em_ScrapMetal_2 ***
+ObjectTemplate.create Emitter Em_ScrapMetal_2s
+ObjectTemplate.template scrap_metal2_m1
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 450
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_UNIFORM/20/30/0
+ObjectTemplate.relativePositionInDof CRD_NONE/0.1/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/5/-5/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/24/10/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/5/-5/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+
+rem *** Em_ScrapMetal_3 ***
+ObjectTemplate.create Emitter Em_ScrapMetal_3s
+ObjectTemplate.template scrap_metal3_m1
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 450
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_UNIFORM/20/30/0
+ObjectTemplate.relativePositionInDof CRD_NONE/0.1/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/5/-5/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/50/35/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/5/-5/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+
+rem *** Em_ScrapMetal_willy ***
+ObjectTemplate.create Emitter Em_ScrapMetal_willys
+ObjectTemplate.template scrap_metal3_m1
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 600
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_UNIFORM/20/30/0
+ObjectTemplate.relativePositionInDof CRD_NONE/0.1/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/5/-5/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/5/25/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/5/-5/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0

@@ -1,0 +1,186 @@
+renderer.beginGlobalCluster M1A1
+
+GeometryTemplate.create StandardMesh M1A1_Mgun_con_m1
+GeometryTemplate.file Tank_Mgun_console_m1
+GeometryTemplate.scale 1.20
+geometryTemplate.cullFactor 0.05
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10
+GeometryTemplate.setLodDistance 2 15
+GeometryTemplate.setLodDistance 3 30
+GeometryTemplate.setLodDistance 4 50
+GeometryTemplate.setLodDistance 5 100
+
+GeometryTemplate.create StandardMesh M1A1_Mgun_Mount_m1
+GeometryTemplate.file Tank_Mgun_Mount_m1
+geometryTemplate.cullFactor 0.05
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10
+GeometryTemplate.setLodDistance 2 15
+GeometryTemplate.setLodDistance 3 30
+GeometryTemplate.setLodDistance 4 50
+GeometryTemplate.setLodDistance 5 100
+
+GeometryTemplate.create StandardMesh M1A1_RWS_Base
+GeometryTemplate.file Vehicle/M1A1/STRYKER_RWS_Base
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh M1A1_RWS_50Cal
+GeometryTemplate.file Vehicle/M1A1/STRYKER_RWS_50Cal
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh M1A1_Canon1_M1
+GeometryTemplate.file Vehicle/M1A1/M1A1_Cannon_Base
+GeometryTemplate.hasDynamicShadow 1
+
+GeometryTemplate.create StandardMesh M1A1_Canon2_M1
+GeometryTemplate.file Vehicle/M1A1/M1A1_Cannon
+GeometryTemplate.hasDynamicShadow 1
+
+GeometryTemplate.create StandardMesh M1A1_Hull_M1
+GeometryTemplate.file Vehicle/M1A1/M1A1_Hull
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10
+GeometryTemplate.setLodDistance 2 20
+GeometryTemplate.setLodDistance 3 40
+GeometryTemplate.setLodDistance 5 60
+GeometryTemplate.setLodDistance 6 100
+
+GeometryTemplate.create StandardMesh M1A1_Lights
+GeometryTemplate.file Vehicle/M1A1/M1A1_Lights
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10
+GeometryTemplate.setLodDistance 2 20
+GeometryTemplate.setLodDistance 3 30
+GeometryTemplate.setLodDistance 5 50
+GeometryTemplate.setLodDistance 6 100
+
+GeometryTemplate.create AnimatedMesh M1A1_TrackL_M1
+GeometryTemplate.file Vehicle/M1A1/M1A1_Track_Right
+GeometryTemplate.setSkin animations/M1A1/M1A1_Track_Right.skn
+
+GeometryTemplate.create AnimatedMesh M1A1_TrackR_M1
+GeometryTemplate.file Vehicle/M1A1/M1A1_Track_Right
+GeometryTemplate.setSkin animations/M1A1/M1A1_Track_Right.skn
+
+GeometryTemplate.create StandardMesh M1A1_WHeel_Right
+GeometryTemplate.file Vehicle/M1A1/M1A1_WHeel_Right
+GeometryTemplate.scale 1.00
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh M1A1_WHeel_Left
+GeometryTemplate.file Vehicle/M1A1/M1A1_WHeel_Left
+GeometryTemplate.scale 1.00
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh M1A1_Back_Wheel_Left
+GeometryTemplate.file Vehicle/M1A1/M1A1_Back_WHeel_Left
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh M1A1_Back_Wheel_Right
+GeometryTemplate.file Vehicle/M1A1/M1A1_Back_WHeel_Right
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh M1A1_whe1L_M1
+GeometryTemplate.file T-34-85_whe1L_M1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh M1A1_whe2R_M1
+GeometryTemplate.file T-34-85_whe2R_M1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh M1A1_whe2L_M1
+GeometryTemplate.file T-34-85_whe2L_M1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh M1A1_whe3L_M1
+GeometryTemplate.file T-34-85_whe3L_M1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh M1A1_whe3R_M1
+GeometryTemplate.file T-34-85_whe3R_M1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh M1A1_Hull_Hatch_M1
+GeometryTemplate.file T-34_Hull_Hatch_M1
+geometryTemplate.cullFactor 0.05
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh M1A1_Tower_M1
+GeometryTemplate.file Vehicle/M1A1/M1A1_Tow
+GeometryTemplate.hasDynamicShadow 1
+
+GeometryTemplate.create StandardMesh M1A1_rack_M1
+GeometryTemplate.file Vehicle/M1A1/M1A1_rack
+geometryTemplate.cullFactor 0.05
+GeometryTemplate.alphaTestValue 0.08
+GeometryTemplate.triangleSortLodDistance 0
+GeometryTemplate.alphaLodDistance 0
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 5
+GeometryTemplate.setLodDistance 2 10
+GeometryTemplate.setLodDistance 3 15
+
+GeometryTemplate.create StandardMesh M1A1_supplies_M1
+GeometryTemplate.file Vehicle/M1A1/M1A1_supplies
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 40
+GeometryTemplate.setLodDistance 3 60
+
+renderer.endGlobalCluster
+
+GeometryTemplate.create StandardMesh 1p_M1A1_Gunner_m1
+GeometryTemplate.file Vehicle/M1A1/1p_Vehicle_Crosshairs_m1
+GeometryTemplate.scale 0.085
+
+GeometryTemplate.create StandardMesh M1A1_Hull_L1
+GeometryTemplate.file Vehicle/M1A1/M1A1_Low
+GeometryTemplate.hasDynamicShadow 1
+
+GeometryTemplate.create StandardMesh Wreck_M1A1_M1
+GeometryTemplate.file Vehicle/M1A1/M1A1_Wreck
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 150
+GeometryTemplate.setLodDistance 2 200
+GeometryTemplate.setLodDistance 3 300
+GeometryTemplate.setLodDistance 4 400
+GeometryTemplate.setLodDistance 5 500

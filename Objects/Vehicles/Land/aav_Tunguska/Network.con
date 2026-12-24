@@ -1,0 +1,11 @@
+NetworkableInfo.createNewInfo TunguskaTurretInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo TunguskaGunInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo TunguskaEngineInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo TunguskaBodyInfo
+NetworkableInfo.setPredictionMode PMLinear

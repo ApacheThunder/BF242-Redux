@@ -1,0 +1,57 @@
+rem renderer.beginGlobalCluster Stationary_Stinger
+
+GeometryTemplate.create StandardMesh Stinger_Tripod
+GeometryTemplate.file Weapon/Stinger/stinger_tripod_m1
+geometryTemplate.cullFactor 0.15
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+GeometryTemplate.setLodDistance 4 200
+GeometryTemplate.setLodDistance 5 300
+
+GeometryTemplate.create StandardMesh Stinger_Mount
+GeometryTemplate.file Weapon/Stinger/stinger_mount_m1
+geometryTemplate.cullFactor 0.15
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+GeometryTemplate.setLodDistance 4 200
+GeometryTemplate.setLodDistance 5 300
+
+GeometryTemplate.create StandardMesh Stinger_Base
+GeometryTemplate.file Weapon/Stinger/stinger_base2_m1
+geometryTemplate.cullFactor 0.15
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+GeometryTemplate.setLodDistance 4 200
+GeometryTemplate.setLodDistance 5 300
+
+GeometryTemplate.create StandardMesh Stinger_Platform
+GeometryTemplate.file Weapon/Stinger/stinger_platform2_m1
+geometryTemplate.cullFactor 0.15
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+GeometryTemplate.setLodDistance 4 200
+GeometryTemplate.setLodDistance 5 300
+
+GeometryTemplate.create StandardMesh Stinger_Body
+GeometryTemplate.file Weapon/Stinger/stinger_dualbody_m1
+geometryTemplate.cullFactor 0.05
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+GeometryTemplate.setLodDistance 4 200
+GeometryTemplate.setLodDistance 5 300
+
+rem renderer.endGlobalCluster
+
+GeometryTemplate.create StandardMesh Stinger_Sight
+GeometryTemplate.file Vehicle/Huds/1p_Weapon_View_m1
+GeometryTemplate.scale 0.085

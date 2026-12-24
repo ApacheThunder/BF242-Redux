@@ -1,0 +1,167 @@
+rem ------------------------------------------------
+rem          M230 Gun
+rem ------------------------------------------------
+
+ObjectTemplate.create FireArms AH1_Cannon
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.setNetworkableInfo PlaneFireArmInfo
+ObjectTemplate.loadSoundScript Sounds/AH1CannonFire.ssc
+ObjectTemplate.aiTemplate AH1cannon
+ObjectTemplate.projectileTemplate M230_Projectile
+ObjectTemplate.setTracerTemplate 20mmHEDP_Tracer_Projectile CRD_NONE/4/0/0
+ObjectTemplate.projectilePosition 0/0/2
+ObjectTemplate.magSize 2500
+ObjectTemplate.numOfMag 1
+ObjectTemplate.magType 0
+ObjectTemplate.reloadtime 0.1
+ObjectTemplate.recoilSpeed 50.0
+ObjectTemplate.roundOfFire 10
+ObjectTemplate.autoReload 1
+ObjectTemplate.AmmoType	8
+ObjectTemplate.setInputFire c_PIFire
+
+Rem *** Deviation Begin *****
+ObjectTemplate.velocity 804
+ObjectTemplate.setFireDev 0.2 0.25 0.05
+ObjectTemplate.setMinDev 0.2
+
+Rem *** Deviation  End *****
+ObjectTemplate.fireInCameraDof 1
+rem objectTemplate.heatAddWhenFire 0.04
+rem objectTemplate.coolDownPerSec 0.4
+rem objectTemplate.timeDelayOnOverHeat 2
+
+ObjectTemplate.addTemplate e_MuzzAutocannon
+rem ObjectTemplate.startoneffects 1
+ObjectTemplate.setPosition 0/0.03/1.28
+ObjectTemplate.setRotation 0/0/0
+
+ObjectTemplate.addTemplate e_shell_20mm_down
+rem ObjectTemplate.startoneffects 1
+ObjectTemplate.setPosition 0/-0.2/0
+ObjectTemplate.setRotation 0/0/0
+
+
+rem ------------------------------------------------
+rem            GPU-2/A gun
+rem ------------------------------------------------
+
+ObjectTemplate.create FireArms AH1_GPU2A_Weapon
+ObjectTemplate.setNetworkableInfo PlaneFireArmInfo
+ObjectTemplate.loadSoundScript Sounds/H6Fire.ssc
+ObjectTemplate.aiTemplate AH1GPUAI
+rem -------------------------------------
+ObjectTemplate.addTemplate AH1_GPU2_Barrel
+ObjectTemplate.addTemplate e_MuzzHeavy2
+ObjectTemplate.setPosition 0/0/2.1
+rem -------------------------------------
+ObjectTemplate.projectileTemplate 30mmAP_Projectile
+ObjectTemplate.setTracerTemplate Tracer_Projectile CRD_NONE/2/0/0
+ObjectTemplate.projectilePosition 0/0/3
+ObjectTemplate.magSize 300
+ObjectTemplate.numOfMag 1
+ObjectTemplate.velocity 804
+ObjectTemplate.autoReload 1
+ObjectTemplate.reloadtime .1
+ObjectTemplate.roundOfFire 10
+ObjectTemplate.fireingForce 0
+ObjectTemplate.recoilSpeed .1
+ObjectTemplate.recoilSize .1
+ObjectTemplate.AmmoType	8
+ObjectTemplate.setInputFire c_PIFire
+
+ObjectTemplate.addTemplate e_shell1250mm
+rem ObjectTemplate.startoneffects 1
+ObjectTemplate.setPosition 0.3/-0.2/0
+ObjectTemplate.setRotation 0/0/0
+
+rem ------------------------------------------------
+rem            Hellfires
+rem ------------------------------------------------
+
+rem *** HellfireRack ***
+ObjectTemplate.create FireArms AH1_HellfireWeapon
+ObjectTemplate.setNetworkableInfo PlaneFireArmInfo
+ObjectTemplate.setAsynchronyFire 1
+ObjectTemplate.aiTemplate AH1pilotTow
+ObjectTemplate.projectileTemplate USHellfireRocket
+ObjectTemplate.projectilePosition 0/0/3
+ObjectTemplate.magSize 8
+ObjectTemplate.numOfMag 2
+ObjectTemplate.velocity 300
+ObjectTemplate.autoReload 1
+ObjectTemplate.reloadtime 8
+ObjectTemplate.roundOfFire .8
+ObjectTemplate.fireingForce 1
+ObjectTemplate.setInputFire c_PIAltFire
+ObjectTemplate.AmmoType	8
+ObjectTemplate.addRootSpeed 0
+
+ObjectTemplate.addFireArmsPosition 0/0/2.4 0/0/0
+ObjectTemplate.addFireArmsPosition  0/0/2.4 0/0/0
+
+
+rem *** HellfireRack ***
+ObjectTemplate.create FireArms AH1_FXfireWeapon
+ObjectTemplate.setNetworkableInfo PlaneFireArmInfo
+ObjectTemplate.loadSoundScript ../common/Sounds/hellfire.ssc
+ObjectTemplate.setAsynchronyFire 1
+ObjectTemplate.projectileTemplate ATBlank_Projectile
+ObjectTemplate.projectilePosition 0/0/3
+ObjectTemplate.visibleDummyProjectileTemplate HellfireDummy
+ObjectTemplate.magSize 8
+ObjectTemplate.numOfMag 2
+ObjectTemplate.velocity 300
+ObjectTemplate.autoReload 1
+ObjectTemplate.reloadtime 8
+ObjectTemplate.roundOfFire .8
+ObjectTemplate.fireingForce 1
+ObjectTemplate.setInputFire c_PIAltFire
+ObjectTemplate.AmmoType	8
+ObjectTemplate.addRootSpeed 0
+ObjectTemplate.visibleBarrelTemplate e_Hydrafirejet
+rem Convergence set @ 600M
+
+ObjectTemplate.addFireArmsPosition -1.795/-0.9/0 0.147248/-0.346338/0
+ObjectTemplate.addFireArmsPosition 1.455/-0.9/0 -0.119357/-0.346338/0
+ObjectTemplate.addFireArmsPosition -1.795/-1.23/0 0.147248/-0.373408/0
+ObjectTemplate.addFireArmsPosition 1.455/-1.23/0 -0.119357/-0.373408/0
+
+ObjectTemplate.addFireArmsPosition -1.455/-0.9/0 0.199357/-0.346338/0
+ObjectTemplate.addFireArmsPosition 1.795/-0.9/0 -0.147248/-0.346338/0
+ObjectTemplate.addFireArmsPosition -1.455/-1.23/0 0.119357/-0.373408/0
+ObjectTemplate.addFireArmsPosition 1.795/-1.23/0 -0.147248/-0.373408/0
+
+
+rem ------------------------------------------------
+rem            Large FFARs
+rem ------------------------------------------------
+
+ObjectTemplate.create FireArms AH1_FFARLargeWeapon
+ObjectTemplate.setNetworkableInfo PlaneFireArmInfo
+ObjectTemplate.setAsynchronyFire 1
+ObjectTemplate.aiTemplate AH1ffar
+ObjectTemplate.projectileTemplate FFAR_70mm
+ObjectTemplate.projectilePosition 0/0/3
+ObjectTemplate.magSize 38
+ObjectTemplate.numOfMag 4
+ObjectTemplate.velocity 250
+ObjectTemplate.autoReload 1
+ObjectTemplate.reloadtime 8
+ObjectTemplate.roundOfFire 8
+ObjectTemplate.fireingForce 1
+ObjectTemplate.setInputFire c_PIFire
+ObjectTemplate.AmmoType	8
+ObjectTemplate.addRootSpeed 0
+rem ***********added for launch effect**********
+ObjectTemplate.visibleBarrelTemplate e_Hydrafire
+
+rem Convergence set @ 400M
+
+ObjectTemplate.addFireArmsPosition -1.05/-0.9/0.86 0.201576/-0.426567/0
+ObjectTemplate.addFireArmsPosition 1.05/-0.9/0.86 -0.201576/-0.426567/0
+
+
+
+
+

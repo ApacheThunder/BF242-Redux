@@ -1,0 +1,111 @@
+
+rem *** e_Explcluster ***
+ObjectTemplate.create EffectBundle e_Explcluster
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.loadSoundScript Sounds/ExplGranade.ssc
+rem -------------------------------------
+ObjectTemplate.addTemplate Em_ExplGranade
+ObjectTemplate.setRotation 90/0/0
+ObjectTemplate.addTemplate Em_ExplGranade_flash
+rem ObjectTemplate.addTemplate Em_ExplGranade_Cloud
+ObjectTemplate.addTemplate Em_ExplGranade_Smoke
+ObjectTemplate.timeToLive CRD_NONE/1.8/0/0
+ObjectTemplate.addTemplate Em_Expl_sparks_armor
+ObjectTemplate.timeToLive CRD_NONE/2/0/0
+ObjectTemplate.addTemplate Em_Expl_sparks
+rem -------------------------------------
+
+
+
+
+rem *** e_CBU87Emission ***
+ObjectTemplate.create EffectBundle e_CBU87Emission
+ObjectTemplate.saveInSeparateFile 1
+rem -------------------------------------
+ObjectTemplate.addTemplate Em_CBU87Shell
+ObjectTemplate.setRotation 0/0/60
+ObjectTemplate.addTemplate Em_CBU87Shell
+ObjectTemplate.setRotation 0/0/-60
+ObjectTemplate.addTemplate Em_CBU87Shell
+ObjectTemplate.setRotation 0/0/180
+ObjectTemplate.addTemplate Em_CBU87Smoke
+ObjectTemplate.timeToLive CRD_NONE/3/0/0
+rem -------------------------------------
+
+
+rem *** e_CBU87Emission2 ***
+ObjectTemplate.create EffectBundle e_CBU87Emission2
+ObjectTemplate.saveInSeparateFile 1
+rem -------------------------------------
+ObjectTemplate.addTemplate Em_CBU87Bomb
+ObjectTemplate.timeToLive CRD_NONE/3/0/0
+rem -------------------------------------
+
+
+rem *** Em_CBU87Shell ***
+ObjectTemplate.create Emitter Em_CBU87Shell
+ObjectTemplate.template CBU87shell_m1
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 375
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_NONE/10/0/0
+ObjectTemplate.relativePositionInUp CRD_NONE/0.3/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/2/-2/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/15/20/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/2/-2/0
+ObjectTemplate.rotationalSpeedInRight CRD_UNIFORM/-5/-10/0
+
+
+rem *** Em_CBU87Smoke ***
+ObjectTemplate.create Emitter Em_CBU87Smoke
+ObjectTemplate.template Fx_CBU87Smoke
+ObjectTemplate.lodDistance 700
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_NONE/30/0/0
+ObjectTemplate.intensityOverTime 0/1|18/1|100/0
+ObjectTemplate.relativePositionInDof CRD_NORMAL/0/0.1/1
+ObjectTemplate.relativePositionInUp CRD_NORMAL/0/0.1/1
+ObjectTemplate.relativePositionInRight CRD_NORMAL/0/0.1/1
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+
+
+rem *** Fx_CBU87Smoke ***
+ObjectTemplate.create SpriteParticle Fx_CBU87Smoke
+ObjectTemplate.timeToLive CRD_NONE/5/5/0
+ObjectTemplate.size CRD_UNIFORM/5/7/0
+ObjectTemplate.gravityModifier CRD_NONE/-0.4/0/0
+ObjectTemplate.sizeOverTime 0/0|1/1|9/0.959975|100/0.599994
+ObjectTemplate.gravityModifierOverTime 0/0|100/1
+ObjectTemplate.texture e_flak2
+ObjectTemplate.initRotation CRD_NORMAL/0/180/1
+ObjectTemplate.destBlendMode BMInvSourceAlpha
+ObjectTemplate.rotationSpeed CRD_NORMAL/20/50/1
+ObjectTemplate.rotationSpeedOverTime 0/0|100/1
+ObjectTemplate.colorRGBAOverTime 0/0/0/0/163|26/0/0/0/120|100/0/0/0/0
+
+
+rem *** Em_CBU87Bomb ***
+ObjectTemplate.create Emitter Em_CBU87Bomb
+ObjectTemplate.template Fx_CBU87bomb
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 375
+ObjectTemplate.startAtCreation 1
+ObjectTemplate.startProbability 1
+ObjectTemplate.delay CRD_NONE/0.9/0/0
+ObjectTemplate.timeToLive CRD_NONE/0.5/0/0
+ObjectTemplate.intensity CRD_NONE/80/0/0
+ObjectTemplate.relativePositionInDof CRD_UNIFORM/-1/-1/0
+ObjectTemplate.relativePositionInUp CRD_UNIFORM/-1/1/0
+ObjectTemplate.relativePositionInRight CRD_UNIFORM/-1/1/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/-10/10/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/-10/10/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/-10/10/0
+
+rem *** Fx_CBU87bomb ***
+ObjectTemplate.create Particle Fx_CBU87bomb
+ObjectTemplate.geometry StandardMesh:Weapon/Bomb_CBU87/CBU87bomb_m1
+ObjectTemplate.timeToLive CRD_NONE/10/0/0
+
+

@@ -1,0 +1,57 @@
+rem *** Plugins ***
+aiTemplatePlugIn.create Unit Stationary_M249Unit
+aiTemplatePlugIn.equipmentType 4
+aiTemplatePlugIn.setStrategicStrength 0 0
+aiTemplatePlugIn.setStrategicStrength 1 2
+aiTemplatePlugIn.setUseNoPathfindingToGetToObject 1
+aiTemplatePlugIn.setHasExposedSoldier 1
+aiTemplatePlugIn.setAlwaysTargetSoldier 1
+
+aiTemplatePlugIn.create Armament Stationary_M249Armament
+
+aiTemplatePlugIn.create Physical Stationary_M249Physical
+aiTemplatePlugIn.setStrType LightArmour
+
+aiTemplatePlugIn.create ControlInfo Stationary_M249Ctrl
+aiTemplatePlugIn.driveTurnControl           PIYaw
+aiTemplatePlugIn.driveThrottleControl       PIThrottle
+aiTemplatePlugIn.aimHorizontalControl       PIMouseLookX
+aiTemplatePlugIn.aimVerticalControl         PIMouseLookY
+aiTemplatePlugIn.lookHorizontalControl      PIMouseLookX
+aiTemplatePlugIn.lookVerticalControl        PIMouseLookY
+aiTemplatePlugIn.throttleSensitivity       -1.0
+aiTemplatePlugIn.pitchSensitivity           0.21817
+aiTemplatePlugIn.rollSensitivity           -0.21817
+aiTemplatePlugIn.yawSensitivity            -2.5
+aiTemplatePlugIn.lookVerticalSensitivity    0.21817
+aiTemplatePlugIn.lookHorizontalSensitivity -0.21817
+aiTemplatePlugIn.throttleLookAhead          1.0
+aiTemplatePlugIn.pitchLookAhead             1.5
+aiTemplatePlugIn.rollLookAhead              1.5
+aiTemplatePlugIn.yawLookAhead               1.5
+aiTemplatePlugIn.lookVerticalLookAhead      1.5
+aiTemplatePlugIn.lookHorizontalLookAhead    1.5
+aiTemplatePlugIn.throttleScale              1.0
+rem *** Angle in radians ***
+aiTemplatePlugIn.pitchScale                 5.0
+aiTemplatePlugIn.rollScale                  5.0
+aiTemplatePlugIn.yawScale                   1.020
+aiTemplatePlugIn.lookVerticalScale          1.5
+aiTemplatePlugIn.lookHorizontalScale        1.5
+aiTemplatePlugIn.setCameraRelativeMinRotationDeg -70/-70/0
+aiTemplatePlugIn.setCameraRelativeMaxRotationDeg 70/30/0
+
+
+rem *** AITemplate ***
+aiTemplate.create Stationary_M249
+aiTemplate.addType ITUnit
+aiTemplate.addType ITGround
+aiTemplate.addType ITFixed
+aiTemplate.degeneration 20
+aiTemplate.allowedTimeDiff 3
+aiTemplate.basicTemp 14
+aiTemplate.commonKnowledge 0
+aiTemplate.addPlugIn Stationary_M249Unit
+aiTemplate.addPlugIn Stationary_M249Physical
+aiTemplate.addPlugIn Stationary_M249Armament
+aiTemplate.addPlugIn Stationary_M249Ctrl

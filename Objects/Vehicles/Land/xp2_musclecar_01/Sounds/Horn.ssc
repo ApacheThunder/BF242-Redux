@@ -1,0 +1,16 @@
+newPatch
+load @ROOT/Sound/@RTD/BF2/Car_horn.wav
+minDistance 30
+dopplerOff
+priority -2
+stop FinishSample
+
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 50
+	param 1
+	param -1	
+endEffect

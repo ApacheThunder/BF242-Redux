@@ -1,0 +1,17 @@
+newPatch
+load @ROOT/Sound/@RTD/bigShellwhine.wav
+loop
+minDistance 30
+randomStartPitch 0.01 / 0.02
+priority 3
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 40
+	param 380
+	param 1
+	param -1
+endEffect
+

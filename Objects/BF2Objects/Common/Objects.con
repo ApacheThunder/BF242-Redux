@@ -1,0 +1,85 @@
+LodSelectorTemplate.create DistCompareSelector2 DestructibleSelector
+LodSelectorTemplate.hasDestroyedLod 1
+LodSelectorTemplate.addLodComparison 0
+
+
+ObjectTemplate.create SupplyDepot Allied_Heli_Repairpoint
+ObjectTemplate.radius 25
+ObjectTemplate.team 2
+ObjectTemplate.setHealth 0 0 0
+ObjectTemplate.addVehicleType AH1 -1 4 0
+ObjectTemplate.addVehicleType AH64 -1 4 0
+ObjectTemplate.addVehicleType UH-60 -1 4 0
+ObjectTemplate.addVehicleType UH-60q -1 4 0
+ObjectTemplate.addVehicleType UH-60l -1 4 0
+ObjectTemplate.addVehicleType AV-8A -1 4 0
+ObjectTemplate.addVehicleType AV-8B -1 4 0
+ObjectTemplate.addVehicleType AV-8C -1 4 0
+ObjectTemplate.addVehicleType AV-8H -1 4 0
+ObjectTemplate.addVehicleType AV-8M -1 4 0
+ObjectTemplate.addVehicleType AH-6 -1 4 0
+ObjectTemplate.addVehicleType OH-6 -1 4 0
+ObjectTemplate.addVehicleType MH-6 -1 4 0
+ObjectTemplate.addVehicleType MH-53 -1 4 0
+ObjectTemplate.addAmmoType 8 -1 10 0
+ObjectTemplate.addAmmoType 7 -1 10 0
+ObjectTemplate.addAmmoType 0 -1 10 0
+ObjectTemplate.workOnVehicles 1
+ObjectTemplate.workOnSoldiers 0
+
+
+ObjectTemplate.create SupplyDepot Axis_Heli_Repairpoint
+ObjectTemplate.radius 25
+ObjectTemplate.team 1
+ObjectTemplate.setHealth 0 0 0
+ObjectTemplate.addVehicleType Ka25 -1 4 0
+ObjectTemplate.addVehicleType Mi24d -1 4 0
+ObjectTemplate.addVehicleType Mi28 -1 4 0
+ObjectTemplate.addVehicleType Mi8 -1 4 0
+ObjectTemplate.addVehicleType Mi8_NoSpawn -1 4 0
+ObjectTemplate.addVehicleType Mi8T -1 4 0
+ObjectTemplate.addVehicleType MD-500 -1 4 0
+ObjectTemplate.addVehicleType MH-500 -1 4 0
+ObjectTemplate.addVehicleType z10 -1 4 0
+ObjectTemplate.addAmmoType 8 -1 10 0
+ObjectTemplate.addAmmoType 7 -1 10 0
+ObjectTemplate.addAmmoType 0 -1 10 0
+ObjectTemplate.workOnVehicles 1
+ObjectTemplate.workOnSoldiers 0
+
+
+ObjectTemplate.create SupplyDepot Axis_air_repairstation_bf2_SupplyObject
+ObjectTemplate.radius 50
+ObjectTemplate.team 1
+ObjectTemplate.addVehicleType EF2000 -1 4 0
+ObjectTemplate.addVehicleType Mig29 -1 4 0
+ObjectTemplate.addVehicleType Mirage -1 4 0
+ObjectTemplate.addVehicleType SU-25 -1 4 0
+ObjectTemplate.addVehicleType SU-37 -1 4 0
+ObjectTemplate.addAmmoType 7 -1 20 0
+ObjectTemplate.addAmmoType 8 -1 20 0
+ObjectTemplate.addAmmoType 9 -1 2 0
+ObjectTemplate.workOnSoldiers 0
+ObjectTemplate.workOnVehicles 1
+
+
+ObjectTemplate.create SupplyDepot Allied_air_repairstation_bf2_SupplyObject
+ObjectTemplate.team 2
+ObjectTemplate.radius 25
+ObjectTemplate.addVehicleType A10 -1 4 0
+ObjectTemplate.addVehicleType F16 -1 4 0
+ObjectTemplate.addVehicleType AC-130 -1 4 0
+ObjectTemplate.addVehicleType AV8B -1 4 0
+ObjectTemplate.addVehicleType AV-8A -1 4 0
+ObjectTemplate.addVehicleType AV-8B -1 4 0
+ObjectTemplate.addVehicleType AV-8C -1 4 0
+ObjectTemplate.addVehicleType AV-8H -1 4 0
+ObjectTemplate.addVehicleType AV-8M -1 4 0
+ObjectTemplate.addVehicleType f-14b -1 4 0
+ObjectTemplate.addVehicleType F-15C -1 4 0
+ObjectTemplate.addVehicleType f-14a -1 4 0
+ObjectTemplate.addAmmoType 7 -1 20 0
+ObjectTemplate.addAmmoType 8 -1 20 0
+ObjectTemplate.addAmmoType 9 -1 2 0
+ObjectTemplate.workOnSoldiers 0
+ObjectTemplate.workOnVehicles 1

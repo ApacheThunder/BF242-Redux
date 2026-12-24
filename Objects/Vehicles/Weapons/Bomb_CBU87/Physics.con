@@ -1,0 +1,2 @@
+ObjectTemplate.create Wing CBU87DummyPrj_wing
+ObjectTemplate.setWingLift 0.1

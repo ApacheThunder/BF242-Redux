@@ -1,0 +1,11 @@
+#templateLevel HIGH
+
+	#include High/T90_GunBase.ssc
+	
+#templateLevel MEDIUM
+
+	#include Mid/T90_GunBase.ssc
+	
+#templateLevel LOW
+
+	#include Mid/T90_GunBase.ssc

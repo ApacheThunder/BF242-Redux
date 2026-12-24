@@ -1,0 +1,73 @@
+rem *** 9/11/09 **
+rem *** Apache Thunder ***
+rem *** Added springs to Landscape Collision group!
+rem *** Contrary to what the MDT says, this prevents the homing springs from colliding with the terrain! ***
+
+ObjectTemplate.create Spring DCX_HomiesGen2_SpringU
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFDummyGrip
+rem ---------------------------
+rem ObjectTemplate.addTemplate DCX_Homies_WingHorizontal
+rem ObjectTemplate.setRotation 0/15/0
+rem ---------------------------
+ObjectTemplate.setStrength 5
+ObjectTemplate.setDamping 2
+ObjectTemplate.createInvisible 1
+ObjectTemplate.addToCollisionGroup c_CGLandscape
+
+ObjectTemplate.create Spring DCX_HomiesGen2_SpringD
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFDummyGrip
+rem ---------------------------
+rem ObjectTemplate.addTemplate DCX_Homies_WingHorizontal
+rem ObjectTemplate.setRotation 0/-15/0
+rem ---------------------------
+ObjectTemplate.setStrength 5
+ObjectTemplate.setDamping 2
+ObjectTemplate.createInvisible 1
+ObjectTemplate.addToCollisionGroup c_CGLandscape
+
+ObjectTemplate.create Spring DCX_HomiesGen2_SpringR
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFDummyGrip
+rem ---------------------------
+rem ObjectTemplate.addTemplate DCX_Homies_WingVertical
+rem ObjectTemplate.setRotation 15/0/0
+rem ---------------------------
+ObjectTemplate.setStrength 5
+ObjectTemplate.setDamping 2
+ObjectTemplate.createInvisible 1
+ObjectTemplate.addToCollisionGroup c_CGLandscape
+
+ObjectTemplate.create Spring DCX_HomiesGen2_SpringL
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFDummyGrip
+rem ---------------------------
+rem ObjectTemplate.addTemplate DCX_Homies_WingVertical
+rem ObjectTemplate.setRotation -15/0/0
+rem ---------------------------
+ObjectTemplate.setStrength 5
+ObjectTemplate.setDamping 2
+ObjectTemplate.createInvisible 1
+ObjectTemplate.addToCollisionGroup c_CGLandscape
+
+
+ObjectTemplate.create Wing DCX_Homies_WingVertical
+ObjectTemplate.setPitchOffset 0
+ObjectTemplate.setPositionOffset 0/0/0
+ObjectTemplate.setWingLift 0.1
+ObjectTemplate.setFlapLift 0
+
+ObjectTemplate.create Wing DCX_Homies_WingHorizontal
+ObjectTemplate.setPitchOffset 0
+ObjectTemplate.setPositionOffset 0/0/0
+ObjectTemplate.setWingLift 0.1
+ObjectTemplate.setFlapLift 0

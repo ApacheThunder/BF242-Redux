@@ -1,0 +1,124 @@
+rem *** Supply and repair depots
+
+ObjectTemplate.create SupplyDepot US_SoldierSupplyDepot
+ObjectTemplate.radius 5
+ObjectTemplate.team 2
+ObjectTemplate.setHealth -1 4.0 0
+ObjectTemplate.addAmmoType 1 -1 15 0
+ObjectTemplate.addAmmoType 2 -1 1.2 0
+ObjectTemplate.addAmmoType 3 -1 1.2 0
+ObjectTemplate.addAmmoType 16 -1 1 0
+ObjectTemplate.workOnVehicles 0
+ObjectTemplate.workOnSoldiers 1
+
+ObjectTemplate.create SupplyDepot MEC_SoldierSupplyDepot
+ObjectTemplate.radius 5
+ObjectTemplate.team 1
+ObjectTemplate.setHealth -1 4.0 0
+ObjectTemplate.addAmmoType 1 -1 15 0
+ObjectTemplate.addAmmoType 2 -1 1.2 0
+ObjectTemplate.addAmmoType 3 -1 1.2 0
+ObjectTemplate.addAmmoType 16 -1 1 0
+ObjectTemplate.workOnVehicles 0
+ObjectTemplate.workOnSoldiers 1
+
+ObjectTemplate.create SupplyDepot UniversalVehicleSupplyDepot
+ObjectTemplate.radius 15
+ObjectTemplate.team 0
+ObjectTemplate.setHealth -1 0 0
+ObjectTemplate.addAmmoType 0 -1 20 0
+ObjectTemplate.workOnVehicles 1
+ObjectTemplate.workOnSoldiers 0
+
+rem *** VehicleSupplyDepot ***
+ObjectTemplate.create SupplyDepot US_VehicleSupplyDepot
+ObjectTemplate.radius 15
+ObjectTemplate.team 2
+ObjectTemplate.setHealth -1 0 0
+ObjectTemplate.addAmmoType 0 -1 20 0
+ObjectTemplate.workOnVehicles 1
+ObjectTemplate.workOnSoldiers 0
+
+rem *** VehicleSupplyDepot ***
+ObjectTemplate.create SupplyDepot MEC_VehicleSupplyDepot
+ObjectTemplate.radius 15
+ObjectTemplate.team 1
+ObjectTemplate.setHealth -1 0 0
+ObjectTemplate.addAmmoType 0 -1 20 0
+ObjectTemplate.workOnVehicles 1
+ObjectTemplate.workOnSoldiers 0
+
+rem *** VehicleRepairSupplyDepot ***
+ObjectTemplate.create SupplyDepot US_VehicleRepairSupplyDepot
+ObjectTemplate.radius 15
+ObjectTemplate.team 2
+ObjectTemplate.setHealth -1 4 0
+ObjectTemplate.addAmmoType 0 -1 20 0
+ObjectTemplate.workOnVehicles 1
+ObjectTemplate.workOnSoldiers 0
+
+rem *** VehicleRepairSupplyDepot ***
+ObjectTemplate.create SupplyDepot MEC_VehicleRepairSupplyDepot
+ObjectTemplate.radius 15
+ObjectTemplate.team 1
+ObjectTemplate.setHealth -1 4 0
+ObjectTemplate.addAmmoType 0 -1 20 0
+ObjectTemplate.workOnVehicles 1
+ObjectTemplate.workOnSoldiers 0
+
+rem ** MEC and China
+ObjectTemplate.create SupplyDepot MEC_AirplaneRepairpoint
+ObjectTemplate.radius 45
+ObjectTemplate.team 1
+ObjectTemplate.addVehicleType Mig29 -1 4 0
+ObjectTemplate.addVehicleType SU-25 -1 4 0
+ObjectTemplate.addVehicleType Mi24D -1 4 0
+ObjectTemplate.addVehicleType mirage -1 4 0
+ObjectTemplate.addVehicleType EF2000 -1 4 0
+ObjectTemplate.addVehicleType SU-37 -1 4 0
+ObjectTemplate.addVehicleType z10 -1 4 0
+rem ObjectTemplate.addAmmoType 0 -1 10 0
+ObjectTemplate.workOnVehicles 1
+ObjectTemplate.workOnSoldiers 0
+
+
+ObjectTemplate.create SupplyDepot US_AirplaneRepairpoint
+ObjectTemplate.radius 45
+ObjectTemplate.team 2
+ObjectTemplate.addVehicleType A10 -1 4 0
+ObjectTemplate.addVehicleType A10_B -1 4 0
+ObjectTemplate.addVehicleType A10_C -1 4 0
+ObjectTemplate.addVehicleType F16 -1 4 0
+ObjectTemplate.addVehicleType AC-130 -1 4 0
+ObjectTemplate.addVehicleType AV8B -1 4 0
+ObjectTemplate.addVehicleType AV-8A -1 4 0
+ObjectTemplate.addVehicleType AV-8B -1 4 0
+ObjectTemplate.addVehicleType AV-8C -1 4 0
+ObjectTemplate.addVehicleType AV-8H -1 4 0
+ObjectTemplate.addVehicleType AV-8M -1 4 0
+ObjectTemplate.addVehicleType f-14b -1 4 0
+ObjectTemplate.addVehicleType F-15C -1 4 0
+ObjectTemplate.addVehicleType f-14a -1 4 0
+ObjectTemplate.addVehicleType AH1 -1 4 0
+ObjectTemplate.addVehicleType AH-6 -1 4 0
+ObjectTemplate.addVehicleType AH64 -1 4 0
+ObjectTemplate.addVehicleType UH-60 -1 4 0
+ObjectTemplate.addVehicleType Uh-60l -1 4 0
+ObjectTemplate.addVehicleType Uh-60q -1 4 0
+rem ObjectTemplate.addAmmoType 0 -1 10 0
+ObjectTemplate.workOnVehicles 1
+ObjectTemplate.workOnSoldiers 0
+
+
+rem *** US Only airplane repair AND supply ***
+ObjectTemplate.create SupplyDepot US_PlaneRepairSupply
+ObjectTemplate.radius 20
+ObjectTemplate.team 2
+ObjectTemplate.setHealth -1 4 0
+ObjectTemplate.addAmmoType 7 -1 20 0
+ObjectTemplate.addAmmoType 8 -1 20 0
+ObjectTemplate.addAmmoType 9 -1 2 0
+ObjectTemplate.workOnVehicles 1
+ObjectTemplate.workOnSoldiers 0
+
+

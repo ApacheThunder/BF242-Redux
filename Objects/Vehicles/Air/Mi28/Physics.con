@@ -1,0 +1,166 @@
+
+rem **** mi28DummyEngine ****
+ObjectTemplate.create Engine mi28DummyEngine
+ObjectTemplate.hasCollisionPhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate lodmi28topprop
+ObjectTemplate.setRotation 0.0/0.0/0.0
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/0/5000
+ObjectTemplate.setMaxRotation 0/0/5000
+ObjectTemplate.setMaxSpeed 0/0/500
+ObjectTemplate.setAcceleration 0/0/90
+ObjectTemplate.setEngineType c_ETPlane
+ObjectTemplate.setTorque .1
+ObjectTemplate.setDifferential 0
+ObjectTemplate.setNoPropellerEffectAtSpeed 1000
+
+
+rem **** mi28DummyRearEngine ****
+ObjectTemplate.create Engine mi28DummyRearEngine
+rem -------------------------------------
+ObjectTemplate.addTemplate lodmi28rearprop
+ObjectTemplate.setPosition 0/0/0
+ObjectTemplate.setRotation 90/0/0
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/0/5000
+ObjectTemplate.setMaxRotation 0/0/5000
+ObjectTemplate.setMaxSpeed 0/0/1000
+ObjectTemplate.setAcceleration 0/0/1000
+ObjectTemplate.setEngineType c_ETPlane
+ObjectTemplate.setTorque .001
+ObjectTemplate.setDifferential 0
+ObjectTemplate.setNoPropellerEffectAtSpeed 1000
+
+rem **** mi28HoverEngine1 ****
+ObjectTemplate.create Engine mi28HoverEngine1
+ObjectTemplate.setNetworkableInfo Mi28_engine_info
+ObjectTemplate.loadSoundScript Sounds/mi28Engine.ssc
+ObjectTemplate.setMinRotation 0/0/1500
+ObjectTemplate.setMaxRotation 0/0/5000
+ObjectTemplate.setMaxSpeed 0/0/9500
+ObjectTemplate.setAcceleration 0/50/25000
+ObjectTemplate.setInputToRoll c_PIThrottle
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setEngineType c_ETPlane
+ObjectTemplate.setTorque 18.0
+ObjectTemplate.setDifferential 5.8
+
+rem **** mi28HoverEngine2 ****
+ObjectTemplate.create Engine mi28HoverEngine2
+ObjectTemplate.setNetworkableInfo Mi28_engine_info
+ObjectTemplate.setMinRotation 0/0/1500
+ObjectTemplate.setMaxRotation 0/0/5000
+ObjectTemplate.setMaxSpeed 0/0/9500
+ObjectTemplate.setAcceleration 0/0/25000
+ObjectTemplate.setInputToRoll c_PIThrottle
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setEngineType c_ETPlane
+ObjectTemplate.setTorque 18.0
+ObjectTemplate.setDifferential 5.8
+
+rem **** mi28HoverEngine3 ****
+ObjectTemplate.create Engine mi28HoverEngine3
+ObjectTemplate.setNetworkableInfo Mi28_engine_info
+ObjectTemplate.setMinRotation 0/0/1500
+ObjectTemplate.setMaxRotation 0/0/5000
+ObjectTemplate.setMaxSpeed 0/0/9500
+ObjectTemplate.setAcceleration 0/0/25000
+ObjectTemplate.setInputToRoll c_PIThrottle
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setEngineType c_ETPlane
+ObjectTemplate.setTorque 18.0
+ObjectTemplate.setDifferential 5.8
+
+
+rem *** Mi28_Dive_Wing ***
+ObjectTemplate.create Wing Mi28_Dive_Wing
+ObjectTemplate.setNetworkableInfo Mi28_Wing_info
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setPositionOffset 0/0/0
+ObjectTemplate.setMinRotation 0/-10/0
+ObjectTemplate.setMaxRotation 0/10/0
+ObjectTemplate.setMaxSpeed 0/90/0
+ObjectTemplate.setAcceleration 0/-90/0
+ObjectTemplate.setInputToPitch c_PIPitch
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setWingLift 0.45
+ObjectTemplate.setFlapLift 0.44
+
+
+rem *** Mi28_Vertical_Wing ***
+ObjectTemplate.create Wing Mi28_Wing_Front
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setPositionOffset 0/0/0
+ObjectTemplate.setWingLift 1.0
+ObjectTemplate.setFlapLift 0.0
+
+rem *** Mi28_Vertical_Wing ***
+ObjectTemplate.create Wing Mi28_Wing_Rear
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setPositionOffset 0/0/0
+ObjectTemplate.setWingLift 1.2
+ObjectTemplate.setFlapLift 0.0
+
+rem *** Mi28_Body_Wing ***
+ObjectTemplate.create Wing Mi28_Wing_Right
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setPositionOffset 0/0/0
+ObjectTemplate.setWingLift 1.35
+ObjectTemplate.setFlapLift 0.0
+
+rem *** Mi28_Body_Wing ***
+ObjectTemplate.create Wing Mi28_Wing_Left
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setPositionOffset 0/0/0
+ObjectTemplate.setWingLift 1.35
+ObjectTemplate.setFlapLift 0.0
+
+
+
+rem **** mi28tirer ****
+ObjectTemplate.create spring mi28tirer
+ObjectTemplate.geometry Mi28_rightwheel
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate e_WaterTouchPlane
+ObjectTemplate.addTemplate e_wdustPlane
+ObjectTemplate.addTemplate e_wdustPlaneL
+rem -------------------------------------
+ObjectTemplate.Grip c_PGFRollGripWhenOccupied
+ObjectTemplate.setStrength 25
+ObjectTemplate.setDamping 5
+
+
+
+rem **** mi28tirel ****
+ObjectTemplate.create spring mi28tirel
+ObjectTemplate.geometry Mi28_leftwheel
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate e_WaterTouchPlane
+ObjectTemplate.addTemplate e_wdustPlane
+ObjectTemplate.addTemplate e_wdustPlaneL
+rem -------------------------------------
+ObjectTemplate.Grip c_PGFRollGripWhenOccupied
+ObjectTemplate.setStrength 25
+ObjectTemplate.setDamping 5
+
+
+
+rem **** mi28reartire ****
+ObjectTemplate.create spring mi28reartire
+ObjectTemplate.geometry Mi28_tailwheel
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate e_WaterTouchPlane
+ObjectTemplate.addTemplate e_wdustPlane
+ObjectTemplate.addTemplate e_wdustPlaneL
+rem -------------------------------------
+ObjectTemplate.Grip c_PGFRollGripWhenOccupied
+ObjectTemplate.setStrength 40
+ObjectTemplate.setDamping 5
+

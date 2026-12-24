@@ -1,0 +1,32 @@
+ObjectTemplate.create Kit MEC_SpecOps
+ObjectTemplate.setType Engineer
+ObjectTemplate.setKitTeam 1
+ObjectTemplate.geometry BF2_MEC_Kit2
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.setHasCollisionPhysics 1
+ObjectTemplate.networkableInfo KitInfo
+ObjectTemplate.addTemplate MEC_Beret
+
+ObjectTemplate.setHealthBarIcon "Ingame/Bars/empty.tga"
+ObjectTemplate.setHealthBarFullIcon "Ingame/Bars/longHealthSprintBar.tga"
+ObjectTemplate.addWeaponIcon "Weapon/KNI_KNIFE.tga"
+ObjectTemplate.addWeaponIcon "Weapon/RUPIS_Baghira_Silencer.tga"
+ObjectTemplate.addWeaponIcon "Weapon/RURRIF_AK74U.tga"
+ObjectTemplate.addWeaponIcon "Weapon/C4_Explosives.tga"
+ObjectTemplate.addWeaponIcon "Weapon/USHG_M67.tga"
+ObjectTemplate.addWeaponIcon "Empty.tga"
+ObjectTemplate.addWeaponIcon "Weapon/SupplyDrop.tga"
+
+ObjectTemplate.setKitIcon 6 "kits/icon_axis_SpecOps_selected.tga"
+ObjectTemplate.setKitName 6 "RESPAWN_SPECOPS"
+ObjectTemplate.setKitActiveName 6 "RESPAWN_ACTIVE_SPECOPS"
+
+ObjectTemplate.addTemplate AKS-74U
+ObjectTemplate.addTemplate PSS
+ObjectTemplate.addTemplate KnifeAxis
+ObjectTemplate.addTemplate Detonator
+ObjectTemplate.addTemplate ExpPack
+ObjectTemplate.addTemplate M67_Grenade
+ObjectTemplate.addTemplate RequestSupplyDrop_Axis
+
+ObjectTemplate.aitemplate Assault

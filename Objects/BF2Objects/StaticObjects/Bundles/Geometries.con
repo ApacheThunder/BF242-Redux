@@ -1,0 +1,266 @@
+GeometryTemplate.create StandardMesh air_repairstation_bf2
+GeometryTemplate.file BF2/StaticObjects/air_repairstation_bf2
+
+GeometryTemplate.create StandardMesh concreteblock_airstrip_long_endstr_bf2
+GeometryTemplate.file BF2/StaticObjects/concreteblock_airstrip_long_endstr_bf2
+GeometryTemplate.setLodRange 0 0 1 128 2 256
+
+GeometryTemplate.create StandardMesh concreteblock_helipad_bf2
+GeometryTemplate.file BF2/StaticObjects/concreteblock_helipad_bf2
+GeometryTemplate.setLodRange 0 0 1 64 2 128
+
+
+GeometryTemplate.create StandardMesh xp2_fastfood_01_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_fastfood_01_bf2
+
+GeometryTemplate.create StandardMesh xp2_icemachine_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_icemachine_bf2
+
+GeometryTemplate.create StandardMesh xp2_motel_01_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_motel_01_bf2
+
+GeometryTemplate.create StandardMesh xp2_oiltruck_01_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_oiltruck_01_bf2
+
+GeometryTemplate.create StandardMesh xp2_house_highway_01_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_house_highway_01_bf2
+
+GeometryTemplate.create StandardMesh xp2_pylon_01_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_pylon_01_bf2
+
+GeometryTemplate.create StandardMesh xp2_stripmall_office_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_stripmall_office_bf2
+
+GeometryTemplate.create StandardMesh xp2_stripmall_office_02_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_stripmall_office_02_bf2
+
+GeometryTemplate.create StandardMesh xp2_stripmall_section01_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_stripmall_section01_bf2
+
+GeometryTemplate.create StandardMesh xp2_stripmall_section02_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_stripmall_section02_bf2
+
+GeometryTemplate.create StandardMesh xp2_stripmall_steakhouse_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_stripmall_steakhouse_bf2
+
+
+GeometryTemplate.create StandardMesh xp2_fastfood_01_glass_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_fastfood_01_glass_bf2
+GeometryTemplate.alphaLodDistance 1024
+
+GeometryTemplate.create StandardMesh xp2_motel_01_windows_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_motel_01_windows_bf2
+GeometryTemplate.alphaLodDistance 1024
+
+GeometryTemplate.create StandardMesh xp2_oiltruck_01_windows_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_oiltruck_01_windows_bf2
+GeometryTemplate.alphaLodDistance 1024
+
+GeometryTemplate.create StandardMesh xp2_house_highway_01_windows_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_house_highway_01_windows_bf2
+GeometryTemplate.alphaLodDistance 1024
+
+GeometryTemplate.create StandardMesh xp2_stripmall_office_glass_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_stripmall_office_glass_bf2
+GeometryTemplate.alphaLodDistance 1024
+
+GeometryTemplate.create StandardMesh xp2_stripmall_office_02_glass_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_stripmall_office_02_glass_bf2
+GeometryTemplate.alphaLodDistance 1024
+
+GeometryTemplate.create StandardMesh xp2_stripmall_section01_glass_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_stripmall_section01_glass_bf2
+GeometryTemplate.alphaLodDistance 1024
+
+GeometryTemplate.create StandardMesh xp2_stripmall_section02_glass_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_stripmall_section02_glass_bf2
+GeometryTemplate.alphaLodDistance 1024
+
+GeometryTemplate.create StandardMesh xp2_stripmall_steakhouse_glass_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_stripmall_steakhouse_glass_bf2
+GeometryTemplate.alphaLodDistance 1024
+
+
+
+GeometryTemplate.create StandardMesh cement_factory_bf2
+GeometryTemplate.file BF2/StaticObjects/cement_factory_bf2
+
+GeometryTemplate.create StandardMesh chimney_01_bf2
+GeometryTemplate.file BF2/StaticObjects/chimney_01_bf2
+
+GeometryTemplate.create StandardMesh wirefence_24m_bf2
+GeometryTemplate.file BF2/StaticObjects/wirefence_24m_bf2
+
+GeometryTemplate.create StandardMesh wirefence_24m_col_bf2
+GeometryTemplate.file BF2/StaticObjects/wirefence_24m_col_bf2
+
+GeometryTemplate.create StandardMesh wirefence_l2_bf2
+GeometryTemplate.file BF2/StaticObjects/wirefence_l2_bf2
+
+GeometryTemplate.create StandardMesh wirefence_l2_col_bf2
+GeometryTemplate.file BF2/StaticObjects/wirefence_l2_col_bf2
+
+GeometryTemplate.create StandardMesh constcrane_55m_01_bf2
+GeometryTemplate.file BF2/StaticObjects/constcrane_55m_01_bf2
+
+GeometryTemplate.create StandardMesh constructhouse_01_bf2
+GeometryTemplate.file BF2/StaticObjects/constructhouse_01_bf2
+
+GeometryTemplate.create StandardMesh coolingtower_01_bf2
+GeometryTemplate.file BF2/StaticObjects/coolingtower_01_bf2
+
+GeometryTemplate.create StandardMesh dam_powerbase_bf2
+GeometryTemplate.file BF2/StaticObjects/dam_powerbase_bf2
+
+GeometryTemplate.create StandardMesh dock_crane_bf2
+GeometryTemplate.file BF2/StaticObjects/dock_crane_bf2
+
+GeometryTemplate.create StandardMesh lrgstrgopen02_bf2
+GeometryTemplate.file BF2/StaticObjects/lrgstrgopen02_bf2
+
+GeometryTemplate.create StandardMesh mi_guard_tower_mech_bf2
+GeometryTemplate.file BF2/StaticObjects/mi_guard_tower_mech_bf2
+
+GeometryTemplate.create StandardMesh wirefence_48m_bf2
+GeometryTemplate.file BF2/StaticObjects/wirefence_48m_bf2
+
+GeometryTemplate.create StandardMesh wirefence_72m_bf2
+GeometryTemplate.file BF2/StaticObjects/wirefence_72m_bf2
+
+
+GeometryTemplate.create StandardMesh xp2_gas_station_02_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_gas_station_02_bf2
+
+GeometryTemplate.create StandardMesh xp2_wirefence_01_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_wirefence_01_bf2
+
+GeometryTemplate.create StandardMesh xp2_wirefence_01_col_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_wirefence_01_col_bf2
+
+GeometryTemplate.create StandardMesh xp2_wirefence_02_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_wirefence_02_bf2
+
+GeometryTemplate.create StandardMesh xp2_wirefence_02_col_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_wirefence_02_col_bf2
+
+GeometryTemplate.create StandardMesh xp2_wirefence_03_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_wirefence_03_bf2
+
+GeometryTemplate.create StandardMesh xp2_wirefence_03_col_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_wirefence_03_col_bf2
+
+GeometryTemplate.create StandardMesh xp2_wirefence_04_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_wirefence_04_bf2
+
+GeometryTemplate.create StandardMesh xp2_wirefence_04_col_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_wirefence_04_col_bf2
+
+GeometryTemplate.create StandardMesh xp2_wirefence_05_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_wirefence_05_bf2
+
+GeometryTemplate.create StandardMesh xp2_wirefence_05_col_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_wirefence_05_col_bf2
+
+GeometryTemplate.create StandardMesh mi_guard_tower_us_bf2
+GeometryTemplate.file BF2/StaticObjects/mi_guard_tower_us_bf2
+
+GeometryTemplate.create StandardMesh train_cargowag_02_bf2
+GeometryTemplate.file BF2/StaticObjects/train_cargowag_02_bf2
+
+GeometryTemplate.create StandardMesh train_cargowag_02_closed_bf2
+GeometryTemplate.file BF2/StaticObjects/train_cargowag_02_closed_bf2
+
+GeometryTemplate.create StandardMesh xp2_pigbarn_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_pigbarn_bf2
+
+GeometryTemplate.create StandardMesh xp2_fanblade_support_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_fanblade_support_bf2
+
+GeometryTemplate.create StandardMesh xp2_ruralhouse_01_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_ruralhouse_01_bf2
+
+GeometryTemplate.create StandardMesh xp2_ruralhouse_glass_01_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_ruralhouse_glass_01_bf2
+GeometryTemplate.alphaLodDistance 1024
+
+GeometryTemplate.create StandardMesh xp2_windmill_02_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_windmill_02_bf2
+GeometryTemplate.hasDynamicShadow 1
+
+GeometryTemplate.create StandardMesh xp2_windmill_blades_02_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_windmill_blades_02_bf2
+GeometryTemplate.hasDynamicShadow 1
+
+
+GeometryTemplate.create StandardMesh chimney_02_bf2
+GeometryTemplate.file BF2/StaticObjects/chimney_02_bf2
+
+GeometryTemplate.create StandardMesh cityblock_square_30x30_bf2
+GeometryTemplate.file BF2/StaticObjects/cityblock_square_30x30_bf2
+
+GeometryTemplate.create StandardMesh gasstation_cistern_bf2
+GeometryTemplate.file BF2/StaticObjects/gasstation_cistern_bf2
+
+GeometryTemplate.create StandardMesh house_double_01_bf2
+GeometryTemplate.file BF2/StaticObjects/house_double_01_bf2
+
+GeometryTemplate.create StandardMesh house_double_02_bf2
+GeometryTemplate.file BF2/StaticObjects/house_double_02_bf2
+
+GeometryTemplate.create StandardMesh house_high_01_bf2
+GeometryTemplate.file BF2/StaticObjects/house_high_01_bf2
+
+GeometryTemplate.create StandardMesh house_high_02_bf2
+GeometryTemplate.file BF2/StaticObjects/house_high_02_bf2
+
+GeometryTemplate.create StandardMesh house_high_04_bf2
+GeometryTemplate.file BF2/StaticObjects/house_high_04_bf2
+
+
+GeometryTemplate.create StandardMesh house_low_02_bf2
+GeometryTemplate.file BF2/StaticObjects/house_low_02_bf2
+
+GeometryTemplate.create StandardMesh house_low_03_bf2
+GeometryTemplate.file BF2/StaticObjects/house_low_03_bf2
+
+GeometryTemplate.create StandardMesh house_medium_04_bf2
+GeometryTemplate.file BF2/StaticObjects/house_medium_04_bf2
+
+GeometryTemplate.create StandardMesh house_medium_05_bf2
+GeometryTemplate.file BF2/StaticObjects/house_medium_05_bf2
+
+GeometryTemplate.create StandardMesh midfactorybuilding_bf2
+GeometryTemplate.file BF2/StaticObjects/midfactorybuilding_bf2
+
+GeometryTemplate.create StandardMesh office_01_bf2
+GeometryTemplate.file BF2/StaticObjects/office_01_bf2
+
+GeometryTemplate.create StandardMesh office_03_bf2
+GeometryTemplate.file BF2/StaticObjects/office_03_bf2
+
+GeometryTemplate.create StandardMesh outdoor_pool_small_bf2
+GeometryTemplate.file BF2/StaticObjects/outdoor_pool_small_bf2
+
+GeometryTemplate.create StandardMesh service_station_bf2
+GeometryTemplate.file BF2/StaticObjects/service_station_bf2
+
+GeometryTemplate.create StandardMesh train_cargowag_01_bf2
+GeometryTemplate.file BF2/StaticObjects/train_cargowag_01_bf2
+
+GeometryTemplate.create StandardMesh train_cargowag_01_closed_bf2
+GeometryTemplate.file BF2/StaticObjects/train_cargowag_01_closed_bf2
+
+GeometryTemplate.create StandardMesh train_cargowag_03_bf2
+GeometryTemplate.file BF2/StaticObjects/train_cargowag_03_bf2
+
+GeometryTemplate.create StandardMesh wirefence_12m_bf2
+GeometryTemplate.file BF2/StaticObjects/wirefence_12m_bf2
+
+GeometryTemplate.create StandardMesh wirefence_24m_hole_bf2
+GeometryTemplate.file BF2/StaticObjects/wirefence_24m_hole_bf2
+
+GeometryTemplate.create StandardMesh wirefence_6m_bf2
+GeometryTemplate.file BF2/StaticObjects/wirefence_6m_bf2
+
+GeometryTemplate.create StandardMesh wirefence_l_bf2
+GeometryTemplate.file BF2/StaticObjects/wirefence_l_bf2

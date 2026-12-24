@@ -1,0 +1,15 @@
+NetworkableInfo.createNewInfo KA25_engine_info
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo KA25_body_info
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo KA25_rack_info
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo KA25_Firearm_info
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo KA25_passenger_info
+NetworkableInfo.setPredictionMode PMNone
+NetworkableInfo.setBasePriority 0

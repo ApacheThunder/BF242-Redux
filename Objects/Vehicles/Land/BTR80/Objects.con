@@ -1,0 +1,509 @@
+rem ******************************************
+rem - BF242
+rem - China APC
+rem 
+rem ******************************************
+rem cut gunner and drivercockpit
+rem moved driver to turret
+rem added missing physics templates 
+rem fixed coax gun postion
+rem fixed passenger icon postions
+rem fixed turret speeds
+rem adjusted ai for driver to have controls and armament
+
+rem BF2 positions
+rem vehicleIconPos 35/13
+rem 
+rem RearPassenger_Left 10/3
+rem RearPassenger_Stern 1/13
+rem RearPassenger_Right_Front 19/24
+rem RearPassenger_Right_Rear 8/24
+
+rem 40/13
+rem BTR80PassengerRightPCO1
+rem 56/25
+rem BTR80PassengerLeftPCO2
+rem 56/3
+rem BTR80PassengerRightPCO3
+rem 36/25
+rem BTR80PassengerLeftPCO4
+rem 36/3
+
+rem *** BTR80 ***
+ObjectTemplate.create PlayerControlObject BTR80
+ObjectTemplate.NameTagOffset -0.3/-0.2/0
+ObjectTemplate.setnetworkableInfo BTR80BodyInfo
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.HasCollisionPhysics 1
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.drag 2
+ObjectTemplate.mass 25000
+ObjectTemplate.hasArmor 1
+ObjectTemplate.speedMod 0.45
+ObjectTemplate.hitpoints 240
+ObjectTemplate.maxhitpoints 240
+ObjectTemplate.material 52
+ObjectTemplate.criticalDamage 25
+ObjectTemplate.hpLostWhileCriticalDamage 1
+ObjectTemplate.explosionForceMod 10
+ObjectTemplate.explosionRadius 5
+ObjectTemplate.explosionDamage 3
+ObjectTemplate.hpLostWhileUpSideDown 5
+ObjectTemplate.damageFromWater 0
+ObjectTemplate.hpLostWhileDamageFromWater 0
+ObjectTemplate.timetoliveafterdeath 10
+ObjectTemplate.fadeAtTimeToLiveAfterDeath 0
+ObjectTemplate.addArmorEffect 45 e_WillyDamage 0/.58/-2
+ObjectTemplate.addArmorEffect 25 e_PanzFire 0/.58/-2
+ObjectTemplate.addArmorEffect 15 e_PanzFire 0/.58/-2
+ObjectTemplate.addArmorEffect 0 e_scrapmetal_BTR80 0/0.8/0.5
+ObjectTemplate.addArmorEffect 0 e_ExplGas_tank 0/1.2/0.6
+ObjectTemplate.addArmorEffect -1 WaterWaterExplosion  0/0/0
+ObjectTemplate.aiTemplate BTR80Driver
+rem ---------------------------------------
+ObjectTemplate.addTemplate lodBTR80
+rem ----------------------------------------
+ObjectTemplate.setSoldierExitLocation -2.5/1.0/-0.8 0/0/0
+ObjectTemplate.GUIIndex 26
+ObjectTemplate.vehicleIcon "Vehicle/APC_BTR80.tga"
+ObjectTemplate.vehicleIconPos 40/13
+ObjectTemplate.setNumberOfWeaponIcons 2
+ObjectTemplate.setPrimaryAmmoIcon "Ammo/Icon_bullet.tga"
+ObjectTemplate.setPrimaryAmmoBar ABNone
+ObjectTemplate.setSecondaryAmmoIcon "Ammo/Icon_bullet.tga"
+ObjectTemplate.setSecondaryAmmoBar ABAmmoBarHeatBar
+ObjectTemplate.setCrossHairType CHTNone
+rem ObjectTemplate.setcrossHairType CHTCrossHair
+ObjectTemplate.setVehicleCategory VCLand
+ObjectTemplate.setVehicleType  VTApc
+ObjectTemplate.setToolTipType  TTApc
+ObjectTemplate.setMinimapIcon "Minimap/minimap_icon_apc_16x16.dds"
+ObjectTemplate.hasRestrictedExit 1
+ObjectTemplate.setHasTurretIcon 1
+
+rem *** lodBTR80 ***
+ObjectTemplate.create LodObject lodBTR80
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -----------------------------------
+ObjectTemplate.addTemplate BTR80Complex
+ObjectTemplate.addTemplate BTR80Simple
+ObjectTemplate.addTemplate BTR80Wreck
+rem ------------------------------------
+ObjectTemplate.lodselector BTR80LodSelector
+
+rem *** BTR80Complex ***
+ObjectTemplate.create Bundle BTR80Complex
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.geometry ve_Btr80_hull_m1
+rem ---------------------------------------
+rem ObjectTemplate.addTemplate lodBTR80Cockpit
+rem ObjectTemplate.addTemplate BTR80_Camera
+rem ObjectTemplate.setPosition -.503/.527/2.71
+
+rem *** new driver postion in turret ***
+ObjectTemplate.addTemplate BTR80Turret
+ObjectTemplate.setPosition 0/.685/1.03
+ObjectTemplate.addTemplate BTR80Entry
+ObjectTemplate.setPosition 0/0/2.5
+ObjectTemplate.addTemplate BTR80Entry
+ObjectTemplate.setPosition 0/0/-2.5
+ObjectTemplate.addTemplate BTR80LandEngine
+ObjectTemplate.setPosition 0/.5/0
+rem ----------------------------------------
+ObjectTemplate.addTemplate BTR80PassengerRightPCO1
+ObjectTemplate.setPosition 1.19/.367/1.065
+ObjectTemplate.setRotation 90/0/0
+ObjectTemplate.addTemplate BTR80PassengerLeftPCO2
+ObjectTemplate.setPosition -1.19/.367/1.065
+ObjectTemplate.setRotation -90/0/0
+ObjectTemplate.addTemplate BTR80PassengerRightPCO3
+ObjectTemplate.setPosition 1.19/.367/-.11
+ObjectTemplate.setRotation 90/0/0
+ObjectTemplate.addTemplate BTR80PassengerLeftPCO4
+ObjectTemplate.setPosition -1.19/.367/-.11
+ObjectTemplate.setRotation -90/0/0
+rem ------------------------------------------------
+ObjectTemplate.addTemplate BTR80WaterEngine
+ObjectTemplate.setPosition 0/-0.75/-1
+ObjectTemplate.addTemplate BTR80_Rudder_Stern
+ObjectTemplate.setPosition 0/-0.75/1.7
+ObjectTemplate.setRotation 0/0/-90
+ObjectTemplate.addTemplate BTR80_Rudder_Aft
+ObjectTemplate.setPosition 0/-0.75/-2.3
+ObjectTemplate.setRotation 0/0/-90
+ObjectTemplate.addTemplate BTR80SupplyDepot
+ObjectTemplate.setPosition 0/0/-1.186
+rem ------------------------------------------------
+ObjectTemplate.addTemplate BTR80Floater
+ObjectTemplate.setPosition 1.518/0.054/2.58
+ObjectTemplate.addTemplate BTR80Floater
+ObjectTemplate.setPosition -1.511/0.054/2.58
+ObjectTemplate.addTemplate BTR80Floater
+ObjectTemplate.setPosition 1.518/0.054/-2.569
+ObjectTemplate.addTemplate BTR80Floater
+ObjectTemplate.setPosition -1.511/0.054/-2.569
+ObjectTemplate.addTemplate e_BRDM2WaterBackSmall
+ObjectTemplate.setPosition 0/-0.5/-3.811
+ObjectTemplate.setRotation 0/0/0
+
+rem *** BTR80Turret ***
+ObjectTemplate.create RotationalBundle BTR80Turret
+ObjectTemplate.HasCollisionPhysics 1
+ObjectTemplate.setnetworkableInfo BTR80TurretInfo
+ObjectTemplate.geometry ve_Btr80_turret_m1
+ObjectTemplate.setAttachToListener 1
+ObjectTemplate.loadSoundScript Sounds/BTR80Turret.ssc
+rem ---------------------------------------
+ObjectTemplate.addTemplate BTR80CannonBase
+ObjectTemplate.setPosition 0/.253/.308
+rem ---------------------------------------
+ObjectTemplate.setMaxSpeed 35/0/0
+ObjectTemplate.setAcceleration 1000/0/0
+ObjectTemplate.setInputToYaw c_PIMouseLookX
+
+rem *** BTR80CannonBase ***
+ObjectTemplate.create RotationalBundle BTR80CannonBase
+ObjectTemplate.setnetworkableInfo BTR80TurretInfo
+rem ObjectTemplate.geometry ve_btr80_CannonBase_m1
+ObjectTemplate.setAttachToListener 1
+ObjectTemplate.loadSoundScript Sounds/BTR80Turret.ssc
+rem ---------------------------------------
+ObjectTemplate.addTemplate lodBTR80Cockpit
+ObjectTemplate.addTemplate BTR80_14x5mmCannon
+ObjectTemplate.addTemplate T72_coaxialMG
+ObjectTemplate.setPosition .202/0/-.55
+ObjectTemplate.addTemplate BTR80_Camera
+ObjectTemplate.setPosition -.225/.136/.129
+rem ---------------------------------------
+ObjectTemplate.setMinRotation 0/-40/0
+ObjectTemplate.setMaxRotation 0/5/0
+ObjectTemplate.setMaxSpeed 0/20/0
+ObjectTemplate.setAcceleration 0/1000/0
+ObjectTemplate.setInputToPitch c_PIMouseLookY
+
+rem *** lodBTR80Cockpit ***
+ObjectTemplate.create LodObject lodBTR80Cockpit
+rem -----------------------------------------------
+ObjectTemplate.addTemplate BTR80CockpitExternal
+ObjectTemplate.addTemplate BTR80CockpitInternal
+ObjectTemplate.setPosition -0.2213/0.111/0.25
+rem -----------------------------------------------
+ObjectTemplate.lodselector BTR80CockpitSelector1
+
+rem *** BTR80CockpitExternal ***
+ObjectTemplate.create SimpleObject BTR80CockpitExternal
+ObjectTemplate.geometry ve_btr80_CannonBase_m1
+
+rem *** NVATankCockpitInternal ***
+ObjectTemplate.create SimpleObject BTR80CockpitInternal
+ObjectTemplate.geometry 1p_BTR80_Gunner_m1
+
+rem *** NVATankCockpitSelector1 ***
+LodSelectorTemplate.create DistCompareSelector BTR80CockpitSelector1
+LodSelectorTemplate.addLodDistance 1
+LodSelectorTemplate.addLodComparison 0.50
+
+rem *** BTR80PassengerRightPCO1 ***
+ObjectTemplate.create PlayerControlObject BTR80PassengerRightPCO1
+ObjectTemplate.setnetworkableInfo BTR80BodyInfo
+ObjectTemplate.aiTemplate BTR80MG1
+rem ---------------------------------------
+ObjectTemplate.addTemplate BTR80Entry
+ObjectTemplate.setPosition 0/0/0
+ObjectTemplate.addTemplate BTR80Entry
+ObjectTemplate.setPosition 0/0/0
+ObjectTemplate.addTemplate 7x62_BallMG_Right
+ObjectTemplate.setPosition -.067/-.007/.07
+ObjectTemplate.setRotation -50/0/0
+rem ---------------------------------------
+ObjectTemplate.setSoldierExitLocation 2.5/0.5/0 0/0/0
+ObjectTemplate.GUIIndex 53
+ObjectTemplate.setVehicleIcon "Vehicle/APC_BTR80.tga"
+ObjectTemplate.setVehicleIconPos 56/25
+ObjectTemplate.setcrossHairType CHTCrossHair
+ObjectTemplate.setNumberOfWeaponIcons 1
+ObjectTemplate.setPrimaryAmmoIcon "Ammo/Icon_bullet.tga"
+ObjectTemplate.setPrimaryAmmoBar ABAmmoBarHeatBar
+ObjectTemplate.setVehicleType  VTApc
+ObjectTemplate.setToolTipType  TTApc
+ObjectTemplate.hasRestrictedExit 1
+
+rem *** BTR80PassengerLeftPCO2 ***
+ObjectTemplate.create PlayerControlObject BTR80PassengerLeftPCO2
+ObjectTemplate.setnetworkableInfo BTR80BodyInfo
+ObjectTemplate.aiTemplate BTR80MG2
+rem --------------------------------------
+ObjectTemplate.addTemplate BTR80Entry
+ObjectTemplate.setPosition 0/0/0
+ObjectTemplate.addTemplate BTR80Entry
+ObjectTemplate.setPosition 0/0/0
+ObjectTemplate.addTemplate 7x62_BallMG_Left
+ObjectTemplate.setPosition .067/-.007/.069
+ObjectTemplate.setRotation 50/0/0
+rem ---------------------------------------
+ObjectTemplate.setSoldierExitLocation -2.5/0.5/0 0/0/0
+ObjectTemplate.GUIIndex 53
+ObjectTemplate.setVehicleIcon "Vehicle/APC_BTR80.tga"
+ObjectTemplate.setVehicleIconPos 56/3
+ObjectTemplate.setcrossHairType CHTCrossHair
+ObjectTemplate.setNumberOfWeaponIcons 1
+ObjectTemplate.setPrimaryAmmoIcon "Ammo/Icon_bullet.tga"
+ObjectTemplate.setPrimaryAmmoBar ABAmmoBarHeatBar
+ObjectTemplate.setVehicleType  VTApc
+ObjectTemplate.setToolTipType  TTApc
+ObjectTemplate.hasRestrictedExit 1
+
+rem *** BTR80PassengerRightPCO3 ***
+ObjectTemplate.create PlayerControlObject BTR80PassengerRightPCO3
+ObjectTemplate.setnetworkableInfo BTR80BodyInfo
+ObjectTemplate.aiTemplate BTR80MG3
+rem ------------------------------------------
+ObjectTemplate.addTemplate BTR80Entry
+ObjectTemplate.setPosition 0/0/0
+ObjectTemplate.addTemplate BTR80Entry
+ObjectTemplate.setPosition 0/0/0
+ObjectTemplate.addTemplate 7x62_BallMG_Right
+ObjectTemplate.setPosition .021/-.071/.144
+ObjectTemplate.setRotation -45/0/0
+rem -------------------------------------------
+ObjectTemplate.setSoldierExitLocation 2.5/0.5/0 0/0/0
+ObjectTemplate.GUIIndex 53
+ObjectTemplate.setVehicleIcon "Vehicle/APC_BTR80.tga"
+ObjectTemplate.setVehicleIconPos 36/25
+ObjectTemplate.setcrossHairType CHTCrossHair
+ObjectTemplate.setNumberOfWeaponIcons 1
+ObjectTemplate.setPrimaryAmmoIcon "Ammo/Icon_bullet.tga"
+ObjectTemplate.setPrimaryAmmoBar ABAmmoBarHeatBar
+ObjectTemplate.setVehicleType  VTApc
+ObjectTemplate.setToolTipType  TTApc
+ObjectTemplate.hasRestrictedExit 1
+
+
+
+rem *** BTR80PassengerLeftPCO4 ***
+ObjectTemplate.create PlayerControlObject BTR80PassengerLeftPCO4
+ObjectTemplate.setnetworkableInfo BTR80BodyInfo
+ObjectTemplate.aiTemplate BTR80MG4
+rem ---------------------------------------
+ObjectTemplate.addTemplate BTR80Entry
+ObjectTemplate.setPosition 0/0/0
+ObjectTemplate.addTemplate BTR80Entry
+ObjectTemplate.setPosition 0/0/0
+ObjectTemplate.addTemplate 7x62_BallMG_Left
+ObjectTemplate.setPosition -0.021/-0.071/0.144
+ObjectTemplate.setRotation 45/0/0
+rem ---------------------------------------
+ObjectTemplate.setSoldierExitLocation -2.5/0.5/0 0/0/0
+ObjectTemplate.GUIIndex 53
+ObjectTemplate.setVehicleIcon "Vehicle/APC_BTR80.tga"
+ObjectTemplate.setVehicleIconPos 36/3
+ObjectTemplate.setcrossHairType CHTCrossHair
+ObjectTemplate.setNumberOfWeaponIcons 1
+ObjectTemplate.setPrimaryAmmoIcon "Ammo/Icon_bullet.tga"
+ObjectTemplate.setPrimaryAmmoBar ABAmmoBarHeatBar
+ObjectTemplate.setVehicleType  VTApc
+ObjectTemplate.setToolTipType  TTApc
+ObjectTemplate.hasRestrictedExit 1
+
+
+rem *** 7x62_BallMG_Right ***
+ObjectTemplate.create RotationalBundle 7x62_BallMG_Right
+ObjectTemplate.setNetworkableInfo BTR80TurretInfo
+ObjectTemplate.geometry ve_7x62_ball_m1
+rem ------------------------------------- 
+ObjectTemplate.addTemplate Side_Mounted_Pecheneg
+ObjectTemplate.setPosition 0/.011/-.144
+ObjectTemplate.addTemplate BTR80_Camera
+ObjectTemplate.setPosition 0/.075/.095
+rem -------------------------------------
+ObjectTemplate.setMinRotation -20/-20/0
+ObjectTemplate.setMaxRotation 45/10/0
+ObjectTemplate.setMaxSpeed 25/25/0
+ObjectTemplate.setAcceleration 2500/2500/0
+ObjectTemplate.setInputToYaw c_PIMouseLookX
+ObjectTemplate.setInputToPitch c_PIMouseLookY
+ObjectTemplate.setAutomaticYawStabilization 1
+
+rem *** 7x62_BallMG_Left ***
+ObjectTemplate.create RotationalBundle 7x62_BallMG_Left
+ObjectTemplate.setNetworkableInfo BTR80TurretInfo
+ObjectTemplate.geometry ve_7x62_ball_m1
+rem ------------------------------------- 
+ObjectTemplate.addTemplate Side_Mounted_Pecheneg
+ObjectTemplate.setPosition 0/.011/-.144
+ObjectTemplate.addTemplate BTR80_Camera
+ObjectTemplate.setPosition 0/.075/.095
+rem -------------------------------------
+ObjectTemplate.setMinRotation -45/-20/0
+ObjectTemplate.setMaxRotation 20/10/0
+ObjectTemplate.setMaxSpeed 25/25/0
+ObjectTemplate.setAcceleration 2500/2500/0
+ObjectTemplate.setInputToYaw c_PIMouseLookX
+ObjectTemplate.setInputToPitch c_PIMouseLookY
+ObjectTemplate.setAutomaticYawStabilization 1
+
+
+rem *** BTR80_Camera ***
+ObjectTemplate.create Camera BTR80_Camera
+ObjectTemplate.setMinRotation -1/-0.2/-0.4
+ObjectTemplate.setMaxRotation 1/0.2/0.4
+ObjectTemplate.setMaxSpeed 5/5/5
+ObjectTemplate.setAcceleration 1/5/5
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.lesserYawAtSpeed 50
+ObjectTemplate.setInputToYaw c_PIMouseLookX
+ObjectTemplate.setInputToPitch c_PIMouseLookY
+
+rem *** BTR80_Seat ***
+ObjectTemplate.create SeatObject BTR80_Seat
+
+
+rem *** BTR80Entry ***
+ObjectTemplate.create EntryPoint BTR80Entry
+ObjectTemplate.setEntryRadius 3.5
+
+rem *** BTR80FrontTurnWheelR ***
+ObjectTemplate.create RotationalBundle BTR80FrontTurnWheelR
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem --------------------------------
+ObjectTemplate.addTemplate BTR80SpringR
+ObjectTemplate.setPosition 0/0/0
+rem --------------------------------
+ObjectTemplate.setMinRotation -30/0/0
+ObjectTemplate.setMaxRotation 30/0/0
+ObjectTemplate.setMaxSpeed 40/0/0
+ObjectTemplate.setAcceleration 100/0/0
+ObjectTemplate.setInputToYaw c_PIYaw
+ObjectTemplate.setautomaticReset 1
+
+rem *** BTR80FrontTurnWheelL ***
+ObjectTemplate.create RotationalBundle BTR80FrontTurnWheelL
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem --------------------------------
+ObjectTemplate.addTemplate BTR80SpringL
+ObjectTemplate.setPosition 0/0/0
+rem --------------------------------
+ObjectTemplate.setMinRotation -30/0/0
+ObjectTemplate.setMaxRotation 30/0/0
+ObjectTemplate.setMaxSpeed 40/0/0
+ObjectTemplate.setAcceleration 100/0/0
+ObjectTemplate.setInputToYaw c_PIYaw
+ObjectTemplate.setautomaticReset 1
+
+rem *** BTR80BackTurnWheelR ***
+ObjectTemplate.create RotationalBundle BTR80BackTurnWheelR
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem --------------------------------
+ObjectTemplate.addTemplate BTR80BackTurnSpringR
+ObjectTemplate.setPosition 0/0/0
+rem --------------------------------
+ObjectTemplate.setMinRotation -15/0/0
+ObjectTemplate.setMaxRotation 15/0/0
+ObjectTemplate.setMaxSpeed 40/0/0
+ObjectTemplate.setAcceleration 100/0/0
+ObjectTemplate.setInputToYaw c_PIYaw
+ObjectTemplate.setautomaticReset 1
+
+rem *** BTR80BackTurnWheelL ***
+ObjectTemplate.create RotationalBundle BTR80BackTurnWheelL
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem --------------------------------
+ObjectTemplate.addTemplate BTR80BackTurnSpringL
+ObjectTemplate.setPosition 0/0/0
+rem --------------------------------
+ObjectTemplate.setMinRotation -15/0/0
+ObjectTemplate.setMaxRotation 15/0/0
+ObjectTemplate.setMaxSpeed 40/0/0
+ObjectTemplate.setAcceleration 100/0/0
+ObjectTemplate.setInputToYaw c_PIYaw
+ObjectTemplate.setautomaticReset 1
+
+
+rem *** BTR80SupplyDepot ***
+ObjectTemplate.create SupplyDepot BTR80SupplyDepot
+ObjectTemplate.radius 1.3
+ObjectTemplate.setHealth -1 4.0 0
+ObjectTemplate.addAmmoType 1 -1 15 0
+ObjectTemplate.addAmmoType 2 -1 1.2 0
+ObjectTemplate.addAmmoType 3 -1 1.2 0
+ObjectTemplate.loadSoundScript ../../../Common/Sounds/SupplyDepot.ssc
+
+rem *** BTR80LodSelector ***
+LodSelectorTemplate.create DistCompareSelector2 BTR80LodSelector
+LodSelectorTemplate.hasDestroyedLod 1
+LodSelectorTemplate.addLodDistance 100
+
+rem *** BTR80Simple ***
+ObjectTemplate.create SimpleObject BTR80Simple
+ObjectTemplate.geometry ve_Btr80_hull_L1
+
+rem *** BTR80Wreck ***
+ObjectTemplate.create Bundle BTR80Wreck
+ObjectTemplate.geometry ve_Btr80_W_hull_m1
+
+
+ObjectTemplate.create bundle ve_Btr80_L_W_whl_m1
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.geometry ve_Btr80_L_W_whl_m1
+ObjectTemplate.HasCollisionPhysics 1
+ObjectTemplate.destroyed 1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.sinkInToLandAfterDeathSpeed 0.1
+ObjectTemplate.mass 200
+
+ObjectTemplate.timetoliveafterdeath 6
+ObjectTemplate.fadeAtTimeToLiveAfterDeath 4
+
+
+ObjectTemplate.create bundle ve_Btr80_R_W_whl_m1
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.geometry ve_Btr80_R_W_whl_m1
+ObjectTemplate.HasCollisionPhysics 1
+ObjectTemplate.destroyed 1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.sinkInToLandAfterDeathSpeed 0.1
+ObjectTemplate.mass 200
+
+ObjectTemplate.timetoliveafterdeath 6
+ObjectTemplate.fadeAtTimeToLiveAfterDeath 4
+
+
+ObjectTemplate.create bundle ve_Btr80_W_turret_m1
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.geometry ve_Btr80_W_turret_m1
+ObjectTemplate.HasCollisionPhysics 1
+ObjectTemplate.destroyed 1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.sinkInToLandAfterDeathSpeed 0.1
+ObjectTemplate.mass 200
+
+ObjectTemplate.timetoliveafterdeath 6
+ObjectTemplate.fadeAtTimeToLiveAfterDeath 4
+
+
+ObjectTemplate.create bundle ve_btr80_W_Cannon_m1
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.geometry ve_btr80_W_Cannon_m1
+ObjectTemplate.HasCollisionPhysics 1
+ObjectTemplate.destroyed 1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.sinkInToLandAfterDeathSpeed 0.1
+ObjectTemplate.mass 200
+
+ObjectTemplate.timetoliveafterdeath 6
+ObjectTemplate.fadeAtTimeToLiveAfterDeath 4
+

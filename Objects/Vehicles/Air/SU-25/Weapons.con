@@ -1,0 +1,64 @@
+rem *** AS-7_Dummy ***
+ObjectTemplate.create SimpleObject AS-7_Dummy
+ObjectTemplate.geometry AS-7_Bomb
+ObjectTemplate.Rotation 0/0/0
+
+rem *** SU-25_BombRack ***
+ObjectTemplate.create FireArms SU-25_BombRack
+ObjectTemplate.setNetworkableInfo PlaneFireArmInfo
+ObjectTemplate.setAsynchronyFire 1
+ObjectTemplate.aiTemplate SU-25_Bombs
+ObjectTemplate.projectileTemplate Bomb_AS7
+ObjectTemplate.projectilePosition 0/-1/0
+ObjectTemplate.visibleDummyProjectileTemplate AS-7_Dummy
+ObjectTemplate.magSize 8
+ObjectTemplate.numOfMag 4
+ObjectTemplate.velocity -5
+ObjectTemplate.autoReload 1
+ObjectTemplate.reloadtime 8
+ObjectTemplate.roundOfFire 4
+ObjectTemplate.fireingForce 0
+ObjectTemplate.setInputFire c_PIAltFire
+ObjectTemplate.rotationalSpeed 0/0/0
+ObjectTemplate.AmmoType 8
+
+ObjectTemplate.addFireArmsPosition 4.29/.423/-2.9 0/0/0
+ObjectTemplate.addFireArmsPosition -4.29/.423/-2.9 0/0/0
+Rem ---
+ObjectTemplate.addFireArmsPosition 3.51/.5/-2.64 0/0/0
+ObjectTemplate.addFireArmsPosition -3.51/.5/-2.64 0/0/0
+Rem ---
+ObjectTemplate.addFireArmsPosition 2.8/.57/-2.43 0/0/0
+ObjectTemplate.addFireArmsPosition -2.8/.57/-2.43 0/0/0
+Rem ---
+ObjectTemplate.addFireArmsPosition 1.97/.66/-2.17 0/0/0
+ObjectTemplate.addFireArmsPosition -1.97/.66/-2.17 0/0/0
+
+
+
+
+rem *** SU-25GunBarrel ***
+ObjectTemplate.create FireArms SU-25Guns
+ObjectTemplate.setNetworkableInfo PlaneFireArmInfo
+ObjectTemplate.loadSoundScript Sounds/SU-25fire.ssc
+ObjectTemplate.aiTemplate SU-25MachineGun
+rem -------------------------------------
+ObjectTemplate.visibleBarrelTemplate e_MuzzSG44 
+rem -------------------------------------
+ObjectTemplate.projectileTemplate SU_Projectile
+ObjectTemplate.projectilePosition 0/0/2
+ObjectTemplate.setTracerTemplate Avenger_Tracer CRD_UNIFORM/4/7/0
+ObjectTemplate.setAsynchronyFire 1
+ObjectTemplate.magSize 1800
+ObjectTemplate.numOfMag 1
+ObjectTemplate.velocity 990
+ObjectTemplate.roundOfFire 26
+ObjectTemplate.reloadtime .1
+ObjectTemplate.autoReload 1
+ObjectTemplate.addFireArmsPosition 0.0/-0.025/4.4 0/0/0
+ObjectTemplate.addFireArmsPosition 0.0/-0.02/4.4 0/0/0
+ObjectTemplate.AmmoType	8
+objectTemplate.heatAddWhenFire 0.0165
+objectTemplate.coolDownPerSec 0.45
+objectTemplate.timeDelayOnOverHeat 1
+ObjectTemplate.fireingForce 3

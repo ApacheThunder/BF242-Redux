@@ -1,0 +1,13 @@
+
+
+rem *** e_MuzztankGunbig1smokeless ***
+ObjectTemplate.create EffectBundle e_MuzztankGunbig1smokeless
+ObjectTemplate.saveInSeparateFile 1
+rem -------------------------------------
+ObjectTemplate.addTemplate Em_MuzztankGunbig1_Flare
+ObjectTemplate.addTemplate Em_MuzztankGunbig1_Glint
+ObjectTemplate.setPosition 0.02/-0.022/0
+ObjectTemplate.addTemplate Em_MuzzPanz_Shock1
+ObjectTemplate.timeToLive CRD_NONE/-1/0/0
+rem -------------------------------------
+

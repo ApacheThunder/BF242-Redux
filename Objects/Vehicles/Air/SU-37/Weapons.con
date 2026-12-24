@@ -1,0 +1,48 @@
+rem *** SU37MissileRack ***
+ObjectTemplate.create FireArms SU37MissileRack
+ObjectTemplate.setNetworkableInfo PlaneFireArmInfo
+ObjectTemplate.aiTemplate SU37Bombs
+ObjectTemplate.setAsynchronyFire 1
+ObjectTemplate.projectileTemplate Bomb_AS7
+ObjectTemplate.projectilePosition 0/-0.5/0
+ObjectTemplate.visibleDummyProjectileTemplate AS-7_Dummy
+ObjectTemplate.magSize 6
+ObjectTemplate.numOfMag 3
+ObjectTemplate.velocity -5
+ObjectTemplate.autoReload 1
+ObjectTemplate.reloadtime 8
+ObjectTemplate.roundOfFire 4
+ObjectTemplate.fireingForce 0
+ObjectTemplate.setInputFire c_PIAltFire
+ObjectTemplate.rotationalSpeed 0/0/0
+ObjectTemplate.AmmoType 8
+
+Rem ** First Set
+ObjectTemplate.addFireArmsPosition -3.450/0.111/-2.554 -0.25/0/0
+ObjectTemplate.addFireArmsPosition  3.450/0.111/-2.554 0.25/0/0
+ObjectTemplate.addFireArmsPosition -4.570/0.22/-3.279 0.25/0/0
+ObjectTemplate.addFireArmsPosition  4.570/0.22/-3.279 -0.25/0/0
+ObjectTemplate.addFireArmsPosition -6.030/0.25/-3.850 0.25/0/0
+ObjectTemplate.addFireArmsPosition  6.030/0.25/-3.850 -0.25/0/0
+
+rem *** SU37GunBarrel ***
+ObjectTemplate.create FireArms SU37Guns
+ObjectTemplate.setAsynchronyFire 0
+ObjectTemplate.setNetworkableInfo PlaneFireArmInfo
+ObjectTemplate.loadSoundScript Sounds/SU37fire.ssc
+ObjectTemplate.aiTemplate SU37MachineGun
+rem -------------------------------------
+ObjectTemplate.visibleBarrelTemplate e_MuzzHeavy
+rem -------------------------------------
+ObjectTemplate.projectileTemplate 30mm_Projectile
+ObjectTemplate.projectilePosition 0/0/2
+ObjectTemplate.setTracerTemplate 20mm_Tracer_Projectile CRD_NONE/4/0/0
+ObjectTemplate.magSize 1500
+ObjectTemplate.numOfMag 1
+ObjectTemplate.velocity 1000
+ObjectTemplate.roundOfFire 18
+ObjectTemplate.reloadtime .01
+ObjectTemplate.autoReload 1
+ObjectTemplate.addFireArmsPosition 1.954/0.292/1.987 0/0/0
+ObjectTemplate.addFireArmsPosition -1.954/0.292/1.987 0/0/0
+ObjectTemplate.AmmoType	8

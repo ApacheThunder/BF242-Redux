@@ -1,0 +1,15 @@
+ObjectTemplate.create Projectile SMAWProjectile 
+ObjectTemplate.geometry projectile_SMAW
+ObjectTemplate.timeToLive CRD_NONE/12/0/0
+ObjectTemplate.timeOnEndEffect 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.gravityModifier 0.0
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.invisibleAtEndEffect 1
+ObjectTemplate.damageType 1
+ObjectTemplate.material 493
+ObjectTemplate.material2 492
+ObjectTemplate.radius 9
+ObjectTemplate.ForceOnExplosion 25
+ObjectTemplate.addTemplate e_SMAWSmoke
+ObjectTemplate.loadSoundScript ..\..\common\Sounds\bazookaprojectile.ssc

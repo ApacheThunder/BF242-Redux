@@ -1,0 +1,5 @@
+NetworkableInfo.createNewInfo WaspDefenseInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo WaspRotationInfo
+NetworkableInfo.setPredictionMode PMLinear

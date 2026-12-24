@@ -1,0 +1,192 @@
+rem
+rem *** e_RPGlaunch ***
+rem
+ObjectTemplate.create EffectBundle e_RPGlaunch
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.timeToLive CRD_NONE/-1/0/0
+rem -------------------------------------
+ObjectTemplate.addTemplate Em_rocketFumeBack_Flare
+ObjectTemplate.addTemplate Em_rocketFumeBack_Glint
+ObjectTemplate.setPosition 0.02/-0.023/-1.143
+ObjectTemplate.addTemplate Em_rocketFumeBack_Smoke
+
+ObjectTemplate.addTemplate Em_smoke_extraction_rpg_fp
+ObjectTemplate.setPosition 0.09/-0.09/0.3
+ObjectTemplate.addTemplate Em_smoke_extraction_rpg_tp
+ObjectTemplate.setPosition 0/0/0.4
+rem -------------------------------------
+
+rem *** Em_rocketFumeBack_Flare ***
+ObjectTemplate.create Emitter Em_rocketFumeBack_Flare
+ObjectTemplate.template Fx_rocketFumeBack_Flare
+ObjectTemplate.startProbability 1
+ObjectTemplate.lodDistance 800
+ObjectTemplate.delay CRD_NONE/0/0/0
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_NONE/80/0/0
+ObjectTemplate.intensityOverTime 
+rem ObjectTemplate.relativePositionInDof CRD_UNIFORM/-2/-1/0
+ObjectTemplate.relativePositionInDof CRD_UNIFORM/-1/-0.5/0
+ObjectTemplate.relativePositionInUp CRD_NONE/0/0/0
+ObjectTemplate.relativePositionInRight CRD_NONE/0/0/0
+ObjectTemplate.positionalSpeedInDof CRD_NONE/-5/0/0
+ObjectTemplate.positionalSpeedInUp CRD_NONE/0/0/0
+ObjectTemplate.positionalSpeedInRight CRD_NONE/0/0/0
+ObjectTemplate.rotationalSpeedInDof CRD_NONE/1/0/0
+ObjectTemplate.rotationalSpeedInUp CRD_NONE/1/0/0
+ObjectTemplate.rotationalSpeedInRight CRD_NONE/1/0/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+ 
+rem *** Fx_rocketFumeBack_Flare ***
+ObjectTemplate.create SpriteParticle Fx_rocketFumeBack_Flare
+ObjectTemplate.timeToLive CRD_NONE/0.2/0/0
+ObjectTemplate.size CRD_NONE/0.5/0/0
+ObjectTemplate.gravityModifier CRD_NONE/0/0/0
+ObjectTemplate.drag CRD_NONE/5/0/0
+ObjectTemplate.sizeOverTime 0/0.50009|72/1.10401|100/0
+ObjectTemplate.gravityModifierOverTime 
+ObjectTemplate.dragOverTime 
+rem ObjectTemplate.texture e_muzs2_I
+ObjectTemplate.texture e_explani07
+ObjectTemplate.initRotation CRD_UNIFORM/1/180/1
+rem ObjectTemplate.useUVRotation 0
+ObjectTemplate.XYSizeRatio CRD_NONE/1/0/0
+rem ObjectTemplate.srcBlendMode BMOne
+ObjectTemplate.destBlendMode BMOne
+ObjectTemplate.rotationSpeed CRD_UNIFORM/1/180/1
+ObjectTemplate.XYSizeRatioOverTime 0/1|100/1
+ObjectTemplate.rotationSpeedOverTime 
+ObjectTemplate.colorRGBAOverTime 0/193/191/181/51|18/180/175/156/79|36/168/160/131/207|52/66/60/68/62|100/0/0/0/0
+ObjectTemplate.numAnimationFrames 16
+ObjectTemplate.initAnimationFrame CRD_NONE/8/0/0
+ObjectTemplate.animationSpeed CRD_NONE/90/0/0
+
+rem *** Em_rocketFumeBack_Glint ***
+ObjectTemplate.create Emitter Em_rocketFumeBack_Glint
+ObjectTemplate.template Fx_rocketFumeBack_Glint
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.startProbability 1
+ObjectTemplate.lodDistance 800
+ObjectTemplate.delay CRD_NONE/0/0/0
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_NONE/20/0/0
+ObjectTemplate.intensityOverTime 
+ObjectTemplate.relativePositionInDof CRD_NONE/-1/0/0
+
+rem *** Fx_rocketFumeBack_Glint ***
+ObjectTemplate.create SpriteParticle Fx_rocketFumeBack_Glint
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.size CRD_NONE/1/0/0
+ObjectTemplate.gravityModifier CRD_NONE/0/0/0
+ObjectTemplate.drag CRD_NONE/5/0/0
+ObjectTemplate.sizeOverTime 0/1|13/0.840007|100/0
+ObjectTemplate.gravityModifierOverTime 0/6.1e-005|100/6.1e-005
+ObjectTemplate.texture e_muz2_I
+ObjectTemplate.initRotation CRD_UNIFORM/1/180/1
+ObjectTemplate.XYSizeRatio CRD_NONE/1/0/0
+ObjectTemplate.srcBlendMode BMSourceAlpha
+ObjectTemplate.destBlendMode BMOne
+ObjectTemplate.rotationSpeed CRD_UNIFORM/1/180/1
+ObjectTemplate.rotationSpeedOverTime 0/5.87979|64/5.03995|100/6
+ObjectTemplate.colorRGBAOverTime 0/254/253/226/102|30/177/177/158/65|60/101/101/90/130|100/0/0/0/0
+
+rem *** Em_rocketFumeBack_Smoke ***
+ObjectTemplate.create Emitter Em_rocketFumeBack_Smoke
+ObjectTemplate.template Fx_rocketFumeBack_Smoke
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.startProbability 1
+ObjectTemplate.lodDistance 800
+ObjectTemplate.timeToLive CRD_NONE/0.2/0/0
+ObjectTemplate.intensity CRD_NONE/10/0/0
+ObjectTemplate.relativePositionInDof CRD_NONE/-2.2/0/0
+
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/-8/-3/0
+
+rem *** Fx_rocketFumeBack_Smoke ***
+ObjectTemplate.create SpriteParticle Fx_rocketFumeBack_Smoke
+ObjectTemplate.timeToLive CRD_UNIFORM/2/3/0
+ObjectTemplate.size CRD_UNIFORM/1/1.5/0
+ObjectTemplate.gravityModifier CRD_NONE/1/0/0
+ObjectTemplate.drag CRD_NONE/3/0/0
+ObjectTemplate.sizeOverTime 0/2|100/4
+ObjectTemplate.gravityModifierOverTime 0/0.199988|100/0.199988
+rem ObjectTemplate.texture e_muzs2_I
+ObjectTemplate.texture e_difus1
+ObjectTemplate.initRotation CRD_UNIFORM/1/180/0
+ObjectTemplate.XYSizeRatio CRD_NONE/1/0/0
+ObjectTemplate.srcBlendMode BMSourceAlpha
+rem ObjectTemplate.destBlendMode BMOne
+ObjectTemplate.destBlendMode BMInvSourceAlpha
+ObjectTemplate.rotationSpeed CRD_UNIFORM/0/10/0
+ObjectTemplate.rotationSpeedOverTime 0/2.04004|26/3.36|64/3.84002|100/6
+ObjectTemplate.colorRGBAOverTime 0/228/228/228/51|31/155/155/155/160|55/100/100/100/112|100/255/255/255/22
+
+rem *** Em_smoke_extraction_RPG_fp ***_fp
+ObjectTemplate.create Emitter Em_smoke_extraction_RPG_fp
+ObjectTemplate.template FX_smoke_extraction_RPG_fp
+rem ObjectTemplate.looping 1
+rem ObjectTemplate.delay CRD_NONE/1/0/0
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.timeToLive CRD_NONE/0.7/0/0
+ObjectTemplate.intensity CRD_UNIFORM/20/25/0
+ObjectTemplate.relativePositionInDof CRD_UNIFORM/0/0.1/1
+ObjectTemplate.relativePositionInRight CRD_UNIFORM/0.1/-0.1/0
+rem ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/-2/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/0.3/0/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+ObjectTemplate.addChild 1
+ObjectTemplate.showInFirstPerson 1
+
+
+rem *** FX_smoke_extraction_RPG_fp***
+ObjectTemplate.create SpriteParticle FX_smoke_extraction_RPG_fp
+ObjectTemplate.timeToLive CRD_UNIFORM/1/2/0
+ObjectTemplate.size CRD_UNIFORM/0.6/1/0
+ObjectTemplate.gravityModifier CRD_NONE/-0.2/0/0
+ObjectTemplate.drag CRD_NONE/0.2/0/0
+ObjectTemplate.sizeOverTime 0/0.039995|100/0.47
+rem ObjectTemplate.gravityModifierOverTime 0/0|100/0.990005
+ObjectTemplate.texture e_difus1
+ObjectTemplate.initRotation CRD_EXPONENTIAL/1/180/1
+rem ObjectTemplate.XYSizeRatio CRD_NORMAL/1.4/0/0
+ObjectTemplate.srcBlendMode BMSourceAlpha
+ObjectTemplate.destBlendMode BMInvSourceAlpha
+ObjectTemplate.rotationSpeed CRD_UNIFORM/15/75/1
+ObjectTemplate.rotationSpeedOverTime 0/0|100/1
+ObjectTemplate.colorRGBAOverTime 0/255/255/255/204|50/255/233/233/51|100/0/0/0/0
+
+rem *** Em_smoke_extraction_RPG_tp ***
+ObjectTemplate.create Emitter Em_smoke_extraction_RPG_tp
+ObjectTemplate.template FX_smoke_extraction_RPG_tp
+rem ObjectTemplate.looping 1
+rem ObjectTemplate.delay CRD_NONE/1/0/0
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.timeToLive CRD_NONE/1.5/0/0
+ObjectTemplate.intensity CRD_UNIFORM/20/25/0
+ObjectTemplate.relativePositionInDof CRD_UNIFORM/0/0.1/1
+ObjectTemplate.relativePositionInRight CRD_UNIFORM/0.1/-0.1/0
+rem ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/-2/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/1.5/0/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+ObjectTemplate.showInThirdPerson 1
+
+rem *** FX_smoke_extraction_RPG_tp***
+ObjectTemplate.create SpriteParticle FX_smoke_extraction_RPG_tp
+ObjectTemplate.timeToLive CRD_UNIFORM/1/2/0
+ObjectTemplate.gravityModifier CRD_NONE/-0.2/0/0
+ObjectTemplate.drag CRD_NONE/0.2/0/0
+ObjectTemplate.sizeOverTime 0/0.039995|100/0.47
+rem ObjectTemplate.gravityModifierOverTime 0/0|100/0.990005
+ObjectTemplate.texture e_difus1
+ObjectTemplate.initRotation CRD_EXPONENTIAL/1/180/1
+rem ObjectTemplate.XYSizeRatio CRD_NORMAL/1.4/0/0
+ObjectTemplate.srcBlendMode BMSourceAlpha
+ObjectTemplate.destBlendMode BMInvSourceAlpha
+ObjectTemplate.rotationSpeed CRD_UNIFORM/15/75/1
+ObjectTemplate.rotationSpeedOverTime 0/0|100/1
+ObjectTemplate.colorRGBAOverTime 0/255/255/255/204|50/255/233/233/51|100/0/0/0/0
+

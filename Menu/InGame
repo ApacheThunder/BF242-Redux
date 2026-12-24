@@ -1,0 +1,583 @@
+MemeFile 2.0dice::meme::NameNodedice::meme::StringDatadice::meme::BoolDatadice::meme::IntDatadice::meme::FloatDatadice::meme::BfLocaleNodedice::meme::BfLocaleDataLocale/LocaleLocale/Validdice::meme::TransformNode"dice::meme::BfAddSubNextEffectNodedice::meme::ActionListActiondice::meme::SetVariableActiondice::meme::EqualDatadice::meme::EffectNodedice::meme::VariableColorEffectdice::meme::PictureNode"dice::meme::CullVariableActionNodedice::meme::CullNodeCrossHair/ShowCrossHairSubmarine/ShowPeriscopedice::meme::NotDataCrossHair/ScopeIndexCrossHair/CrossHairTypeCrossHair/CrossHairReddice::meme::DivDataCrossHair/CrossHairGreenCrossHair/CrossHairBlueCrossHair/CrossHairAlphadice::meme::VariablePictureNodeCrossHair/CrossHairIcondice::meme::SplitNodedice::meme::BfCrosshairNodeCrossHair/RadiusCrossHair/Deviationdice::meme::BfColorDataCrossHair/ShowCenterPointdice::meme::NotEqualDataCrossHair/ScopeIconCrossHair/SniperSightdice::meme::ColorEffectCrossHair/SightIcon"dice::meme::BfMultiplyColorEffect2CrossHair/HitIndicationTimedice::meme::RotateEffectdice::meme::TranslateNodeSubmarine/DirectionAngledice::meme::MulData'Submarine/DepthHud/ShowSubmarineCockpitSubmarine/ShowDepthHudDirectionBar/ShowDirectionBar DirectionBar/DirectionBarYNormaldice::meme::SubDatadice::meme::TextNodedice::meme::StyleDirectionBar/DirectionBarYDirectionBar/OldDirectionBarYDirectionBar/DirectionBarXDirectionBar/OldDirectionBarX(dice::meme::RotateAroundCoordinateEffectDirectionBar/ArtPosAngleDirectionBar/ArtDofAngledice::meme::ActionNodedice::meme::AddDataAxisFlagIconAxisCtfFlagAlliedFlagIconAlliedCtfFlagShowParachuteShowRepairIconShowHealIconShowMineIconShowReloadIconShowFlagIcondice::meme::OrDataShowNonTakeableFlagIconShowMapdice::meme::ClipNodeMapPathSubmarine/DepthHud/FadeDepthHudSubmarine/DepthHud/Donedice::meme::AndDatadice::meme::TimeoutActionNode Submarine/DepthHud/DepthHudAlphadice::meme::CallFunctionActiondice::meme::FunctionSubmarine/ShowDepthHudDone"Submarine/DepthHud/FadeOutDepthHudCoordinates/ShowMapCoordinatesCoordinates/MapCoordinateStyle/InGameLatin11Kit/ShowKitChangeTeam/ShowChangeTeamdice::meme::BfLocaleStringDataStyle/InGameHeading*dice::meme::CullVariableAndEventActionNodeChangeTeam/NewTeamChangeTeam/ChangeTeamChangeTeam/AllowTeamChange!ChangeTeam/NrOfAllowedTeamChangesdice::meme::LessDatadice::meme::ButtonEventdice::meme::CenterAlignedStyleStyle/InGameCenter14dice::meme::BfSelectButtonNodeKit/SelectedKitKit/OnKitSelectdice::meme::RightAlignedStyleKit/IsAlivedice::meme::BfButtonNodeSuicide/Suicidedice::meme::CullEventActionNodeKit/OnSpawnButtonMouseOverdice::meme::TypeEventKit/CloseSpawnInterfaceKit/ScoreboardSpawnInterfaceKit/DoneSpawnInterfaceChat/ChatBoxSayAlldice::meme::BfEditNodeChat/ChatBoxdice::meme::ActionFunctionChat/SayAlldice::meme::BfEditDataChat/SayAllDatadice::meme::BfTextNodedice::meme::BfLeftOutlineStyleRadio/TextTypeChat/ChatBoxSayTeamChat/SayTeamChat/SayTeamDataWeapon/SelectingWeaponWeapon/WeaponSelectWeapon/Icon/WeaponIcon1Weapon/Icon/WeaponIcon2Weapon/Icon/WeaponIcon3Weapon/Icon/WeaponIcon4Weapon/NumberOfItemsdice::meme::LessEqualDataWeapon/Icon/WeaponIcon5Weapon/Icon/WeaponIcon6(dice::meme::BfVariableTimeoutActionNode2dice::meme::SplitActionWeapon/ActiveWeaponWeapon/CurrentWeaponTimeOutWeapon/WeaponTimeOutKit/ShowChangeKitSoldier/SoldierTypeKit/GameKitSoldier/ShowSoldierIconSoldier/SoldierIcon&dice::meme::BfVariablePictureFillNode2Soldier/SoldierHealthBarIcon Soldier/SoldierHealthBarFullIconSoldier/SoldierHitPointsSoldier/SoldierMaxHitPointsSoldier/SoldierBarSizeRecover/ShowRecover%dice::meme::BfVariablePictureFillNodeRecover/RecoverWeapon/ShowWeaponIconVehicle/ShowVehicleIconAmmo/AmmoTypedice::meme::BfTransformNode Ammo/SoldierAmmo/SoldierAmmoPosX Ammo/SoldierAmmo/SoldierAmmoPosYAmmo/SoldierAmmo/SoldierAmmoBar#Ammo/SoldierAmmo/SoldierAmmoBarFillAmmo/PrimaryAmmoAmmo/MaxPrimaryAmmo#Ammo/SoldierAmmo/SoldierAmmoBarSizeStyle/InGameAmmoRightStyleAmmo/PrimaryMagStyle/InGameMagCenterLatin Ammo/SoldierAmmo/SoldierAmmoIcon"Ammo/SoldierAmmo/SoldierAmmoHasMagOverheat/OverHeatVehicle/VehicleHitPointsVehicle/VehicleMaxHitPoints!dice::meme::BfVariablePictureNodeVehicle/VehicleIconVehicle/RedrawVehicleIconVehicle/VehiclePos/VehiclePosX1Vehicle/VehiclePos/VehiclePosY1!dice::meme::BfOccupiedVehicleNode!dice::meme::BfOccupiedVehicleDataOccupied/OccupiedDataVehicle/VehiclePos/VehiclePosX2Vehicle/VehiclePos/VehiclePosY2Vehicle/VehiclePos/VehiclePosX3Vehicle/VehiclePos/VehiclePosY3Vehicle/VehiclePos/VehiclePosX4Vehicle/VehiclePos/VehiclePosY4Vehicle/VehiclePos/VehiclePosX5Vehicle/VehiclePos/VehiclePosY5Vehicle/VehiclePos/VehiclePosX6Vehicle/VehiclePos/VehiclePosY6Ammo/NumberOfWeaponIconsAmmo/RedrawPrimaryAmmoAmmo/PrimaryAmmoBarAmmo/PrimaryAmmoTextAmmo/ReloadTimeAmmo/SecondaryAmmoBarAmmo/SecondaryAmmoAmmo/MaxSecondaryAmmoAmmo/SecondaryAmmoTextAmmo/ReloadTimeSecondaryVehicle/ShowTurretIconIconLookRotationVehicle/ShowVehiclePlayers*Vehicle/VehiclePlayers/VehiclePlayersText1Style/InGameVehiclePlayerStyle*Vehicle/VehiclePlayers/VehiclePlayersText2*Vehicle/VehiclePlayers/VehiclePlayersText3*Vehicle/VehiclePlayers/VehiclePlayersText4*Vehicle/VehiclePlayers/VehiclePlayersText5*Vehicle/VehiclePlayers/VehiclePlayersText6,Vehicle/VehiclePlayers/VehiclePlayersTimeOut
+ShowTicketAlliedTicketFlagAlliedTicketTicket/AlliedTicketBlinkTicket/ShowAlliedTicketBlink dice::meme::ToggleVariableActionAxisTicketFlag
+AxisTicketTicket/AxisTicketBlinkTicket/ShowAxisTicketBlinkTime/ShowTime	Time/TimeControlPoint/ShowControlPointsRadio/NumberOfControlPointsControlPoint/ControlPoint1ControlPoint/ControlPoint2ControlPoint/ControlPoint3ControlPoint/ControlPoint4ControlPoint/ControlPoint5ControlPoint/ControlPoint6ControlPoint/ControlPoint7MedicNeededEngineerNeededCameraPlacedTimerStyle/InGameRightLatin11TextMessage/RedTextMessage/GreenTextMessage/Bluedice::meme::WstringData	TimerTextStyle/InGame8Camera/CameraTimerCamera/CameraTimerTextShowSpawnTextShowLostSpawnPoint	SpawnTextdice::meme::BfStyle2Style/TextMessageStyle8'dice::meme::BfVariableTimeoutActionNodeOutside/Color/RedOutside/Color/GreenOutside/Color/BlueHitFromDir/HitFromDirHitFromDir/HitFromDirAlphaChat/ShowIngameChatdice::meme::BfNewListBoxNodedice::meme::BfListBoxDataChat/ChatMessagesdice::meme::BfTransformNodeSizeChat/Divider/TopRowHeightChat/Divider/TopRowYChat/Divider/MiddleRowHeightChat/Divider/MiddleRowYChat/Divider/BottomRowHeightChat/Divider/BottomRowYServerMessage/ShowServerMessage	Color/RedColor/Green
+Color/BlueServerMessage/ServerMessage"ServerMessage/TimeOutServerMessageKillMessage/ShowKillMessageKillMessage/KillMessagedice::meme::BfOutlineStyledice::meme::SetStringActionSubmarine/ShowSubmarineSubmarine/WaterDepthSubmarine/MaximumDepthSubmarine/DepthSubmarine/MaxDepthdice::meme::BfScrollPictureNodeSubmarine/PeriscopeDepthSubmarine/WantedDepthSubmarine/OxygenOutside/OutsideTimeOutside/OutsideText
+RadioLayerToolTip/Text/AlphaToolTip/Text/ShowToolTipTextToolTip/Text/FadeToolTipTextToolTip/Text/ToolTipStateToolTip/Text/ToolTipStateChangeToolTip/ShowToolTipToolTip/SmallToolTipToolTip/ToolTipHeadingToolTip/ToolTipKeyStringdice::meme::BfStyleToolTip/Key/ToolTipKey0ToolTip/Key/ToolTipKeyText0ToolTip/Key/ToolTipKey1ToolTip/Key/ToolTipKeyText1ToolTip/Key/ToolTipKey2ToolTip/Key/ToolTipKeyText2ToolTip/Key/ToolTipKey3ToolTip/Key/ToolTipKeyText3ToolTip/Key/ToolTipKey4ToolTip/Key/ToolTipKeyText4ToolTip/Key/ToolTipKey5ToolTip/Key/ToolTipKeyText5ToolTip/Key/ToolTipKey6ToolTip/Key/ToolTipKeyText6ToolTip/ToolTipFooterToolTip/Key/ToolTipKey7ToolTip/Key/ToolTipKeyText7ToolTip/Key/ToolTipKey8ToolTip/Key/ToolTipKeyText8ToolTip/Key/ToolTipKey9ToolTip/Key/ToolTipKeyText9ToolTip/ToolTipIndexPause/ShowPauseMessageToolTip/ToolTipTimeToolTip/MaxToolTipTimeChaseCamera/ShowChaseCamera!ChaseCamera/ChaseCameraPlayerNameChaseCamera/ChaseCameraToggleStatusMessage/ShowStatusMessage'DisconnectMessage/ShowDisconnectMessageStatusMessage/StatusMessageScoreboard/SpawnScoreBoardScoreboard/GameStatusEndGameKit/DoneSpawnScoreboardScoreboard/FromSpawnScoreboard!Scoreboard/GameStatusSinglePlayerScoreboard/RemoteAdminScoreboard/Kickdice::meme::VariableEffectNodedice::meme::AlphaFadeEffectScoreboard/BanScoreboard/EnableVoteKickTeamScoreboard/VoteKickTeamScoreboard/EnableVoteKickScoreboard/VoteKickScoreboard/EnableRemBuddyScoreboard/DropBuddyScoreboard/EnableAddBuddyScoreboard/AddBuddyKit/MapVotingInterfaceStyle/InGame18Scoreboard/AxisRoundWonStyle/InGameRight18Scoreboard/ShowScrollBarAxisScoreboard/ScrollUpAxisScoreboard/AxisScoreboardListScoreboard/PlayerSelectAxisScoreboard/ScrollDownAxisScoreboard/AxisPlayerTotalScoreboard/AxisScoreTotalScoreboard/AxisKillsTotalScoreboard/AxisDeathsTotalScoreboard/AxisPingTotalScoreboard/AlliedRoundWonScoreboard/ShowScrollBarAlliedScoreboard/ScrollUpAlliedScoreboard/AlliedScoreboardListScoreboard/PlayerSelectAlliedScoreboard/ScrollDownAlliedScoreboard/AlliedPlayerTotalScoreboard/AlliedScoreTotalScoreboard/AlliedKillsTotalScoreboard/AlliedDeathsTotalScoreboard/AlliedPingTotalScoreboard/ServerNameStyle/InGameCenter8Scoreboard/ServerIpScoreboard/MapNameScoreboard/KickVoteActiveScoreboardMapVote/MapVoteActive"ScoreboardMapVote/ShowMapScrollbar!ScoreboardMapVote/ScrollUpMapVoteScoreboardMapVote/MapList22ScoreboardMapVote/SelectMap#ScoreboardMapVote/ScrollDownMapVote"ScoreboardMapVote/MapVoteActiveMsgKit/DoneMapVoteInterface"ScoreboardMapVote/FromSpawnMapVoteScoreboardMapVote/VoteMap Scoreboard/ShowVoteMessageIngameScoreboard/VoteMessageIngameLoading/ShowLoadingTextPause/PauseStatusMessageStyle/InGame11Loading/ShowLoadingBlink#DisconnectMessage/DisconnectMessageKit/Strings/KitName6Kit/Strings/KitName7Kit/Strings/KitName5Kit/Icons/KitIcon5Kit/Strings/KitName4Kit/Icons/KitIcon4Kit/Strings/KitName3Kit/Icons/KitIcon3Kit/Strings/KitName2Kit/Icons/KitIcon2Kit/Strings/KitName1Kit/Icons/KitIcon1Style/InGameLeft8ChangeTeam/AxisTeamFlagChangeTeam/AlliedTeamFlagAmmo/PrimaryAmmoIconWeapon/Icon/WeaponIcon7Weapon/Icon/WeaponIcon8  Â'    Ã'     ¶    
+    
+ å     S   
+ 6   
+ °   
+    
+ v        
+ Ö     Î	    :	   
+ ®   
+ ºÁ    
+ e‰    
+ J€    
+ öŒ    
+ ê¬    
+ ´ª    
+ O¢    
+ °    
+ ‡ù    
+ Õö    
+ =ö    
+ è    
+ Oç    
+ yã    
+ ä    
+ yà    
+ œÜ    
+ É    
+ —Å      z    
+ t    
+ ¡r    
+ ºq      Ωj    
+ œh      øh    
+ 6E    
+ íC    
+ B    
+ Ö    
+ ﬁ    
+ ≥    
+ ã    
+ ˘    
+ ∂    
+              D  aC   Bñ     }    
+ ´    
+ e    
+ «     
+          ®¡       B  ÄBß      w     û        $Ingame/ReloadTimebar_empty_32x64.tga#Ingame/Rocketpackbar_full_32x64.tga   ü     ?        Ä?*              ù                        ¿A   A  ﬁB   AÜ     ó        !   ò     Ingame/Bars/empty.tga/   ô  #   Ingame/Bars/longHealthSprintBar.tga   ö    †@   õ     A   ú  n         Ä?  !C  B.    
+ ∆     
+ t     
+          ¿A  A  ﬁB   AT      4             #Ingame/Bars/longHealthSprintBar.tga     ) ÕÃÃ>º  >Ø¥¥>   ?  Ä@  Ä@  ÄA  ÄA:             )Ingame/Bars/abilitybar_smallMedicIcon.tga  †@  PA  C  ¿@P      0             Ingame/Bars/healthContainer.tga     ) √”S?Ã“R?ß≥3?  Ä?  p√  Ä?  »C  B∫      ô      p     
+          »C  »¡  ÄB  ÄBP             0   ñ  $   Soldier/Icon_us_soldier_standing.tga               Ingame/Bars/healthBackground.tga      	   °           	   ï            õC  C  uC  pB+          Ò     
+ ú      \     6        2   ë˜    W A R N I N G !   D I S C O N N E C T     ˇ Trebuchet MS8.dif8           F?    ¸ˇ@?     l>        Ä?  †¿  @¿  ÄC   B=             ,Ingame/text-mess/textmessBG_2line_256x32.tga      	   ç          	   O            õC  ÄC  pC  †Az     a    
+      Ã     6 g     S J      1     
+          uC  ÄA   @   @              	   ê               ﬂ 	   ê     @B     ^      	   	  	   	            INFO_MESSAGE_LOADING   è7 Trebuchet MS11.dif8           F?    ¸ˇ@?     l>        Ä?  †¿   ¿  ÄC   B=             ,Ingame/text-mess/textmessBG_1line_256x32.tga	   ç            õC  ~C  pC  †A     ˜      ÷     
+ Å      A     6           é˜    P A U S E    h g Trebuchet MS14.dif8           F?    ¸ˇ@?     l>        Ä?  †¿      ÄC   B=             ,Ingame/text-mess/textmessBG_1line_256x32.tga      	   ç          	   H            D  `C  îC  ‹B     ˙      ÷       Æ     
+          ¿@  ¿@  ÇC  îBé     N Ü      f     6        <   å 0   Vote for map "berlin012345678902" (TDM, bf1942)?   }g Trebuchet MS8.dif     )   Ä?  Ä?  Ä?fff?                             ToolTip/tooltip_256x128.tga	   ã               p¡  HD  HDè     v    
+          C  B   D   DV     2    
+ í
+    
+ ‡    
+ &    
+ ,    
+ A    
+          B  õC   C   C!    n Ã     
+              A  ‰B  †A¨     6 M     
+           @  Ä?  ‘B  ∏A-     p             U    q V      r  	   A     ^      	   	  	   	           SCOREBOARD_VOTE_MAP     g standard6.difMenu/knapp3_N.tgaMenu/knapp3_MO.tga            U    äV          ⁄B  »A  zC  õC   C   C”    n z    
+              A  ‰B  †AZ      M     
+           @  Ä?  ‘B  ∏A-     p             U    q V      r  	         Ñ      c     6        =     ^      	   	  	   	           SCOREBOARD_LOCK     g standard6.dif      	   â          y      `     6        :     ^      	   	  	   	           RESPAWN_DONE     g standard6.dif	   â          Menu/knappExt_N.tgaMenu/knappExt_MO.tga            U    àV          ⁄B  »A  pB  àC   D   B‚      ∏       ê     
+          ‡@   A  ≤C  ¿Ap     N h      H     6           á    No map vote active   }g Trebuchet MS8.dif     )   Ä?  Ä?  Ä?fff?                             !Voting/kick_mapmessage_250x30.tga  †@  †A  ÙC  C¢    
+ Ê    
+ Ñ    ‹     
+                                C  fC  ÄA   A§      ã     n        'Menu/buttons/menu_scrollpilner_16x8.tga*Menu/buttons/menu_scrollpilner_mc_16x8.tga            U    ÜV          ÄA   A	   Ç             Ñ	                     standard6 - Latin.dif                   U    ÖV             êA                   ¿@  ÷B  æC  B          @>Á˚	?           C  ¿A   A  OCJ      1                         )             ÕÃL?	   Ç           C  `A  ÄA   A§      ã     n        'Menu/buttons/menu_scrollpilupp_16x8.tga*Menu/buttons/menu_scrollpilupp_mc_16x8.tga            U    ÉV          ÄA   A	   Ç           Ä@  ÿA   D   Bö    
+ Q    
+     
+ r    
+ ◊    
+ @    
+ §     
+          ŒC  Ä@  »B  †AÑ      d     6        >     ^      	   	  	   	           MAPVOTE_NUMVOTES     7 standard6.dif     )               Ä?  ñC  Ä@  »B  †AÑ      d     6        >     ^      	   	  	   	           MAPVOTE_GAMEMODE     7 standard6.dif     )               Ä?  HC  Ä@  »B  †A      _     6        9     ^      	   	  	   	           MAPVOTE_MOD     7 standard6.dif     )               Ä?  lB  Ä@  »B  †AÉ      c     6        =     ^      	   	  	   	           MAPVOTE_MAPNAME     7 standard6.dif     )               Ä?  †A  Ä@  »B  †A~      ^     6        8     ^      	   	  	   	        
+   MAPVOTE_ID     7 standard6.dif     )               Ä?  Ä?  Ä? ÄÓC  ÄA1                         ) ¸ˇ?T ¸>¯ˇô>  Ä?         ÄÔC  êA1                         )               Ä?  pA   ¿  »C  †Aà      h     6        =     ^      	   	  	   	           MAPVOTE_HEADING   d7 Trebuchet MS18.dif     )               Ä?Voting/map_vote_497x350.tga	   Å               p¡  HD  HD|-     c-    
+ w    
+ @    
+     
+ C    
+           A ÄD  ÄD   B#          ·      π       ë     
+          Ä@   A  ˛C  †Aq     N i      I     6           Ä    No kick vote active   }g Trebuchet MS8.dif     )   Ä?  Ä?  Ä?fff?                             Voting/kick_mapmessage_long.tga      	   U                	   R           ÄD @D   D  ÄB¨    
+              ÄA  †A  †Aå    
+ I    
+ —      ±     
+ X     
+          æB      C  †A8     6               Gazala     l standard6.dif   A      »B  †AA     6           ~    123.123.123.123     7 standard6.dif     )   Ä?  Ä?  Ä?fff?      Ä¡  ÄC  †A`      @     6           | 
+   -= Test =-   }g Trebuchet MS8.dif     )             fff?      p¡  ÄC   B+             ingame_serverIP_256x32.tga ÄÃC  pB   D   D!     ˚    
+ W    
+ ‡
+    
+ û    
+ ¸    
+ ¬    
+              ‹C  ˇC  †A¢    
+ P    
+ ˛     
+ ¨     
+ Z     
+         ÄÑC   @  A  †A:     6           {          l standard6 - Latin.dif  iC   @  A  †A:     6           z         l standard6 - Latin.dif  BC   @  A  †A:     6           y          l standard6 - Latin.dif  C   @  A  †A:     6           x         l standard6 - Latin.dif  ‹B   @  *C  †A:     6           w          7 standard6 - Latin.dif  Ä@  “C  æC   B"    
+ Ÿ    
+ ê    
+ Ó    
+ O    
+ ˝     
+ ´     
+ Y     
+          åC  Ä?  ÄA  ÄA9             (Menu/serverinfo/menu_icon_ping_16x16.tga  uC  Ä?  ÄA  ÄA:             )Menu/serverinfo/menu_icon_death_16x16.tga  RC  Ä?  ÄA  ÄA:             )Menu/serverinfo/menu_icon_kills_16x16.tga  /C  Ä?  ÄA  ÄA:             )Menu/serverinfo/menu_icon_score_16x16.tga  åB  Ä@  »B  †Aá      g     6        A     ^      	   	  	   	           COL_HEADING_PLAYERS     7 standard6.dif     )               Ä?  †A  Ä@  »B  †Aä      j     6        D     ^      	   	  	   	  "         COL_HEADING_TEAM_TOTAL     7 standard6.dif     )               Ä?  Ä?  Ä?  πC  ÄA1                         ) ¸ˇ?T ¸>¯ˇô>  Ä?         ÄπC  êA1                         )               Ä?  †¿  †A Ä√C  “Cä    
+ Œ    
+ l    ƒ     
+         ÄøC Ä√C  ÄA   A§      ã     n        'Menu/buttons/menu_scrollpilner_16x8.tga*Menu/buttons/menu_scrollpilner_mc_16x8.tga            U    vV          ÄA   A	   r             t	                     standard6 - Latin.dif                   U    uV             êA                   ¿@  ÷B  æC  B          @>Á˚	?          ÄøC  ¿A   A  ∫CJ      1                         )             ÕÃL?	   r          ÄøC  ÄA  ÄA   A§      ã     n        'Menu/buttons/menu_scrollpilupp_16x8.tga*Menu/buttons/menu_scrollpilupp_mc_16x8.tga            U    sV          ÄA   A	   r           Ä@  ÿA  æC   B*    
+ ·    
+ ò    
+ ı    
+ £    
+ Q    
+ ˇ     
+ Æ     
+ _     
+          ØC   @  ÄA  ÄA?                €     flag_ticket_ger.tga                õC  Ä?  ÄA  ÄA7             &Menu/serverinfo/menu_icon_ID_16x16.tga  åC  Ä?  ÄA  ÄA9             (Menu/serverinfo/menu_icon_ping_16x16.tga  uC  Ä?  ÄA  ÄA:             )Menu/serverinfo/menu_icon_death_16x16.tga  RC  Ä?  ÄA  ÄA:             )Menu/serverinfo/menu_icon_kills_16x16.tga  /C  Ä?  ÄA  ÄA:             )Menu/serverinfo/menu_icon_score_16x16.tga  »A  Ä@  »B  †Aã      k     6        E     ^      	   	  	   	  #         COL_HEADING_PLAYER_NAME     7 standard6.dif     )               Ä?  Ä?  Ä?  πC  ÄA1                         ) ¸ˇ?T ¸>¯ˇô>  Ä?         ÄπC  êA1                         )               Ä?  \C   ¿  C  †A_      ?     6           q '  #   fl Trebuchet MS18 - Latin.dif     )               Ä?   A   ¿  C  †Aå      l     6        A     ^      	   	  	   	     †    RESPAWN_ALLIED_TEAM   d7 Trebuchet MS18.dif     )               Ä?Voting/scoreboard_512x470.tga   A  pB   D   D     ˘    
+ W    
+ ‡
+    
+ û    
+ ¸    
+ ¬    
+              ‹C  ˇC  †A¢    
+ P    
+ ˛     
+ ¨     
+ Z     
+         ÄÑC   @  A  †A:     6           p         l standard6 - Latin.dif  iC   @  A  †A:     6           o         l standard6 - Latin.dif  BC   @  A  †A:     6           n 
+        l standard6 - Latin.dif  C   @  A  †A:     6           m d        l standard6 - Latin.dif  ‹B   @  *C  †A:     6           l          7 standard6 - Latin.dif  Ä@  “C  æC   B"    
+ Ÿ    
+ ê    
+ Ó    
+ O    
+ ˝     
+ ´     
+ Y     
+          åC  Ä?  ÄA  ÄA9             (Menu/serverinfo/menu_icon_ping_16x16.tga  RC  Ä?  ÄA  ÄA:             )Menu/serverinfo/menu_icon_kills_16x16.tga  uC  Ä?  ÄA  ÄA:             )Menu/serverinfo/menu_icon_death_16x16.tga  /C  Ä?  ÄA  ÄA:             )Menu/serverinfo/menu_icon_score_16x16.tga  åB  Ä@  »B  †Aá      g     6        A     ^      	   	  	   	           COL_HEADING_PLAYERS     7 standard6.dif     )               Ä?  †A  Ä@  »B  †Aä      j     6        D     ^      	   	  	   	  "         COL_HEADING_TEAM_TOTAL     7 standard6.dif     )               Ä?  Ä?  Ä?  πC  ÄA1                         ) ¸ˇ?T ¸>¯ˇô>  Ä?         ÄπC  êA1                         )               Ä?  †¿  †A Ä√C  “Cä    
+ Œ    
+ l    ƒ     
+         ÄøC Ä√C  ÄA   A§      ã     n        'Menu/buttons/menu_scrollpilner_16x8.tga*Menu/buttons/menu_scrollpilner_mc_16x8.tga            U    kV          ÄA   A	   g             i	                     standard6 - Latin.dif                   U    jV             êA                   ¿@  ÷B  æC  B          @>Á˚	?          ÄøC  ¿A   A  ∫CJ      1                         )             ÕÃL?	   g          ÄøC  ÄA  ÄA   A§      ã     n        'Menu/buttons/menu_scrollpilupp_16x8.tga*Menu/buttons/menu_scrollpilupp_mc_16x8.tga            U    hV          ÄA   A	   g           Ä@  ÿA  æC   B*    
+ ·    
+ ò    
+ ı    
+ £    
+ Q    
+ ˇ     
+ Æ     
+ _     
+          ØC   @  ÄA  ÄA?                ‡     flag_ticket_ger.tga                õC  Ä?  ÄA  ÄA7             &Menu/serverinfo/menu_icon_ID_16x16.tga  åC  Ä?  ÄA  ÄA9             (Menu/serverinfo/menu_icon_ping_16x16.tga  uC  Ä?  ÄA  ÄA:             )Menu/serverinfo/menu_icon_death_16x16.tga  RC  Ä?  ÄA  ÄA:             )Menu/serverinfo/menu_icon_kills_16x16.tga  /C  Ä?  ÄA  ÄA:             )Menu/serverinfo/menu_icon_score_16x16.tga  »A  Ä@  »B  †Aã      k     6        E     ^      	   	  	   	  #         COL_HEADING_PLAYER_NAME     7 standard6.dif     )               Ä?  Ä?  Ä?  πC  ÄA1                         ) ¸ˇ?T ¸>¯ˇô>  Ä?         ÄπC  êA1                         )               Ä?  \C   ¿  C  †A_      ?     6           e '  #   fl Trebuchet MS18 - Latin.dif     )               Ä?   A   ¿  C  †Aä      j     6        ?     ^      	   	  	   	     ü    RESPAWN_AXIS_TEAM   d7 Trebuchet MS18.dif     )               Ä?Voting/scoreboard_512x470.tga   A  D  ÄD  ÄB‘     ≥     Ç    
+ ó     v    
+      
+ ‘
+    
+ j    
+ 
+    
+ ®    
+ H    
+          ˇC   A   C   C(    n ”     
+              A  ‰B  †A≥     6 M     
+           @  Ä?  ‘B  ∏A-     p             U    q V      r  	   H     ^      	   	  	   	  &         SCOREBOARD_BRINGUP_MAPVOTE     g standard6.difMenu/knapp3_N.tgaMenu/knapp3_MO.tga            U    cV          ⁄B  »A  †A   A   C   CH           ‰      ƒ     n à     
+              A  ‰B  †Ah     6        B     ^      	   	  	   	            SCOREBOARD_ADD_BUDDY     g standard6.difMenu/knapp3_N.tgaMenu/knapp3_N.tga         ⁄B  »A     )   Ä?  Ä?  Ä?   ?      	   a         ;     "    n Õ     
+              A  ‰B  †A≠     6 M     
+           @  Ä?  ‘B  ∏A-     p             U    q V      r  	   B     ^      	   	  	   	            SCOREBOARD_ADD_BUDDY     g standard6.difMenu/knapp3_N.tgaMenu/knapp3_MO.tga            U    bV          ⁄B  »A	   a           C   A   C   CJ           Â      ≈     n â     
+              A  ‰B  †Ai     6        C     ^      	   	  	   	  !         SCOREBOARD_DROP_BUDDY     g standard6.difMenu/knapp3_N.tgaMenu/knapp3_N.tga         ⁄B  »A     )   Ä?  Ä?  Ä?   ?      	   _         <     #    n Œ     
+              A  ‰B  †AÆ     6 M     
+           @  Ä?  ‘B  ∏A-     p             U    q V      r  	   C     ^      	   	  	   	  !         SCOREBOARD_DROP_BUDDY     g standard6.difMenu/knapp3_N.tgaMenu/knapp3_MO.tga            U    `V          ⁄B  »A	   _           áC   A   C   CH           ‰      ƒ     n à     
+              A  ‰B  †Ah     6        B     ^      	   	  	   	            SCOREBOARD_VOTE_KICK     g standard6.difMenu/knapp3_N.tgaMenu/knapp3_N.tga         ⁄B  »A     )   Ä?  Ä?  Ä?   ?      	   ]         ;     "    n Õ     
+              A  ‰B  †A≠     6 M     
+           @  Ä?  ‘B  ∏A-     p             U    q V      r  	   B     ^      	   	  	   	            SCOREBOARD_VOTE_KICK     g standard6.difMenu/knapp3_N.tgaMenu/knapp3_MO.tga            U    ^V          ⁄B  »A	   ]           √C   A   C   CR      
+     È      …     n ç     
+              A  ‰B  †Am     6        G     ^      	   	  	   	  %         SCOREBOARD_VOTE_KICK_TEAM     g standard6.difMenu/knapp3_N.tgaMenu/knapp3_N.tga         ⁄B  »A     )   Ä?  Ä?  Ä?   ?      	   [         @     '    n “     
+              A  ‰B  †A≤     6 M     
+           @  Ä?  ‘B  ∏A-     p             U    q V      r  	   G     ^      	   	  	   	  %         SCOREBOARD_VOTE_KICK_TEAM     g standard6.difMenu/knapp3_N.tgaMenu/knapp3_MO.tga            U    \V          ⁄B  »A	   [           †A   A       Cﬁ      Œ      ≠     Xë     n U     
+              A  ‰B  †A5     6                 Ban     g standard6.difMenu/knapp3_N.tgaMenu/knapp3_N.tga         ⁄B  »A     Y                	   V               Ô     n ö     
+              A  ‰B  †Az     6 M     
+           @  Ä?  ‘B  ∏A-     p             U    q V      r  	            Ban     g standard6.difMenu/knapp3_N.tgaMenu/knapp3_MO.tga            U    ZV          ⁄B  »A	   V            †A  B       Cî      œ      Æ     Xí     n V     
+              A  ‰B  †A6     6                 Kick     g standard6.difMenu/knapp3_N.tgaMenu/knapp3_N.tga         ⁄B  »A     Y                	   V          Ω     §    n O    
+              A  ‰B  †A/    6       M     
+           @  Ä?  ‘B  ∏A-     p             U    q V      r  	   ¨       )                   	   m           {      b     6        <     ^      	   	  	   	           RESPAWN_RESUME     g standard6.dif	   m                    Kick     g standard6.difMenu/knapp3_N.tgaMenu/knapp3_MO.tga            U    WV          ⁄B  »A	   V                	   U           Ä"D   A   C   C”    n z    
+              A  ‰B  †AZ      M     
+           @  Ä?  ‘B  ∏A-     p             U    q V      r  	         Ñ      c     6        =     ^      	   	  	   	           SCOREBOARD_LOCK     g standard6.dif      	   T          y      `     6        :     ^      	   	  	   	           RESPAWN_DONE     g standard6.dif	   T          Menu/knappExt_N.tgaMenu/knappExt_MO.tga            U    SV          ⁄B  »A(Voting/scoreboard_buttonframe_780x64.tga      	   R          	   Q            õC  àB  pC   Ba     H     '    
+ “      í     6        h   P˜ .   A D D I T I O N A L   P L A Y E R S   N E E D E D   U N T I L   G A M E   S T A R T S :   2     ˇ Trebuchet MS8.dif8         Ù    X?   ı   _?   ˆ   G?        Ä?  †¿  @¿  ÄC   B=             ,Ingame/text-mess/textmessBG_2line_256x32.tga      	   O          	   N            åC  ˇC  pC   Bå     s    
+      ﬁ     6 é     
+              `A  uC  †An     6        D   M˜    C :   T O   T O G G L E   B E T W E E N   P L A Y E R S     ˇ Trebuchet MS8.dif.   L˜    C a n n o n F o d d e r   [ 8 2 ]     ˇ Trebuchet MS8.dif8           F?    ¸ˇ@?     l>        Ä?  †¿   ¿  ÄC   B=             ,Ingame/text-mess/textmessBG_2line_256x32.tga	   K                †A  †A  †Aq#      „            s      R     ç        *            	   -  	                 I        J   pB      	   H          O      π     â    
+ M    
+     
+ ’     
+ ô      Ä     
+ D     
+          A  †A  ÄA  ÄA$             ToolTip/6_16x16.tga  HB  C  ÄA  ÄA$             ToolTip/5_16x16.tga	                 »B  C  ÄA  ÄA$             ToolTip/4_16x16.tga ¿-D  ıC  ÄA  ÄA$             ToolTip/3_16x16.tga  /D  kC  ÄA  ÄA$             ToolTip/2_16x16.tga Ä"D  C  ÄA  ÄA$             ToolTip/1_16x16.tga          G                     é      Ë     «    
+ á    
+          C  B  †A  †Ag    
+ ü     
+             ÄŒC  ÄC   B      V     
+          †@  †@  fC  †A6     6           @˜        _ 7 Trebuchet MS8.dif ToolTip/tooltip_Small_256x32.tga      [C  ÄC  ÄC∞     â    
+              †@  \C  †Bi    
+      
+ ∂    
+ \    
+ Ú    
+ ®    
+ >    
+ Ù    
+ ä    
+ @    
+ ÷    
+ å    
+ "    
+ ÿ    
+ n    
+ $    
+ ∫    
+ p    
+     
+ º     
+ R     
+          ¥B  ÿB  C  †A2     6           F˜          7 standard6.dif  †@  ÿB  \C  †AR      2     6           E˜          7 standard6.dif     ) D˙-?ã˝5?Ù˝?  Ä?  ¥B  ¿B  C  †A2     6           D˜          7 standard6.dif  †@  ¿B  \C  †AR      2     6           C˜          7 standard6.dif     ) D˙-?ã˝5?Ù˝?  Ä?  ¥B  ®B  C  †A2     6           B˜          7 standard6.dif  †@  ®B  \C  †AR      2     6           A˜          7 standard6.dif     ) D˙-?ã˝5?Ù˝?  Ä?  ¥B  êB  C  †A2     6           ?˜          7 standard6.dif  †@  êB  \C  †AR      2     6           >˜          7 standard6.dif     ) D˙-?ã˝5?Ù˝?  Ä?  ¥B  pB  C  †A2     6           =˜          7 standard6.dif  †@  pB  \C  †AR      2     6           <˜          7 standard6.dif     ) D˙-?ã˝5?Ù˝?  Ä?  ¥B  @B  C  †A2     6           ;˜          7 standard6.dif  †@  @B  \C  †AR      2     6           :˜          7 standard6.dif     ) D˙-?ã˝5?Ù˝?  Ä?  ¥B  B  C  †A2     6           9˜          7 standard6.dif  †@  B  \C  †AR      2     6           8˜          7 standard6.dif     ) D˙-?ã˝5?Ù˝?  Ä?  ¥B  ¿A  C  †A2     6           7˜          7 standard6.dif  †@  ¿A  \C  †AR      2     6           6˜          7 standard6.dif     ) D˙-?ã˝5?Ù˝?  Ä?  ¥B  @A  C  †A2     6           5˜          7 standard6.dif  †@  @A  \C  †AR      2     6           4˜          7 standard6.dif     ) D˙-?ã˝5?Ù˝?  Ä?  ¥B      C  †AB     6           3˜    S T A N D I N G      7 standard6.dif  †@      \C  †AR      2     6           2˜          7 standard6.dif     ) D˙-?ã˝5?Ù˝?  Ä?  †B  @¿  Ä?  <C1                         )                ?ToolTip/tooltip_XL_256x256.tga  uC  ÅC  ÄC  ·C(    
+ ë    
+              »A  ÄC  ÄCq     J    
+          †@  †@  \C  4C*    6          0˜ ¸  1 )   T h i s   i s   t h e   M I N I M A P .     I t   s h o w s   t h e   p o s t i o n s   o f   b o t h   u n a t t e n d e d   v e h i c l e s   ( g r e y )   a s   w e l l   a s   a l l   o f   y o u r   t e a m m a t e s   ( b l u e / r e d ) .     P r e s s   N   t o   c y c l e   t h r o u g h   i t s   z o o m .     P r e s s   M   t o   b r i n g   i t   u p   a   f u l l - s c r e e n   v e r s i o n .     2 )   T h i s   a r e a   d i s p l a y s   i c o n s   f o r   a   n u m b e r   o f   d i f f e r e n t   o b j e c t s   i n c l u d i n g   C o n t r o l   P o i n t s ,   A m m o   s o u r c e s ,   a n d   M e d i c a l   l o c k e r s .   I f   y o u   s e e   t h e   i c o n   y o u   a r e   c l o s e   e n o u g h   t o   b e n e f i t   f r o m   t h a t   o b j e c t .     3 )   T h i s   s h o w s   h o w   m a n y   c l i p s   y o u   h a v e   a n d   t h e   n u m b e r   o f   b u l l e t s   i n   t h e   l o a d e d   c l i p .   F i n d   a n   A M M O   s o u r c e   t o   s t o c k   u p   o n   c l i p s .   4 )   T h i s   i c o n   s h o w s   i f   y o u   a r e   s t a n d i n g ,   c r o u c h i n g   o r   p r o n e .   5 )   T h i s   i s   y o u r   c u r r e n t   h e a l t h .     C a l l   a   m e d i c   o r   f i n d   a   M e d i c a l   L o c k e r   t o   h e a l   y o u r s e l f .     6 )     T h i s   i s   y o u r   c o m m u n i c a t i o n   i n t e r f a c e .   U s e   i t   t o   c o o r d i n a t e   w i t h   y o u r   t e a m m a t e s .      1standard6.difToolTip/tooltip_XL_256x256.tga          ÄC   B      V     
+          †@  †@  fC  †A6     6           /˜        _ 7 Trebuchet MS8.dif ToolTip/tooltip_Small_256x32.tga      	   .          û     Ö    
+          C  ÅC  pC  zCe    
+ Œ    
+ H    
+ ü     
+              [C  ÄC   B      V     
+          †@  †@  fC  †A6     6           @˜        _ 7 Trebuchet MS8.dif ToolTip/tooltip_Small_256x32.tga      ÙB  ÄC   Cë     m    
+              †@  \C  †BM    
+     
+ ö    
+ @    
+ ÷    
+ å    
+ "    
+ ÿ    
+ n    
+ $    
+ ∫    
+ p    
+     
+ º     
+ R     
+          ¥B  êB  C  †A2     6           ?˜          7 standard6.dif  †@  êB  \C  †AR      2     6           >˜          7 standard6.dif     ) D˙-?ã˝5?Ù˝?  Ä?  ¥B  pB  C  †A2     6           =˜          7 standard6.dif  †@  pB  \C  †AR      2     6           <˜          7 standard6.dif     ) D˙-?ã˝5?Ù˝?  Ä?  ¥B  @B  C  †A2     6           ;˜          7 standard6.dif  †@  @B  \C  †AR      2     6           :˜          7 standard6.dif     ) D˙-?ã˝5?Ù˝?  Ä?  ¥B  B  C  †A2     6           9˜          7 standard6.dif  †@  B  \C  †AR      2     6           8˜          7 standard6.dif     ) D˙-?ã˝5?Ù˝?  Ä?  ¥B  ¿A  C  †A2     6           7˜          7 standard6.dif  †@  ¿A  \C  †AR      2     6           6˜          7 standard6.dif     ) D˙-?ã˝5?Ù˝?  Ä?  ¥B  @A  C  †A2     6           5˜          7 standard6.dif  †@  @A  \C  †AR      2     6           4˜          7 standard6.dif     ) D˙-?ã˝5?Ù˝?  Ä?  ¥B      C  †AB     6           3˜    S T A N D I N G      7 standard6.dif  †@      åB  †AR      2     6           2˜          7 standard6.dif     ) D˙-?ã˝5?Ù˝?  Ä?  †B  @¿  Ä?  ∏B1                         )                ?ToolTip/tooltip_256x128.tga      »A  ÄC   Cn     J    
+          †@  †@  \C  åB*    6          0˜ ¸  1 )   T h i s   i s   t h e   M I N I M A P .     I t   s h o w s   t h e   p o s t i o n s   o f   b o t h   u n a t t e n d e d   v e h i c l e s   ( g r e y )   a s   w e l l   a s   a l l   o f   y o u r   t e a m m a t e s   ( b l u e / r e d ) .     P r e s s   N   t o   c y c l e   t h r o u g h   i t s   z o o m .     P r e s s   M   t o   b r i n g   i t   u p   a   f u l l - s c r e e n   v e r s i o n .     2 )   T h i s   a r e a   d i s p l a y s   i c o n s   f o r   a   n u m b e r   o f   d i f f e r e n t   o b j e c t s   i n c l u d i n g   C o n t r o l   P o i n t s ,   A m m o   s o u r c e s ,   a n d   M e d i c a l   l o c k e r s .   I f   y o u   s e e   t h e   i c o n   y o u   a r e   c l o s e   e n o u g h   t o   b e n e f i t   f r o m   t h a t   o b j e c t .     3 )   T h i s   s h o w s   h o w   m a n y   c l i p s   y o u   h a v e   a n d   t h e   n u m b e r   o f   b u l l e t s   i n   t h e   l o a d e d   c l i p .   F i n d   a n   A M M O   s o u r c e   t o   s t o c k   u p   o n   c l i p s .   4 )   T h i s   i c o n   s h o w s   i f   y o u   a r e   s t a n d i n g ,   c r o u c h i n g   o r   p r o n e .   5 )   T h i s   i s   y o u r   c u r r e n t   h e a l t h .     C a l l   a   m e d i c   o r   f i n d   a   M e d i c a l   L o c k e r   t o   h e a l   y o u r s e l f .     6 )     T h i s   i s   y o u r   c o m m u n i c a t i o n   i n t e r f a c e .   U s e   i t   t o   c o o r d i n a t e   w i t h   y o u r   t e a m m a t e s .      1standard6.difToolTip/tooltip_256x128.tga          ÄC   B      V     
+          †@  †@  fC  †A6     6           /˜        _ 7 Trebuchet MS8.dif ToolTip/tooltip_Small_256x32.tga	   .          	   -          Ü           Ï     »     <    
+ '    
+           A ÄçC  \C  †A    
+                  ÄC   BÁ      ß      ~     
+          †@  †@  fC  †A^     6        4   ,˜    T O   T U R N   T O O L T I P S   O F F    ˘ 7 Trebuchet MS8.dif ToolTip/tooltip_Small_256x32.tga8              Ä?        Ä?        Ä?   (   Ä?   A  ÅC  \C  †A˝     
+                  ÄC   B›      ù      t     
+          †@  †@  fC  †AT     6        *   +˜    T O O L T I P S   A R E   O N    ˘ 7 Trebuchet MS8.dif ToolTip/tooltip_Small_256x32.tga8              Ä?        Ä?        Ä?   (   Ä?   (   Ä?                                      Ä@          	       *            	   ) 	              	   *           \              	   )         y      0     ?                  (   Ä?        Ä?9     R           (   Ä?                	   )            '    õC  .C  fC   B÷     ¶    
+ Q    
+ ˙      ∫     6        ê   &˜ B   W a r n i n g !   Y o u   a r e   l e a v i n g   t h e   c o m b a t   a r e a !   D e s s e r t e r s   w i l l   b e   s h o t !     ˇ Trebuchet MS8.dif8           Z?     ¥>     ¥>        Ä?  bC  pA  †A  †A?     6           %     #   Û l Trebuchet MS11 - Latin.dif  †¿  @¿  ÄC  ÄB=             ,Ingame/text-mess/textmessBG_3line_256x64.tga      e              %             ˜     ﬁ     ∫    
+ 5    
+ ˙    
+ ç     
+          ⁄C ¿D  ÄB  ÄBm     û        Submarine/panel_syre2_64x64.tgaSubmarine/panel_syre_64x64.tga   $ K         d   @     Ä»C ¿D   B  ÄCU    
+     !£    
+ ˚     
+ U     
+                   B  ÄB5             $Submarine/sub_deapth_panel_32x64.tga           B  ÄCé     !!             	               +Submarine/sub_deapth_numbers_red_32x256.tga   #   $B    d       @         9          HB           B  ÄCê     !!             	               -Submarine/sub_deapth_numbers_green_32x256.tga   #   $B    d       @         …ˇˇˇ   "    A 'Submarine/sub_deapth_numbers_32x256.tga   #   $B    d       @                                   B  ÄB1                         )               Ä? Ä∑C ¿D   B  ÄC#    
+ ⁄    !q    
+ ‚     
+ U     
+                   B  ÄB5             $Submarine/sub_deapth_panel_32x64.tga           B  ÄCu     !       +Submarine/sub_deapth_numbers_red_32x256.tga      †A    d       @         t          HB           B  ÄCw     !       -Submarine/sub_deapth_numbers_green_32x256.tga      †A    d       @               "    A 'Submarine/sub_deapth_numbers_32x256.tga      †A    d       @                                   B  ÄB1                         )               Ä? Ä´C ¿D   B  ÄBm    û     £ â     £                 4     0               HB    d         @     0A  @@1                         )   Ä?          Ä?      ˛ˇˇˇ4     0              †A    d         @      B  Ä@/             Submarine/panel_djup3_32x4.tgaSubmarine/panel_djup_32x64.tgaSubmarine/panel_djup2_32x64.tga      HB    d   @              \              	               ‹B  \C ÄD  †AÌ      ‘      î     } ^     S        J            	     	                ˜                         A   ˜          standard6.dif        8           F?    ¸ˇ@?     l>        Ä?	               A Ä¢C ÄD  †A*         
+ »      à     } N     S        :            	     	            U    V           A       TEST     ~ standard6.dif        8           F?    ¸ˇ@?     l>        Ä?  »¡  Ä¿  ÄA  ÄA1              Ingame/Icon_server_msg_16x16.tga	                   ™B  D  pCÙ     €    S    z    ¡             †@                     ë     u    . U     L    
+     
+ ö     . z      Z      Q     . 1                         )               Ä?      ˇˇˇˇ                )               Ä?                         Äø  Ä?  Ä?Q     . 1                         )               Ä?                            Ä?  Ä?1                         )               Ä?               W                     †@                     ë     u    . U     L    
+     
+ ö     . z      Z      Q     . 1                         )               Ä?      ˇˇˇˇ                )               Ä?                         Äø  Ä?  Ä?Q     . 1                         )               Ä?                            Ä?  Ä?1                         )               Ä?               -                     †@                     ±     ï    . u     U     L    
+     
+ ö     . z      Z      Q     . 1                         )               Ä?      ˇˇˇˇ                )               Ä?                         Äø  Ä?  Ä?Q     . 1                         )               Ä?                            Ä?  Ä?1                         )               Ä?      )   Ä?  Ä?  Ä?  Ä?                                     
+	                     standard6.dif                   `A                        ÷B  æC  B          @>Á˚	?ÕÃL?     	            ∫     û    
+ Â    
+ ,    
+ L    
+ l    
+ å    
+ ¨    
+ Ã    
+     
+ 4     S                                 ÕÃL>  ¿¡  å¬  /C  ˙C»      ò      p      0             ingame_hit_indicator_64x128.tga8              Ä?                           ?      -       ÕÃLø                                            @¿  ¢B  /C  ˙C†      p      0             ingame_hit_indicator_64x128.tga8              Ä?                           ?                                  ¥B ÄãC  /C  ˙C»      ò      p      0             ingame_hit_indicator_64x128.tga8              Ä?                           ?      -       ÕÃL?                                           Ä»C  nC  /C  ˙C»      ò      p      0             ingame_hit_indicator_64x128.tga8              Ä?                           ?      -       √ı»?                                           Ä!D  C  /C  ˙C»      ò      p      0             ingame_hit_indicator_64x128.tga8              Ä?                           ?      -          @                                           @D  ‡¿  /C  ˙C»      ò      p      0             ingame_hit_indicator_64x128.tga8              Ä?                           ?      -       √ıH¿                                           ¿D  .√  /C  ˙C»      ò      p      0             ingame_hit_indicator_64x128.tga8              Ä?                           ?      -       öôy@                                            ñC  A  ÄB   C°      à      X      0             ingame_hit_indicator_64x128.tga      -       √ı»ø                                          	                         HD  D°      a      X      (                  )   Ä?          Ä>                                 8              Ä?                           ?                 @$D @D Ä¿C  †A     Î    
+              Ä? Ä¿C  òAÀ     û    
+       ã      [     
+          ‡B   @  ÄA  ÄA;             *Ingame/Bars/abilitybar_smallRepairIcon.tga          ù                      ä      Z     
+          ‡B   @  ÄA  ÄA:             )Ingame/Bars/abilitybar_smallMedicIcon.tga          ù                        A  ‡@  ûB   Ai     û        Ingame/Bars/empty.tga$Ingame/Bars/shortHealthSprintBar.tga   ü     ?        Ä?N   $Ingame/Bars/abilityBarBackground.tga   ù               õC  B  uC   B«      l     S    %    
+                  uC   B    
+ ∞      p     6        F     ^      	   	  	   	  $         RESPAWN_SPAWN_POINT_LOST    ˇ Trebuchet MS8.dif8           Z?     ¥>     ¥>        Ä?  †¿  @¿  ÄC   B=             ,Ingame/text-mess/textmessBG_2line_256x32.tga      	   ˝   	               †@	   ˝           S     !    
+ Ã      å     6        b   ˛ ˜ +   S P A W N   P O I N T   N O T   S E L E C T E D ,   P L E A S E   S E L E C T   O N E     ˇ Trebuchet MS8.dif8         Ù    X?   ı   _?   ˆ   G?        Ä?  †¿  @¿  ÄC   B=             ,Ingame/text-mess/textmessBG_2line_256x32.tga"     R 	   ¸         	   ˝             åC  ÎC  ÿA  ¿Aí     v    
+                  aC  †AV    
+     
+ ™      j     6        @   ˚ ˜    C a n n o n F o d d e r   S c o u t   C a m e r a :    ˘ 7 Trebuchet MS8.dif8         Ù    X?   ı   _?   ˆ   G?        Ä?  RC  @¿  B  ∏A?     6           ˙      #   Û l Trebuchet MS11 - Latin.dif  †¿  †¿  ÄC   B=             ,Ingame/text-mess/textmessBG_1line_256x32.tga   ˙                õC  0A  ÿA  ¿A~     b    
+                  aC  †AB    
+ Ì     
+ ñ      V     6        ,   ¯ ˜    T I M E   T O   R E S P A W N :    ˘ 7 Trebuchet MS8.dif8         Ù    X?   ı   _?   ˆ   G?        Ä?  SC  @¿  B  ∏A?     6           Ú      #   Û l Trebuchet MS11 - Latin.dif  †¿  †¿  ÄC   B=             ,Ingame/text-mess/textmessBG_1line_256x32.tga   Ú                .C ¿D   B   BR      •      M     S !             Icon_scout_2.tga          Ò                 ¿?H     R       &    Ò                          Ò                       •      M     S !             Icon_scout_1.tga          Ò                 ¿?H     R       &    Ò                          Ò                         <B Ä˚C   B   Bæ      P      4     S                                     A                 f      Ø      W     S +             Icon_engineer_needed_2.tga                           ¿?H     R       &                                                     Ø      W     S +             Icon_engineer_needed_1.tga                           ¿?H     R       &                                                       <B Ä˚C   B   B∏      P      4     S                  Ô                   A   Ô              `      ¨      T     S (             Icon_medic_needed_2.tga          Ô                 ¿?H     R       &    Ô                          Ô                       ¨      T     S (             Icon_medic_needed_1.tga          Ô                 ¿?H     R       &    Ô                          Ô                         D  NC  .C  àA     Ì
+     Ã
+    
+ ¬	    
+ Â    
+          ‡B      @B  àA≈     ß    
+ ˛    
+ U    
+ ¨    
+     
+ Z    
+ ±     
+           B  Ä@  Ä@   Aë      a      1                         )   Ä?          Ä?          Ó                            ä             Á               B  Ä@  Ä@   Aë      a      1                         )   Ä?          Ä?          Ì                            ä             Á               ‡A  Ä@  Ä@   Aë      a      1                         )   Ä?          Ä?          Ï                            ä             Á               ∞A  Ä@  Ä@   Aë      a      1                         )   Ä?          Ä?          Î                            ä             Á               ÄA  Ä@  Ä@   Aë      a      1                         )   Ä?          Ä?          Í                            ä             Á                A  Ä@  Ä@   Aë      a      1                         )   Ä?          Ä?          È                            ä             Á               Ä@  Ä@  Ä@   Aë      a      1                         )   Ä?          Ä?          Ë                            ä             Á             Minimap/bf2_cpbar.tga  pA      @B  àA≈     ß    
+ ˛    
+ U    
+ ¨    
+     
+ Z    
+ ±     
+           B  Ä@  Ä@   Aë      a      1                         )           Ä?  Ä?          Ó                            ä             Á               B  Ä@  Ä@   Aë      a      1                         )           Ä?  Ä?          Ì                            ä             Á               ‡A  Ä@  Ä@   Aë      a      1                         )           Ä?  Ä?          Ï                            ä             Á               ∞A  Ä@  Ä@   Aë      a      1                         )           Ä?  Ä?          Î                            ä             Á               ÄA  Ä@  Ä@   Aë      a      1                         )           Ä?  Ä?          Í                            ä             Á                A  Ä@  Ä@   Aë      a      1                         )           Ä?  Ä?          È                            ä             Á               Ä@  Ä@  Ä@   Aë      a      1                         )           Ä?  Ä?          Ë                            ä             Á             Minimap/bf2_cpbar.tga  dB      tB  àAÚ      Ÿ      µ     
+ ^     
+          A  Ä?  ÄA  ÄA>                €     flag_ticket_us.tga                B  Ä?  ÄA  ÄA?                ‡     flag_ticket_ger.tga              Minimap/bf2_cpbar_flags.tga	   ⁄                	   1           	   Ê           Ä,D  @A  B  †Ax      _      ?     6           Â     99:99     g standard6 - Latin.dif     )   X?H·:?ff&?  Ä?	   ‰            D  †@  .C  ∏A˚     ‚    
+ †    
+ .    
+ í      L    
+ ⁄     
+ >      %     S             ﬂ 	   ‚    Ä?	   „             C      A  @AÑ      Z      :     6           ·     500     g digitalNumbers.dif     )   Ä?           ?     R 	   ‚  	   „             C      A  @AZ      :     6           ·     500     g digitalNumbers.dif     )   Ä?  Ä?  Ä?  Ä?>      %     S             ﬂ 	   ›    Ä?	   ﬁ             pA      A  @AÑ      Z      :     6           ‹     300     g digitalNumbers.dif     )   Ä?           ?     R 	   ›  	   ﬁ             pA      A  @AZ      :     6           ‹     300     g digitalNumbers.dif     )   Ä?  Ä?  Ä?  Ä?      @@  /C  ∏A*             Minimap/bf2_ticketbar.tga	   ⁄            DC  ¯C  ÄC   C     ˝     ‰     ∑    
+ ã     ç !             	               J            	   —   	                 Ÿ                          Ÿ              @@  †@  ¿@  \C  ™B     Ù    
+ é    
+ <    
+ Ô     
+ ¢     
+ U     
+              ñB  \C  †A5     6           ÿ     (6)   ” 7 standard6.dif      pB  \C  †A5     6           ◊     (5)   ” 7 standard6.dif      4B  \C  †A5     6           ÷     (4)   ” 7 standard6.dif      A  \C  †A5     6           ’     (3)   ” 7 standard6.dif      pA  \C  †A:     6           ‘     (2) Hoon   ” 7 standard6.dif          \C  †AN     6        (   “     (1) CannonFodderwwww sgdgkjs   ” 7 standard6.dif     )   X? _? G?  Ä?$ToolTip/vehicle_position_256x128.tga	   °           	   —            ÄªC Ä	D  äB  PB)          ˜            
+ U     
+          ÿA  Ä?  ÄA   B5             $Ingame/Icon_tank_turn_pipe_16x32.tga  òA  @A   B   B]      5             $Ingame/Icon_tank_turn_body_32x32.tga      -    –                $Ingame/turretRotation_background.tga	   œ          	   °             ÈC  D  »C   BD     +    
+ ]    
+                  »C   B=         
+ `
+    
+ ˙    
+          ,C      »C   B⁄     ™    
+ 	    
+              Ä?  "C  BÈ    
+ G      ò      h     
+          ‡B  ¿@   B  @AH      (             Ingame/Bars/eternal.tga     ) √”S?Ã“R?ß≥3?  Ä?          À            ˇˇˇˇ        ß      w     
+          ËB  @¿  A  †AW      7     6           Õ        ´ l digitalNumbers.dif     ) √”S?Ã“R?ß≥3?  Ä?      &    À           ˇˇˇˇ          ∏A  –A  ûB  Ä@ä      8                                              J            »     û g     
+          ∞B  Ä¿   B  @AG      '             Ingame/Bars/reload.tga     ) √”S?Ã“R?ß≥3?  Ä?Ingame/Bars/empty.tga$Ingame/Bars/shortHealthSprintBar.tga   Œ              Ä?O   H     K                                                           "           û i     
+          ∞B   ¿  B   AI      )             Ingame/Bars/overheat.tga     ) √”S?Ã“R?ß≥3?  Ä?Ingame/Bars/empty.tga$Ingame/Bars/shortHealthSprintBar.tga   ∞     ?        Ä?O   H     K                                                                 Ä?  "C  Bâ     
+          ∏A  A  ûB   Ai     û        Ingame/Bars/empty.tga$Ingame/Bars/shortHealthSprintBar.tga   À        Ã  
+   O         &                                  Ä?  »C  BN         
+ }    
+              Ä?  "C  B]    
+ ª      ò      h     
+          ‡B  ¿@   B  @AH      (             Ingame/Bars/eternal.tga     ) √”S?Ã“R?ß≥3?  Ä?          ®            ˇˇˇˇ             Î     
+ |     
+          C  †¿  PA   A\      <     6           ¨         ≠ g digitalSmallNumbers.dif     ) √”S?Ã“R?ß≥3?  Ä?  ËB  @¿  A  †AW      7     6           »        ´ l digitalNumbers.dif     ) √”S?Ã“R?ß≥3?  Ä?      &    ®           ˇˇˇˇ          ∏A  –A  ûB  Ä@ä      8                       «                      J            »     û g     
+          ∞B  Ä¿   B  @AG      '             Ingame/Bars/reload.tga     ) √”S?Ã“R?ß≥3?  Ä?Ingame/Bars/empty.tga$Ingame/Bars/shortHealthSprintBar.tga   …              Ä?O   H     K           «                        «                      "           û i     
+          ∞B   ¿  B   AI      )             Ingame/Bars/overheat.tga     ) √”S?Ã“R?ß≥3?  Ä?Ingame/Bars/empty.tga$Ingame/Bars/shortHealthSprintBar.tga   ∞     ?        Ä?O   H     K           «                        «                                "C  Bâ     
+          ∏A  A  ûB   Ai     û        Ingame/Bars/empty.tga$Ingame/Bars/shortHealthSprintBar.tga   ®        ©  
+   O         &    «                             Ä?  »C  Bï     n    
+     
+ ç    
+ %    
+ ∏    
+ K    
+          ,C      "C  B+    
+ √    
+ J    
+ ‚     
+ u     
+          ∏A  –A  ûB  Ä@U      5             $Ingame/Bars/shortHealthSprintBar.tga     ) ÕÃÃ>º  >Ø¥¥>   ?  ∏A  A  ûB   AU      5             $Ingame/Bars/shortHealthSprintBar.tga     ) ÕÃÃ>º  >Ø¥¥>   ?  òA  ËA  ∞B  †@P      0             Ingame/Bars/reloadContainer.tga     ) √”S?Ã“R?ß≥3?  Ä?  ﬁB  ‡@  B   Aa      A             0Ingame/Bars/DigitalNumberBackround_FourDigit.tga     ) ÕÃÃ>º  >Ø¥¥>   ?  òA  `A  C  ¿@P      0             Ingame/Bars/weaponContainer.tga     ) √”S?Ã“R?ß≥3?  Ä?  ∏A  –A  ûB  Ä@U      5             $Ingame/Bars/shortHealthSprintBar.tga     ) ÕÃÃ>º  >Ø¥¥>   ?  ∏A  A  ûB   AU      5             $Ingame/Bars/shortHealthSprintBar.tga     ) ÕÃÃ>º  >Ø¥¥>   ?  òA  ËA  ∞B  †@P      0             Ingame/Bars/reloadContainer.tga     ) √”S?Ã“R?ß≥3?  Ä?  ﬁB  ‡@  B   Aa      A             0Ingame/Bars/DigitalNumberBackround_FourDigit.tga     ) ÕÃÃ>º  >Ø¥¥>   ?  òA  `A  C  ¿@P      0             Ingame/Bars/weaponContainer.tga     ) √”S?Ã“R?ß≥3?  Ä?Ingame/Bars/ammoBackground.tga          ≈                        ,C      »C   B∂	     ^	    
+ Ù    
+ ©    
+ }    
+              Ä?  "C  B]    
+ ª      ò      h     
+          ‡B  ¿@   B  @AH      (             Ingame/Bars/eternal.tga     ) √”S?Ã“R?ß≥3?  Ä?          ®            ˇˇˇˇ             Î     
+ |     
+          C  †¿  PA   A\      <     6           ¨         ≠ g digitalSmallNumbers.dif     ) √”S?Ã“R?ß≥3?  Ä?  ËB  @¿  A  †AW      7     6           »        ´ l digitalNumbers.dif     ) √”S?Ã“R?ß≥3?  Ä?      &    ®           ˇˇˇˇ          ∏A  –A  ûB  Ä@ä      8                       «                      J            »     û g     
+          ∞B  Ä¿   B  @AG      '             Ingame/Bars/reload.tga     ) √”S?Ã“R?ß≥3?  Ä?Ingame/Bars/empty.tga$Ingame/Bars/shortHealthSprintBar.tga   …              Ä?O   H     K           «                        «                      "           û i     
+          ∞B   ¿  B   AI      )             Ingame/Bars/overheat.tga     ) √”S?Ã“R?ß≥3?  Ä?Ingame/Bars/empty.tga$Ingame/Bars/shortHealthSprintBar.tga   ∞     ?        Ä?O   H     K           «                        «                            Ä?  "C  B           É     
+          ∏A  A  ûB   Ac     û        Ingame/Bars/empty.tgaIngame/Bars/oneShotAmmobar.tga   ®        ©  
+   O   p     K           «               H     K           «                         «                       	     â     
+          ∏A  A  ûB   Ai     û        Ingame/Bars/empty.tga$Ingame/Bars/shortHealthSprintBar.tga   ®        ©  
+   O   p     K           «               H     K           «                         «                         ƒB  Ä¬  ÄB  ÄB3     ≥           °    Ammo/empty.tga	   ∆         Ä?  »C  BR     +    
+ √    
+ J    
+ ‚     
+ u     
+          ∏A  –A  ûB  Ä@U      5             $Ingame/Bars/shortHealthSprintBar.tga     ) ÕÃÃ>º  >Ø¥¥>   ?  ∏A  A  ûB   AU      5             $Ingame/Bars/shortHealthSprintBar.tga     ) ÕÃÃ>º  >Ø¥¥>   ?  òA  ËA  ∞B  †@P      0             Ingame/Bars/reloadContainer.tga     ) √”S?Ã“R?ß≥3?  Ä?  ﬁB  ‡@  B   Aa      A             0Ingame/Bars/DigitalNumberBackround_FourDigit.tga     ) ÕÃÃ>º  >Ø¥¥>   ?  òA  `A  C  ¿@P      0             Ingame/Bars/weaponContainer.tga     ) √”S?Ã“R?ß≥3?  Ä?Ingame/Bars/ammoBackground.tgaH     R           ≈                    &    «                       	   °                 D ÄØC   BÕ     ¥    
+ Ω    
+ À    
+          ¬  æB   B  ÄB´      §      t     û        $Ingame/ReloadTimebar_empty_32x64.tga Ingame/Staminabar_full_64x32.tga   ü     ?        Ä?*              ù                      ˇ      ß      w     û        $Ingame/ReloadTimebar_empty_32x64.tga#Ingame/Rocketpackbar_full_32x64.tga   ü     ?        Ä?*              ù                      P      °      q     û        $Ingame/ReloadTimebar_empty_32x64.tgaIngame/Heatbar_full_32x64.tga   ü     ?        Ä?*              ù                      ß      w     û        $Ingame/ReloadTimebar_empty_32x64.tga#Ingame/ReloadTimebar_full_32x64.tga   ü     ?        Ä?*              ù                        C  Ä@  †B  B⁄    ≥ ¶    £ a    £     £ ◊     £ í     £ M     £           √  U      ƒ        A   A     ∏              ∫ π    ¡  P      ¬        A   A     ∏              ∫ π    ø  K      ¿        A   A     ∏              ∫ π    Ω  F      æ        A   A     ∏              ∫ π    ª  <      º  
+      A   A     ∏              ∫ π    ∂  7      ∑        A   A     ∏               ∫ π #   ¥     Vehicle/Icon_flak38.tga	   µ     D¬  Ä?  »C  Bﬂ     ∂    
+ I    
+ ‹     
+ â     
+         ÄïC  A  ûB   Ai     û        Ingame/Bars/empty.tga$Ingame/Bars/shortHealthSprintBar.tga   ±    A   ≤     AO     åC  Ä@  ÄA  ÄA;             *Ingame/Bars/abilitybar_smallRepairIcon.tga ÄïC  A  ûB   AU      5             $Ingame/Bars/shortHealthSprintBar.tga     ) ÕÃÃ>º  >Ø¥¥>   ?  çC  PA  »B  ¿@U      5             $Ingame/Bars/shortHealthContainer.tga     ) √”S?Ã“R?ß≥3?  Ä? Ingame/Bars/healthBackground.tga	   °            ÄD  D  »C   BÚ     Ÿ     ¿     ü     o    
+ 	    
+ :    
+ ƒ    
+          ¥B   B  ÄB  ÄB§     t    
+ %    
+ «     
+          8B  ‡¿   B  ÄBß      w     û        $Ingame/ReloadTimebar_empty_32x64.tga#Ingame/ReloadTimebar_full_32x64.tga   ®        ©  
+   *              ¢                        Ä@  êA  ÄB   BF             &   Æ     Ammo/Icon_medkit_64x32.tga                    ‡¿  ÄB  ÄB7             &Ingame/Ammobar_soldier_panel_64x64.tga          ¢                            †A  C  êA^     ∂    
+ ª    
+          ¿A  ‡@  ûB  Ä@õ      ˘      …     û h     
+          ∞B  †¡   B  @AH      (             Ingame/Bars/eternal.tga     ) √”S?Ã“R?ß≥3?  Ä?Ingame/Bars/empty.tga$Ingame/Bars/shortHealthSprintBar.tga   ®        ©  
+   O             ¢                      ö      ˘      …     û h     
+          ∞B  †¡   B  @AH      (             Ingame/Bars/eternal.tga     ) √”S?Ã“R?ß≥3?  Ä?Ingame/Bars/empty.tga$Ingame/Bars/shortHealthSprintBar.tga   ®        ©  
+   O             ¢                      ô      i     û        Ingame/Bars/empty.tga$Ingame/Bars/shortHealthSprintBar.tga   ∞     ?        Ä?O             ¢                                C  êA„     
+ {     
+          ﬁB  @@   B  @A[      ;                Æ     Ammo/reload.tga                   ) √”S?Ã“R?ß≥3?  Ä?  òA   A  ∞B  †@P      0             Ingame/Bars/reloadContainer.tga     ) √”S?Ã“R?ß≥3?  Ä?ò     K H     K           ¢                        ¢              H     K           ¢                        ¢                            Ä?  0C  B≥    £     
+          ‹B      HB  †A‰     ¥     Ñ     T    
+ w     
+          ¿@   ¿  A  †AW      7     6           ®        ´ l digitalNumbers.dif     ) √”S?Ã“R?ß≥3?  Ä?  B      †A  †A≈      ï     
+          Ä?   ¿  PA   Au      \      <     6           ¨         ≠ g digitalSmallNumbers.dif     ) √”S?Ã“R?ß≥3?  Ä?	   Ø                 &    ¨           ˇˇˇˇ              &    ¢                            &    ¢                            &    ¢                         §  O      •       ûB   Aá     ó        !   ¶     Ingame/Bars/empty.tga0   ß  $   Ingame/Bars/shortHealthSprintBar.tga   ®        ©  
+      ™            Ä?  »C  BR     +    
+ √    
+ J    
+ ‚     
+ u     
+          ∏A  –A  ûB  Ä@U      5             $Ingame/Bars/shortHealthSprintBar.tga     ) ÕÃÃ>º  >Ø¥¥>   ?  ∏A  A  ûB   AU      5             $Ingame/Bars/shortHealthSprintBar.tga     ) ÕÃÃ>º  >Ø¥¥>   ?  òA  ËA  ∞B  †@P      0             Ingame/Bars/reloadContainer.tga     ) √”S?Ã“R?ß≥3?  Ä?  ﬁB  ‡@  B   Aa      A             0Ingame/Bars/DigitalNumberBackround_FourDigit.tga     ) ÕÃÃ>º  >Ø¥¥>   ?  òA  `A  C  ¿@P      0             Ingame/Bars/weaponContainer.tga     ) √”S?Ã“R?ß≥3?  Ä?Ingame/Bars/ammoBackground.tga      &    ¢                             	   °           	   †          	   ï            RC @D  ¥B  åBò         
+                   D  ÄB_     ;      ˛     ¶    
+ ⁄    
+     
+ =    
+ q    
+ ¢    
+ ÷     
+          C      ÄB  ÄB∂      ≠       d      4             #Kits/icon_axis_SpecOps_selected.tga          î                       A                              j                          »C      ÄB  ÄB¥      ´       b      2             !Kits/icon_MEC_Sniper_selected.tga          î                       A                              j                          †C      ÄB  ÄB∑      Æ       e      5             $Kits/Icon_engineer_axis_selected.tga          î                       A                              j                          pC      ÄB  ÄB¥      ´       b      2             !Kits/Icon_medic_axis_selected.tga          î                       A                              j                           C      ÄB  ÄB∑      Æ       e      5             $Kits/Icon_antitank_axis_selected.tga          î                       A                              j                          †B      ÄB  ÄB∂      ≠       d      4             #Kits/Icon_assault_axis_selected.tga          î                       A                              j                                  ÄB  ÄB¥      ´       b      2             !Kits/Icon_scout_axis_selected.tga          î                        A                              j                         H     K           ì                        ì                      5     µ    
+ Á    
+     
+ F    
+ x    
+ ß    
+ ÿ     
+          C      ÄB  ÄB∏      Ø       f      6             %kits/icon_allies_SpecOps_selected.tga          î                       A                              j                          »C      ÄB  ÄB∑      Æ       e      5             $Kits/icon_allies_Sniper_selected.tga          î                       A                              j                          †C      ÄB  ÄBπ      ∞       g      7             &Kits/Icon_engineer_allies_selected.tga          î                       A                              j                          pC      ÄB  ÄB∂      ≠       d      4             #Kits/Icon_medic_allies_selected.tga          î                       A                              j                           C      ÄB  ÄBπ      ∞       g      7             &Kits/Icon_antitank_allies_selected.tga          î                       A                              j                          †B      ÄB  ÄB∏      Ø       f      6             %Kits/Icon_assault_allies_selected.tga          î                       A                              j                                  ÄB  ÄB∂      ≠       d      4             #Kits/Icon_scout_allies_selected.tga          î                        A                              j                         p     K           ì               H     K           ì                        ì                      ingame_weaponbar_512x64.tga	   í            @$D  `C  C ÄßC	     Í    
+ Ú    
+ ˙    
+     
+ 
+    
+ ‚    
+ ∫    
+ í    
+ j     ç        B     é       	   É   	                 Ñ        è        ê         ë    @?      ìC  C  $B     ‡      π     
+ @                 £    Weapon/KNI_KNIFE.tga                        C   Ba      1                         ) \è"?R∏?ëÌ¸>  Ä?          Ñ                      Weapon/bf2_weaponbar_1slot.tga      ä             â                   |C  C  $B     ‡      π     
+ @                 ¢    Weapon/KNI_KNIFE.tga                        C   Ba      1                         ) \è"?R∏?ëÌ¸>  Ä?          Ñ                      Weapon/bf2_weaponbar_1slot.tga      ä             â                   RC  C  $B     ‡      π     
+ @                 å     Weapon/KNI_KNIFE.tga                        C   Ba      1                         ) \è"?R∏?ëÌ¸>  Ä?          Ñ                      Weapon/bf2_weaponbar_1slot.tga      ä             â                   (C  C  $B     ‡      π     
+ @                 ã     Weapon/KNI_KNIFE.tga                        C   Ba      1                         ) \è"?R∏?ëÌ¸>  Ä?          Ñ                      Weapon/bf2_weaponbar_1slot.tga      ä             â                   ¸B  C  $B‡      π     
+ @                 à     Weapon/KNI_KNIFE.tga                        C   Ba      1                         ) \è"?R∏?ëÌ¸>  Ä?          Ñ                      Weapon/bf2_weaponbar_1slot.tga      ®B  C  $B‡      π     
+ @                 á     Weapon/KNI_KNIFE.tga                        C   Ba      1                         ) \è"?R∏?ëÌ¸>  Ä?          Ñ                      Weapon/bf2_weaponbar_1slot.tga      (B  C  $B‡      π     
+ @                 Ü     Weapon/KNI_KNIFE.tga                        C   Ba      1                         ) \è"?R∏?ëÌ¸>  Ä?          Ñ                      Weapon/bf2_weaponbar_1slot.tga          C  $B‡      π     
+ @                 Ö     Weapon/KNI_KNIFE.tga                        C   Ba      1                         ) \è"?R∏?ëÌ¸>  Ä?          Ñ                      Weapon/bf2_weaponbar_1slot.tga	   É             @¿  ØC  æC  B?      ú     É    
+ ¥     
+           A      C  †Aî      t     }        B     ^      	   	  	   	            INGAME_CHAT_SAY_TEAM     ~ standard6.dif             ) ¸ˇt?  t?¸ˇ?  Ä?   A  `A  ™C  ®A∑      ó     w G     }           x     0     ~ standard6 - Latin.dif        standard6 - Latin.dif   x     0?        U    Å y           Ç {      ) ¸ˇt?  t?¸ˇ?  Ä?	   Ä           õ     Ç    
+ ≥     
+           A      C  †Aì      s     }        A     ^      	   	  	   	           INGAME_CHAT_SAY_ALL     ~ standard6.dif             ) ¸ˇt?  t?¸ˇ?  Ä?   A  `A  ™C  ®A∑      ó     w G     }           x     0     ~ standard6 - Latin.dif        standard6 - Latin.dif   x     0?        U    z y           | {       ) ¸ˇt?  t?¸ˇ?  Ä?	   v             A      HD  HD‘      ∏     
+ :      ä    
+ ≠    
+ ⁄    
+ }    
+ )    
+ ÷
+    
+ v    
+     
+          zC Ä	D   D  ÄBˆ     ¿    
+ &    
+ Ó    
+          ØC  ‡@   C   CŒ    n y    
+              A  ÷B  †AY      M     
+           @  Ä?  ‘B  ∏A-     p             U    q V      r  	         Å      `     6        :     ^      	   	  	   	           RESPAWN_DONE     g standard6.dif      	   m           {      b     6        <     ^      	   	  	   	           RESPAWN_RESUME     g standard6.dif	   m           Menu/knapp3_N.tgaMenu/knapp3_MO.tga            U    u V          ⁄B  »A  HC  ‡@   C   C     n À     
+          ¿@  A  »B  †A´     6 M     
+           @  Ä?  ‘B  ∏A-     p             U    q V      r  	   @     ^      	   	  	   	           RESPAWN_SCOREBOARD     g standard6.difMenu/knapp3_N.tgaMenu/knapp3_MO.tga            U    t V          ⁄B  »A  HB  ‡@   C   CÇ      @         n ∆     
+ M     
+           @  Ä?  ‘B  ∏A-     p             U    q V      r  	         A  ÷B  †Aa     6        ;     ^      	   	  	   	           RESPAWN_CLOSE     g standard6.difMenu/knappExt_N.tgaMenu/knappExt_MO.tga            U    s V          ⁄B  »A      	   m           :     !    n »     
+ M     
+           @  Ä?  ‘B  ∏A-     p             U    q V      r  	         A  ÷B  †Ac     6        =     ^      	   	  	   	           RESPAWN_SUICIDE     g standard6.difMenu/knappExt_N.tgaMenu/knappExt_MO.tga            U    o V          ⁄B  »A	   m           -Ingame/respawn/ingame_respawn_long_512x64.tga      dB  ÄC   CH    i d    
+ Â     
+ ~     
+          @@  †@  pA  pA^      9             (Debriefing/classes/kit_Light_Assault.tgaIngame/respawn/iconframe.tga      ¿A  C  0BO             /   ù #   kits/Icon_assault_axis_selected.tga                †A  A  MC  pBg     6        =     ^      	   	  	   	     ú    RESPAWN_ASSAULT   û1Trebuchet MS8.dif)Ingame/respawn/respawn_middle_256x128.tga,Ingame/respawn/respawn_middle_256x128_MO.tga,Ingame/respawn/respawn_middle_256x128_CL.tga@                j                     U    k V               j        MC  äB      ¸B  ÄC   CH    i d    
+ Â     
+ ~     
+          @@  †@  pA  pA^      9             (Debriefing/classes/kit_Heavy_Assault.tgaIngame/respawn/iconframe.tga      ¿A  C  0BO             /   õ #   kits/Icon_support_axis_selected.tga                †A  A  MC  pBg     6        =     ^      	   	  	   	     ö    RESPAWN_SUPPORT   û1Trebuchet MS8.dif)Ingame/respawn/respawn_middle_256x128.tga,Ingame/respawn/respawn_middle_256x128_MO.tga,Ingame/respawn/respawn_middle_256x128_CL.tga@                j                    U    k V              j        MC  äB      BC  ÄC   C;    i W    
+ ›     
+ u     
+          @@  †@  pA  pAU      0             Debriefing/classes/kit_ATAA.tgaIngame/respawn/iconframe.tga      ¿A  C  0BP             0   ô $   kits/Icon_antitank_axis_selected.tga                †A  A  MC  pBb     6        8     ^      	   	  	   	     ò 
+   RESPAWN_AT   û1Trebuchet MS8.dif)Ingame/respawn/respawn_middle_256x128.tga,Ingame/respawn/respawn_middle_256x128_MO.tga,Ingame/respawn/respawn_middle_256x128_CL.tga@                j                    U    k V              j        MC  äB      ÉC  ÄC   C<    i X    
+ €     
+ v     
+          @@  †@  pA  pAV      1              Debriefing/classes/kit_Medic.tgaIngame/respawn/iconframe.tga      ¿A  C  0BM             -   ó !   kits/Icon_medic_axis_selected.tga                †A  A  MC  pBe     6        ;     ^      	   	  	   	     ñ    RESPAWN_MEDIC   û1Trebuchet MS8.dif)Ingame/respawn/respawn_middle_256x128.tga,Ingame/respawn/respawn_middle_256x128_MO.tga,Ingame/respawn/respawn_middle_256x128_CL.tga@                j                    U    k V              j        MC  äB      •C  ÄC   CE    i a    
+ ·     
+ y     
+          @@  †@  pA  pAY      4             #Debriefing/classes/kit_Engineer.tgaIngame/respawn/iconframe.tga      ¿A  C  0BP             0   ï $   kits/Icon_engineer_axis_selected.tga                †A  A  MC  pBh     6        >     ^      	   	  	   	     î    RESPAWN_ENGINEER   û1Trebuchet MS8.dif)Ingame/respawn/respawn_middle_256x128.tga,Ingame/respawn/respawn_middle_256x128_MO.tga,Ingame/respawn/respawn_middle_256x128_CL.tga@                j                    U    k V              j        MC  äB      «C  ÄC   Cª    i ◊    
+ Z    
+ w     
+          @@  †@  pA  pAW      2             !Debriefing/classes/kit_Sniper.tgaIngame/respawn/iconframe.tga      ¿A  C  0BÀ       a      1              Kits/Icon_US_Sniper_selected.tga          \                       b      2             !Kits/Icon_MEC_Sniper_selected.tga          \                         †A  A  MC  pBe     6        ;     ^      	   	  	   	     í    RESPAWN_SCOUT   û1Trebuchet MS8.dif)Ingame/respawn/respawn_middle_256x128.tga,Ingame/respawn/respawn_middle_256x128_MO.tga,Ingame/respawn/respawn_middle_256x128_CL.tga@                j                    U    k V              j        MC  äB      ÈC  ÄC   C≈    i ·    
+ b    
+ x     
+          @@  †@  pA  pAX      3             "Debriefing/classes/kit_Specops.tgaIngame/respawn/iconframe.tga      ¿A  C  0B“       f      6             %Kits/icon_allies_SpecOps_selected.tga          \                       d      4             #Kits/icon_axis_SpecOps_selected.tga          \                         †A  A  MC  pBg     6        =     ^      	   	  	   	     ì    RESPAWN_SPECOPS   û1Trebuchet MS8.dif)Ingame/respawn/respawn_middle_256x128.tga,Ingame/respawn/respawn_middle_256x128_MO.tga,Ingame/respawn/respawn_middle_256x128_CL.tga@                j                    U    k V              j        MC  äB®      \             L     +    
+ ö    
+          ‹B  A  æB  †Az    
+ ◊     ` ^     
+          †@  ¿@  ÄA  ÄA>                €     flag_ticket_us.tga              @                a                   U    b V              e    c         d          f          »A  ¿@  ÇB  †Aã      k     6        A     ^      	   	  	   	     †    RESPAWN_ALLIED_TEAM   _ 7 Trebuchet MS8.dif     )   Ä?  Ä?  Ä?  Ä?      A  »B  †Ay    
+ ÿ     ` _     
+          †@  ¿@  ÄA  ÄA?                ‡     flag_ticket_ger.tga              @                a                   U    b V              e    c         d          f          »A  ¿@  ÇB  †Aâ      i     6        ?     ^      	   	  	   	     ü    RESPAWN_AXIS_TEAM   _ 7 Trebuchet MS8.dif     )   Ä?  Ä?  Ä?  Ä?      	   ]          D     +    
+ ö    
+          ‹B  A  æB  †Az    
+ ◊     ` ^     
+          †@  ¿@  ÄA  ÄA>                €     flag_ticket_us.tga              @                a                   U    b V              e    c         d          f          »A  ¿@  ÇB  †Aã      k     6        A     ^      	   	  	   	     †    RESPAWN_ALLIED_TEAM   _ 7 Trebuchet MS8.dif     )   Ä?  Ä?  Ä?  Ä?      A  »B  †Ay    
+ ÿ     ` _     
+          †@  ¿@  ÄA  ÄA?                ‡     flag_ticket_ger.tga              @                a                   U    b V              e    c         d          f          »A  ¿@  ÇB  †Aâ      i     6        ?     ^      	   	  	   	     ü    RESPAWN_AXIS_TEAM   _ 7 Trebuchet MS8.dif     )   Ä?  Ä?  Ä?  Ä?	   ]                A  ÄC   Bf      ?             /      î      d      C             2Ingame/respawn/ingame_respawn_kits_tab2_256x32.tga      	   ]                    \                       ì      c      B             1Ingame/respawn/ingame_respawn_kits_tab_256x32.tga      	   ]                    \                             å      \      C             2Ingame/respawn/ingame_respawn_kits_tab2_256x32.tga	   ]                    \                       ã      [      B             1Ingame/respawn/ingame_respawn_kits_tab_256x32.tga	   ]                    \                          \               ¿D  9C  HB  †Az      a     6 (                  )               Ä?   Z     D5#   [ 7 Trebuchet MS11 - Latin.dif	   Y           ò                T                      	   P   	             	   X   	             	   Q   	             	   1   	                    	   2   í      ·     »    
+ q     
+              @¡ @ND @DQ                    8                                       T         ¿   ¿ @ND @D?      ¶     
+      î                T                                             ?          	      *            	   Q   	             	   X   n      >     S        *            	   X   	               Ä?          T              Ä?           T              Ä?                             ?          	      :           U    W V       	   1   	             	   P   ë      >     S        *            	   P   	             öôô>C     R       	   P   *     R       	   1         	   Q           	   2           ©      )           N    O   	   M           x      ˘     ‡    
+ ¯     
+         ¿D  'C  B  Bÿ      ¶      Ö     
+          A  ¿@  àA  ¿Ae      I     
+           ¿   @  †A  †A)             actionIcon_RedCircle.tgaactionIcon_flag.tgaactionIconBackground.tga"           K 	   A   	   C           ¿D  'C  B  B–      ¶      Ö     
+          A  ¿@  àA  ¿Ae      I     
+           ¿   @  †A  †A)             actionIcon_RedCircle.tgaactionIcon_flag.tgaactionIconBackground.tga     K 	   A   	   C          	   L           w     ^    
+ ∑     
+         ¿D  'C  B  Bó      e      D     
+          A  ¿@  àA  ¿A$             actionIcon_flag.tgaactionIconBackground.tga"           K 	   A   	   C           ¿D  'C  B  Bè      e      D     
+          A  ¿@  àA  ¿A$             actionIcon_flag.tgaactionIconBackground.tga     K 	   A   	   C          	   J             B ÄD  B  B}      d      C     
+          †@  †@  –A  –A#             large_ammoIcon.tgaactionIconBackground.tga	   I          T     ;    
+ •     
+         @>D ÄD  B  BÖ      d      C     
+           @   @   B   B#             large_mineIcon.tgaactionIconBackground.tga      	   G             @ ÄD  B  B~      e      D     
+          ¿@  ‡@  ¿A  »A$             large_medicIcon.tgaactionIconBackground.tga	   G          	   H             @ ÄD  B  B~      e      D     
+          ¿@  ‡@  ¿A  »A$             large_medicIcon.tgaactionIconBackground.tga	   G            òB ÄD  B  B}      d      C     
+          Ä@  Ä@  ÿA  ‡A#             large_mechIcon.tgaactionIconBackground.tga	   F           ¿D  aC  B  B}      d      C     
+          @@  †@  ËA  ÿA#             large_paraIcon.tgaactionIconBackground.tga	   E           Ä)D  aC  ÄB  ÄB      ~      e      ?                D     Icon_flagctf_us.tga              actionIconRoundBackground.tga	   C                f      @                 B     Icon_flagctf_ger.tga              actionIconRoundBackground.tga	   A           1         
+ ‚    
+     
+ n    
+      ÿ    
+ <    
+ ô      Ä     ? D     ?        4         =  )fB      @    =  )fB      ÕÃL=4         >  ¸e5B      @    >  ¸e5B      ÕÃL=	                 ƒC  'C  ÄA  ÄAã      c      ;             *Ingame/Artillery/artillery_arrow_16x16.tga      -    >  ¸e5B                -       √ıH@            ¿C   C   B   BÑ      \      4             #Minimap/minimap_icon_ring_32x32.tga      -    >  ¸e5B                -       √ıH@          8     <    =  )fB                            Ä? ÄàC  .C  ÄC  ÄC>             -Ingame/Artillery/artillery_circle_256x256.tga  àC  C  †A  †Aà    
+ ﬁ    
+ Ü    
+ ◊     
+          ﬁB  ÄA   B   A∑      ó      o     . ;             *Ingame/Artillery/artillery_marker_32x8.tga      5    ;               C                -       √ı»ø               )   Ä?  Ä?  Ä?ÕÃÃ>  ﬁB  ÄA   B   Aó     . c      ;             *Ingame/Artillery/artillery_marker_32x8.tga      -       √ı»ø                5    :    zC         C                Ä@  ÄC   B@             /Ingame/Artillery/artillery_grid_hori_256x32.tga   C  @@   @   Bí      [     
+           ¿  @¡  †A  †A;     6                 0     7 standard6 - Latin.dif.Ingame/Artillery/artillery_zeromarker_4x32.tga  4B  -C  †A  †Aº    
+ ∂    
+ 6    
+ Ø     
+          †@  ˙B   B   Aè     . [      ;             *Ingame/Artillery/artillery_marker_32x8.tga     )   Ä?  Ä?  Ä?ÕÃÃ>                5          C   9     C  †@  ˙B   B   Ao     . ;             *Ingame/Artillery/artillery_marker_32x8.tga                5          C   8    |C  Í¬  ﬁB  ÄC   Bh      @             /Ingame/Artillery/artillery_grid_hori_256x32.tga      -       √ı»ø            @A  ‡B   @   BÓ     . ∫     
+ g      ?             .Ingame/Artillery/artillery_zeromarker_4x32.tga      -       √ı»ø            ê¡  0A  †A  †A;     6                 0     7 standard6 - Latin.dif                5          C   4         ¡   ¿ @ND @D             binocular.tga	   3                     HD  D`      G      .             Submarine/cockpit_512x512.tga	   2           	   1              ¿   ¿ @ND @Dä     q     X     8    
+ Ô    
+ ¶    
+          àC  ·C  †A  †AÜ    
+ /    
+ ◊     
+          ﬁB  ÄA   B   A∑     . É      [      ;             *Ingame/Artillery/artillery_marker_32x8.tga     )    ?   ?   ?  Ä?      -       √ı»ø                0    /    Ä?        (B                Ä@  ÄC   B@             /Ingame/Artillery/artillery_grid_hori_256x32.tga   C  @@   @   B?             .Ingame/Artillery/artillery_zeromarker_4x32.tga  »C      Ä?  D1                         )               Ä?      ñC  HD  Ä?1                         )               Ä?Submarine/periscope.tga	              	                       ‰    
+     
+ B    
+ æ    
+          √C  ëC  †A  †Aû     n             ^     .     ≤     ! J     
+           A   A  Ä?  Ä?*                    	   %              "     @        Ä?             #           $   Ä?  Ä?  Ä?fff?     $             ÕÃÃ=t                    Ä?        ÄC              Ä?        ÄC              Ä?        ÄC       Ä?                                                                    √C  ëC  †A  †Al     P     ‘      ¨     
+ É     
+ Z     
+ 1     
+          òA  òA  Ä?  @@                @¿  †A  @@  Ä?                êA  Äø  @@  Ä?                @¿   ¿  Ä?  @@                    -       ÕÃL?          t                    Ä?        ÄC              Ä?        ÄC              Ä?        ÄC       Ä?     +    ,    Ä?   ¡   ¿ @ND @Dß     w     I    
+ Ï     
+              @¡ @ND @DÃ      ´     
+ b     
+          ≠C  zC   C   CB             "   *     scout_ring_128x128.tga                ÃC  ùC  Ä?  Ä?1                         )               Ä?      	   (                @¡ @ND @DE     ,    
+ „     
+ ö     
+ Q     
+          ÃC Ä£C  Ä?  ëC1                         )               Ä? Ä”C  ùC ÄﬁC  Ä?1                         )               Ä?  ÃC  ùC  Ä?  Ä?1                         )               Ä?      ùC  ƒC  Ä?1                         )               Ä?	   (             '  
+   sniper.tga                    &                               ¿   ¿  ID  DÀ      õ       1              !             	   °           b      2                     hk.tga                                                                                      	              	                  	   	  

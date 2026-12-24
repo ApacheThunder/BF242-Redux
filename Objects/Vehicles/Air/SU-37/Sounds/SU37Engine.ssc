@@ -1,0 +1,11 @@
+#templateLevel HIGH
+
+	#include SU37EngineHigh.ssc
+	
+#templateLevel MEDIUM
+
+	#include SU37EngineMedium.ssc
+	
+#templateLevel LOW
+
+	#include SU37EngineLow.ssc

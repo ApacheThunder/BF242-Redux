@@ -1,0 +1,27 @@
+ObjectTemplate.create Engine StingerMiss_Engine
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.setMinRotation 0/0/0
+ObjectTemplate.setMaxRotation 0/0/5000
+ObjectTemplate.setMaxSpeed 0/0/100000
+ObjectTemplate.setAcceleration 0/0/100000
+ObjectTemplate.setInputToRoll c_PIThrottle
+ObjectTemplate.setEngineType c_ETRocket
+ObjectTemplate.setTorque 35
+ObjectTemplate.setNoPropellerEffectAtSpeed 1000
+ObjectTemplate.setDifferential 20
+
+rem *** Katyusha rocket engine sound ***
+ObjectTemplate.loadSoundScript Sounds/StingerMissEngine.ssc
+
+ObjectTemplate.create Wing StingerMissV_Wing
+ObjectTemplate.setPitchOffset 0
+ObjectTemplate.setPositionOffset 0/0/0
+ObjectTemplate.setWingLift 0.2
+ObjectTemplate.setFlapLift 0
+
+
+ObjectTemplate.create Wing StingerMissH_Wing
+ObjectTemplate.setPitchOffset 0
+ObjectTemplate.setPositionOffset 0/0/0
+ObjectTemplate.setWingLift 0.2
+ObjectTemplate.setFlapLift 0

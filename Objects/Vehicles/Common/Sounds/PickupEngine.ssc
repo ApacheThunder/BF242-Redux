@@ -1,0 +1,11 @@
+#templateLevel HIGH
+
+	#include Pickup_EngineHigh.ssc
+	
+#templateLevel MEDIUM
+
+	#include Pickup_EngineMedium.ssc
+	
+#templateLevel LOW
+
+	#include Pickup_EngineMedium.ssc

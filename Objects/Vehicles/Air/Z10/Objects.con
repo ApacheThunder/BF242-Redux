@@ -1,0 +1,486 @@
+rem ****************************
+rem * BF242 China z10          *
+rem * Based on DCX AH64D Mk2
+rem ****************************
+
+
+ObjectTemplate.create PlayerControlObject z10
+ObjectTemplate.setNetworkableInfo z10_body_info
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.drag 2
+ObjectTemplate.mass 2500
+rem ObjectTemplate.inertiaModifier 0.4/.4/.4
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.explosionRadius 8
+ObjectTemplate.explosionDamage 5
+ObjectTemplate.hasArmor 1
+ObjectTemplate.angleMod 1
+ObjectTemplate.speedMod 2
+ObjectTemplate.hitpoints 300
+ObjectTemplate.maxhitpoints 300
+ObjectTemplate.material 63
+ObjectTemplate.criticalDamage 20
+ObjectTemplate.hpLostWhileCriticalDamage 1.0
+ObjectTemplate.explosionForceMod 15
+ObjectTemplate.hpLostWhileUpSideDown 50
+ObjectTemplate.hpLostWhileDamageFromWater 10
+ObjectTemplate.addArmorEffect 100 em_StukaDamage 0/0.102/2.11
+ObjectTemplate.addArmorEffect 100 em_PlaneDamage 0/0.103/2.11
+ObjectTemplate.addArmorEffect 50 e_StukaFire 0/0.6/2.11
+ObjectTemplate.addArmorEffect 50 e_warning_heli 0/-0.35/4.406
+ObjectTemplate.addArmorEffect 30 HeloSpinLeft -2/0/0
+ObjectTemplate.addArmorEffect 30 HeloSpinLeft 2/0/0
+ObjectTemplate.addArmorEffect 0 e_StukaFire -1/1/-4
+ObjectTemplate.addArmorEffect 0 e_StukaFire 1/1/-4
+ObjectTemplate.addArmorEffect 0 e_ExplGas_air 0/0/0
+ObjectTemplate.addArmorEffect 0 e_scrapmetal_Plane 0/0/0
+ObjectTemplate.addArmorEffect -1 WaterWaterExplosion 0/0/0
+ObjectTemplate.damageFromWater 1
+ObjectTemplate.aiTemplate Z10BotDriver
+rem -------------------------------------
+ObjectTemplate.addTemplate lodz10
+rem -------------------------------------
+ObjectTemplate.setSoldierExitLocation -2.5/0/-3 0/0/0
+ObjectTemplate.GUIIndex 108
+ObjectTemplate.setVehicleIcon "Vehicle/Z10_Mangusta.tga"
+ObjectTemplate.setVehicleIconPos 49/13
+ObjectTemplate.setNumberOfWeaponIcons 2
+ObjectTemplate.setPrimaryAmmoIcon "Ammo/Icon_crv7.dds"
+ObjectTemplate.setPrimaryAmmoBar ABAmmoBar
+ObjectTemplate.setSecondaryAmmoIcon "Ammo/Icon_hellfire.dds"
+ObjectTemplate.setSecondaryAmmoBar ABAmmoBarReloadBar
+ObjectTemplate.setCrossHairType CHTIcon
+ObjectTemplate.setVehicleCategory VCAir
+ObjectTemplate.setVehicleType  VTBomber
+ObjectTemplate.setToolTipType  TTFighter
+ObjectTemplate.setMinimapIcon "Minimap/minimap_icon_ah64_16x16.tga"
+
+rem *** lodz10 ***
+ObjectTemplate.create LodObject lodz10
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.hasDynamicShadow 1
+rem -------------------------------------
+ObjectTemplate.addTemplate z10Complex
+ObjectTemplate.addTemplate z10Simple
+ObjectTemplate.addTemplate z10Wreck
+rem -------------------------------------
+ObjectTemplate.lodSelector z10LodSelector
+
+rem *** z10Complex ***
+ObjectTemplate.create Bundle z10Complex
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.hasDynamicShadow 1
+rem -------------------------------------
+ObjectTemplate.addTemplate lodz10Cockpit
+ObjectTemplate.addTemplate z10Camera
+ObjectTemplate.setPosition 0/0.1/4.196
+ObjectTemplate.addTemplate z10Entry
+ObjectTemplate.setPosition 0/0/4.396
+ObjectTemplate.addTemplate z10Seat
+ObjectTemplate.setPosition 0/-0.35/4.406
+ObjectTemplate.addTemplate z10RearFlap
+ObjectTemplate.setPosition 0/-0.36/-6.220
+beginRem
+rem ---------physics----------------------
+ObjectTemplate.addTemplate z10DiveFlap
+ObjectTemplate.setPosition 0/0/-4.5
+ObjectTemplate.setRotation 0/-8/0
+ObjectTemplate.addTemplate z10_Wing_Front
+ObjectTemplate.setPosition 0/0/3
+ObjectTemplate.setRotation 0/0/-90
+ObjectTemplate.addTemplate z10_Wing_Rear
+ObjectTemplate.setPosition 0/0/-5
+ObjectTemplate.setRotation 0/0/-90
+ObjectTemplate.addTemplate z10_Wing_Right
+ObjectTemplate.setPosition 3.0/0/0
+ObjectTemplate.addTemplate z10_Wing_Left
+ObjectTemplate.setPosition -3.0/0/0
+endrem
+ObjectTemplate.addTemplate z10DummyEngineRack
+ObjectTemplate.setPosition 0/1.05/2.38
+ObjectTemplate.addTemplate z10DummyRearEngineRack
+ObjectTemplate.setPosition -0.35/1.325/-6.1
+ObjectTemplate.addTemplate z10EngineRack1
+ObjectTemplate.setPosition 0/2/2.75
+ObjectTemplate.addTemplate z10EngineRack2
+ObjectTemplate.setPosition 0/2/-2.75
+ObjectTemplate.addTemplate z10EngineRack3
+ObjectTemplate.setPosition 0/2/0
+ObjectTemplate.addTemplate HelicopterDropEngine
+ObjectTemplate.setPosition 0/0/0
+ObjectTemplate.setRotation 0/90/0
+ObjectTemplate.addTemplate z10_DummyEngineShadow
+ObjectTemplate.setPosition 0/0/0
+ObjectTemplate.setRotation 0/270/0
+ObjectTemplate.addTemplate z10WheelBackSpring
+ObjectTemplate.setPosition 0/-1.2/-6.75
+ObjectTemplate.addTemplate z10WheelLeftSpring
+ObjectTemplate.setPosition -0.960/-1.9/3.1
+ObjectTemplate.addTemplate z10WheelRightSpring
+ObjectTemplate.setPosition 0.960/-1.9/3.1
+rem ----------------------------------------
+
+rem -----------z10_Weapons-----------------
+ObjectTemplate.addTemplate z10_S8Arms
+ObjectTemplate.setPosition 0/0/2.25
+ObjectTemplate.addTemplate z10HellfireRack
+ObjectTemplate.setPosition 0/0/2.100
+ObjectTemplate.addTemplate z10DummyHellfireRack
+ObjectTemplate.setPosition 0/0/2.350
+ObjectTemplate.addTemplate z10M230PCO
+ObjectTemplate.setPosition 0/-0.465/5.296
+
+ObjectTemplate.addTemplate glass
+ObjectTemplate.addTemplate turbine
+ObjectTemplate.setPosition -0.869/0.116/2.022
+ObjectTemplate.addTemplate turbine
+ObjectTemplate.setPosition 0.869/0.116/2.022
+ObjectTemplate.addTemplate Mi24D_S5Pod
+ObjectTemplate.setPosition -1.0/-0.78/2.21
+ObjectTemplate.addTemplate Mi24D_S5Pod
+ObjectTemplate.setPosition 1.0/-0.78/2.21
+rem ---------------------------------
+rem      Gunner/Copilot
+rem ---------------------------------
+
+rem *** z10M230Control ***
+ObjectTemplate.create PlayerControlObject z10M230PCO
+ObjectTemplate.setNetworkableInfo z10_body_info
+ObjectTemplate.aiTemplate Z10PCO1
+rem ---------------------------------
+ObjectTemplate.sonarPos 1
+ObjectTemplate.addTemplate HeloSurfaceRadar
+ObjectTemplate.setPosition 0/-1.38/2.1
+ObjectTemplate.addTemplate z10Entry
+ObjectTemplate.setPosition 0/0/1.5
+ObjectTemplate.addTemplate z10GunnerSeat
+ObjectTemplate.setPosition 0/-.275/.140
+ObjectTemplate.addTemplate z10M230Base
+ObjectTemplate.setPosition 0/-0.80/1.589
+ObjectTemplate.addTemplate z10NoseMount
+ObjectTemplate.setPosition 0/-0.347/1.586
+rem ---------------------------------
+ObjectTemplate.setSoldierExitLocation -3/0.05/1 0/0/0
+ObjectTemplate.GUIIndex 54
+ObjectTemplate.setVehicleIcon "Vehicle/Z10_Mangusta.tga"
+ObjectTemplate.setVehicleIconPos 62/13
+ObjectTemplate.setNumberOfWeaponIcons 1
+ObjectTemplate.setPrimaryAmmoIcon "Ammo/Icon_bullet.tga"
+ObjectTemplate.setPrimaryAmmoBar ABAmmoBar
+ObjectTemplate.setHasTurretIcon 1
+ObjectTemplate.setCrossHairType CHTIcon
+ObjectTemplate.setVehicleCategory VCLand
+ObjectTemplate.setVehicleType  VTDiveBomber
+ObjectTemplate.setToolTipType  VTFighter
+
+rem *** z10M230Base ***
+ObjectTemplate.create RotationalBundle z10M230Base
+ObjectTemplate.setNetworkableInfo z10_body_info
+ObjectTemplate.setGeometry z10_gun_mount
+rem -----------------------------------
+ObjectTemplate.addTemplate z10M230Rotation
+ObjectTemplate.setPosition 0/-0.226/-0.135
+rem -----------------------------------
+ObjectTemplate.setMinRotation -90/0/0
+ObjectTemplate.setMaxRotation 90/0/0
+ObjectTemplate.setMaxSpeed 90/0/0
+ObjectTemplate.setAcceleration 5000/0/0
+ObjectTemplate.setInputToYaw c_PIMouseLookX
+
+rem *** z10M230Rotation ***
+ObjectTemplate.create RotationalBundle z10M230Rotation
+ObjectTemplate.setNetworkableInfo z10_body_info
+rem -----------------------------------
+ObjectTemplate.addTemplate z10GunnerCamera
+ObjectTemplate.setPosition 0/-0.110/1.000
+ObjectTemplate.addTemplate z10_M230Cannon
+rem -----------------------------------
+ObjectTemplate.setMinRotation 0/-7/0
+ObjectTemplate.setMaxRotation 0/45/0
+ObjectTemplate.setMaxSpeed 0/90/0
+ObjectTemplate.setAcceleration 0/5000/0
+ObjectTemplate.setInputToPitch c_PIMouseLookY
+
+
+rem -----------------------------------
+rem       Moving nose sensors
+rem -----------------------------------
+
+rem *** z10NoseMount ***
+ObjectTemplate.create RotationalBundle z10NoseMount
+ObjectTemplate.setNetworkableInfo z10_body_info
+ObjectTemplate.setGeometry z10_optics_mount
+rem -----------------------------------
+ObjectTemplate.addTemplate z10NoseSensors
+ObjectTemplate.setPosition 0/-0.039/0.01
+rem -----------------------------------
+ObjectTemplate.setMinRotation -90/0/0
+ObjectTemplate.setMaxRotation 90/0/0
+ObjectTemplate.setMaxSpeed 90/0/0
+ObjectTemplate.setAcceleration 5000/0/0
+ObjectTemplate.setInputToYaw c_PIMouseLookX
+
+rem *** z10NoseSensors ***
+ObjectTemplate.create RotationalBundle z10NoseSensors
+ObjectTemplate.setNetworkableInfo z10_body_info
+ObjectTemplate.setGeometry z10_optics
+rem -----------------------------------
+ObjectTemplate.addTemplate z10GunnerCamera
+ObjectTemplate.setPosition 0/0/0.2
+rem -----------------------------------
+ObjectTemplate.setMinRotation 0/-7/0
+ObjectTemplate.setMaxRotation 0/45/0
+ObjectTemplate.setMaxSpeed 0/90/0
+ObjectTemplate.setAcceleration 0/5000/0
+ObjectTemplate.setInputToPitch c_PIMouseLookY
+
+rem -------------------------------------
+rem          Weapons bundles
+rem -------------------------------------
+
+rem *** z10HydraBundle ***
+ObjectTemplate.create Bundle z10HydraBundle
+ObjectTemplate.setGeometry z10_ffar
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -------------------------------------
+
+
+rem -------------------------------------
+rem             Engines
+rem -------------------------------------
+
+rem *** z10DummyEngineRack ***
+ObjectTemplate.create RotationalBundle z10DummyEngineRack
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate z10DummyEngine
+ObjectTemplate.setPosition 0/0/0
+ObjectTemplate.setRotation 0/270/0
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/-2/-2
+ObjectTemplate.setMaxRotation 0/2/2
+ObjectTemplate.setMaxSpeed 0/150/-150
+ObjectTemplate.setAcceleration 0/150/-150
+ObjectTemplate.setInputToRoll c_PIRoll
+ObjectTemplate.setInputToPitch c_PIPitch
+ObjectTemplate.setAutomaticReset 1
+
+rem *** z10DummyRearEngineRack ***
+ObjectTemplate.create Bundle z10DummyRearEngineRack
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate z10DummyRearEngine
+ObjectTemplate.setPosition 0/0/0
+ObjectTemplate.setRotation 0/270/0
+rem -------------------------------------
+
+rem *** z10EngineRack1 ***
+ObjectTemplate.create RotationalBundle z10EngineRack1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate z10HoverEngine1
+ObjectTemplate.setPosition 0/0/0
+ObjectTemplate.setRotation 0/270/0
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/-20/-20
+ObjectTemplate.setMaxRotation 0/20/20
+ObjectTemplate.setMaxSpeed 0/150/-150
+ObjectTemplate.setAcceleration 0/150/-150
+ObjectTemplate.setInputToRoll c_PIYaw
+ObjectTemplate.setInputToPitch c_PIPitch
+ObjectTemplate.setAutomaticReset 1
+
+rem *** z10EngineRack2 ***
+ObjectTemplate.create RotationalBundle z10EngineRack2
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate z10HoverEngine2
+ObjectTemplate.setPosition 0/0/0
+ObjectTemplate.setRotation 0/270/0
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/-20/-20
+ObjectTemplate.setMaxRotation 0/20/20
+ObjectTemplate.setMaxSpeed 0/150/150
+ObjectTemplate.setAcceleration 0/150/150
+ObjectTemplate.setInputToRoll c_PIYaw
+ObjectTemplate.setInputToPitch c_PIPitch
+ObjectTemplate.setAutomaticReset 1
+
+rem *** z10EngineRack3 ***
+ObjectTemplate.create RotationalBundle z10EngineRack3
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate z10HoverEngine3
+ObjectTemplate.setPosition 0/0/0
+ObjectTemplate.setRotation 0/270/0
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/-20/-20
+ObjectTemplate.setMaxRotation 0/20/20
+ObjectTemplate.setMaxSpeed 0/150/-150
+ObjectTemplate.setAcceleration 0/150/-150
+ObjectTemplate.setInputToRoll c_PIRoll
+ObjectTemplate.setInputToPitch c_PIPitch
+ObjectTemplate.setAutomaticReset 1
+
+rem -------------------------------------
+rem            Cockpits
+rem -------------------------------------
+
+rem *** lodz10Cockpit ***
+ObjectTemplate.create LodObject lodz10Cockpit
+rem -------------------------------------
+ObjectTemplate.addTemplate z10CockpitExternal
+ObjectTemplate.addTemplate z10CockpitInternal
+rem -------------------------------------
+ObjectTemplate.lodSelector z10CockpitSelector
+
+rem *** z10CockpitExternal ***
+ObjectTemplate.create Bundle z10CockpitExternal
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.geometry z10_HULL
+
+rem *** z10CockpitInternal ***
+ObjectTemplate.create SimpleObject z10CockpitInternal
+ObjectTemplate.geometry z10_1p
+
+ObjectTemplate.create SimpleObject glass
+ObjectTemplate.geometry z10_glass
+
+ObjectTemplate.create SimpleObject turbine
+ObjectTemplate.geometry z10_fan_cone
+
+ObjectTemplate.create SimpleObject helfirerail
+ObjectTemplate.geometry z10_hellfire_rail
+
+rem *** z10CockpitSelector ***
+LodSelectorTemplate.create DistCompareSelector z10CockpitSelector
+LodSelectorTemplate.addLodDistance 10
+LodSelectorTemplate.addLodComparison 0.5
+
+rem -------------------------------------
+rem           Cameras
+rem -------------------------------------
+
+rem *** z10Camera ***
+ObjectTemplate.create Camera z10Camera
+ObjectTemplate.setMinRotation -70/-60/0
+ObjectTemplate.setMaxRotation 70/1/0
+ObjectTemplate.setMaxSpeed 90/90/0
+ObjectTemplate.setAcceleration 5000/-5000/0
+ObjectTemplate.setInputToYaw c_PIMouseLookX
+ObjectTemplate.setInputToPitch c_PIMouseLookY
+ObjectTemplate.toggleMouseLook 1
+ObjectTemplate.OutsideHudOffset 0/0/3.1
+
+rem *** z10GunnerCamera ***
+ObjectTemplate.create Camera z10GunnerCamera
+ObjectTemplate.OutsideHudOffset 0/-0.95/-0.5
+
+rem -------------------------------------
+rem            Seats
+rem -------------------------------------
+rem *** z10Seat ***
+ObjectTemplate.create SeatObject z10Seat
+ObjectTemplate.seatFlags c_SeatShowHalfBodySoldier
+
+rem *** z10GunnerSeat ***
+ObjectTemplate.create SeatObject z10GunnerSeat
+ObjectTemplate.seatFlags c_SeatShowHalfBodySoldier
+
+rem -------------------------------
+rem         Entries
+rem -------------------------------
+
+rem *** z10Entry ***
+ObjectTemplate.create EntryPoint z10Entry
+ObjectTemplate.setEntryRadius 4.5
+
+
+rem -------------------------------------
+rem            Propellers
+rem -------------------------------------
+
+rem *** lodz10Propeller ***
+ObjectTemplate.create LodObject lodz10Propeller
+rem -------------------------------------
+ObjectTemplate.addTemplate z10PropellerStatic
+ObjectTemplate.setPosition 0/0/-0.20
+ObjectTemplate.addTemplate z10PropellerBlurred
+ObjectTemplate.setPosition 0/0/-0.20
+rem -------------------------------------
+ObjectTemplate.lodSelector mustangPropSelector
+
+rem *** z10PropellerStatic ***
+ObjectTemplate.create Bundle z10PropellerStatic
+ObjectTemplate.geometry z10_rotors
+
+rem *** z10PropellerBlurred ***
+ObjectTemplate.create Bundle z10PropellerBlurred
+ObjectTemplate.geometry z10_Prop_Blur
+ObjectTemplate.addTemplate e_heliWater
+ObjectTemplate.setPosition 0/0/-20
+ObjectTemplate.setRotation 0/-270/0
+
+rem *** lodz10RearPropeller ***
+ObjectTemplate.create LodObject lodz10RearPropeller
+rem -------------------------------------
+ObjectTemplate.addTemplate z10RearPropellerStatic
+ObjectTemplate.addTemplate z10RearPropellerBlurred
+ObjectTemplate.setPosition 0/0/-0.3
+rem -------------------------------------
+ObjectTemplate.lodSelector mustangPropSelector
+
+rem *** z10RearPropellerStatic ***
+ObjectTemplate.create SimpleObject z10RearPropellerStatic
+ObjectTemplate.geometry z10_tail_rotors
+
+rem *** z10RearPropellerBlurred ***
+ObjectTemplate.create SimpleObject z10RearPropellerBlurred
+ObjectTemplate.geometry z10_RearProp_Blur
+
+rem -------------------------------
+rem        Level of detail
+rem -------------------------------
+
+rem *** z10Simple ***
+ObjectTemplate.create SimpleObject z10Simple
+ObjectTemplate.geometry z10_Fus_L1
+
+rem *** z10Wreck ***
+ObjectTemplate.create SimpleObject z10Wreck
+ObjectTemplate.geometry z10_Wreck
+
+rem *** z10LodSelector ***
+LodSelectorTemplate.create DistCompareSelector2 z10LodSelector
+LodSelectorTemplate.hasDestroyedLod 1
+LodSelectorTemplate.addLodDistance 200
+
+
+ObjectTemplate.create RotationalBundle z10_DummyEngineShadow
+ObjectTemplate.geometry z10_rotors_shadow
+ObjectTemplate.hasDynamicShadow 1
+rem -------------------------------------
+ObjectTemplate.setMaxSpeed 0/0/1000
+ObjectTemplate.setAcceleration 0/0/1000
+objectTemplate.setContinousRotationSpeed 500
+ObjectTemplate.setInputToRoll c_PIThrottle
+ObjectTemplate.createInvisible 1

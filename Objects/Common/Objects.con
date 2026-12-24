@@ -1,0 +1,66 @@
+ObjectTemplate.create DummyObject NULL
+ObjectTemplate.create DummyObject NULL_OBJECT
+
+ObjectTemplate.create SimpleObject MG_tripodStick
+ObjectTemplate.geometry tripod_stick_m1
+
+rem **** Supply/Vehicle drop stuff. ***
+
+ObjectTemplate.create ObjectSpawner SupplyDropIconSpawner
+ObjectTemplate.setObjectTemplate 0 SupplyDropIcon
+ObjectTemplate.minSpawnDelay 999
+ObjectTemplate.maxSpawnDelay 999
+ObjectTemplate.TimeToLive 999
+ObjectTemplate.Distance 999
+ObjectTemplate.DamageWhenLost 0
+ObjectTemplate.team 0
+
+ObjectTemplate.create ObjectSpawner VehicleDropIconSpawner
+ObjectTemplate.setObjectTemplate 0 VehicleDropIcon
+ObjectTemplate.minSpawnDelay 999
+ObjectTemplate.maxSpawnDelay 999
+ObjectTemplate.TimeToLive 999
+ObjectTemplate.Distance 999
+ObjectTemplate.DamageWhenLost 0
+ObjectTemplate.team 0
+
+ObjectTemplate.create PlayerControlObject VehicleDropIcon
+ObjectTemplate.setNetworkableInfo VehicleDropInfo
+ObjectTemplate.saveInSeparateFile 1
+objectTemplate.cullRadiusScale 3.0
+ObjectTemplate.geometry SupplyCrateBase_m1
+ObjectTemplate.hasCollisionPhysics 0
+ObjectTemplate.hasMobilePhysics 0
+ObjectTemplate.hasResponsePhysics 0
+ObjectTemplate.hasArmor 1
+ObjectTemplate.hitpoints 15
+ObjectTemplate.maxhitpoints 15
+ObjectTemplate.material 1085
+ObjectTemplate.criticalDamage 15
+ObjectTemplate.hpLostWhileCriticalDamage 1
+ObjectTemplate.explosionRadius 0
+ObjectTemplate.explosionDamage 0
+ObjectTemplate.timetoliveafterdeath 0
+ObjectTemplate.setMinimapIcon "Minimap/icon_Vehicledrop.tga"
+ObjectTemplate.setMinimapIconSize 15
+
+ObjectTemplate.create PlayerControlObject SupplyDropIcon
+ObjectTemplate.setNetworkableInfo SupplyDropInfo
+ObjectTemplate.geometry supplycratebase_m1
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 0
+ObjectTemplate.hasMobilePhysics 0
+ObjectTemplate.hasResponsePhysics 0
+ObjectTemplate.hpLostWhileUpSideDown 1
+ObjectTemplate.hpLostWhileDamageFromWater 1
+ObjectTemplate.hasArmor 1
+ObjectTemplate.hitpoints 15
+ObjectTemplate.maxhitpoints 15
+ObjectTemplate.material 1085
+ObjectTemplate.criticalDamage 15
+ObjectTemplate.hpLostWhileCriticalDamage 1
+ObjectTemplate.explosionRadius 0
+ObjectTemplate.explosionDamage 0
+ObjectTemplate.timetoliveafterdeath 0
+ObjectTemplate.setMinimapIcon "Minimap/icon_SupplyDrop.tga"
+ObjectTemplate.setMinimapIconSize 15

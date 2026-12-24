@@ -1,0 +1,91 @@
+rem *** Type95Cannon ***
+ObjectTemplate.create FireArms Type95Cannon
+ObjectTemplate.setNetworkableInfo TankFireArmInfo
+ObjectTemplate.loadSoundScript Sounds/Type98_Cannon.ssc
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.aiTemplate Type95MainGun
+ObjectTemplate.hasDynamicShadow 1
+rem -------------------------------------
+ObjectTemplate.addTemplate AAV_TYPE95_L_barrel01
+ObjectTemplate.setPosition -0.8465/0.1360/0.4316
+ObjectTemplate.addTemplate AAV_TYPE95_L_barrel02
+ObjectTemplate.setPosition -0.9885/-0.1186/0.4316
+ObjectTemplate.addTemplate AAV_TYPE95_R_barrel01
+ObjectTemplate.setPosition 0.8471/0.1360/0.4316
+ObjectTemplate.addTemplate AAV_TYPE95_R_barrel02
+ObjectTemplate.setPosition 0.9890/-0.1186/0.4316
+rem -------------------------------------
+ObjectTemplate.projectileTemplate Type95Projectile
+ObjectTemplate.projectilePosition 0/0/1.81
+ObjectTemplate.setTracerTemplate 20mm_Tracer_Projectile CRD_UNIFORM/1/0/0
+ObjectTemplate.visibleBarrelTemplate e_MuzzAAgunB
+ObjectTemplate.magSize 600
+ObjectTemplate.numOfMag 2
+ObjectTemplate.velocity 500
+ObjectTemplate.autoReload 1
+ObjectTemplate.reloadtime 5
+ObjectTemplate.roundOfFire 12
+ObjectTemplate.fireingForce 2
+ObjectTemplate.recoilSpeed 20
+ObjectTemplate.recoilSize 2
+ObjectTemplate.setAsynchronyFire 1
+ObjectTemplate.heatAddWhenFire 0.03
+ObjectTemplate.coolDownPerSec 0.4
+ObjectTemplate.timeDelayOnOverHeat 2
+ObjectTemplate.setFireDev 0.8 0.1 0.02
+ObjectTemplate.setMinDev 0.5
+ObjectTemplate.fireInCameraDof 1
+rem ------------------------------------
+ObjectTemplate.addFireArmsPosition -0.8465/0.1360/1.81 0.2/0/0
+ObjectTemplate.addFireArmsPosition -0.9885/-0.1186/1.81 0.2/0/0
+ObjectTemplate.addFireArmsPosition 0.8471/0.1360/1.81 -0.2/0/0
+ObjectTemplate.addFireArmsPosition 0.9890/-0.1186/1.81 -0.2/0/0
+
+
+
+rem *** Type95misslelauncher ***
+ObjectTemplate.create firearms Type95misslelauncher
+ObjectTemplate.NetworkableInfo TankFireArmInfo
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.loadSoundScript ../M6_Linebacker/Sounds/Stinger.ssc
+ObjectTemplate.aiTemplate Type95SA19
+ObjectTemplate.projectileTemplate Tunguska_Missile
+ObjectTemplate.projectilePosition 0/0/0
+ObjectTemplate.visibleDummyProjectileTemplate Type95_Stinger_Dummy
+ObjectTemplate.visibleBarrelTemplate e_spandrelfire
+ObjectTemplate.velocity 275
+ObjectTemplate.magSize 4
+ObjectTemplate.roundOfFire 0.8
+ObjectTemplate.setAsynchronyFire 1
+ObjectTemplate.numOfMag 8
+ObjectTemplate.autoReload 1
+ObjectTemplate.reloadtime 8
+ObjectTemplate.addRootSpeed 0
+ObjectTemplate.addFireArmsPosition 0.961/0.437/0 0/0/0
+ObjectTemplate.addFireArmsPosition -0.961/0.437/0 0/0/0
+ObjectTemplate.addFireArmsPosition 0.893/0.323/0 0/0/0
+ObjectTemplate.addFireArmsPosition -0.893/0.323/0 0/0/0
+ObjectTemplate.setInputFire c_PIAltFire
+
+rem *** Type95Projectile ***
+ObjectTemplate.create Projectile Type95Projectile
+ObjectTemplaet.geometry TLight_m1
+ObjectTemplate.createNotInGrid 1
+ObjectTemplate.hasPointPhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.timeToLive CRD_NONE/5/0/0
+ObjectTemplate.gravityModifier 0
+ObjectTemplate.damageType 1
+ObjectTemplate.material 501
+ObjectTemplate.material 500
+ObjectTemplate.radius 5
+ObjectTemplate.stopAtEndEffect 1
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.forceOnExplosion 3
+ObjectTemplate.invisible 0
+ObjectTemplate.dieAfterColl 1
+ObjectTemplate.invisibleAtEndEffect 1
+
+ObjectTemplate.create SimpleObject Type95_Stinger_Dummy
+ObjectTemplate.geometry Type95_Stinger_Dummy_m1
+ObjectTemplate.hasCollisionPhysics 1

@@ -1,0 +1,20 @@
+rem *** Add M16***
+weaponTemplate.create M16A2AI
+weaponTemplate.burst 1
+weaponTemplate.indirect 0
+weaponTemplate.minRange 0.5
+weaponTemplate.maxRange 145.0
+weaponTemplate.deviation 5.0
+weaponTemplate.deviationCorrectionTime 0.4
+weaponTemplate.weaponActivate PIMenuSelect3
+weaponTemplate.weaponFire PIFire
+weaponTemplate.setStrength Infantry    5.9
+weaponTemplate.setStrength LightArmour 2.5
+weaponTemplate.setStrength HeavyArmour 0.0
+weaponTemplate.setStrength NavalArmour 0.0
+weaponTemplate.setStrength Submarine   0.0
+weaponTemplate.setStrength Air         1.0
+weaponTemplate.setSoundSphereRadius 100.0
+
+
+

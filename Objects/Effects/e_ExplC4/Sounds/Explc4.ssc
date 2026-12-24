@@ -1,0 +1,11 @@
+#templateLevel HIGH
+
+	#include Explc4_High.ssc
+	
+#templateLevel MEDIUM
+
+	#include Explc4_MedLow.ssc
+	
+#templateLevel LOW
+
+	#include Explc4_MedLow.ssc

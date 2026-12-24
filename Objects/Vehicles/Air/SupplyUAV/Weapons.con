@@ -1,0 +1,201 @@
+rem - BF242
+rem -
+rem - Remote Camera / Supply Drop Weapons
+
+rem *** US
+ObjectTemplate.create FireArms US_SupplyDropMarker
+ObjectTemplate.setNetworkableInfo PlaneFireArmInfo
+ObjectTemplate.loadSoundScript Sounds/US_SupplyDrop.ssc
+ObjectTemplate.aiTemplate UAVSupply_Bombs
+ObjectTemplate.projectileTemplate US_SupplyChute
+ObjectTemplate.projectilePosition 0/0/0
+ObjectTemplate.magSize 1
+ObjectTemplate.numOfMag 6
+ObjectTemplate.velocity 1
+ObjectTemplate.autoReload 1
+ObjectTemplate.reloadtime 40
+ObjectTemplate.roundOfFire 1
+ObjectTemplate.fireingForce 0
+ObjectTemplate.setInputFire c_PIFire
+ObjectTemplate.AmmoType 8
+ObjectTemplate.addRootSpeed 0
+
+rem *** MEC ***
+ObjectTemplate.create FireArms MEC_SupplyDropMarker
+ObjectTemplate.setNetworkableInfo PlaneFireArmInfo
+ObjectTemplate.loadSoundScript Sounds/MEC_SupplyDrop.ssc
+ObjectTemplate.aiTemplate UAVSupply_Bombs
+ObjectTemplate.projectileTemplate Axis_SupplyChute
+ObjectTemplate.projectilePosition 0/0/0
+ObjectTemplate.magSize 1
+ObjectTemplate.numOfMag 6
+ObjectTemplate.velocity 1
+ObjectTemplate.autoReload 1
+ObjectTemplate.reloadtime 40
+ObjectTemplate.roundOfFire 1
+ObjectTemplate.fireingForce 0
+ObjectTemplate.setInputFire c_PIFire
+ObjectTemplate.AmmoType 8
+ObjectTemplate.addRootSpeed 0
+
+ObjectTemplate.create FireArms China_SupplyDropMarker
+ObjectTemplate.setNetworkableInfo PlaneFireArmInfo
+ObjectTemplate.loadSoundScript Sounds/CHN_SupplyDrop.ssc
+ObjectTemplate.aiTemplate UAVSupply_Bombs
+ObjectTemplate.projectileTemplate Axis_SupplyChute
+ObjectTemplate.projectilePosition 0/0/0
+ObjectTemplate.magSize 1
+ObjectTemplate.numOfMag 6
+ObjectTemplate.velocity 1
+ObjectTemplate.autoReload 1
+ObjectTemplate.reloadtime 20
+ObjectTemplate.roundOfFire 1
+ObjectTemplate.fireingForce 0
+ObjectTemplate.setInputFire c_PIFire
+ObjectTemplate.AmmoType 8
+ObjectTemplate.addRootSpeed 0
+
+ObjectTemplate.create FireArms US_VehicleDropMarker
+ObjectTemplate.setNetworkableInfo PlaneFireArmInfo
+ObjectTemplate.loadSoundScript Sounds/US_VehicleDrop.ssc
+ObjectTemplate.aiTemplate UAVSupply_Bombs
+ObjectTemplate.projectileTemplate US_VehicleChute
+ObjectTemplate.projectilePosition 0/0/0
+ObjectTemplate.magSize 1
+ObjectTemplate.numOfMag 6
+ObjectTemplate.velocity 1
+ObjectTemplate.autoReload 1
+ObjectTemplate.reloadtime 60
+ObjectTemplate.roundOfFire 1
+ObjectTemplate.fireingForce 0
+ObjectTemplate.setInputFire c_PIAltFire
+ObjectTemplate.rotationalSpeed 0/0/0
+ObjectTemplate.AmmoType 8
+ObjectTemplate.addRootSpeed 0
+
+ObjectTemplate.create FireArms MEC_VehicleDropMarker
+ObjectTemplate.setNetworkableInfo PlaneFireArmInfo
+ObjectTemplate.loadSoundScript Sounds/MEC_VehicleDrop.ssc
+ObjectTemplate.aiTemplate UAVSupply_Bombs
+ObjectTemplate.projectileTemplate Axis_VehicleChute
+ObjectTemplate.projectilePosition 0/0/0
+ObjectTemplate.magSize 1
+ObjectTemplate.numOfMag 6
+ObjectTemplate.velocity 1
+ObjectTemplate.autoReload 1
+ObjectTemplate.reloadtime 60
+ObjectTemplate.roundOfFire 1
+ObjectTemplate.fireingForce 0
+ObjectTemplate.setInputFire c_PIAltFire
+ObjectTemplate.rotationalSpeed 0/0/0
+ObjectTemplate.AmmoType 8
+ObjectTemplate.addRootSpeed 0
+
+ObjectTemplate.create FireArms China_VehicleDropMarker
+ObjectTemplate.setNetworkableInfo PlaneFireArmInfo
+ObjectTemplate.loadSoundScript Sounds/CHN_VehicleDrop.ssc
+ObjectTemplate.aiTemplate UAVSupply_Bombs
+ObjectTemplate.projectileTemplate Axis_VehicleChute
+ObjectTemplate.projectilePosition 0/0/0
+ObjectTemplate.magSize 1
+ObjectTemplate.numOfMag 6
+ObjectTemplate.velocity 1
+ObjectTemplate.autoReload 1
+ObjectTemplate.reloadtime 60
+ObjectTemplate.roundOfFire 1
+ObjectTemplate.fireingForce 0
+ObjectTemplate.setInputFire c_PIAltFire
+ObjectTemplate.rotationalSpeed 0/0/0
+ObjectTemplate.AmmoType 8
+ObjectTemplate.addRootSpeed 0
+
+ObjectTemplate.create Projectile US_SupplyChute
+ObjectTemplate.geometry supplycratebase_m1
+ObjectTemplate.createNotInGrid 1
+ObjectTemplate.timeToLive CRD_NONE/5/0/0
+ObjectTemplate.invisible 1
+ObjectTemplate.hasMobilePhysics 0
+ObjectTemplate.hasCollisionPhysics 0
+ObjectTemplate.hasPointPhysics 0
+ObjectTemplate.hasCollisionEffect 0
+ObjectTemplate.hasDynamicShadow 0
+ObjectTemplate.hasOnTimeEffect 0
+ObjectTemplate.invisibleAtEndEffect 1
+ObjectTemplate.dieAfterColl 1
+ObjectTemplate.stopAtEndEffect 0
+ObjectTemplate.damageType 1
+ObjectTemplate.material 93
+ObjectTemplate.material2 93
+ObjectTemplate.radius 0
+ObjectTemplate.ForceOnExplosion 0
+rem ----------------------------------
+ObjectTemplate.addTemplate US_SupplyChuteSpawner
+ObjectTemplate.setPosition 0/75/0
+
+ObjectTemplate.create Projectile Axis_SupplyChute
+ObjectTemplate.createNotInGrid 1
+ObjectTemplate.timeToLive CRD_NONE/5/0/0
+ObjectTemplate.invisible 1
+ObjectTemplate.hasMobilePhysics 0
+ObjectTemplate.hasCollisionPhysics 0
+ObjectTemplate.hasPointPhysics 0
+ObjectTemplate.hasCollisionEffect 0
+ObjectTemplate.hasDynamicShadow 0
+ObjectTemplate.hasOnTimeEffect 0
+ObjectTemplate.invisibleAtEndEffect 1
+ObjectTemplate.dieAfterColl 1
+ObjectTemplate.stopAtEndEffect 0
+ObjectTemplate.damageType 1
+ObjectTemplate.material 93
+ObjectTemplate.material2 93
+ObjectTemplate.radius 0
+ObjectTemplate.ForceOnExplosion 0
+rem ----------------------------------
+ObjectTemplate.addTemplate MEC_SupplyChuteSpawner
+ObjectTemplate.setPosition 0/75/0
+
+
+ObjectTemplate.create Projectile US_VehicleChute
+ObjectTemplate.createNotInGrid 1
+ObjectTemplate.timeToLive CRD_NONE/5/0/0
+ObjectTemplate.invisible 1
+ObjectTemplate.hasMobilePhysics 0
+ObjectTemplate.hasCollisionPhysics 0
+ObjectTemplate.hasPointPhysics 0
+ObjectTemplate.hasCollisionEffect 0
+ObjectTemplate.hasDynamicShadow 0
+ObjectTemplate.hasOnTimeEffect 0
+ObjectTemplate.invisibleAtEndEffect 1
+ObjectTemplate.dieAfterColl 1
+ObjectTemplate.stopAtEndEffect 0
+ObjectTemplate.damageType 1
+ObjectTemplate.material 93
+ObjectTemplate.material2 93
+ObjectTemplate.radius 0
+ObjectTemplate.ForceOnExplosion 0
+rem ----------------------------------
+ObjectTemplate.addTemplate US_VehicleChuteSpawner
+ObjectTemplate.setPosition 0/75/0
+rem ----------------------------------
+ObjectTemplate.addTemplate VehicleDropIconSpawner
+
+ObjectTemplate.create Projectile Axis_VehicleChute
+ObjectTemplate.createNotInGrid 1
+ObjectTemplate.timeToLive CRD_NONE/5/0/0
+ObjectTemplate.hasMobilePhysics 0
+ObjectTemplate.hasCollisionPhysics 0
+ObjectTemplate.hasPointPhysics 0
+ObjectTemplate.hasCollisionEffect 0
+ObjectTemplate.hasOnTimeEffect 0
+ObjectTemplate.invisibleAtEndEffect 1
+ObjectTemplate.dieAfterColl 1
+ObjectTemplate.stopAtEndEffect 0
+ObjectTemplate.damageType 1
+ObjectTemplate.material 70
+ObjectTemplate.radius 0
+ObjectTemplate.ForceOnExplosion 0
+rem -----------------------------------
+ObjectTemplate.addTemplate MEC_VehicleChuteSpawner
+ObjectTemplate.setPosition 0/75.0/0
+rem -----------------------------------
+ObjectTemplate.addTemplate VehicleDropIconSpawner

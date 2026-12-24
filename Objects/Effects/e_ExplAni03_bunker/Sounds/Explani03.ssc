@@ -1,0 +1,28 @@
+
+##############
+### impact ###
+##############
+#include ../../Common/Sounds/impact.ssc
+
+#############
+###debrie ###
+#############
+#include ../../Common/Sounds/debrie.ssc
+
+#############
+### draft ###
+#############
+rem #include ../../Common/Sounds/draft.ssc
+#include siren.ssc
+
+##############
+### reverb ###
+####¤#########
+#include ../../Common/Sounds/rev.ssc
+
+##############
+### reverb ###
+####¤#########
+#include ../../Common/Sounds/impactdist.ssc
+
+

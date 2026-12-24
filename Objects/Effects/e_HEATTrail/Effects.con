@@ -1,0 +1,74 @@
+rem *** e_HEATShootTrail ***
+ObjectTemplate.create EffectBundle e_HEATTrail
+ObjectTemplate.saveInSeparateFile 1
+rem -------------------------------------
+ObjectTemplate.addTemplate Em_HEATShootTrail
+ObjectTemplate.addTemplate Em_HEATflare1
+ObjectTemplate.timeToLive CRD_NONE/-1/0/0
+rem -------------------------------------
+
+rem *** Em_HEATShootTrail***
+ObjectTemplate.create Emitter Em_HEATShootTrail
+ObjectTemplate.template Fx_HEATShootTrail
+ObjectTemplate.looping 1
+ObjectTemplate.startAtCreation 1
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.startProbability 1
+ObjectTemplate.lodDistance 1000
+ObjectTemplate.IntensityAtSpeed 20
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+ObjectTemplate.intensity CRD_NONE/23/0/0
+ObjectTemplate.positionalSpeedInDof CRD_NONE/0/0/0
+ObjectTemplate.positionalSpeedInUp CRD_NONE/0/0/0
+ObjectTemplate.positionalSpeedInRight CRD_NONE/0/0/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+
+ObjectTemplate.create SpriteParticle Fx_HEATShootTrail
+ObjectTemplate.timeToLive CRD_UNIFORM/0.5/1/0
+ObjectTemplate.size CRD_NONE/0.2/0/0
+ObjectTemplate.gravityModifier CRD_NONE/0/0/0
+ObjectTemplate.drag CRD_NONE/3/0/0
+ObjectTemplate.sizeOverTime 0/0.400006|16/0.47|100/0.6
+ObjectTemplate.texture e_muzs2_I
+ObjectTemplate.useMipMaps 1
+ObjectTemplate.initRotation CRD_UNIFORM/0/180/1
+ObjectTemplate.XYSizeRatio CRD_NONE/1/0/0
+ObjectTemplate.destBlendMode BMInvSourceAlpha
+ObjectTemplate.rotationSpeed CRD_UNIFORM/50/100/1
+ObjectTemplate.colorRGBAOverTime 0/255/255/255/70|10/255/255/255/40|25/255/255/255/60|60/255/255/255/40|100/255/255/255/0
+
+rem *** Em_Sabotflare1 ***
+ObjectTemplate.create Emitter Em_HEATflare1
+ObjectTemplate.template Fx_HEATflare1
+ObjectTemplate.looping 1
+ObjectTemplate.startAtCreation 1
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.startProbability 1
+ObjectTemplate.lodDistance 500
+ObjectTemplate.delay CRD_NONE/0/0/0
+ObjectTemplate.timeToLive CRD_NONE/2/0/0
+ObjectTemplate.intensity CRD_NONE/110/0/0
+ObjectTemplate.positionalSpeedInDof CRD_NONE/0/0/0
+ObjectTemplate.positionalSpeedInUp CRD_NONE/0/0/0
+ObjectTemplate.positionalSpeedInRight CRD_NONE/0/0/0
+ObjectTemplate.rotationalSpeedInDof CRD_NONE/50/0/0
+ObjectTemplate.rotationalSpeedInUp CRD_NONE/1/0/0
+ObjectTemplate.rotationalSpeedInRight CRD_NONE/1/0/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+
+rem *** Fx_Sabotflare1 ***
+ObjectTemplate.create SpriteParticle Fx_HEATflare1
+ObjectTemplate.timeToLive CRD_NONE/0.08/0/0
+ObjectTemplate.size CRD_NONE/0.3/0/0
+ObjectTemplate.gravityModifier CRD_NONE/0/0/0
+ObjectTemplate.sizeOverTime 0/1|100/0.5
+ObjectTemplate.texture e_explani06
+rem ObjectTemplate.useMipMaps 1
+ObjectTemplate.initRotation CRD_UNIFORM/1/180/1
+ObjectTemplate.XYSizeRatio CRD_NONE/1/0/0
+ObjectTemplate.srcBlendMode BMSourceAlpha
+ObjectTemplate.destBlendMode BMOne
+ObjectTemplate.rotationSpeed CRD_UNIFORM/200/300/1
+ObjectTemplate.colorRGBAOverTime 0/255/255/50/80|55/255/255/100/80|100/255/255/175/200

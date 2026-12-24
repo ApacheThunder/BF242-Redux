@@ -1,0 +1,43 @@
+rem ******************************************
+rem - DesertCombat
+rem - Version .39e
+rem - August 4th
+rem - Revision 2
+rem ******************************************
+rem lowered radius to 8
+
+ObjectTemplate.create Projectile AA-10
+ObjectTemplate.geometry Rocket_AA10
+ObjectTemplate.timeToLive CRD_NONE/40/0/0
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.setHasPointPhysics 0
+ObjectTemplate.drag .3
+ObjectTemplate.mass 24
+ObjectTemplate.gravityModifier 0
+ObjectTemplate.startEffectTemplate e_missilesmoke
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.hasOnTimeEffect 0
+ObjectTemplate.invisibleAtEndEffect 0
+ObjectTemplate.dieAfterColl 1
+ObjectTemplate.stopAtEndEffect 0
+ObjectTemplate.invisible 0
+ObjectTemplate.damageType 4
+ObjectTemplate.material 801
+ObjectTemplate.material2 800
+ObjectTemplate.radius 17
+ObjectTemplate.ForceOnExplosion 22
+ObjectTemplate.ProximityFusePrimer 0.2
+ObjectTemplate.explodeNearEnemyDistance 8
+ObjectTemplate.endEffectTemplate e_ExplGranade
+
+ObjectTemplate.addTemplate AA10_Wing
+ObjectTemplate.setPosition 0/0/-1.5
+ObjectTemplate.setRotation 0/0/0
+
+ObjectTemplate.addTemplate AA10_Engine
+ObjectTemplate.setPosition 0/0/-2
+ObjectTemplate.setRotation 0/0/0
+
+
+ObjectTemplate.create SimpleObject AA10Dummy
+ObjectTemplate.geometry Rocket_AA10

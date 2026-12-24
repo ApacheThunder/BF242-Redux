@@ -1,0 +1,11 @@
+#templateLevel HIGH
+
+	#include High/AA10Engine.ssc
+	
+#templateLevel MEDIUM
+
+	#include Mid/AA10Engine.ssc
+	
+#templateLevel LOW
+
+	#include Low/AA10Engine.ssc

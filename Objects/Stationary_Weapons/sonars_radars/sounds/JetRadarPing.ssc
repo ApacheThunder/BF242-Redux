@@ -1,0 +1,30 @@
+newPatch
+
+load @ROOT/Sound/@RTD/Environment/RealRadars/beep3.wav
+priority 5
+stereo
+minDistance 5
+
+*** Ping Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Default
+	envelope Ramp
+*** this might reduce the distance that the warning kicks in because the range is so high ***
+	param 0
+***	param 1
+	param 0.75
+	param 1
+	param -1
+endEffect
+
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 5
+	param 10
+	param 1
+	param -1
+endEffect

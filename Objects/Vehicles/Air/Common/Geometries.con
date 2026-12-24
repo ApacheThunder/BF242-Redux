@@ -1,0 +1,32 @@
+rem ******************************************
+rem - BF242   Version Super
+rem - 
+rem - Common Air Geometries
+rem -
+rem ******************************************
+
+rem AH1 Hud
+GeometryTemplate.create StandardMesh AH64_Sight
+GeometryTemplate.file Vehicle/Huds/ah1hud
+GeometryTemplate.setLodDistance 0 0
+
+
+rem ----sa8pod for mi24--------------
+GeometryTemplate.create StandardMesh S8_pod_M1
+GeometryTemplate.file Weapon/S8_pod/S8_pod
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10
+GeometryTemplate.setLodDistance 2 25
+GeometryTemplate.setLodDistance 3 50
+
+
+rem for prop lods to have blue afterburner 
+
+GeometryTemplate.create StandardMesh blue_exhaust_flame
+GeometryTemplate.file e_flame
+
+REM *** HUD for UAVs (Ground controlled) ***
+GeometryTemplate.create StandardMesh DCX_UAV_Hud_M1
+GeometryTemplate.file /Vehicle/UAV/UAV_Hud
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.Scale 0.15

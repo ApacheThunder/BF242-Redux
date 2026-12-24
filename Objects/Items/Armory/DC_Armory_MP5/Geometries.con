@@ -1,0 +1,5 @@
+GeometryTemplate.create StandardMesh Mp5_Case
+GeometryTemplate.file Armory\Mp5_Case
+GeometryTemplate.textureFadeMaxDist 70
+
+

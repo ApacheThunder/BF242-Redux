@@ -1,0 +1,109 @@
+rem
+rem *** AI Plugins ***
+rem
+
+aiTemplatePlugIn.create Physical GenericBuildingPhysical
+
+aiTemplate.create buildingAI
+aiTemplate.addType ITScaleRender
+aiTemplate.degeneration 1
+aiTemplate.allowedTimeDiff -1
+aiTemplate.basicTemp 1
+aiTemplate.commonKnowledge 1
+aiTemplate.addPlugIn GenericBuildingPhysical
+
+
+rem
+rem *** Bridge AI ***
+rem
+
+aiTemplatePlugIn.create Physical bridge1AIPhysical
+aiTemplatePlugIn.create Physical bridge2AIPhysical
+aiTemplatePlugIn.create Physical bridge3AIPhysical
+aiTemplatePlugIn.create Physical bridge4AIPhysical
+aiTemplatePlugIn.create Physical bridge5AIPhysical
+aiTemplatePlugIn.create Physical bridge6AIPhysical
+aiTemplatePlugIn.create Physical bridge7AIPhysical
+aiTemplatePlugIn.create Physical bridge8AIPhysical
+aiTemplatePlugIn.create Physical bridge9AIPhysical
+aiTemplatePlugIn.create Physical bridge10AIPhysical
+
+aiTemplate.create bridgeAI
+aiTemplate.addType ITScaleRender
+aiTemplate.degeneration 1
+aiTemplate.allowedTimeDiff -1
+aiTemplate.basicTemp 1
+aiTemplate.commonKnowledge 1
+aiTemplate.addPlugIn bridge1AIPhysical
+
+aiTemplate.create bridge2AI
+aiTemplate.addType ITScaleRender
+aiTemplate.degeneration 1
+aiTemplate.allowedTimeDiff -1
+aiTemplate.basicTemp 1
+aiTemplate.commonKnowledge 1
+aiTemplate.addPlugIn bridge2AIPhysical
+
+aiTemplate.create bridge3AI
+aiTemplate.addType ITScaleRender
+aiTemplate.degeneration 1
+aiTemplate.allowedTimeDiff -1
+aiTemplate.basicTemp 1
+aiTemplate.commonKnowledge 1
+aiTemplate.addPlugIn bridge3AIPhysical
+
+aiTemplate.create bridge4AI
+aiTemplate.addType ITScaleRender
+aiTemplate.degeneration 1
+aiTemplate.allowedTimeDiff -1
+aiTemplate.basicTemp 1
+aiTemplate.commonKnowledge 1
+aiTemplate.addPlugIn bridge4AIPhysical
+
+aiTemplate.create bridge5AI
+aiTemplate.addType ITScaleRender
+aiTemplate.degeneration 1
+aiTemplate.allowedTimeDiff -1
+aiTemplate.basicTemp 1
+aiTemplate.commonKnowledge 1
+aiTemplate.addPlugIn bridge5AIPhysical
+
+aiTemplate.create bridge6AI
+aiTemplate.addType ITScaleRender
+aiTemplate.degeneration 1
+aiTemplate.allowedTimeDiff -1
+aiTemplate.basicTemp 1
+aiTemplate.commonKnowledge 1
+aiTemplate.addPlugIn bridge6AIPhysical
+
+aiTemplate.create bridge7AI
+aiTemplate.addType ITScaleRender
+aiTemplate.degeneration 1
+aiTemplate.allowedTimeDiff -1
+aiTemplate.basicTemp 1
+aiTemplate.commonKnowledge 1
+aiTemplate.addPlugIn bridge7AIPhysical
+
+aiTemplate.create bridge8AI
+aiTemplate.addType ITScaleRender
+aiTemplate.degeneration 1
+aiTemplate.allowedTimeDiff -1
+aiTemplate.basicTemp 1
+aiTemplate.commonKnowledge 1
+aiTemplate.addPlugIn bridge8AIPhysical
+
+aiTemplate.create bridge9AI
+aiTemplate.addType ITScaleRender
+aiTemplate.degeneration 1
+aiTemplate.allowedTimeDiff -1
+aiTemplate.basicTemp 1
+aiTemplate.commonKnowledge 1
+aiTemplate.addPlugIn bridge9AIPhysical
+
+aiTemplate.create bridge10AI
+aiTemplate.addType ITScaleRender
+aiTemplate.degeneration 1
+aiTemplate.allowedTimeDiff -1
+aiTemplate.basicTemp 1
+aiTemplate.commonKnowledge 1
+aiTemplate.addPlugIn bridge10AIPhysical

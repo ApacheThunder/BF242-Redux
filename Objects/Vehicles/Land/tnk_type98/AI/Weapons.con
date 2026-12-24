@@ -1,0 +1,31 @@
+
+rem *** Add gun ***
+weaponTemplate.create Type98MainGun
+weaponTemplate.burst 0
+weaponTemplate.indirect 0
+weaponTemplate.minRange 0.1
+weaponTemplate.maxRange 350.0
+weaponTemplate.weaponActivate PINone
+weaponTemplate.weaponFire PIFire
+weaponTemplate.setStrength Infantry    10.0
+weaponTemplate.setStrength LightArmour 12.0
+weaponTemplate.setStrength HeavyArmour  11.0
+weaponTemplate.setStrength NavalArmour  4.0
+weaponTemplate.setStrength Structure   15.0
+weaponTemplate.setStrength Air          0.0
+
+
+rem *** Add gun ***
+weaponTemplate.create StatType98MainGun
+weaponTemplate.burst 0
+weaponTemplate.indirect 0
+weaponTemplate.minRange 0.1
+weaponTemplate.maxRange 650.0
+weaponTemplate.weaponActivate PINone
+weaponTemplate.weaponFire PIFire
+weaponTemplate.setStrength Infantry    10.0
+weaponTemplate.setStrength LightArmour 12.0
+weaponTemplate.setStrength HeavyArmour  11.0
+weaponTemplate.setStrength NavalArmour  4.0
+weaponTemplate.setStrength Structure   15.0
+weaponTemplate.setStrength Air          0.0

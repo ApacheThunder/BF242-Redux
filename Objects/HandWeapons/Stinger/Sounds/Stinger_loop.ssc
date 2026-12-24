@@ -1,0 +1,11 @@
+#templateLevel HIGH
+
+	#include loopHigh.ssc
+	
+#templateLevel MEDIUM
+
+	#include loopMedium.ssc
+	
+#templateLevel LOW
+
+	#include loopMedium.ssc

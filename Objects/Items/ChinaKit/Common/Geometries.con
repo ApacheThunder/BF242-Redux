@@ -1,0 +1,45 @@
+GeometryTemplate.create StandardMesh Ch_Beret_M1
+GeometryTemplate.file soldier\Ch_Beret
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 100
+
+GeometryTemplate.create StandardMesh China_Helmet
+GeometryTemplate.file soldier\Ch_Helmet
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 100
+
+GeometryTemplate.create StandardMesh Jap_Hip_Pack
+GeometryTemplate.file Jap_hippack_m1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 100
+
+rem ****engineer*****
+GeometryTemplate.create StandardMesh BacpacBig_jap
+GeometryTemplate.file BacpacBig_jap_m1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 100
+
+GeometryTemplate.create StandardMesh Baseballcap
+GeometryTemplate.file soldier\Baseballcap
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 100
+
+GeometryTemplate.create StandardMesh Jap_Medic_hippack
+GeometryTemplate.file Jap_Medic_hippack_m1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 100
+
+rem ** med helm is hat
+GeometryTemplate.create StandardMesh Medichelm_jap
+GeometryTemplate.file soldier/junglehat
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 100
+
+

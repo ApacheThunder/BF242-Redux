@@ -1,0 +1,11 @@
+GeometryTemplate.create StandardMesh link_50cal_m1
+GeometryTemplate.file effect\dcr_link
+GeometryTemplate.scale 0.75/0.75/0.75
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10
+
+GeometryTemplate.create StandardMesh link_762_m1
+GeometryTemplate.file effect\dcr_link
+GeometryTemplate.scale 0.5/0.5/0.5
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10

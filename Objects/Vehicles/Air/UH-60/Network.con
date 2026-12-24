@@ -1,0 +1,16 @@
+NetworkableInfo.createNewInfo UH-60_engine_info
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo UH-60_body_info
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo UH-60_wing_info
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo UH-60_Mini_Info
+NetworkableInfo.setPredictionMode PMLinear
+
+
+
+
+

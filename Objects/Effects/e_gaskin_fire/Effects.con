@@ -1,0 +1,41 @@
+rem *** e_gaskin_fire ***
+ObjectTemplate.create EffectBundle e_gaskin_fire
+ObjectTemplate.saveInSeparateFile 1
+rem -------------------------------------
+
+rem --- front debris ---
+ObjectTemplate.addTemplate Em_gaskin_Shell
+ObjectTemplate.setRotation 0/0/45
+ObjectTemplate.addTemplate Em_gaskin_Shell
+ObjectTemplate.setRotation 0/0/-45
+ObjectTemplate.addTemplate Em_gaskin_Shell
+ObjectTemplate.setRotation 0/0/135
+ObjectTemplate.addTemplate Em_gaskin_Shell
+ObjectTemplate.setRotation 0/0/-135
+
+rem --- rear flare ---
+ObjectTemplate.addTemplate Em_Spandrel_Flare
+ObjectTemplate.setPosition 0/0/-0.5
+ObjectTemplate.addTemplate Em_Spandrel_Glint
+ObjectTemplate.setPosition 0.02/-0.024/-1.144
+ObjectTemplate.addTemplate Em_Spandrel_Smoke
+ObjectTemplate.addTemplate Em_MuzzPanz_Shock1
+ObjectTemplate.addTemplate Em_Spandrel_WSmoke
+ObjectTemplate.setPosition 0/0/-0.5
+ObjectTemplate.timeToLive CRD_NONE/-1/0/0
+rem -------------------------------------
+
+
+rem *** Em_gaskin_Shell ***
+ObjectTemplate.create Emitter Em_gaskin_Shell
+ObjectTemplate.template Gibb_Mroof30_nc_m1
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 375
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_NONE/10/0/0
+ObjectTemplate.relativePositionInUp CRD_NONE/0.3/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/7/3.5/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/15/7.5/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/2/-2/0
+ObjectTemplate.rotationalSpeedInRight CRD_UNIFORM/-5/-10/0

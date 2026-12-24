@@ -1,0 +1,15 @@
+GeometryTemplate.create StandardMesh fence_corrugated_w_parts_01_bf2
+GeometryTemplate.file BF2/StaticObjects/fence_corrugated_w_parts_01_bf2
+GeometryTemplate.hasDynamicShadow 1
+
+GeometryTemplate.create StandardMesh fence_corrugated_w_parts_02_bf2
+GeometryTemplate.file BF2/StaticObjects/fence_corrugated_w_parts_02_bf2
+GeometryTemplate.hasDynamicShadow 1
+
+GeometryTemplate.create StandardMesh fence_corrugated_w_parts_03_bf2
+GeometryTemplate.file BF2/StaticObjects/fence_corrugated_w_parts_03_bf2
+GeometryTemplate.hasDynamicShadow 1
+
+GeometryTemplate.create StandardMesh fence_corrugated_w_parts_04_bf2
+GeometryTemplate.file BF2/StaticObjects/fence_corrugated_w_parts_04_bf2
+GeometryTemplate.hasDynamicShadow 1

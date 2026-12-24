@@ -1,0 +1,11 @@
+#templateLevel HIGH
+
+	#include High/Shilka_Engine.ssc
+	
+#templateLevel MEDIUM
+
+	#include Mid/Shilka_Engine.ssc
+	
+#templateLevel LOW
+
+	#include Mid/Shilka_Engine.ssc

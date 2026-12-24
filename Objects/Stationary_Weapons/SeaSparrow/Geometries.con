@@ -1,0 +1,41 @@
+GeometryTemplate.create StandardMesh SeaSparrowBase
+GeometryTemplate.file Weapon/SeaSparrow/SeaSparrowBase
+GeometryTemplate.scale 1.0
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 25
+GeometryTemplate.setLodDistance 2 40
+GeometryTemplate.setLodDistance 3 105
+GeometryTemplate.setLodDistance 4 300
+GeometryTemplate.setLodDistance 5 600
+
+GeometryTemplate.create StandardMesh SeaSparrowBase2
+GeometryTemplate.file Weapon/SeaSparrow/SeaSparrowBase2
+GeometryTemplate.scale 1.0
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 25
+GeometryTemplate.setLodDistance 2 40
+GeometryTemplate.setLodDistance 3 105
+GeometryTemplate.setLodDistance 4 300
+GeometryTemplate.setLodDistance 5 600
+
+
+GeometryTemplate.create StandardMesh SeaSparrowCap
+GeometryTemplate.file Weapon/SeaSparrow/SeaSparrowCap
+GeometryTemplate.scale 1.0
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 25
+GeometryTemplate.setLodDistance 2 40
+GeometryTemplate.setLodDistance 3 105
+GeometryTemplate.setLodDistance 4 300
+GeometryTemplate.setLodDistance 5 600
+
+
+GeometryTemplate.create StandardMesh SeaSparrowTubes
+GeometryTemplate.file Weapon/SeaSparrow/SeaSparrowTubes
+GeometryTemplate.scale 1.0
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 25
+GeometryTemplate.setLodDistance 2 40
+GeometryTemplate.setLodDistance 3 105
+GeometryTemplate.setLodDistance 4 300
+GeometryTemplate.setLodDistance 5 600

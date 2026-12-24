@@ -1,0 +1,225 @@
+
+
+rem *** SU-25Engine ***
+ObjectTemplate.create Engine SU-25Engine
+ObjectTemplate.setNetworkableInfo SU-25_engine_info
+ObjectTemplate.loadSoundScript Sounds/SU-25Engine.ssc
+rem -------------------------------------
+ObjectTemplate.addTemplate lodSU-25Propeller
+ObjectTemplate.setPosition 0.2/.7/-3.5
+rem -------------------------------------
+ObjectTemplate.setMinRotation -0.3/0/-300
+ObjectTemplate.setMaxRotation 0.3/0/1000
+ObjectTemplate.setMaxSpeed 800/0/1000
+ObjectTemplate.setAcceleration 1000/0/2000
+ObjectTemplate.setInputToRoll c_PIThrottle
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setEngineType c_ETPlane
+ObjectTemplate.setTorque 30
+ObjectTemplate.setDifferential 5
+ObjectTemplate.setGearUp 0.2
+ObjectTemplate.setGearDown 0.2
+ObjectTemplate.setNoPropellerEffectAtSpeed 70
+rem -------------------------------------
+ObjectTemplate.addTemplate SU-25_Gear_Front 
+ObjectTemplate.setPosition 1/0/1.3
+ObjectTemplate.setRotation 0/0/0
+rem -------------------------------------
+rem -------------------------------------
+ObjectTemplate.addTemplate SU-25_Gear_BR 
+ObjectTemplate.setPosition .60/0/-2.3
+ObjectTemplate.setRotation -30/0/0
+rem -------------------------------------
+rem -------------------------------------
+ObjectTemplate.addTemplate SU-25_Gear_BL 
+ObjectTemplate.setPosition 1.40/0/-2.3
+ObjectTemplate.setRotation 0/0/0
+rem -------------------------------------
+
+rem *** SU-25Engine Right ***
+ObjectTemplate.create Engine SU-25Engine2
+ObjectTemplate.setNetworkableInfo SU-25_engine2_info
+rem *** Tan removed the second engine sound ***
+rem ObjectTemplate.loadSoundScript Sounds/SU-25Engine.ssc
+rem -------------------------------------
+ObjectTemplate.addTemplate lodSU-25PropellerR
+ObjectTemplate.setPosition -0.2/.7/-3.5
+rem -------------------------------------
+ObjectTemplate.setMinRotation -0.3/0/-300
+ObjectTemplate.setMaxRotation 0.3/0/1000
+ObjectTemplate.setMaxSpeed 800/0/1000
+ObjectTemplate.setAcceleration 1000/0/2000
+ObjectTemplate.setInputToRoll c_PIThrottle
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setEngineType c_ETPlane
+ObjectTemplate.setTorque 20
+ObjectTemplate.setDifferential 5
+ObjectTemplate.setGearUp 0.2
+ObjectTemplate.setGearDown 0.2
+ObjectTemplate.setNoPropellerEffectAtSpeed 70
+
+rem *** SU-25FlapLeftMiddle ***
+ObjectTemplate.create Wing SU-25FlapLeftMiddle
+ObjectTemplate.setNetworkableInfo SU-25_wing_info
+ObjectTemplate.geometry SU-25_Flap_Left_Middle_M1
+ObjectTemplate.setMinRotation 0/-2/0
+ObjectTemplate.setMaxRotation 0/2/0
+ObjectTemplate.setMaxSpeed 0/30/0
+ObjectTemplate.setAcceleration 0/120/0
+ObjectTemplate.setPitchOffset 0.5
+ObjectTemplate.setPositionOffset 0/0/0
+ObjectTemplate.setFlapLift 4
+ObjectTemplate.setRegulateToLift 4.91
+ObjectTemplate.setWingToRegulatorRatio 1
+
+
+rem *** SU-25FlapLeftOuter ***
+ObjectTemplate.create Wing SU-25FlapLeftOuter
+ObjectTemplate.setNetworkableInfo SU-25_wing_info
+ObjectTemplate.loadSoundScript ../Common/Sounds/HullLeft.ssc
+ObjectTemplate.geometry SU-25_Flap_Left_Outer
+ObjectTemplate.setMinRotation 0/-20/0
+ObjectTemplate.setMaxRotation 0/20/0
+ObjectTemplate.setMaxSpeed 0/150/0
+ObjectTemplate.setAcceleration 0/-150/0
+ObjectTemplate.setInputToPitch c_PIRoll
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setPitchOffset 0.5
+ObjectTemplate.setPositionOffset 1.5/-.7/3
+ObjectTemplate.setWingLift 3
+ObjectTemplate.setFlapLift 3
+
+
+rem *** SU-25FlapRightMiddle ***
+ObjectTemplate.create Wing SU-25FlapRightMiddle
+ObjectTemplate.setNetworkableInfo SU-25_wing_info
+ObjectTemplate.geometry SU-25_Flap_Right_Middle_M1
+ObjectTemplate.setMinRotation 0/-2/0
+ObjectTemplate.setMaxRotation 0/2/0
+ObjectTemplate.setMaxSpeed 0/30/0
+ObjectTemplate.setAcceleration 0/120/0
+ObjectTemplate.setPitchOffset 0.5
+ObjectTemplate.setPositionOffset 0/0/0
+ObjectTemplate.setFlapLift 5
+ObjectTemplate.setRegulateToLift 4.91
+ObjectTemplate.setWingToRegulatorRatio 1
+
+
+rem *** SU-25FlapRightOuter ***
+ObjectTemplate.create Wing SU-25FlapRightOuter
+ObjectTemplate.setNetworkableInfo SU-25_wing_info
+ObjectTemplate.loadSoundScript ../Common/Sounds/HullRight.ssc
+ObjectTemplate.geometry SU-25_Flap_Right_Outer
+ObjectTemplate.setMinRotation 0/-20/0
+ObjectTemplate.setMaxRotation 0/20/0
+ObjectTemplate.setMaxSpeed 0/150/0
+ObjectTemplate.setAcceleration 0/150/0
+ObjectTemplate.setInputToPitch c_PIRoll
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setPitchOffset 0.5
+ObjectTemplate.setPositionOffset -1.5/-.7/3
+ObjectTemplate.setWingLift 3
+ObjectTemplate.setFlapLift 3
+
+
+rem *** SU-25FlapTailLeft ***
+ObjectTemplate.create Wing SU-25FlapTailLeft
+ObjectTemplate.setNetworkableInfo SU-25_wing_info
+ObjectTemplate.geometry SU-25_Flap_Tail_Left
+ObjectTemplate.setMinRotation 0/-10/0
+ObjectTemplate.setMaxRotation 0/18/0
+ObjectTemplate.setMaxSpeed 0/60/0
+ObjectTemplate.setAcceleration 0/-60/0
+ObjectTemplate.setInputToPitch c_PIPitch
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setPositionOffset 0.5/0/0
+ObjectTemplate.rememberExcessInput 1
+ObjectTemplate.setWingLift 1.5
+ObjectTemplate.setFlapLift 0.8
+
+
+rem *** SU-25FlapTailRight ***
+ObjectTemplate.create Wing SU-25FlapTailRight
+ObjectTemplate.setNetworkableInfo SU-25_wing_info
+ObjectTemplate.geometry SU-25_Flap_Tail_Right
+ObjectTemplate.setMinRotation 0/-10/0
+ObjectTemplate.setMaxRotation 0/18/0
+ObjectTemplate.setMaxSpeed 0/0/0
+ObjectTemplate.setAcceleration 0/-60/0
+ObjectTemplate.setInputToPitch c_PIPitch
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setPositionOffset -0.5/0/0
+ObjectTemplate.rememberExcessInput 1
+ObjectTemplate.setWingLift 1.5
+ObjectTemplate.setFlapLift 0.8
+
+
+rem *** SU-25Rudder ***
+ObjectTemplate.create Wing SU-25Rudder
+ObjectTemplate.setNetworkableInfo SU-25_wing_info
+ObjectTemplate.geometry SU-25_Rudder_M1
+ObjectTemplate.setMinRotation 0/-12/0
+ObjectTemplate.setMaxRotation 0/12/0
+ObjectTemplate.setMaxSpeed 0/60/0
+ObjectTemplate.setAcceleration 0/60/0
+ObjectTemplate.setInputToPitch c_PIYaw
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setPositionOffset 0/-0.5/0
+ObjectTemplate.setWingLift 2
+ObjectTemplate.setFlapLift 1.4
+
+
+rem *** SU-25_Wheel_BL ***
+ObjectTemplate.create Spring SU-25_Wheel_BL
+ObjectTemplate.geometry SU-25_Wheel_BL
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFRollGripWhenOccupied
+rem -------------------------------------
+ObjectTemplate.addTemplate e_WaterTouchPlane
+ObjectTemplate.addTemplate e_wdustPlane
+ObjectTemplate.addTemplate e_wdustPlaneL
+rem -------------------------------------
+ObjectTemplate.setStrength 24
+ObjectTemplate.setDamping 12
+
+
+rem *** SU-25_Wheel_BR ***
+ObjectTemplate.create Spring SU-25_Wheel_BR 
+ObjectTemplate.geometry SU-25_Wheel_BR 
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFRollGripWhenOccupied
+rem -------------------------------------
+ObjectTemplate.addTemplate e_WaterTouchPlane
+ObjectTemplate.addTemplate e_wdustPlane
+ObjectTemplate.addTemplate e_wdustPlaneL
+rem -------------------------------------
+ObjectTemplate.setStrength 24
+ObjectTemplate.setDamping 12
+
+rem *** SU-25_Wheel_Front ***
+ObjectTemplate.create Spring SU-25_Wheel_Front 
+ObjectTemplate.geometry SU-25_Wheel_Front 
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFRollGripWhenOccupied
+rem -------------------------------------
+ObjectTemplate.addTemplate e_WaterTouchPlane
+ObjectTemplate.addTemplate e_wdustPlane
+ObjectTemplate.addTemplate e_wdustPlaneL
+rem -------------------------------------
+ObjectTemplate.setStrength 24
+ObjectTemplate.setDamping 12
+
+
+
+rem *** SU-25BodyWingVertical ***
+ObjectTemplate.create Wing SU-25BodyWingVertical
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setPositionOffset 0/0/-0.1
+ObjectTemplate.setWingLift 10
+ObjectTemplate.setFlapLift 0

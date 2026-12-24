@@ -1,0 +1,166 @@
+renderer.beginGlobalCluster Mig29
+
+GeometryTemplate.create StandardMesh Mig29_Fus_M1
+GeometryTemplate.file Vehicle/Mig29/Mig29_Fus_M1
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 25
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 75
+GeometryTemplate.setLodDistance 4 100
+GeometryTemplate.setLodDistance 5 150
+GeometryTemplate.setLodDistance 6 200
+
+GeometryTemplate.create StandardMesh Mig29_Flap_L
+GeometryTemplate.file Vehicle/Mig29/Mig29_Flap_L
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 25
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 75
+GeometryTemplate.setLodDistance 4 100
+
+GeometryTemplate.create StandardMesh Mig29_Flap_R
+GeometryTemplate.file Vehicle/Mig29/Mig29_Flap_R
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 25
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 75
+GeometryTemplate.setLodDistance 4 100
+
+GeometryTemplate.create StandardMesh Mig29_FrontDoor_L
+GeometryTemplate.file Vehicle/Mig29/Mig29_FrontDoor_L
+
+GeometryTemplate.create StandardMesh Mig29_FrontDoor_R
+GeometryTemplate.file Vehicle/Mig29/Mig29_FrontDoor_R
+
+GeometryTemplate.create StandardMesh Mig29_FrontGear
+GeometryTemplate.file Vehicle/Mig29/Mig29_FrontGear
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 25
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 75
+GeometryTemplate.setLodDistance 4 100
+
+GeometryTemplate.create StandardMesh Mig29_FrontGear_Rod
+GeometryTemplate.file Vehicle/Mig29/Mig29_FrontGear_Rod
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 25
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 75
+GeometryTemplate.setLodDistance 4 100
+
+GeometryTemplate.create StandardMesh Mig29_FrontWhe_L
+GeometryTemplate.file Vehicle/Mig29/Mig29_FrontWhe_L
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 25
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 75
+GeometryTemplate.setLodDistance 4 100
+
+GeometryTemplate.create StandardMesh Mig29_FrontWhe_R
+GeometryTemplate.file Vehicle/Mig29/Mig29_FrontWhe_R
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 25
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 75
+GeometryTemplate.setLodDistance 4 100
+
+GeometryTemplate.create StandardMesh Mig29_RearDoor1_L
+GeometryTemplate.file Vehicle/Mig29/Mig29_RearDoor1_L
+
+GeometryTemplate.create StandardMesh Mig29_RearDoor2_L
+GeometryTemplate.file Vehicle/Mig29/Mig29_RearDoor2_L
+
+GeometryTemplate.create StandardMesh Mig29_RearDoor1_R
+GeometryTemplate.file Vehicle/Mig29/Mig29_RearDoor1_R
+
+GeometryTemplate.create StandardMesh Mig29_RearDoor2_R
+GeometryTemplate.file Vehicle/Mig29/Mig29_RearDoor2_R
+
+GeometryTemplate.create StandardMesh Mig29_RearGear_L
+GeometryTemplate.file Vehicle/Mig29/Mig29_RearGear_L
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 25
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 75
+GeometryTemplate.setLodDistance 4 100
+
+GeometryTemplate.create StandardMesh Mig29_RearGear_R
+GeometryTemplate.file Vehicle/Mig29/Mig29_RearGear_R
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 25
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 75
+GeometryTemplate.setLodDistance 4 100
+
+GeometryTemplate.create StandardMesh Mig29_RearWhe_L
+GeometryTemplate.file Vehicle/Mig29/Mig29_RearWhe_L
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 25
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 75
+GeometryTemplate.setLodDistance 4 100
+
+GeometryTemplate.create StandardMesh Mig29_RearWhe_R
+GeometryTemplate.file Vehicle/Mig29/Mig29_RearWhe_R
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 25
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 75
+GeometryTemplate.setLodDistance 4 100
+
+GeometryTemplate.create StandardMesh Mig29_Rudder_L
+GeometryTemplate.file Vehicle/Mig29/Mig29_Rudder_L
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 25
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 75
+GeometryTemplate.setLodDistance 4 100
+
+GeometryTemplate.create StandardMesh Mig29_Rudder_R
+GeometryTemplate.file Vehicle/Mig29/Mig29_Rudder_R
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 25
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 75
+GeometryTemplate.setLodDistance 4 100
+
+GeometryTemplate.create StandardMesh Mig29_Tail_L
+GeometryTemplate.file Vehicle/Mig29/Mig29_Tail_L
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 25
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 75
+GeometryTemplate.setLodDistance 4 100
+
+GeometryTemplate.create StandardMesh Mig29_Tail_R
+GeometryTemplate.file Vehicle/Mig29/Mig29_Tail_R
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 25
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 75
+GeometryTemplate.setLodDistance 4 100
+
+GeometryTemplate.create StandardMesh Mig29_Cockpit
+GeometryTemplate.file Vehicle/Mig29/Mig29_Cockpit
+
+renderer.endGlobalCluster
+
+
+GeometryTemplate.create StandardMesh Mig29_Fus_L1
+GeometryTemplate.file Vehicle/Mig29/Mig29_Fus_L1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 300
+GeometryTemplate.setLodDistance 2 400
+GeometryTemplate.setLodDistance 3 500
+GeometryTemplate.setLodDistance 4 600
+GeometryTemplate.setLodDistance 5 700
+
+GeometryTemplate.create StandardMesh Mig29_Wreck
+GeometryTemplate.file Vehicle/Mig29/Mig29_Wreck
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 200
+GeometryTemplate.setLodDistance 2 250
+GeometryTemplate.setLodDistance 3 300
+GeometryTemplate.setLodDistance 4 400
+GeometryTemplate.setLodDistance 5 500

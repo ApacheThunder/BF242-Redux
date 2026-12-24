@@ -1,0 +1,11 @@
+#templateLevel HIGH
+
+	#include RPG7_rkt_High.ssc
+	
+#templateLevel MEDIUM
+
+	#include RPG7_rkt_Medium.ssc
+	
+#templateLevel LOW
+
+	#include RPG7_rkt_Low.ssc

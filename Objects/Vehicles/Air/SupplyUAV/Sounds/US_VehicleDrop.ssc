@@ -1,0 +1,11 @@
+#templateLevel HIGH
+
+	#include ALL/US_VehicleDrop_ALL.ssc
+	
+#templateLevel MEDIUM
+
+	#include ALL/US_VehicleDrop_ALL.ssc
+	
+#templateLevel LOW
+
+	#include ALL/US_VehicleDrop_ALL.ssc

@@ -1,0 +1,2 @@
+NetworkableInfo.createNewInfo T90CoaxInfo
+NetworkableInfo.setPredictionMode PMLinear

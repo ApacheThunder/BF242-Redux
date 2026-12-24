@@ -1,0 +1,11 @@
+#templateLevel HIGH
+
+	#include m10High.ssc
+	
+#templateLevel MEDIUM
+
+	#include m10Mid.ssc
+	
+#templateLevel LOW
+
+	#include m10Low.ssc

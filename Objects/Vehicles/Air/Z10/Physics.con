@@ -1,0 +1,209 @@
+rem *** z10DummyEngine ***
+ObjectTemplate.create Engine z10DummyEngine
+ObjectTemplate.hasCollisionPhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate lodz10Propeller
+ObjectTemplate.setPosition 0/-0.5/0
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/0/4000
+ObjectTemplate.setMaxRotation 0/0/5000
+ObjectTemplate.setMaxSpeed 0/0/500
+ObjectTemplate.setAcceleration 0/0/90
+ObjectTemplate.setEngineType c_ETPlane
+ObjectTemplate.setTorque .1
+ObjectTemplate.setDifferential 0
+ObjectTemplate.setNoPropellerEffectAtSpeed 1000
+
+rem *** z10DummyRearEngine ***
+ObjectTemplate.create Engine z10DummyRearEngine
+rem -------------------------------------
+ObjectTemplate.addTemplate lodz10RearPropeller
+ObjectTemplate.setPosition 0/0/0
+ObjectTemplate.setRotation 90/0/0
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/0/4000
+ObjectTemplate.setMaxRotation 0/0/5000
+ObjectTemplate.setMaxSpeed 0/0/1000
+ObjectTemplate.setAcceleration 0/0/1000
+ObjectTemplate.setEngineType c_ETPlane
+ObjectTemplate.setTorque .001
+ObjectTemplate.setDifferential 0
+ObjectTemplate.setNoPropellerEffectAtSpeed 1000
+
+rem *** z10HoverEngine1 ***
+ObjectTemplate.create Engine z10HoverEngine1
+ObjectTemplate.setNetworkableInfo z10_engine_info
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/0/2250
+ObjectTemplate.setMaxRotation 0/0/5000
+ObjectTemplate.setMaxSpeed 0/0/9500
+ObjectTemplate.setAcceleration 0/0/22000
+ObjectTemplate.setInputToRoll c_PIThrottle
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setEngineType c_ETPlane
+ObjectTemplate.setTorque 19
+ObjectTemplate.setDifferential 5.6
+
+rem *** z10HoverEngine2 ***
+ObjectTemplate.create Engine z10HoverEngine2
+ObjectTemplate.setNetworkableInfo z10_engine_info
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/0/2250
+ObjectTemplate.setMaxRotation 0/0/5000
+ObjectTemplate.setMaxSpeed 0/0/9500
+ObjectTemplate.setAcceleration 0/0/22000
+ObjectTemplate.setInputToRoll c_PIThrottle
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setEngineType c_ETPlane
+ObjectTemplate.setTorque 19
+ObjectTemplate.setDifferential 5.6
+
+rem *** z10HoverEngine3 ***
+ObjectTemplate.create Engine z10HoverEngine3
+ObjectTemplate.setNetworkableInfo z10_engine_info
+ObjectTemplate.loadSoundScript Sounds/mi28Engine.ssc
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/0/2250
+ObjectTemplate.setMaxRotation 0/0/5000
+ObjectTemplate.setMaxSpeed 0/0/9500
+ObjectTemplate.setAcceleration 0/0/22000
+ObjectTemplate.setInputToRoll c_PIThrottle
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setEngineType c_ETPlane
+ObjectTemplate.setTorque 19
+ObjectTemplate.setDifferential 5.6
+
+
+rem *** this is not a wing physics object!! don't put net info on it ****
+rem *** z10RearFlap ***
+ObjectTemplate.create RotationalBundle z10RearFlap
+rem ObjectTemplate.setNetworkableInfo z10_wing_info
+ObjectTemplate.geometry z10_tail_flap
+ObjectTemplate.setMinRotation 0/-40/0
+ObjectTemplate.setMaxRotation 0/40/0
+ObjectTemplate.setMaxSpeed 0/130/0
+ObjectTemplate.setAcceleration 0/130/0
+ObjectTemplate.setInputToPitch c_PIPitch
+rem ObjectTemplate.setAutomaticReset 1
+
+rem *** z10RearFlap ***
+ObjectTemplate.create Wing z10DiveFlap
+ObjectTemplate.setNetworkableInfo z10_wing_info
+ObjectTemplate.setPositionOffset 0/0/0
+ObjectTemplate.setMinRotation 0/-10/0
+ObjectTemplate.setMaxRotation 0/10/0
+ObjectTemplate.setMaxSpeed 0/90/0
+ObjectTemplate.setAcceleration 0/-90/0
+ObjectTemplate.setInputToPitch c_PIPitch
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setWingLift 0.45
+ObjectTemplate.setFlapLift 0.44
+
+rem *** z10_Vertical_Wing ***
+ObjectTemplate.create Wing z10_Wing_Front
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setPositionOffset 0/0/0
+ObjectTemplate.setWingLift 0.85
+ObjectTemplate.setFlapLift 0.0
+
+rem *** z10_Vertical_Wing ***
+ObjectTemplate.create Wing z10_Wing_Rear
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setPositionOffset 0/0/0
+ObjectTemplate.setWingLift 1.2
+ObjectTemplate.setFlapLift 0.0
+
+rem *** z10_Body_Wing ***
+ObjectTemplate.create Wing z10_Wing_Right
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setPositionOffset 0/0/0
+ObjectTemplate.setWingLift 1.4
+ObjectTemplate.setFlapLift 0.0
+
+rem *** z10_Body_Wing ***
+ObjectTemplate.create Wing z10_Wing_Left
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setPositionOffset 0/0/0
+ObjectTemplate.setWingLift 1.4
+ObjectTemplate.setFlapLift 0.0
+
+
+rem **** FrontGearRotation ***
+ObjectTemplate.create RotationalBundle z10WheelBackSpring
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 0
+ObjectTemplate.hasResponsePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate z10WheelBackSpring_Spr
+rem -------------------------------------
+ObjectTemplate.setMinRotation -90/0/0
+ObjectTemplate.setMaxRotation 90/0/0
+ObjectTemplate.setMaxSpeed 40/0/0
+ObjectTemplate.setAcceleration -80/0/0
+ObjectTemplate.setInputToYaw c_PIYaw
+ObjectTemplate.setAutomaticReset 1
+
+rem *** z10WheelBackSpring ***
+ObjectTemplate.create Spring z10WheelBackSpring_Spr
+ObjectTemplate.geometry z10_tail_wheel
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate e_WaterTouchPlane
+ObjectTemplate.addTemplate e_wdustPlane
+ObjectTemplate.addTemplate e_wdustPlaneL
+rem -------------------------------------
+rem ObjectTemplate.Grip c_PGFRollGripWhenOccupied
+ObjectTemplate.grip c_PGFDummyGrip
+ObjectTemplate.setStrength 50
+ObjectTemplate.setDamping 5
+
+rem *** z10WheelRightSpring ***
+ObjectTemplate.create Spring z10WheelRightSpring
+ObjectTemplate.geometry z10_wheel
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate e_WaterTouchPlane
+ObjectTemplate.addTemplate e_wdustPlane
+ObjectTemplate.addTemplate e_wdustPlaneL
+rem -------------------------------------
+rem ObjectTemplate.Grip c_PGFRollGripWhenOccupied
+ObjectTemplate.grip c_PGFDummyGrip
+ObjectTemplate.setStrength 45
+ObjectTemplate.setDamping 5
+
+rem *** z10WheelLeftSpring ***
+ObjectTemplate.create Spring z10WheelLeftSpring
+ObjectTemplate.geometry z10_wheel
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate e_WaterTouchPlane
+ObjectTemplate.addTemplate e_wdustPlane
+ObjectTemplate.addTemplate e_wdustPlaneL
+rem -------------------------------------
+rem ObjectTemplate.Grip c_PGFRollGripWhenOccupied
+ObjectTemplate.grip c_PGFDummyGrip
+ObjectTemplate.setStrength 45
+ObjectTemplate.setDamping 5
+
+rem *** z10WheelLeftSpring ***
+ObjectTemplate.create Spring z10HoverEffectSpring
+ObjectTemplate.geometry z10_wheel
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.createinvisible 1
+rem -------------------------------------
+ObjectTemplate.addTemplate e_WaterTouchPlane
+ObjectTemplate.addTemplate e_wdustPlane
+ObjectTemplate.addTemplate e_wdustPlaneL
+rem -------------------------------------
+rem ObjectTemplate.Grip c_PGFRollGripWhenOccupied
+ObjectTemplate.Grip c_PGFRollGrip
+ObjectTemplate.setStrength 0
+ObjectTemplate.setDamping 0

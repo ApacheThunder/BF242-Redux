@@ -1,0 +1,71 @@
+rem *** 10/9/09 ***
+rem *** Added collision physics to dropped helmets. Also made SEAL, MEC, and China versions. ***
+
+ObjectTemplate.create EffectBundle e_soldierdeath_us
+ObjectTemplate.saveInSeparateFile 1
+rem -------------------------------------
+ObjectTemplate.addTemplate Em_helmet_us
+rem -------------------------------------
+
+ObjectTemplate.create Emitter Em_helmet_us
+ObjectTemplate.template US_helmet_effect
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 180
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_UNIFORM/1/10/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/0.3/1/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/-0.2/0.2/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+
+ObjectTemplate.create EffectBundle e_soldierdeath_SEAL
+ObjectTemplate.saveInSeparateFile 1
+rem -------------------------------------
+ObjectTemplate.addTemplate Em_helmet_SEAL
+rem -------------------------------------
+
+ObjectTemplate.create Emitter Em_helmet_SEAL
+ObjectTemplate.template SEAL_helmet_effect
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 180
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_UNIFORM/1/10/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/0.3/1/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/-0.2/0.2/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+
+
+ObjectTemplate.create EffectBundle e_soldierdeath_Ch
+ObjectTemplate.saveInSeparateFile 1
+rem -------------------------------------
+ObjectTemplate.addTemplate Em_helmet_Ch
+rem -------------------------------------
+
+ObjectTemplate.create Emitter Em_helmet_Ch
+ObjectTemplate.template Ch_helmet_effect
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 180
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_UNIFORM/1/10/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/0.3/1/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/-0.2/0.2/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+
+ObjectTemplate.create EffectBundle e_soldierdeath_MEC
+ObjectTemplate.saveInSeparateFile 1
+rem -------------------------------------
+ObjectTemplate.addTemplate Em_helmet_MEC
+rem -------------------------------------
+
+ObjectTemplate.create Emitter Em_helmet_MEC
+ObjectTemplate.template MEC_helmet_effect
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 180
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_UNIFORM/1/10/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/0.3/1/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/-0.2/0.2/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0

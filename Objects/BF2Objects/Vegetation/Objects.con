@@ -1,0 +1,271 @@
+ObjectTemplate.create SimpleObject nc_birch01_bf2
+ObjectTemplate.geometry nc_birch01_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject nc_birch02_bf2
+ObjectTemplate.geometry nc_birch02_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject nc_birch_cluster01_bf2
+ObjectTemplate.geometry nc_birch_cluster01_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject nc_birch_cluster02_bf2
+ObjectTemplate.geometry nc_birch_cluster02_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject nc_fern01_bf2
+ObjectTemplate.geometry  nc_fern01_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 0
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject nc_oak01_bf2
+ObjectTemplate.geometry nc_oak01_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject nc_oak02_bf2
+ObjectTemplate.geometry nc_oak02_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject nc_pinebig02_bf2
+ObjectTemplate.geometry nc_pinebig02_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject nc_pine_cluster01_bf2
+ObjectTemplate.geometry nc_pine_cluster01_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject nc_weeping02_bf2
+ObjectTemplate.geometry nc_weeping02_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject nc_medbush01_bf2
+ObjectTemplate.geometry nc_medbush01_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject nc_pinebig01_bf2
+ObjectTemplate.geometry nc_pinebig01_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject nc_pinebig04_bf2
+ObjectTemplate.geometry nc_pinebig04_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject nc_pine_cluster02_bf2
+ObjectTemplate.geometry nc_pine_cluster02_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject nc_slybush01_bf2
+ObjectTemplate.geometry nc_slybush01_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.cullRadiusScale 5
+
+
+ObjectTemplate.create SimpleObject xp2_bush_01_bf2
+ObjectTemplate.geometry xp2_bush_01_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_bush_02_bf2
+ObjectTemplate.geometry xp2_bush_02_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_oaktree_01_bf2
+ObjectTemplate.geometry xp2_oaktree_01_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_oaktree_02_bf2
+ObjectTemplate.geometry xp2_oaktree_02_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_oaktree_03_bf2
+ObjectTemplate.geometry xp2_oaktree_03_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_pinetreecluster_01_bf2
+ObjectTemplate.geometry xp2_pinetreecluster_01_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_sprucetree_cluster01_bf2
+ObjectTemplate.geometry xp2_sprucetree_cluster01_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_appletreecluster01_bf2
+ObjectTemplate.geometry xp2_appletreecluster01_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_appletree_01_bf2
+ObjectTemplate.geometry xp2_appletree_01_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_appletree_02_bf2
+ObjectTemplate.geometry xp2_appletree_02_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_harvestclutster01_bf2
+ObjectTemplate.geometry xp2_harvestclutster01_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_sprucetree_02_bf2
+ObjectTemplate.geometry xp2_sprucetree_02_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject me_deadlog01_bf2
+ObjectTemplate.geometry me_deadlog01_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject me_deadtree02_bf2
+ObjectTemplate.geometry me_deadtree02_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject me_flowerpot01_bf2
+ObjectTemplate.geometry me_flowerpot01_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject me_highleafbush01_bf2
+ObjectTemplate.geometry me_highleafbush01_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject me_olive03_bf2
+ObjectTemplate.geometry me_olive03_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject me_olive04_bf2
+ObjectTemplate.geometry me_olive04_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject me_olive05_bf2
+ObjectTemplate.geometry me_olive05_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject me_olivebig01_bf2
+ObjectTemplate.geometry me_olivebig01_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject me_olivebig02_bf2
+ObjectTemplate.geometry me_olivebig02_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject me_palmtree01_bf2
+ObjectTemplate.geometry me_palmtree01_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject me_palmtree02_bf2
+ObjectTemplate.geometry me_palmtree02_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject me_palmtree03_bf2
+ObjectTemplate.geometry me_palmtree03_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject me_palm_cluster01_bf2
+ObjectTemplate.geometry me_palm_cluster01_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject me_pinebush01_bf2
+ObjectTemplate.geometry me_pinebush01_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject me_shortpalm01_bf2
+ObjectTemplate.geometry me_shortpalm01_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject me_tropicalplant01_bf2
+ObjectTemplate.geometry me_tropicalplant01_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject me_tropicalplant02_bf2
+ObjectTemplate.geometry me_tropicalplant02_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject me_tropicalplant03_bf2
+ObjectTemplate.geometry me_tropicalplant03_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject me_vines01_bf2
+ObjectTemplate.geometry me_vines01_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject me_wildbush01_bf2
+ObjectTemplate.geometry me_wildbush01_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.cullRadiusScale 5

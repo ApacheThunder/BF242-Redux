@@ -1,0 +1,8 @@
+NetworkableInfo.createNewInfo ATSHJ8_BodyInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo ATSHJ8_TurretInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo ATSHJ8Weapon_Info
+NetworkableInfo.setPredictionMode PMLinear

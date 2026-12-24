@@ -1,0 +1,19 @@
+GeometryTemplate.create StandardMesh Mk19_Gun
+GeometryTemplate.file vehicle/DPV/DPV_mk19gun_m1
+geometryTemplate.scale 1.10
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 2
+GeometryTemplate.setLodDistance 2 4
+GeometryTemplate.setLodDistance 3 10
+GeometryTemplate.setLodDistance 4 100
+GeometryTemplate.setLodDistance 5 200
+
+GeometryTemplate.create StandardMesh Mk19_Mount
+GeometryTemplate.file vehicle/DPV/DPV_mk19mount_m1
+geometryTemplate.scale 1.10
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 2
+GeometryTemplate.setLodDistance 2 4
+GeometryTemplate.setLodDistance 3 10
+GeometryTemplate.setLodDistance 4 100
+GeometryTemplate.setLodDistance 5 200

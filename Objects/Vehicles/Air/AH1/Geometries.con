@@ -1,0 +1,171 @@
+renderer.beginGlobalCluster AH1
+
+GeometryTemplate.create StandardMesh AH1_AH_FUS
+GeometryTemplate.file vehicle/AH1/COBRA_FUS
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+GeometryTemplate.setLodDistance 4 100
+GeometryTemplate.setLodDistance 5 100
+
+GeometryTemplate.create StandardMesh AH1_CyclicStick
+GeometryTemplate.file vehicle/AH1/AH1_Cyclic
+GeometryTemplate.setLodDistance 0 0
+
+GeometryTemplate.create StandardMesh AH1_CollectiveStick
+GeometryTemplate.file vehicle/AH1/AH1_Colective
+GeometryTemplate.setLodDistance 0 0
+
+GeometryTemplate.create StandardMesh AH1_Glass
+GeometryTemplate.file vehicle/AH1/Glass
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+GeometryTemplate.setLodDistance 4 200
+
+GeometryTemplate.create StandardMesh AH1_MAIN_ROTOR
+GeometryTemplate.file vehicle/AH1/MAIN_ROTOR
+
+GeometryTemplate.create StandardMesh AH1_MAIN_ROTOR_BLUR
+GeometryTemplate.file vehicle/AH1/MAIN_ROTOR_BLUR
+GeometryTemplate.alphaLodDistance 750
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+GeometryTemplate.setLodDistance 4 200
+
+GeometryTemplate.create StandardMesh AH1_TAIL_ROTOR
+GeometryTemplate.file vehicle/AH1/TAIL_ROTOR
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 75
+GeometryTemplate.setLodDistance 2 100
+GeometryTemplate.setLodDistance 3 175
+GeometryTemplate.setLodDistance 4 250
+
+GeometryTemplate.create StandardMesh AH1_TAIL_ROTOR_BLUR
+GeometryTemplate.file vehicle/AH1/TAIL_ROTOR_BLUR
+GeometryTemplate.alphaLodDistance 750
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+GeometryTemplate.setLodDistance 4 200
+
+GeometryTemplate.create StandardMesh AH1_HellfireRack
+GeometryTemplate.file vehicle/AH1/Helfire_Rack
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+GeometryTemplate.setLodDistance 4 200
+
+GeometryTemplate.create StandardMesh AH1_FFARLargeRack
+GeometryTemplate.file vehicle/AH1/FFAR_Large
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+GeometryTemplate.setLodDistance 4 200
+
+GeometryTemplate.create StandardMesh AH1_FFARSmallRack
+GeometryTemplate.file vehicle/AH1/FFAR_Small
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+GeometryTemplate.setLodDistance 4 200
+
+GeometryTemplate.create StandardMesh AH1_Optics
+GeometryTemplate.file vehicle/AH1/Optics
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+GeometryTemplate.setLodDistance 4 200
+
+GeometryTemplate.create StandardMesh AH1_CG_Turret
+GeometryTemplate.file vehicle/AH1/CG_Turret
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+GeometryTemplate.setLodDistance 4 200
+
+GeometryTemplate.create StandardMesh AH1_CG_Cannon_base
+GeometryTemplate.file vehicle/AH1/CG_Cannon_base
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+GeometryTemplate.setLodDistance 4 200
+
+GeometryTemplate.create StandardMesh AH1_CG_Barrel
+GeometryTemplate.file vehicle/AH1/CG_Barrel
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+GeometryTemplate.setLodDistance 4 200
+
+GeometryTemplate.create StandardMesh AH1_GPU2
+GeometryTemplate.file vehicle/AH1/GPU2
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+GeometryTemplate.setLodDistance 4 200
+
+GeometryTemplate.create StandardMesh AH1_GPU2_Barrel
+GeometryTemplate.file vehicle/AH1/GPU2_Barrel
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+GeometryTemplate.setLodDistance 4 200
+
+renderer.endGlobalCluster
+
+GeometryTemplate.create StandardMesh AH1_Cockpit_1p
+GeometryTemplate.file vehicle/AH1/AH1_Cockpit_1P
+
+rem AH1 Hud
+GeometryTemplate.create StandardMesh AH1_Sight
+GeometryTemplate.file Vehicle/AH1/ah1hud
+GeometryTemplate.setLodDistance 0 0
+
+
+GeometryTemplate.create StandardMesh AH1_Skid
+GeometryTemplate.file vehicle/AH1/H6_Skid
+GeometryTemplate.setLodDistance 0 0
+
+GeometryTemplate.create StandardMesh AH1_Skidplate
+GeometryTemplate.file vehicle/AH1/Skid
+GeometryTemplate.setLodDistance 0 0
+
+GeometryTemplate.create StandardMesh AH1_AH_LOW
+GeometryTemplate.file vehicle/AH1/COBRA_FUS
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+GeometryTemplate.setLodDistance 4 200
+GeometryTemplate.setLodDistance 5 300
+
+GeometryTemplate.create StandardMesh AH1_AH_WRECK
+GeometryTemplate.file vehicle/AH1/AH1_WRECK
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 50
+GeometryTemplate.setLodDistance 2 100
+GeometryTemplate.setLodDistance 3 200
+GeometryTemplate.setLodDistance 4 300
+GeometryTemplate.setLodDistance 5 400
+
+GeometryTemplate.create StandardMesh AH1_MAIN_ROTOR_SHADOW
+GeometryTemplate.file vehicle/AH1/MAIN_ROTOR_SHADOW
+GeometryTemplate.hasDynamicShadow 1

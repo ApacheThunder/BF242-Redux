@@ -1,0 +1,495 @@
+rem *** mi8 ***
+rem ******************************************
+rem - DesertCombat
+rem - Version .5
+rem - October 10th
+rem - Revision 1
+rem - sdc added fake weapon for bot pilot to fly better
+rem - add the spawn point back if you want to use this 
+rem - in a map with lz's for the bots to jump at
+rem ******************************************
+
+ObjectTemplate.create PlayerControlObject Mi8
+ObjectTemplate.setNetworkableInfo Mi8_body_info
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.drag 1.0
+ObjectTemplate.mass 3000
+ObjectTemplate.inertiaModifier 0.6/0.8/1.0
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.explosionRadius 8
+ObjectTemplate.explosionDamage 5
+ObjectTemplate.hasArmor 1
+ObjectTemplate.angleMod 1
+ObjectTemplate.speedMod 2
+ObjectTemplate.hitpoints 300
+ObjectTemplate.maxhitpoints 300
+ObjectTemplate.material 63
+ObjectTemplate.criticalDamage 20
+ObjectTemplate.hpLostWhileCriticalDamage 1.5
+ObjectTemplate.explosionForceMod 15
+ObjectTemplate.hpLostWhileUpSideDown 100
+ObjectTemplate.hpLostWhileDamageFromWater 10
+ObjectTemplate.addArmorEffect 100 em_StukaDamage .2/1/0
+ObjectTemplate.addArmorEffect 65 em_StukaDamage 0/0.102/0
+ObjectTemplate.addArmorEffect 65 em_PlaneDamage 0/0.103/0
+ObjectTemplate.addArmorEffect 40 e_warning_heli_iraqi 0/-1/2.7
+ObjectTemplate.addArmorEffect 40 em_StukaDamage 0/0.102/0
+ObjectTemplate.addArmorEffect 40 em_PlaneDamage 0/0.103/0
+ObjectTemplate.addArmorEffect 20 e_StukaFire 0/0.6/0
+ObjectTemplate.addArmorEffect 20 e_warning_heli_iraqi 0/-1/2.7
+ObjectTemplate.addArmorEffect 0 e_ExplGas_air 0/0/0
+ObjectTemplate.addArmorEffect -1 WaterWaterExplosion 0/0/0
+ObjectTemplate.damageFromWater 1
+ObjectTemplate.aiTemplate Mi8
+rem -------------------------------------
+ObjectTemplate.addTemplate lodMi8
+rem -------------------------------------
+ObjectTemplate.setSoldierExitLocation -2/0/3.8 0/0/0
+ObjectTemplate.GUIIndex 108
+ObjectTemplate.setVehicleIcon "Vehicle/icon_Mi8.dds"
+ObjectTemplate.setVehicleIconPos  111/98
+ObjectTemplate.setNumberOfWeaponIcons 0
+ObjectTemplate.setCrossHairType CHTIcon
+ObjectTemplate.setVehicleCategory VCAir
+ObjectTemplate.setVehicleType  VTBomber
+ObjectTemplate.setToolTipType  TTBomber
+ObjectTemplate.setMinimapIcon "Minimap/minimap_icon_heli1_16x16.tga"
+
+rem *** lodMi8 ***
+ObjectTemplate.create LodObject lodMi8
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate Mi8Complex
+ObjectTemplate.addTemplate Mi8Simple
+ObjectTemplate.addTemplate Mi8Wreck
+rem -------------------------------------
+ObjectTemplate.lodSelector Mi8LodSelector
+
+
+rem *** Mi8Complex ***
+ObjectTemplate.create Bundle Mi8Complex
+ObjectTemplate.geometry Mi8_Fus_M1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -------------------------------------
+rem ESSENTIALS
+
+rem ObjectTemplate.addTemplate lodMi8Cockpit
+
+ObjectTemplate.addTemplate Mi8Camera
+ObjectTemplate.setPosition -0.5213/-0.64/3.5827
+ObjectTemplate.addTemplate Mi8Entry
+ObjectTemplate.setPosition -0.521223/1.2/3.5827
+ObjectTemplate.addTemplate Mi8Seat
+ObjectTemplate.setPosition -0.5213/-1.2/3.5827
+ObjectTemplate.addTemplate Mi8DummyEngineRack
+ObjectTemplate.setPosition 0/2.2928/-0.6558
+ObjectTemplate.addTemplate Mi8DummyRearEngine
+ObjectTemplate.setPosition -0.155/2.0645/-13.6233
+ObjectTemplate.addTemplate Mi8EngineRack1
+ObjectTemplate.setPosition 0/2/3.5
+ObjectTemplate.addTemplate Mi8EngineRack2
+ObjectTemplate.setPosition 0/2/-3.5
+ObjectTemplate.addTemplate Mi8EngineRack3
+ObjectTemplate.setPosition 0/2/0
+ObjectTemplate.addTemplate Mi8Back_Gear
+ObjectTemplate.setPosition 0/-1/0
+
+rem *** new wings ***
+
+ObjectTemplate.addTemplate Mi8_Front_Wing
+ObjectTemplate.setPosition 0/0/1.75
+ObjectTemplate.setRotation 0/0/-90
+ObjectTemplate.addTemplate Mi8_Rear_Wing
+ObjectTemplate.setPosition 0/0.2/-5
+ObjectTemplate.setRotation 0/0/-90
+ObjectTemplate.addTemplate Mi8_Wing_Right
+ObjectTemplate.setPosition 3.4/0/0
+ObjectTemplate.addTemplate Mi8_Wing_Left
+ObjectTemplate.setPosition -3.4/0/0
+ObjectTemplate.addTemplate Mi8_Dive_Wing
+ObjectTemplate.setPosition 0/0/-4.5
+
+ObjectTemplate.addTemplate Mi8BackWheelSpring
+ObjectTemplate.setPosition 2.1199/-2.2871/-2.2376
+ObjectTemplate.addTemplate Mi8BackWheelSpring
+ObjectTemplate.setPosition -2.1199/-2.2871/-2.2376
+ObjectTemplate.addTemplate Mi8Front_Gear
+ObjectTemplate.setPosition 0/-1/0
+ObjectTemplate.addTemplate Mi8FrontWheelSpring
+ObjectTemplate.setPosition 0/-2.4715/2.5114
+ObjectTemplate.addTemplate Mi8TrainingWheelSpring
+ObjectTemplate.setPosition 1.6/-2.27/3.3
+ObjectTemplate.addTemplate Mi8TrainingWheelSpring
+ObjectTemplate.setPosition -1.6/-2.27/3.3
+rem PASSENGERS
+ObjectTemplate.addTemplate Mi8_CoPilot
+ObjectTemplate.setPosition .6501/-1.2/3.5827
+ObjectTemplate.addTemplate Mi8PassComp
+ObjectTemplate.setPosition 0/-1/-7
+ObjectTemplate.addTemplate Mi8Windshield
+ObjectTemplate.addTemplate Mi8Interior
+ObjectTemplate.addTemplate Mi8_Windows
+ObjectTemplate.addTemplate Mi8SoldierSpawn
+
+rem *** fake weapon to help bot pilot hang around near the ground instead of doing crazy loops in the sky
+
+ObjectTemplate.AddTemplate UH-60BotFollowWeapon
+ObjectTemplate.setRotation 0/2.5/0
+rem -------------------------------------
+
+rem *** Mi8DummyEngineRack ***
+ObjectTemplate.create RotationalBundle Mi8DummyEngineRack
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate Mi8DummyEngine
+ObjectTemplate.setPosition 0/0/0
+ObjectTemplate.setRotation 0/270/0
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/-2/-2
+ObjectTemplate.setMaxRotation 0/2/2
+ObjectTemplate.setMaxSpeed 0/150/-150
+ObjectTemplate.setAcceleration 0/150/-150
+ObjectTemplate.setInputToRoll c_PIRoll
+ObjectTemplate.setInputToPitch c_PIPitch
+ObjectTemplate.setAutomaticReset 1
+
+rem *** Mi8EngineRack1 ***
+ObjectTemplate.create RotationalBundle Mi8EngineRack1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate Mi8HoverEngine1
+ObjectTemplate.setPosition 0/0/0
+ObjectTemplate.setRotation 0/270/0
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/-20/-20
+ObjectTemplate.setMaxRotation 0/20/20
+ObjectTemplate.setMaxSpeed 0/150/-150
+ObjectTemplate.setAcceleration 0/150/-150
+ObjectTemplate.setInputToRoll c_PIYaw
+ObjectTemplate.setInputToPitch c_PIPitch
+ObjectTemplate.setAutomaticReset 1
+
+rem *** Mi8DEngineRack2 ***
+ObjectTemplate.create RotationalBundle Mi8EngineRack2
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate Mi8HoverEngine2
+ObjectTemplate.setPosition 0/0/0
+ObjectTemplate.setRotation 0/270/0
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/-20/-20
+ObjectTemplate.setMaxRotation 0/20/20
+ObjectTemplate.setMaxSpeed 0/150/150
+ObjectTemplate.setAcceleration 0/150/150
+ObjectTemplate.setInputToRoll c_PIYaw
+ObjectTemplate.setInputToPitch c_PIPitch
+ObjectTemplate.setAutomaticReset 1
+
+rem *** Mi8EngineRack3 ***
+ObjectTemplate.create RotationalBundle Mi8EngineRack3
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate Mi8HoverEngine3
+ObjectTemplate.setPosition 0/0/0
+ObjectTemplate.setRotation 0/270/0
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/-20/-20
+ObjectTemplate.setMaxRotation 0/20/20
+ObjectTemplate.setMaxSpeed 0/250/-150
+ObjectTemplate.setAcceleration 0/250/-150
+ObjectTemplate.setInputToRoll c_PIRoll
+ObjectTemplate.setInputToPitch c_PIPitch
+ObjectTemplate.setAutomaticReset 1
+
+
+rem *** Mi8_CoPilot ***
+ObjectTemplate.create PlayerControlObject Mi8_CoPilot
+ObjectTemplate.setNetworkableInfo Mi8_body_info
+ObjectTemplate.aiTemplate Mi8Passenger2
+rem ---------------------------------
+ObjectTemplate.addTemplate Mi8Entry
+ObjectTemplate.setPosition 2/0/0
+ObjectTemplate.addTemplate Mi8Seat
+ObjectTemplate.setPosition 0/0/0
+ObjectTemplate.addTemplate Mi8PassCamera
+ObjectTemplate.setPosition 0/0.56/0
+rem ObjectTemplate.addTemplate Mi8_Cockpit
+rem ObjectTemplate.setPosition -.6501/1.2/-3.5827
+rem ---------------------------------
+ObjectTemplate.setSoldierExitLocation 2/0/-0.5 0/0/0
+ObjectTemplate.GUIIndex 54
+ObjectTemplate.setVehicleIcon "Vehicle/icon_Mi8.dds"
+ObjectTemplate.setVehicleIconPos  111/108
+ObjectTemplate.setNumberOfWeaponIcons 0
+ObjectTemplate.setCrossHairType CHTIcon
+ObjectTemplate.setVehicleCategory VCLand
+ObjectTemplate.setVehicleType  VTScoutCar
+ObjectTemplate.setToolTipType  TTScoutCar
+
+
+rem *** lodMi8Cockpit ***
+ObjectTemplate.create LodObject lodMi8Cockpit
+rem -------------------------------------
+ObjectTemplate.addTemplate Mi8CockpitExternal
+ObjectTemplate.setPosition 0/0/0
+ObjectTemplate.addTemplate Mi8CockpitInternal
+ObjectTemplate.setposition 0/0/0
+rem -------------------------------------
+ObjectTemplate.lodSelector Mi8CockpitSelector
+
+rem *** Mi8CockpitExternal ***
+ObjectTemplate.create Bundle Mi8CockpitExternal
+ObjectTemplate.hasDynamicShadow 1
+rem ObjectTemplate.geometry Mi8_Fus_M1
+
+rem *** Mi8CockpitInternal ***
+ObjectTemplate.create SimpleObject Mi8CockpitInternal
+ObjectTemplate.geometry Mi8_Interior
+
+rem *** Mi8CockpitSelector ***
+LodSelectorTemplate.create DistCompareSelector Mi8CockpitSelector
+LodSelectorTemplate.addLodDistance 10
+LodSelectorTemplate.addLodComparison 0.5
+
+rem *** Mi8Camera ***
+ObjectTemplate.create Camera Mi8Camera
+ObjectTemplate.setMinRotation -70/-60/0
+ObjectTemplate.setMaxRotation 70/1/0
+ObjectTemplate.setMaxSpeed 90/90/0
+ObjectTemplate.setAcceleration 1000/-1000/0
+ObjectTemplate.setInputToYaw c_PIMouseLookX
+ObjectTemplate.setInputToPitch c_PIMouseLookY
+ObjectTemplate.toggleMouseLook 1
+ObjectTemplate.OutsideHudOffset 0/0/3.1
+
+rem *** Mi8PassCamera ***
+ObjectTemplate.create Camera Mi8PassCamera
+ObjectTemplate.setMinRotation -100/-40/0
+ObjectTemplate.setMaxRotation 100/45/0
+ObjectTemplate.setPivotPosition 0/0/0
+ObjectTemplate.setMaxSpeed 90/90/0
+ObjectTemplate.setAcceleration 1000/1000/0
+ObjectTemplate.setInputToYaw c_PIMouseLookX
+ObjectTemplate.setInputToPitch c_PIMouseLookY
+
+rem *** Mi8Seat ***
+ObjectTemplate.create SeatObject Mi8Seat
+ObjectTemplate.seatFlags c_SeatShowFullBodySoldier
+rem ObjectTemplate.seatFlags c_SeatShowHalfBodySoldier
+
+rem *** Mi8PassSeat ***
+ObjectTemplate.create SeatObject Mi8PassSeat
+ObjectTemplate.seatFlags c_SeatShowFullBodySoldier
+ObjectTemplate.seatAnimationUpperBody Ub_PassengerInM3A1
+ObjectTemplate.seatAnimationLowerBody Lb_PassengerInM3A1
+
+rem *** lodMi8Propeller ***
+ObjectTemplate.create LodObject lodMi8Propeller
+rem -------------------------------------
+ObjectTemplate.addTemplate Mi8PropellerStatic
+ObjectTemplate.addTemplate Mi8PropellerBlurred
+rem -------------------------------------
+ObjectTemplate.lodSelector mustangPropSelector
+
+rem *** Mi8PropellerStatic ***
+ObjectTemplate.create Bundle Mi8PropellerStatic
+ObjectTemplate.geometry Mi8_Prop
+
+rem *** Mi8PropellerBlurred ***
+ObjectTemplate.create Bundle Mi8PropellerBlurred
+ObjectTemplate.geometry Mi8_Prop_Blur
+LodSelectorTemplate.create CompareSelector mustangPropSelector
+LodSelectorTemplate.addLodComparison 0.08
+
+rem *** lodMi8RearPropeller ***
+ObjectTemplate.create LodObject lodMi8RearPropeller
+rem -------------------------------------
+ObjectTemplate.addTemplate Mi8RearPropellerStatic
+ObjectTemplate.addTemplate Mi8RearPropellerBlurred
+rem -------------------------------------
+ObjectTemplate.lodSelector mustangPropSelector
+
+rem *** Mi8RearPropellerStatic ***
+ObjectTemplate.create SimpleObject Mi8RearPropellerStatic
+ObjectTemplate.geometry Mi8_Rear_Prop
+
+rem *** Mi8RearPropellerBlurred ***
+ObjectTemplate.create SimpleObject Mi8RearPropellerBlurred
+ObjectTemplate.geometry Mi8_RearProp_Blur
+LodSelectorTemplate.create CompareSelector mustangPropSelector
+LodSelectorTemplate.addLodComparison 0.08
+
+
+rem *** Mi8Front_Gear ***
+ObjectTemplate.create SimpleObject Mi8Front_Gear
+ObjectTemplate.geometry Mi8_Front_Gear
+
+rem *** Mi8Back_Gear ***
+ObjectTemplate.create SimpleObject Mi8Back_Gear
+ObjectTemplate.geometry Mi8_Back_Gear
+
+rem *** Mi8Entry ***
+ObjectTemplate.create EntryPoint Mi8Entry
+ObjectTemplate.setEntryRadius 4
+
+rem *** Mi8Simple ***
+ObjectTemplate.create SimpleObject Mi8Simple
+ObjectTemplate.geometry Mi8_Fus_L1
+
+rem *** Mi8Wreck ***
+ObjectTemplate.create SimpleObject Mi8Wreck
+ObjectTemplate.geometry Mi8_Wreck
+
+rem *** Mi8Interior ***
+ObjectTemplate.create SimpleObject Mi8Interior
+ObjectTemplate.geometry Mi8_Interior
+
+rem *** Mi8CargoAreaWindows ***
+ObjectTemplate.create SimpleObject Mi8_Windows
+ObjectTemplate.geometry Mi8_Windows
+
+rem *** Mi8Windshield ***
+ObjectTemplate.create SimpleObject Mi8Windshield
+ObjectTemplate.geometry Mi8_Windshield
+
+rem *** Mi8LodSelector ***
+LodSelectorTemplate.create DistCompareSelector2 Mi8LodSelector
+LodSelectorTemplate.hasDestroyedLod 1
+LodSelectorTemplate.addLodDistance 200
+
+rem *** Mi8PassComp ***
+ObjectTemplate.create Bundle Mi8PassComp
+ObjectTemplate.addTemplate Mi8_Pass1
+ObjectTemplate.addTemplate Mi8_Pass2
+ObjectTemplate.addTemplate Mi8_Pass3
+ObjectTemplate.addTemplate Mi8_Pass4
+
+rem *** Mi8PassCommon ***
+ObjectTemplate.create Bundle Mi8PassCommon
+ObjectTemplate.addTemplate Mi8PassCamera
+ObjectTemplate.addTemplate Mi8PassSeat
+
+rem *** Mi8_Pass1 ***
+ObjectTemplate.create PlayerControlObject Mi8_Pass1
+ObjectTemplate.setNetworkableInfo Mi8_body_info
+ObjectTemplate.aiTemplate Mi8Passenger3
+rem ---------------------------------
+ObjectTemplate.addTemplate lodMi8Cockpit
+ObjectTemplate.setPosition 0/1/7
+ObjectTemplate.addTemplate Mi8PassCommon
+ObjectTemplate.setPosition -.6609/.588/6.9962
+ObjectTemplate.setRotation 90/0/0
+ObjectTemplate.addTemplate Mi8Entry
+rem ObjectTemplate.addTemplate Mi8SoldierSpawn
+rem ---------------------------------
+ObjectTemplate.setSoldierExitLocation 0/0.2/-5.2 0/0/0
+ObjectTemplate.GUIIndex 54
+ObjectTemplate.setVehicleIcon "Vehicle/icon_Mi8.dds"
+ObjectTemplate.setVehicleIconPos 85/93
+ObjectTemplate.setNumberOfWeaponIcons 0
+ObjectTemplate.setCrossHairType CHTIcon
+ObjectTemplate.setVehicleCategory VCLand
+ObjectTemplate.setVehicleType  VTScoutCar
+ObjectTemplate.setToolTipType  TTScoutCar
+ObjectTemplate.hasRestrictedExit 1
+
+rem *** Mi8_Pass2 ***
+ObjectTemplate.create PlayerControlObject Mi8_Pass2
+ObjectTemplate.setNetworkableInfo Mi8_body_info
+ObjectTemplate.aiTemplate Mi8Passenger4
+rem ---------------------------------
+ObjectTemplate.addTemplate lodMi8Cockpit
+ObjectTemplate.setPosition 0/1/7
+ObjectTemplate.addTemplate Mi8PassCommon
+ObjectTemplate.setPosition -.6609/.588/6.2
+ObjectTemplate.setRotation 90/0/0
+ObjectTemplate.addTemplate Mi8Entry
+rem ObjectTemplate.addTemplate Mi8SoldierSpawn
+rem ---------------------------------
+rem ObjectTemplate.setSoldierExitLocation 0/-1.3312/-6.1052
+ObjectTemplate.setSoldierExitLocation 0/0.2/-5.2 0/0/0
+ObjectTemplate.GUIIndex 54
+ObjectTemplate.setVehicleIcon "Vehicle/icon_Mi8.dds"
+ObjectTemplate.setVehicleIconPos 73/93
+ObjectTemplate.setNumberOfWeaponIcons 0
+ObjectTemplate.setCrossHairType CHTIcon
+ObjectTemplate.setVehicleCategory VCLand
+ObjectTemplate.setVehicleType  VTScoutCar
+ObjectTemplate.setToolTipType  TTScoutCar
+ObjectTemplate.hasRestrictedExit 1
+
+rem *** Mi8_Pass3 ***
+ObjectTemplate.create PlayerControlObject Mi8_Pass3
+ObjectTemplate.setNetworkableInfo Mi8_body_info
+ObjectTemplate.aiTemplate Mi8Passenger5
+rem ---------------------------------
+ObjectTemplate.addTemplate lodMi8Cockpit
+ObjectTemplate.setPosition 0/1/7
+ObjectTemplate.addTemplate Mi8PassCommon
+ObjectTemplate.setPosition .75/.588/6.995
+ObjectTemplate.setRotation -90/0/0
+ObjectTemplate.addTemplate Mi8Entry
+rem ObjectTemplate.addTemplate Mi8SoldierSpawn
+rem ---------------------------------
+rem ObjectTemplate.setSoldierExitLocation 0/-1.3312/-6.1052
+ObjectTemplate.setSoldierExitLocation 0/0.2/-5.2 0/0/0
+ObjectTemplate.GUIIndex 54
+ObjectTemplate.setVehicleIcon "Vehicle/icon_Mi8.dds"
+ObjectTemplate.setVehicleIconPos 85/113
+ObjectTemplate.setNumberOfWeaponIcons 0
+ObjectTemplate.setCrossHairType CHTIcon
+ObjectTemplate.setVehicleCategory VCLand
+ObjectTemplate.setVehicleType  VTScoutCar
+ObjectTemplate.setToolTipType  TTScoutCar
+ObjectTemplate.hasRestrictedExit 1
+
+rem *** Mi8_Pass4 ***
+ObjectTemplate.create PlayerControlObject Mi8_Pass4
+ObjectTemplate.setNetworkableInfo Mi8_body_info
+ObjectTemplate.aiTemplate Mi8Passenger6
+rem ---------------------------------
+ObjectTemplate.addTemplate lodMi8Cockpit
+ObjectTemplate.setPosition 0/1/7
+ObjectTemplate.addTemplate Mi8PassCommon
+ObjectTemplate.setPosition .75/.588/8.4
+ObjectTemplate.setRotation -90/0/0
+ObjectTemplate.addTemplate Mi8Entry
+rem ObjectTemplate.addTemplate Mi8SoldierSpawn
+rem ---------------------------------
+rem ObjectTemplate.setSoldierExitLocation 0/-1.3312/-6.1052
+ObjectTemplate.setSoldierExitLocation 0/0.2/-5.6 0/0/0
+ObjectTemplate.GUIIndex 54
+ObjectTemplate.setVehicleIcon "Vehicle/icon_Mi8.dds"
+ObjectTemplate.setVehicleIconPos 73/113
+ObjectTemplate.setNumberOfWeaponIcons 0
+ObjectTemplate.setCrossHairType CHTIcon
+ObjectTemplate.setVehicleCategory VCLand
+ObjectTemplate.setVehicleType  VTScoutCar
+ObjectTemplate.setToolTipType  TTScoutCar
+ObjectTemplate.hasRestrictedExit 1
+
+rem *** Mi8SoldierSpawn ***
+ObjectTemplate.create SpawnPoint Mi8SoldierSpawn
+ObjectTemplate.setSpawnRotation 0/0/0
+ObjectTemplate.setSpawnPositionOffset 0/0/0
+ObjectTemplate.setSpawnPreventionDelay 0
+ObjectTemplate.setSpawnId 0
+ObjectTemplate.setGroup 65
+ObjectTemplate.setEnterOnSpawn 1
+ObjectTemplate.setAIEnterOnSpawn 1
+ObjectTemplate.setSpawnAsParaTroper 0

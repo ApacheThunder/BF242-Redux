@@ -1,0 +1,85 @@
+renderer.beginGlobalCluster Lav25
+
+GeometryTemplate.create StandardMesh lav25_Hull
+GeometryTemplate.file vehicle/lav25/lav25_chassis
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10
+GeometryTemplate.setLodDistance 2 20
+GeometryTemplate.setLodDistance 3 40
+GeometryTemplate.setLodDistance 5 60
+GeometryTemplate.setLodDistance 6 100
+
+GeometryTemplate.create StandardMesh lav25_suspension
+GeometryTemplate.file vehicle/lav25/lav25_suspension
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 15
+GeometryTemplate.setLodDistance 2 30
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh lav25_turret
+GeometryTemplate.file vehicle/lav25/lav25_turret
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 15
+GeometryTemplate.setLodDistance 2 30
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh lav25_barrel
+GeometryTemplate.file vehicle/lav25/lav25_barrel
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 15
+GeometryTemplate.setLodDistance 2 30
+
+GeometryTemplate.create StandardMesh lav25_bmount
+GeometryTemplate.file vehicle/lav25/lav25_bmount
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 15
+GeometryTemplate.setLodDistance 2 30
+
+GeometryTemplate.create StandardMesh lav25_exhaust
+GeometryTemplate.file vehicle/lav25/lav25_exhaust
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 15
+GeometryTemplate.setLodDistance 2 30
+
+GeometryTemplate.create StandardMesh lav25_glass
+GeometryTemplate.file vehicle/lav25/lav25_glass
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 15
+GeometryTemplate.setLodDistance 2 30
+
+GeometryTemplate.create StandardMesh Lav25_Whe_L
+GeometryTemplate.file vehicle/lav25/STRYKER_Whe_L
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh Lav25_Whe_R
+GeometryTemplate.file vehicle/lav25/STRYKER_Whe_R
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+renderer.endGlobalCluster
+
+GeometryTemplate.create StandardMesh 1p_Lav25_Gunner_m1
+GeometryTemplate.file Vehicle/LAV25/1p_Vehicle_Crosshairs_m1
+GeometryTemplate.scale 0.085
+
+GeometryTemplate.create StandardMesh Lav25_Interior
+GeometryTemplate.file vehicle/lav25/STRYKER_Interior
+
+GeometryTemplate.create StandardMesh lav25_wreck
+GeometryTemplate.file vehicle/lav25/lav25_wreck
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 150
+GeometryTemplate.setLodDistance 2 200
+GeometryTemplate.setLodDistance 3 300
+GeometryTemplate.setLodDistance 4 400
+GeometryTemplate.setLodDistance 5 500
+
+GeometryTemplate.create StandardMesh Lav25_Hull_L1
+GeometryTemplate.file vehicle/lav25/lav25_chassis
+GeometryTemplate.hasDynamicShadow 1

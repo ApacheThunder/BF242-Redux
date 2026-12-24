@@ -1,0 +1,15 @@
+GeometryTemplate.create StandardMesh US_Helmet_Particle_m1
+GeometryTemplate.file soldier/US_Helmet_Particle
+GeometryTemplate.hasDynamicShadow 1
+
+GeometryTemplate.create StandardMesh Seal_Helmet_Particle_m1
+GeometryTemplate.file soldier/Seal_Helmet_Particle
+GeometryTemplate.hasDynamicShadow 1
+
+GeometryTemplate.create StandardMesh MEC_Helmet_Particle_m1
+GeometryTemplate.file soldier/MEC_Helmet_Particle
+GeometryTemplate.hasDynamicShadow 1
+
+GeometryTemplate.create StandardMesh Ch_Helmet_Particle_m1
+GeometryTemplate.file soldier/Ch_Helmet_Particle
+GeometryTemplate.hasDynamicShadow 1

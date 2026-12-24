@@ -1,0 +1,16 @@
+NetworkableInfo.createNewInfo ForkliftEngineInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo ForkliftSteeringInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo ForkliftBodyInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo ForkliftSpringInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo ForkliftTurretInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+

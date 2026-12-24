@@ -1,0 +1,116 @@
+rem
+rem *** e_TOWFume ***
+rem
+ObjectTemplate.create EffectBundle e_TOWFume
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.timeToLive CRD_NONE/5/0/0
+rem -------------------------------------
+ObjectTemplate.addTemplate Em_TOWFume_thrust
+ObjectTemplate.timeToLive CRD_NONE/5/0/0
+ObjectTemplate.addTemplate Em_TOWFume_Stabilizer2
+ObjectTemplate.setRotation 90/0/0
+ObjectTemplate.timeToLive CRD_NONE/5/0/0
+ObjectTemplate.addTemplate Em_TOWFume_Stabilizer2
+ObjectTemplate.setRotation -90/0/0
+ObjectTemplate.timeToLive CRD_NONE/5/0/0
+ObjectTemplate.addTemplate Em_TOWSmoke
+ObjectTemplate.timeToLive CRD_NONE/5/0/0
+rem -------------------------------------
+
+rem *** Em_TOWFume_thrust ***
+ObjectTemplate.create Emitter Em_TOWFume_thrust
+ObjectTemplate.template Fx_TOWFume_thrust
+ObjectTemplate.looping 1
+ObjectTemplate.startAtCreation 1
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.startProbability 1
+ObjectTemplate.lodDistance 600
+ObjectTemplate.timeToLive CRD_NONE/5/0/0
+ObjectTemplate.intensity CRD_NONE/110/0/0
+rem ObjectTemplate.IntensityAtSpeed 300
+ObjectTemplate.rotationalSpeedInDof CRD_NONE/1/0/0
+ObjectTemplate.rotationalSpeedInUp CRD_NONE/1/0/0
+ObjectTemplate.rotationalSpeedInRight CRD_NONE/1/0/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+rem *** Fx_TOWFume_thrust ***
+ObjectTemplate.create SpriteParticle Fx_TOWFume_thrust
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.size CRD_NONE/0.5/0/0
+ObjectTemplate.gravityModifier CRD_NONE/0/0/0
+ObjectTemplate.sizeOverTime 0/0.5|30/1|100/0.25
+ObjectTemplate.texture e_fire4
+ObjectTemplate.useMipMaps 1
+ObjectTemplate.initRotation CRD_UNIFORM/1/180/1
+ObjectTemplate.XYSizeRatio CRD_NONE/1/0/0
+ObjectTemplate.srcBlendMode BMSourceAlpha
+ObjectTemplate.destBlendMode BMOne
+ObjectTemplate.rotationSpeed CRD_UNIFORM/200/300/1
+ObjectTemplate.colorRGBAOverTime 0/255/255/70/180|100/255/255/70/50
+
+rem *** Em_TOWFume_Stabilizer2 ***
+ObjectTemplate.create Emitter Em_TOWFume_Stabilizer2
+ObjectTemplate.template Fx_TOWFume_Stabilizer2
+ObjectTemplate.looping 1
+ObjectTemplate.startAtCreation 1
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.startProbability 1
+ObjectTemplate.lodDistance 500
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+rem ObjectTemplate.intensity CRD_NONE/110/0/0
+ObjectTemplate.intensity CRD_NONE/50/0/0
+rem ObjectTemplate.IntensityAtSpeed 300
+ObjectTemplate.positionalSpeedInDof CRD_NONE/-10/0/0
+ObjectTemplate.rotationalSpeedInDof CRD_NONE/1/0/0
+ObjectTemplate.rotationalSpeedInUp CRD_NONE/1/0/0
+ObjectTemplate.rotationalSpeedInRight CRD_NONE/1/0/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+
+rem *** Fx_TOWFume_Stabilizer2 ***
+ObjectTemplate.create SpriteParticle Fx_TOWFume_Stabilizer2
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.size CRD_NONE/1/0/0
+ObjectTemplate.gravityModifier CRD_NONE/0/0/0
+ObjectTemplate.sizeOverTime 0/0.25|70/1|100/0.75
+ObjectTemplate.texture e_fire4
+ObjectTemplate.useMipMaps 1
+ObjectTemplate.initRotation CRD_UNIFORM/1/180/1
+ObjectTemplate.XYSizeRatio CRD_NONE/1/0/0
+ObjectTemplate.srcBlendMode BMSourceAlpha
+ObjectTemplate.destBlendMode BMOne
+ObjectTemplate.rotationSpeed CRD_UNIFORM/200/300/1
+ObjectTemplate.colorRGBAOverTime 0/255/255/70/80|15/255/255/120/100|55/255/255/174/80|100/255/255/255/50
+
+rem *** Em_TOWSmoke ***
+ObjectTemplate.create Emitter Em_TOWSmoke
+ObjectTemplate.template Fx_TOWSmoke
+ObjectTemplate.looping 1
+ObjectTemplate.startAtCreation 1
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.startProbability 1
+ObjectTemplate.lodDistance 500
+ObjectTemplate.timeToLive CRD_NONE/7/0/0
+ObjectTemplate.intensity CRD_NONE/100/0/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/0/0.5/1
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/0/0.5/1
+
+rem *** Fx_TOWSmoke ***
+ObjectTemplate.create SpriteParticle Fx_TOWSmoke
+ObjectTemplate.timeToLive CRD_NORMAL/1/1.1/0
+ObjectTemplate.size CRD_NONE/0.5/0/0
+ObjectTemplate.gravityModifier CRD_NONE/0/0/0
+ObjectTemplate.drag CRD_NONE/20/0/0
+ObjectTemplate.sizeOverTime 0/0.15|50/0.33|100/1
+ObjectTemplate.texture e_muzs1_I
+ObjectTemplate.useMipMaps 1
+ObjectTemplate.initRotation CRD_UNIFORM/0/180/1
+ObjectTemplate.XYSizeRatio CRD_NONE/1/0/0
+ObjectTemplate.srcBlendMode BMSourceAlpha
+ObjectTemplate.destBlendMode BMInvSourceAlpha
+ObjectTemplate.rotationSpeed CRD_UNIFORM/20/50/1
+ObjectTemplate.colorRGBAOverTime 0/212/208/200/50|7/255/255/255/100|54/255/255/255/50|62/200/200/200/38|80/200/200/200/25|100/200/200/200/0
+
+
+

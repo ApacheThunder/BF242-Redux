@@ -1,0 +1,5 @@
+rem *** Smoke and fire ***
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.triggerRadius 10
+ObjectTemplate.loadSoundScript SmokeIdleXpack.ssc
+

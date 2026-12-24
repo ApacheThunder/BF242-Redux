@@ -1,0 +1,47 @@
+
+rem *************************
+rem *** smoke effect ***
+rem *************************
+
+ObjectTemplate.create EffectBundle e_Airstrike
+ObjectTemplate.saveInSeparateFile 1
+rem ObjectTemplate.loadSoundScript Sounds/SmokeGranade.ssc
+rem -------------------------------------
+ObjectTemplate.addTemplate Em_Airstrike
+ObjectTemplate.timeToLive CRD_NONE/40/0/0
+ObjectTemplate.setPosition 0/500/0
+ObjectTemplate.setRotation 0/90/0
+ObjectTemplate.addTemplate Em_Airstrike
+ObjectTemplate.timeToLive CRD_NONE/40/0/0
+ObjectTemplate.setPosition 0/600/0
+ObjectTemplate.setRotation 0/90/0
+ObjectTemplate.addTemplate Em_Airstrike
+ObjectTemplate.timeToLive CRD_NONE/40/0/0
+ObjectTemplate.setPosition 0/700/0
+ObjectTemplate.setRotation 0/90/0
+ObjectTemplate.addTemplate Em_Airstrike
+ObjectTemplate.timeToLive CRD_NONE/40/0/0
+ObjectTemplate.setPosition 0/800/0
+ObjectTemplate.setRotation 0/90/0
+ObjectTemplate.addTemplate Em_Airstrike
+ObjectTemplate.timeToLive CRD_NONE/40/0/0
+ObjectTemplate.setPosition 0/900/0
+ObjectTemplate.setRotation 0/90/0
+rem -------------------------------------
+
+
+rem *** Bomb spawner ***
+ObjectTemplate.create Emitter Em_Airstrike
+ObjectTemplate.Template DCX_GBU-10PCO
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 375
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+ObjectTemplate.intensity CRD_NONE/1/0/0
+ObjectTemplate.relativePositionInDof CRD_NONE/0/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/0/0/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/0/0/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/0/0/0
+ObjectTemplate.startRotation CRD_UNIFORM/0/0/0
+ObjectTemplate.movetowatersurface 0
+ObjectTemplate.IsSpawnEffect 1

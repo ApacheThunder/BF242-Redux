@@ -1,0 +1,45 @@
+rem *** lav25_GunBarrel ***
+ObjectTemplate.create FireArms LAV25GunBarrel
+ObjectTemplate.setNetworkableInfo TankFireArmInfo
+ObjectTemplate.loadSoundScript Sounds/LAVCannon.ssc
+ObjectTemplate.geometry lav25_barrel
+ObjectTemplate.aiTemplate Lav_MainGun
+rem -------------------------------------
+ObjectTemplate.addTemplate e_MuzzAutocannon
+ObjectTemplate.setPosition 0/0/1.7
+rem -------------------------------------
+ObjectTemplate.projectileTemplate Lav25_Projectile
+ObjectTemplate.setTracerTemplate 20mmHEDP_Tracer_Projectile CRD_NONE/4/0/0
+ObjectTemplate.projectilePosition 0/0.1/2
+ObjectTemplate.magSize 500
+ObjectTemplate.numOfMag 3
+ObjectTemplate.magType 0
+ObjectTemplate.reloadtime 4.5
+ObjectTemplate.velocity 800
+ObjectTemplate.roundOfFire 5.9
+ObjectTemplate.autoReload 1
+ObjectTemplate.fireingForce 0
+ObjectTemplate.recoilSpeed 20
+ObjectTemplate.recoilSize 4
+ObjectTemplate.fireInCameraDof 0
+
+ObjectTemplate.setFireDev 0.5 0.4 0.08
+ObjectTemplate.setMinDev 0.35
+
+rem *** Lav25_Projectile ***
+ObjectTemplate.create Projectile Lav25_Projectile
+ObjectTemplate.createNotInGrid 1
+ObjectTemplate.loadSoundScript ..\..\..\Common\Sounds\Projectile_heavy.ssc
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.timeToLive CRD_NONE/5/0/0
+ObjectTemplate.gravityModifier 0.1
+ObjectTemplate.material 574
+ObjectTemplate.material2 573
+ObjectTemplate.damageType 1
+ObjectTemplate.radius 4.4
+ObjectTemplate.ForceOnExplosion 5
+ObjectTemplate.stopAtEndEffect 1
+ObjectTemplate.hasCollisionEffect 1
+

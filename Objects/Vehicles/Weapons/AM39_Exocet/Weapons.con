@@ -1,0 +1,61 @@
+
+rem ******************************************
+rem - AM39 Exocet
+rem - Model: [ch]hammy
+rem - Skin: [ch]hammy
+rem - Code: TheKronic
+rem - Revision 1
+rem ******************************************
+rem modified to work like bf torpedo for AI use
+rem added new direct damage system [408]
+
+
+ObjectTemplate.create Projectile AM39_Exocet
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.geometry AM39_Exocet
+ObjectTemplate.timeToLive CRD_NONE/30/0/0
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.setHasPointPhysics 0
+ObjectTemplate.drag 0.08
+ObjectTemplate.mass 800
+ObjectTemplate.gravityModifier 1.0
+ObjectTemplate.startEffectTemplate e_missilesmoke
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.hasOnTimeEffect 1
+ObjectTemplate.invisibleAtEndEffect 1
+ObjectTemplate.stopAtEndEffect 1
+ObjectTemplate.dieAfterColl 1
+ObjectTemplate.DetonateOnWaterCollision 0
+ObjectTemplate.invisible 0
+ObjectTemplate.damageType 1
+ObjectTemplate.radius 18.0
+ObjectTemplate.ForceOnExplosion 80
+rem ---------------------------------
+ObjectTemplate.material 408
+ObjectTemplate.material2 703
+ObjectTemplate.endEffectTemplate WaterExplosionTorpedo
+rem ---------------------------------
+rem ObjectTemplate.addTemplate Exocet_Engine
+rem ObjectTemplate.setPosition 0/0/-3.5
+ObjectTemplate.addTemplate Exocet_Engine2
+ObjectTemplate.setPosition 0/0/-3.5
+ObjectTemplate.addTemplate Exocet_Wing
+ObjectTemplate.setPosition 0/0/-3.6
+ObjectTemplate.setRotation 0/0/0
+ObjectTemplate.addTemplate Exocet_Wing
+ObjectTemplate.setPosition 0/0/-3.6
+ObjectTemplate.setRotation 0/0/-90
+ObjectTemplate.addTemplate Exocet_Floater
+ObjectTemplate.setPosition -5.0/0/8.0
+ObjectTemplate.addTemplate Exocet_Floater
+ObjectTemplate.setPosition 5.0/0/8.0
+ObjectTemplate.addTemplate Exocet_Floater
+ObjectTemplate.setPosition -5.0/0/-8.0
+ObjectTemplate.addTemplate Exocet_Floater
+ObjectTemplate.setPosition 5.0/0/-8.0
+
+rem *** DAM39_Exocet Dummy  ***
+ObjectTemplate.create SimpleObject AM39_ExocetDummy
+ObjectTemplate.geometry AM39_Exocet

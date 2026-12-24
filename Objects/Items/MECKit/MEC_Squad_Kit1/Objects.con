@@ -1,0 +1,33 @@
+ObjectTemplate.create Kit MEC_Squad_Kit1
+ObjectTemplate.setType Scout
+ObjectTemplate.setKitTeam 1
+ObjectTemplate.geometry VSS_Kit
+ObjectTemplate.setHasCollisionPhysics 1
+ObjectTemplate.networkableInfo KitInfo
+ObjectTemplate.addTemplate MEC_Beret
+ObjectTemplate.addTemplate MEC_Squadleader_BackPack
+
+ObjectTemplate.setHealthBarIcon "Ingame/Bars/empty.tga"
+ObjectTemplate.setHealthBarFullIcon "Ingame/Bars/longHealthSprintBar.tga"
+
+ObjectTemplate.addWeaponIcon "Weapon/KNI_KNIFE.tga"
+ObjectTemplate.addWeaponIcon "Weapon/RUPIS_Baghira_Silencer.tga"
+ObjectTemplate.addWeaponIcon "Weapon/RURIF_VSS.tga"
+ObjectTemplate.addWeaponIcon "Weapon/USHG_M67.tga"
+ObjectTemplate.addWeaponIcon "Weapon/Simrad.tga"
+ObjectTemplate.addWeaponIcon "Weapon/Paraspawn.tga"
+ObjectTemplate.addWeaponIcon "Weapon/SupplyDrop.tga"
+
+ObjectTemplate.setKitIcon 5 "kits/Icon_MEC_Sniper_selected.tga"
+ObjectTemplate.setKitName 5 "RESPAWN_SCOUT"
+ObjectTemplate.setKitActiveName 5 "RESPAWN_ACTIVE_SCOUT"
+
+ObjectTemplate.addTemplate VSS
+ObjectTemplate.addTemplate PSS
+ObjectTemplate.addTemplate GrenadeAllies
+ObjectTemplate.addTemplate KnifeAxis
+ObjectTemplate.addTemplate Binoculars
+ObjectTemplate.addTemplate MEC_SmokeGrenade_VehicleDrop
+ObjectTemplate.addTemplate RequestSupplyDrop_Axis
+
+ObjectTemplate.aiTemplate Scout

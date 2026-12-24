@@ -1,0 +1,36 @@
+rem ** HeavyAssault (BF2 Support )
+ObjectTemplate.create Kit US_Support
+ObjectTemplate.setType Assault
+ObjectTemplate.setKitTeam 2
+
+ObjectTemplate.geometry BF2_US_Kit5
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.setHasCollisionPhysics 1
+ObjectTemplate.networkableInfo KitInfo
+ObjectTemplate.addTemplate Us_Helmet
+ObjectTemplate.addTemplate Us_Support_Hip_Pack
+ObjectTemplate.addTemplate US_Assault_Backpack
+
+ObjectTemplate.setHealthBarIcon "Ingame/Bars/empty.tga"
+ObjectTemplate.setHealthBarFullIcon "Ingame/Bars/longHealthSprintBar.tga"
+
+ObjectTemplate.addWeaponIcon "Weapon/KNI_KNIFE.tga"
+ObjectTemplate.addWeaponIcon "Weapon/USPIS_92FS.tga"
+ObjectTemplate.addWeaponIcon "Weapon/USLMG_M249SAW.tga"
+ObjectTemplate.addWeaponIcon "Weapon/USHG_M67.tga"
+ObjectTemplate.addWeaponIcon "Weapon/Ammokit.tga"
+ObjectTemplate.addWeaponIcon "Empty.tga"
+ObjectTemplate.addWeaponIcon "Weapon/SupplyDrop.tga"
+
+ObjectTemplate.setKitIcon 1 "Kits/Icon_US_Support_selected.tga"
+ObjectTemplate.setKitName 1 "RESPAWN_SUPPORT"
+ObjectTemplate.setKitActiveName 1 "RESPAWN_ACTIVE_SUPPORT"
+
+ObjectTemplate.addTemplate M249
+ObjectTemplate.addTemplate M9_beretta
+ObjectTemplate.addTemplate GrenadeAllies
+ObjectTemplate.addTemplate KnifeAllies
+ObjectTemplate.addTemplate Ammokit
+ObjectTemplate.addTemplate RequestSupplyDrop
+
+ObjectTemplate.aiTemplate Engineer

@@ -1,0 +1,18 @@
+ObjectTemplate.create AnimatedBundle air_repairstation_cone_bf2
+ObjectTemplate.geometry air_repairstation_cone_bf2
+ObjectTemplate.createSkeleton Animations/wind_cone.ske
+ObjectTemplate.setAnimationState wind_cone_idle
+rem --------------------------------------------------
+ObjectTemplate.loadSoundScript Sounds/windsock.ssc
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.hasDynamicShadow 1
+
+ObjectTemplate.create AnimatedBundle cloth_line_bf2
+ObjectTemplate.geometry cloth_line_bf2
+ObjectTemplate.createSkeleton Animations/cloth_line.ske
+ObjectTemplate.setAnimationState cloth_line_idle
+rem ---------------------------------------------------
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.hasDynamicShadow 1

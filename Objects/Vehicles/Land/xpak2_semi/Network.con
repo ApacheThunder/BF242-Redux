@@ -1,0 +1,12 @@
+
+NetworkableInfo.createNewInfo SemiEngineInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo SemiBodyInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo SemiSteeringInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo SemiMusicPlayerInfo
+NetworkableInfo.setPredictionMode PMNone

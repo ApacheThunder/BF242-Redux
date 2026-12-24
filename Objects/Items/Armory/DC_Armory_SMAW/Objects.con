@@ -1,0 +1,39 @@
+rem ******************************************
+rem - DesertCombat
+rem - Version .6D
+rem - December 15th
+rem - Revision 1
+rem ******************************************
+
+rem *** Armory_SMAW ***
+ObjectTemplate.create Bundle Armory_SMAW
+ObjectTemplate.setHasCollisionPhysics 1
+ObjectTemplate.setHasDynamicShadow 1
+ObjectTemplate.geometry SMAW_Case
+if v_arg1 == host
+ObjectTemplate.addtemplate SMAW_Spawner
+ObjectTemplate.SetPosition 0.0348979/0.262683/0.131766
+
+ObjectTemplate.addtemplate SMAW_Spawner
+ObjectTemplate.SetPosition 0.0348979/0.262683/-0.0626848
+
+ObjectTemplate.addtemplate SMAW_Spawner
+ObjectTemplate.SetPosition 0.0348979/0.262683/-0.253788
+else
+endIf
+
+ObjectTemplate.create ObjectSpawner SMAW_Spawner
+ObjectTemplate.setObjectTemplate 2 US_AT2
+ObjectTemplate.setObjectTemplate 1 US_AT2
+ObjectTemplate.MinSpawnDelay 5
+ObjectTemplate.MaxSpawnDelay 5
+ObjectTemplate.SpawnDelayAtStart 0
+ObjectTemplate.TimeToLive 45
+ObjectTemplate.Distance 40
+ObjectTemplate.DamageWhenLost 10
+ObjectTemplate.MaxNrOfObjectSpawned 1
+ObjectTemplate.Team 1
+
+
+
+

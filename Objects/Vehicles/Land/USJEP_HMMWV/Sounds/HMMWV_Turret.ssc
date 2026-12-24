@@ -1,0 +1,11 @@
+#templateLevel HIGH
+
+	#include High/HMMWV_Turret.ssc
+
+#templateLevel MEDIUM
+
+	#include High/HMMWV_Turret.ssc
+
+#templateLevel LOW
+
+	#include High/HMMWV_Turret.ssc

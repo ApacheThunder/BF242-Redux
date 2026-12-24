@@ -1,0 +1,173 @@
+ObjectTemplate.create HandFireArms Medikit
+ObjectTemplate.networkableInfo HandFireArmsInfo
+ObjectTemplate.loadSoundScript Sounds/Ammokit.ssc
+ObjectTemplate.itemIndex 7
+ObjectTemplate.projectileTemplate AlliesMedikitProjectile
+ObjectTemplate.projectilePosition 0/.2/1
+ObjectTemplate.projectileVisible 0
+ObjectTemplate.numOfMag 3
+ObjectTemplate.magSize 1
+ObjectTemplate.magType 0
+ObjectTemplate.fireOnce 1
+ObjectTemplate.GUIIndex 14
+ObjectTemplate.ammoType 1
+ObjectTemplate.setHudAmmoType ATAmmoBar
+ObjectTemplate.setAmmoIcon "Ammo/icon_medikit_64x32.tga"
+rem ** BF242 Ammo HUD
+ObjectTemplate.setAmmoBar "Ingame/Bars/empty.tga"
+ObjectTemplate.setAmmoBarFill "Ingame/Bars/oneShotAmmoBar.tga"
+ObjectTemplate.setAmmoBarSize 78
+ObjectTemplate.setAmmoBarPosX 24
+ObjectTemplate.setAmmoBarPosY 9
+ObjectTemplate.setAmmoBarTextPosX 110
+ObjectTemplate.setAmmoBarTextPosY -8
+rem **
+ObjectTemplate.setCrossHairType CHTIcon
+ObjectTemplate.setHasMag 1
+ObjectTemplate.velocity 5
+ObjectTemplate.fireInCameraDof 1
+ObjectTemplate.hideDuringFireTime 0.2
+ObjectTemplate.fireDelay 0.4
+ObjectTemplate.cantSelectWhenNoAmmo 1
+ObjectTemplate.changeWeaponWhenNoAmmo 1
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.hasArmor 1
+ObjectTemplate.material 70
+ObjectTemplate.hitpoints 100
+ObjectTemplate.maxhitpoints 100
+ObjectTemplate.soldierCameraPosition 0/-0.05/0.3
+ObjectTemplate.reloadtime 1
+ObjectTemplate.roundOfFire 10
+ObjectTemplate.autoReload 1
+rem ObjectTemplate.aiTemplate MedikitAI
+ObjectTemplate.createSkeleton animations/MedPack.ske
+ObjectTemplate.useSkeletonPartAsMain base
+ObjectTemplate.addTemplate MediKitLod
+
+
+ObjectTemplate.create HandFireArms MediKitAxis
+ObjectTemplate.networkableInfo HandFireArmsInfo
+ObjectTemplate.loadSoundScript Sounds/Ammokit.ssc
+ObjectTemplate.itemIndex 7
+ObjectTemplate.projectileTemplate AxisMedikitProjectile
+ObjectTemplate.projectilePosition 0/0.2/1
+ObjectTemplate.projectileVisible 0
+ObjectTemplate.numOfMag 3
+ObjectTemplate.magSize 1
+ObjectTemplate.magType 0
+ObjectTemplate.fireOnce 1
+ObjectTemplate.GUIIndex 14
+ObjectTemplate.ammoType 1
+ObjectTemplate.setHudAmmoType ATAmmoBar
+ObjectTemplate.setAmmoIcon "Ammo/icon_medikit_64x32.tga"
+rem ** BF242 Ammo HUD
+ObjectTemplate.setAmmoBar "Ingame/Bars/empty.tga"
+ObjectTemplate.setAmmoBarFill "Ingame/Bars/oneShotAmmoBar.tga"
+ObjectTemplate.setAmmoBarSize 78
+ObjectTemplate.setAmmoBarPosX 24
+ObjectTemplate.setAmmoBarPosY 9
+ObjectTemplate.setAmmoBarTextPosX 110
+ObjectTemplate.setAmmoBarTextPosY -8
+rem **
+ObjectTemplate.setCrossHairType CHTIcon
+ObjectTemplate.setHasMag 1
+ObjectTemplate.velocity 5
+ObjectTemplate.fireInCameraDof 1
+ObjectTemplate.hideDuringFireTime 0.2
+ObjectTemplate.fireDelay 0.4
+ObjectTemplate.cantSelectWhenNoAmmo 1
+ObjectTemplate.changeWeaponWhenNoAmmo 1
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.hasArmor 1
+ObjectTemplate.material 70
+ObjectTemplate.hitpoints 100
+ObjectTemplate.maxhitpoints 100
+ObjectTemplate.soldierCameraPosition 0/-0.05/0.3
+ObjectTemplate.reloadtime 1
+ObjectTemplate.roundOfFire 10
+ObjectTemplate.autoReload 1
+rem ObjectTemplate.aiTemplate MedikitAI
+ObjectTemplate.createSkeleton animations/Ammokit.ske
+ObjectTemplate.useSkeletonPartAsMain base
+ObjectTemplate.addTemplate MediKitAxisLod
+
+
+ObjectTemplate.create SimpleObject MediKitSimple
+ObjectTemplate.geometry Medikit_m1
+ObjectTemplate.hasDynamicShadow 1
+
+ObjectTemplate.create SimpleObject MediKitAltSimple
+ObjectTemplate.geometry Medikit_ALT_m1
+ObjectTemplate.hasDynamicShadow 1
+
+
+ObjectTemplate.create AnimatedBundle MediKitComplex
+ObjectTemplate.geometry Medikit_m1
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.createSkeleton animations/Ammokit.ske
+
+ObjectTemplate.create AnimatedBundle MediKitAltComplex
+ObjectTemplate.geometry Medikit_Projectile_m1
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.createSkeleton animations/Ammokit.ske
+rem -------------------------------------
+rem ObjectTemplate.addTemplate AlliesMedikit_SupplyDepot
+
+
+ObjectTemplate.create AnimatedBundle MediKitAxisComplex
+ObjectTemplate.geometry Medikit_m1
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.createSkeleton animations/Ammokit.ske
+
+ObjectTemplate.create AnimatedBundle MediKitAxisAltComplex
+ObjectTemplate.geometry Medikit_ALT_m1
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.createSkeleton animations/Ammokit.ske
+
+
+ObjectTemplate.create AnimatedBundle MediKitAlliesComplex
+ObjectTemplate.geometry Medikit_m1
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.createSkeleton animations/Ammokit.ske
+
+ObjectTemplate.create AnimatedBundle MediKitAlliesAltComplex
+ObjectTemplate.geometry Medikit_ALT_m1
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.createSkeleton animations/Ammokit.ske
+
+
+ObjectTemplate.create LodObject MediKitLod
+rem ---------------------------------------
+ObjectTemplate.addTemplate MediKitComplex
+ObjectTemplate.addTemplate MediKitSimple
+rem -------------------------------------
+rem ObjectTemplate.addTemplate AlliesMedikit_SupplyDepot
+rem ---------------------------------------
+ObjectTemplate.lodselector HandWeaponLodSelector
+
+ObjectTemplate.create LodObject MediKitAltLod
+rem ---------------------------------------
+ObjectTemplate.addTemplate MediKitAltComplex
+ObjectTemplate.addTemplate MediKitAltSimple
+rem -------------------------------------
+rem ObjectTemplate.addTemplate AlliesMedikit_SupplyDepot
+rem ---------------------------------------
+ObjectTemplate.lodselector HandWeaponLodSelector
+
+ObjectTemplate.create LodObject MediKitAxisLod
+rem ---------------------------------------
+ObjectTemplate.addTemplate MediKitAxisComplex
+ObjectTemplate.addTemplate MediKitSimple
+rem -------------------------------------
+rem ObjectTemplate.addTemplate AxisMedikit_SupplyDepot
+rem ---------------------------------------
+ObjectTemplate.lodselector HandWeaponLodSelector
+
+ObjectTemplate.create LodObject MediKitAxisAltLod
+rem ---------------------------------------
+ObjectTemplate.addTemplate MediKitAxisAltComplex
+ObjectTemplate.addTemplate MediKitAltSimple
+rem -------------------------------------
+rem ObjectTemplate.addTemplate AxisMedikit_SupplyDepot
+rem ---------------------------------------
+ObjectTemplate.lodselector HandWeaponLodSelector

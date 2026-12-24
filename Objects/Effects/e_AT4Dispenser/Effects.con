@@ -1,0 +1,65 @@
+rem *** e_AT4Dispenser ***
+ObjectTemplate.create EffectBundle e_AT4Dispenser
+ObjectTemplate.saveInSeparateFile 1
+rem -------------------------------------
+ObjectTemplate.addTemplate Em_AT4Dispenser_3P
+ObjectTemplate.setPosition 0.05/0.125/-0.4
+ObjectTemplate.setRotation -9.994/-5.02/0
+ObjectTemplate.timeToLive CRD_NONE/-1/0/0
+ObjectTemplate.addTemplate Em_AT4Dispenser_1P
+ObjectTemplate.setPosition 0.05/0.125/-0.4
+ObjectTemplate.setRotation -9.994/-5.02/0
+rem -------------------------------------
+ObjectTemplate.timeToLive CRD_NONE/-1/0/0
+
+
+rem *** Em_AT4Dispenser_3P ***
+ObjectTemplate.create Emitter Em_AT4Dispenser_3P
+ObjectTemplate.template Fx_AT4Dispenser_3P
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 50
+ObjectTemplate.delay CRD_NONE/0.01/0/0
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_NONE/10/0/0
+ObjectTemplate.relativePositionInRight CRD_UNIFORM/0/0.01/1
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/1/0.5/1
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/0.75/1.5/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/1/0.4/0
+ObjectTemplate.rotationalSpeedInDof CRD_UNIFORM/-10/0/1
+ObjectTemplate.rotationalSpeedInUp CRD_UNIFORM/5/0/1
+ObjectTemplate.rotationalSpeedInRight CRD_UNIFORM/2/0/1
+ObjectTemplate.startRotation CRD_NONE/150/0/0
+ObjectTemplate.showInThirdPerson 1
+
+
+rem *** Em_AT4Dispenser_1P ***
+ObjectTemplate.create Emitter Em_AT4Dispenser_1P
+ObjectTemplate.template Fx_AT4Dispenser_1P
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 50
+ObjectTemplate.delay CRD_NONE/1.01/0/0
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_NONE/10/0/0
+ObjectTemplate.relativePositionInRight CRD_UNIFORM/0/0.01/1
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/1/0.5/1
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/0.75/1.5/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/1/0.4/0
+ObjectTemplate.rotationalSpeedInDof CRD_UNIFORM/-10/0/1
+ObjectTemplate.rotationalSpeedInUp CRD_UNIFORM/5/0/1
+ObjectTemplate.rotationalSpeedInRight CRD_UNIFORM/2/0/1
+ObjectTemplate.startRotation CRD_NONE/150/0/0
+rem ObjectTemplate.showInFirstPerson 1
+
+
+rem *** Fx_AT4Dispenser_3P ***
+ObjectTemplate.create SimpleObject Fx_AT4Dispenser_3P
+ObjectTemplate.geometry AT-4_toss_m1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.setHasResponsePhysics 1
+ObjectTemplate.destroyed 1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.drag CRD_NONE/5/0/0
+ObjectTemplate.sinkInToLandAfterDeathSpeed 1
+ObjectTemplate.timeToLive CRD_NONE/3.0/0/0

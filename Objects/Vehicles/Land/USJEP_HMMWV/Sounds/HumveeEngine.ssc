@@ -1,0 +1,11 @@
+#templateLevel HIGH
+
+	#include High/DCX_HumveeEngine.ssc
+	
+#templateLevel MEDIUM
+
+	#include High/DCX_HumveeEngine.ssc
+	
+#templateLevel LOW
+
+	#include High/HumveeEngine.ssc

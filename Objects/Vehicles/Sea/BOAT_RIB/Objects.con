@@ -1,0 +1,67 @@
+rem *** Currently uses DC version of RIB ***
+
+ObjectTemplate.create PlayerControlObject RHIB
+ObjectTemplate.setNetworkableInfo RHIBBodyInfo
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.drag 0.488
+ObjectTemplate.mass 30000
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.hasArmor 1
+ObjectTemplate.hitpoints 150
+ObjectTemplate.maxhitpoints 150
+ObjectTemplate.material 45
+ObjectTemplate.criticalDamage 50
+ObjectTemplate.hpLostWhileCriticalDamage 1.5
+ObjectTemplate.explosionForceMod 10
+ObjectTemplate.hpLostWhileUpSideDown 10
+ObjectTemplate.addArmorEffect 145 e_RHIBdamage1 0/0/0
+ObjectTemplate.addArmorEffect 120 e_RHIBdamage1 0/0/0
+ObjectTemplate.addArmorEffect 120 e_RHIBdamage2 0/0/0
+ObjectTemplate.addArmorEffect 100 e_RHIBdamage1 0/0/0
+ObjectTemplate.addArmorEffect 100 e_RHIBdamage2 0/0/0
+ObjectTemplate.addArmorEffect 100 e_RHIBdamage3 0/0/0
+ObjectTemplate.addArmorEffect 80 e_RHIBdamage1 0/0/0
+ObjectTemplate.addArmorEffect 80 e_RHIBdamage2 0/0/0
+ObjectTemplate.addArmorEffect 80 e_RHIBdamage3 0/0/0
+ObjectTemplate.addArmorEffect 80 e_RHIBdamage4 0/0/0
+ObjectTemplate.addArmorEffect 60 e_RHIBdamage2 0/0/0
+ObjectTemplate.addArmorEffect 60 e_RHIBdamage3 0/0/0
+ObjectTemplate.addArmorEffect 60 e_RHIBdamage4 0/0/0
+ObjectTemplate.addArmorEffect 60 e_RHIBdamage5 0/0/0
+ObjectTemplate.addArmorEffect 50 e_RHIBdestroy 0/0/0
+ObjectTemplate.aiTemplate RHIBAI
+rem -------------------------------------
+ObjectTemplate.addTemplate lodRHIB
+ObjectTemplate.addTemplate RHIB_Floater
+ObjectTemplate.setPosition 1.9/2.0/-4.499
+ObjectTemplate.addTemplate RHIB_Floater2
+ObjectTemplate.setPosition -1.9/2.0/-4.499
+ObjectTemplate.addTemplate RHIB_Floater
+ObjectTemplate.setPosition 2.0/2.0/4.5
+ObjectTemplate.addTemplate RHIB_Floater2
+ObjectTemplate.setPosition -2.0/2.0/4.5
+ObjectTemplate.addTemplate RHIBPassangerPCO3
+ObjectTemplate.setPosition 0.6/0.4/0.6
+ObjectTemplate.addTemplate RHIBPassangerPCO4
+ObjectTemplate.setPosition 0.6/0.4/-1.5
+ObjectTemplate.addTemplate RHIBPassangerPCO5
+ObjectTemplate.setPosition -0.6/0.4/0.6
+ObjectTemplate.addTemplate RHIBPassangerPCO6
+ObjectTemplate.setPosition -0.6/0.4/-1.5
+rem -------------------------------------
+ObjectTemplate.setPcoId 0
+ObjectTemplate.setSoldierExitLocation 1.9/1.55/0 0/0/0
+ObjectTemplate.GUIIndex 42
+ObjectTemplate.setVehicleIcon "Vehicle/rib.tga"
+ObjectTemplate.setVehicleIconPos 21/13
+ObjectTemplate.setPrimaryAmmoBar ABNone
+ObjectTemplate.setCrossHairType CHTNone
+ObjectTemplate.setVehicleCategory VCSea
+ObjectTemplate.setVehicleType VTLcvp
+ObjectTemplate.setToolTipType TTLcvp
+ObjectTemplate.exitTimer -0.5
+ObjectTemplate.exitSpeedMod 0
+ObjectTemplate.setMinimapIcon "Minimap/mini_rib.tga"

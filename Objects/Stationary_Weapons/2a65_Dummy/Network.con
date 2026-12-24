@@ -1,0 +1,8 @@
+NetworkableInfo.createNewInfo 2a65Dummy_BodyInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo 2a65Dummy_TurretInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo 2a65Dummy_GunInfo
+NetworkableInfo.setPredictionMode PMLinear

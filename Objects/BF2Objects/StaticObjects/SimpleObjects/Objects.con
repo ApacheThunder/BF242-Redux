@@ -1,0 +1,2100 @@
+ObjectTemplate.create SimpleObject antennamast_bf2
+ObjectTemplate.geometry antennamast_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+
+ObjectTemplate.create SimpleObject concreteblock_airstrip_long_endstr_bf2
+ObjectTemplate.geometry concreteblock_airstrip_long_endstr_bf2
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.saveInSeparateFile 1
+rem ----------------------------------------------------------
+beginRem
+rem Allied
+ObjectTemplate.addTemplate AlliedAirplaneSupplyDepot
+ObjectTemplate.setPosition 0/10/50
+ObjectTemplate.addTemplate AlliedAirplaneSupplyDepot
+ObjectTemplate.setPosition 0/10/17
+ObjectTemplate.addTemplate AlliedAirplaneSupplyDepot
+ObjectTemplate.setPosition 0/10/-17
+ObjectTemplate.addTemplate AlliedAirplaneSupplyDepot
+ObjectTemplate.setPosition 0/10/-50
+rem Axis
+ObjectTemplate.addTemplate AxisAirplaneSupplyDepot
+ObjectTemplate.setPosition 0/10/50
+ObjectTemplate.addTemplate AxisAirplaneSupplyDepot
+ObjectTemplate.setPosition 0/10/17
+ObjectTemplate.addTemplate AxisAirplaneSupplyDepot
+ObjectTemplate.setPosition 0/10/-17
+ObjectTemplate.addTemplate AxisAirplaneSupplyDepot
+ObjectTemplate.setPosition 0/10/-50
+endRem
+
+
+ObjectTemplate.create SimpleObject barrel_green_bf2
+ObjectTemplate.geometry barrel_green_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject basket_hoops_bf2
+ObjectTemplate.geometry basket_hoops_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject bus_stop_bf2
+ObjectTemplate.geometry bus_stop_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+
+ObjectTemplate.create SimpleObject cable12m_bf2
+ObjectTemplate.geometry cable12m_bf2
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject cable30m_bf2
+ObjectTemplate.geometry cable30m_bf2
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject cable40m_bf2
+ObjectTemplate.geometry cable40m_bf2
+ObjectTemplate.cullRadiusScale 5
+
+
+ObjectTemplate.create SimpleObject cablepole_bf2
+ObjectTemplate.geometry cablepole_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject civiliancar1wreck_bf2
+ObjectTemplate.geometry civiliancar1wreck_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject civiliancar2wreck4_bf2
+ObjectTemplate.geometry civiliancar2wreck4_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject civiliancar2wreck6_bf2
+ObjectTemplate.geometry civiliancar2wreck6_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject concretebarrier_bf2
+ObjectTemplate.geometry concretebarrier_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject concretebarrier_3_bf2
+ObjectTemplate.geometry concretebarrier_3_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject construct_metal_plate_ramp_bf2
+ObjectTemplate.geometry construct_metal_plate_ramp_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject container_cargo_red_bf2
+ObjectTemplate.geometry container_cargo_red_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject container_cl_blue_trash_bf2
+ObjectTemplate.geometry container_cl_blue_trash_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject container_op_yellow_cluster_bf2
+ObjectTemplate.geometry container_op_yellow_cluster_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject fence_corrugated_3x12m_bf2
+ObjectTemplate.geometry fence_corrugated_3x12m_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject fence_corrugated_3x12m_broken_bf2
+ObjectTemplate.geometry fence_corrugated_3x12m_broken_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject fence_corrugated_3x12m_corner_01_bf2
+ObjectTemplate.geometry fence_corrugated_3x12m_corner_01_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject fence_corrugated_3x12m_corner_02_bf2
+ObjectTemplate.geometry fence_corrugated_3x12m_corner_02_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject fence_corrugated_3x24m_bf2
+ObjectTemplate.geometry fence_corrugated_3x24m_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject fence_corrugated_3x24m_corner_01_bf2
+ObjectTemplate.geometry fence_corrugated_3x24m_corner_01_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject fence_corrugated_3x72m_bf2
+ObjectTemplate.geometry fence_corrugated_3x72m_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject fence_corrugated_pole_3m_bf2
+ObjectTemplate.geometry fence_corrugated_pole_3m_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject floodlight_bf2
+ObjectTemplate.geometry floodlight_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject flower_pot_bf2
+ObjectTemplate.geometry flower_pot_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject fueltank_01_bf2
+ObjectTemplate.geometry fueltank_01_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject gatehouse_bf2
+ObjectTemplate.geometry gatehouse_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject gate_boom_bf2
+ObjectTemplate.geometry gate_boom_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject gate_boom_hold_bf2
+ObjectTemplate.geometry gate_boom_hold_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject mi_hangar_us_v2_bf2
+ObjectTemplate.geometry mi_hangar_us_v2_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject mi_sandbags_circle_half_bf2
+ObjectTemplate.geometry mi_sandbags_circle_half_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject parkbench1_bf2
+ObjectTemplate.geometry parkbench1_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject plant_box_bf2
+ObjectTemplate.geometry plant_box_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject trash_dumpster_bf2
+ObjectTemplate.geometry trash_dumpster_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject truck1wreck_bf2
+ObjectTemplate.geometry truck1wreck_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.addToCollisionGroup c_CGStaticObjects
+
+ObjectTemplate.create SimpleObject woodencrate_4m_bf2
+ObjectTemplate.geometry woodencrate_4m_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject wreck_btr90_wheel_bf2
+ObjectTemplate.geometry wreck_btr90_wheel_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+
+rem
+rem *** Booster Pack Objects ***
+rem
+
+ObjectTemplate.create SimpleObject xp2_bungalow_01_bf2
+ObjectTemplate.geometry xp2_bungalow_01_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_bungalow_02_bf2
+ObjectTemplate.geometry xp2_bungalow_02_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_cafe_01_bf2
+ObjectTemplate.geometry xp2_cafe_01_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_countryhouse_01_bf2
+ObjectTemplate.geometry xp2_countryhouse_01_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_dairyfarm_01_bf2
+ObjectTemplate.geometry xp2_dairyfarm_01_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_divider_01_bf2
+ObjectTemplate.geometry xp2_divider_01_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_farmfence_post_bf2
+ObjectTemplate.geometry xp2_farmfence_post_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_farm_fence_01_bf2
+ObjectTemplate.geometry xp2_farm_fence_01_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_freewaysign_01_bf2
+ObjectTemplate.geometry xp2_freewaysign_01_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_gardenshed_01_bf2
+ObjectTemplate.geometry xp2_gardenshed_01_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create Bundle xp2_gas_station_bf2
+ObjectTemplate.geometry xp2_gas_station_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_gasstation_sign_bf2
+ObjectTemplate.geometry xp2_gasstation_sign_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_gas_pumps_bf2
+ObjectTemplate.geometry xp2_gas_pumps_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_haybale_01_bf2
+ObjectTemplate.geometry xp2_haybale_01_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_highwaynoisewallpost_01_bf2
+ObjectTemplate.geometry xp2_highwaynoisewallpost_01_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_highwaynoisewall_01_bf2
+ObjectTemplate.geometry xp2_highwaynoisewall_01_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_highwaysign_01_bf2
+ObjectTemplate.geometry xp2_highwaysign_01_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_highwaysign_02_bf2
+ObjectTemplate.geometry xp2_highwaysign_02_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_highwaysign_03_bf2
+ObjectTemplate.geometry xp2_highwaysign_03_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_highwaysign_04_bf2
+ObjectTemplate.geometry xp2_highwaysign_04_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_highwaysign_05_bf2
+ObjectTemplate.geometry xp2_highwaysign_05_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_highwaysign_bracket_bf2
+ObjectTemplate.geometry xp2_highwaysign_bracket_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_highwaysign_bracket_wrecked_bf2
+ObjectTemplate.geometry xp2_highwaysign_bracket_wrecked_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_highway_billboard_01_bf2
+ObjectTemplate.geometry xp2_highway_billboard_01_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_highway_billboard_02_bf2
+ObjectTemplate.geometry xp2_highway_billboard_02_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_highway_light_bf2
+ObjectTemplate.geometry xp2_highway_light_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_highway_service_bf2
+ObjectTemplate.geometry xp2_highway_service_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_house_shed_01_bf2
+ObjectTemplate.geometry xp2_house_shed_01_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_icemachine_bf2
+ObjectTemplate.geometry xp2_icemachine_bf2
+ObjectTemplate.loadSoundScript Sounds/Freezer.ssc
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_lrgstrgbuilding_02_bf2
+ObjectTemplate.geometry xp2_lrgstrgbuilding_02_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_oilsilo_01_bf2
+ObjectTemplate.geometry xp2_oilsilo_01_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_oiltruck_01_box_bf2
+ObjectTemplate.geometry xp2_oiltruck_01_box_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_oiltruck_01_flatbed_bf2
+ObjectTemplate.geometry xp2_oiltruck_01_flatbed_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_oiltruck_02_cab_bf2
+ObjectTemplate.geometry xp2_oiltruck_02_cab_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_oiltruck_02_tank_bf2
+ObjectTemplate.geometry xp2_oiltruck_02_tank_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_pedestrian_railing_12m_bf2
+ObjectTemplate.geometry xp2_pedestrian_railing_12m_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_pedestrian_railing_24m_bf2
+ObjectTemplate.geometry xp2_pedestrian_railing_24m_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_pedestrian_railing_6m_ends_bf2
+ObjectTemplate.geometry xp2_pedestrian_railing_6m_ends_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_pedestrian_railing_end_bf2
+ObjectTemplate.geometry xp2_pedestrian_railing_end_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_picketfece_broken_02_bf2
+ObjectTemplate.geometry xp2_picketfece_broken_02_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_picketfence_01_bf2
+ObjectTemplate.geometry xp2_picketfence_01_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_picketfence_broken_01_bf2
+ObjectTemplate.geometry xp2_picketfence_broken_01_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_picketfence_post_01_bf2
+ObjectTemplate.geometry xp2_picketfence_post_01_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_picnictable_01_bf2
+ObjectTemplate.geometry xp2_picnictable_01_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 4
+
+ObjectTemplate.create SimpleObject xp2_recyclingdumpster_01_bf2
+ObjectTemplate.geometry xp2_recyclingdumpster_01_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_rock25m_bf2
+ObjectTemplate.geometry xp2_rock25m_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_rockpile_medium_02_bf2
+ObjectTemplate.geometry xp2_rockpile_medium_02_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_rockpile_small_bf2
+ObjectTemplate.geometry xp2_rockpile_small_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_rr_brickwall_bf2
+ObjectTemplate.geometry xp2_rr_brickwall_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_rr_dividers_01_bf2
+ObjectTemplate.geometry xp2_rr_dividers_01_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_rr_dividers_02_bf2
+ObjectTemplate.geometry xp2_rr_dividers_02_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_rr_dividers_04_bf2
+ObjectTemplate.geometry xp2_rr_dividers_04_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_rr_dividers_05_bf2
+ObjectTemplate.geometry xp2_rr_dividers_05_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_rr_junkyardfence_bf2
+ObjectTemplate.geometry xp2_rr_junkyardfence_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_rr_picketfence_01_bf2
+ObjectTemplate.geometry xp2_rr_picketfence_01_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_rr_picketfence_02_bf2
+ObjectTemplate.geometry xp2_rr_picketfence_02_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_rr_picketfence_03_bf2
+ObjectTemplate.geometry xp2_rr_picketfence_03_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_rr_picketfence_04_bf2
+ObjectTemplate.geometry xp2_rr_picketfence_04_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_streetlight_01_bf2
+ObjectTemplate.geometry xp2_streetlight_01_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_swingset_bf2
+ObjectTemplate.geometry xp2_swingset_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_watertower_02_bf2
+ObjectTemplate.geometry xp2_watertower_02_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+
+rem
+rem  *** Additional Objects for Midnight Sun ***
+rem
+
+ObjectTemplate.create SimpleObject barracksngl_01_bf2
+ObjectTemplate.geometry barracksngl_01_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject basebarracks_bf2
+ObjectTemplate.geometry basebarracks_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject cable16m_bf2
+ObjectTemplate.geometry cable16m_bf2
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject cable20m_bf2
+ObjectTemplate.geometry cable20m_bf2
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject cable24m_bf2
+ObjectTemplate.geometry cable24m_bf2
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject cable40mtwo_bf2
+ObjectTemplate.geometry cable40mtwo_bf2
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject cable60m_bf2
+ObjectTemplate.geometry cable60m_bf2
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject civiliancar2wreck_bf2
+ObjectTemplate.geometry civiliancar2wreck_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject container_cl_red_trash_bf2
+ObjectTemplate.geometry container_cl_red_trash_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject container_dr_red_bf2
+ObjectTemplate.geometry container_dr_red_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject container_op_red_bf2
+ObjectTemplate.geometry container_op_red_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject dock_ramp_bf2
+ObjectTemplate.geometry dock_ramp_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject dock_straight_30m_bf2
+ObjectTemplate.geometry dock_straight_30m_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject dock90deginner_bf2
+ObjectTemplate.geometry dock90deginner_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject dock90degouter_bf2
+ObjectTemplate.geometry dock90degouter_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject fence_corrugated_3x24m_broken_bf2
+ObjectTemplate.geometry fence_corrugated_3x24m_broken_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject lamp_post_bf2
+ObjectTemplate.geometry lamp_post_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject lrgstrgbuilding_02_bf2
+ObjectTemplate.geometry lrgstrgbuilding_02_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject mi_antenna_bf2
+ObjectTemplate.geometry mi_antenna_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject mi_hangar_us_bf2
+ObjectTemplate.geometry mi_hangar_us_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject military_container_bf2
+ObjectTemplate.geometry military_container_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject mine_entrance_bf2
+ObjectTemplate.geometry mine_entrance_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject nc_pinebig03_bf2
+ObjectTemplate.geometry nc_pinebig03_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject oilcistern_02_bf2
+ObjectTemplate.geometry oilcistern_02_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject pipestack_01_bf2
+ObjectTemplate.geometry pipestack_01_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject wirefence_end_bf2
+ObjectTemplate.geometry wirefence_end_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject woodencrate_group2_bf2
+ObjectTemplate.geometry woodencrate_group2_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject woodencrate_group3_bf2
+ObjectTemplate.geometry woodencrate_group3_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject woodencrate_group4_bf2
+ObjectTemplate.geometry woodencrate_group4_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_abandoned_house_01_bf2
+ObjectTemplate.geometry xp2_abandoned_house_01_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_checkvalve_01_bf2
+ObjectTemplate.geometry xp2_checkvalve_01_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_checkvalve_02_bf2
+ObjectTemplate.geometry xp2_checkvalve_02_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_checkvalve_tee_bf2
+ObjectTemplate.geometry xp2_checkvalve_tee_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_church_01_bf2
+ObjectTemplate.geometry xp2_church_01_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_communicationtower_01_bf2
+ObjectTemplate.geometry xp2_communicationtower_01_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_farm_fence_02_bf2
+ObjectTemplate.geometry xp2_farm_fence_02_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_gasstation_cistern_bf2
+ObjectTemplate.geometry xp2_gasstation_cistern_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_ms_farmfence_bf2
+ObjectTemplate.geometry xp2_ms_farmfence_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_ms_guardrail_01_bf2
+ObjectTemplate.geometry xp2_ms_guardrail_01_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_ms_guardrail_02_bf2
+ObjectTemplate.geometry xp2_ms_guardrail_02_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_ms_guardrail_03_bf2
+ObjectTemplate.geometry xp2_ms_guardrail_03_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_ms_guardrail_04_bf2
+ObjectTemplate.geometry xp2_ms_guardrail_04_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_ms_guardrail_05_bf2
+ObjectTemplate.geometry xp2_ms_guardrail_05_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_ms_guardrail_06_bf2
+ObjectTemplate.geometry xp2_ms_guardrail_06_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_pipeline_01_bf2
+ObjectTemplate.geometry xp2_pipeline_01_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_pipeline_01_support_bf2
+ObjectTemplate.geometry xp2_pipeline_01_support_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_policestation_01_bf2
+ObjectTemplate.geometry xp2_policestation_01_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_rock10m_bf2
+ObjectTemplate.geometry xp2_rock10m_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_rock20m_bf2
+ObjectTemplate.geometry xp2_rock20m_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_rockpile_1_bf2
+ObjectTemplate.geometry xp2_rockpile_1_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_rockpile_medium_bf2
+ObjectTemplate.geometry xp2_rockpile_medium_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_service_station_bf2
+ObjectTemplate.geometry xp2_service_station_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_trafficlight_01_bf2
+ObjectTemplate.geometry xp2_trafficlight_01_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+rem
+rem  *** Additional Objects for Operation Harvest ***
+rem
+
+ObjectTemplate.create SimpleObject barrier_blocks_high_16m_bf2
+ObjectTemplate.geometry barrier_blocks_high_16m_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject barrier_blocks_high_32m_bf2
+ObjectTemplate.geometry barrier_blocks_high_32m_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject barrier_blocks_high_8m_corner_bf2
+ObjectTemplate.geometry barrier_blocks_high_8m_corner_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject boxesonpallet_01_bf2
+ObjectTemplate.geometry boxesonpallet_01_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject building_material_bf2
+ObjectTemplate.geometry building_material_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject cable60mtwo_bf2
+ObjectTemplate.geometry cable60mtwo_bf2
+ObjectTemplate.hasCollisionPhysics 0
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject mi_sandbags_12m_bf2
+ObjectTemplate.geometry mi_sandbags_12m_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject mi_sandbags_end_bf2
+ObjectTemplate.geometry mi_sandbags_end_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject mi_sandbags_quad_bf2
+ObjectTemplate.geometry mi_sandbags_quad_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject mi_sandbags_shelter_bf2
+ObjectTemplate.geometry mi_sandbags_shelter_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject steelrailingleftend_bf2
+ObjectTemplate.geometry steelrailingleftend_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject steelrailingrightend_bf2
+ObjectTemplate.geometry steelrailingrightend_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject steelrailing_12m_bf2
+ObjectTemplate.geometry steelrailing_12m_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject steelrailing_4m_bf2
+ObjectTemplate.geometry steelrailing_4m_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject stonefence_10m_bf2
+ObjectTemplate.geometry stonefence_10m_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject stonefence_20m_bf2
+ObjectTemplate.geometry stonefence_20m_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject stonefence_l_bf2
+ObjectTemplate.geometry stonefence_l_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject stonefence_slope_5m_bf2
+ObjectTemplate.geometry stonefence_slope_5m_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject trail_rail_shift_bf2
+ObjectTemplate.geometry trail_rail_shift_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject train_rail_24_bf2
+ObjectTemplate.geometry train_rail_24_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject train_rail_48_bf2
+ObjectTemplate.geometry train_rail_48_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject train_rail_96_bf2
+ObjectTemplate.geometry train_rail_96_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject train_rail_bend_bf2
+ObjectTemplate.geometry train_rail_bend_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject woodencrate_1m_bf2
+ObjectTemplate.geometry woodencrate_1m_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_barn_02_bf2
+ObjectTemplate.geometry xp2_barn_02_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_boathouse_bf2
+ObjectTemplate.geometry xp2_boathouse_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_buggy_01_bf2
+ObjectTemplate.geometry xp2_buggy_01_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_cellartower_01_bf2
+ObjectTemplate.geometry xp2_cellartower_01_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_cowtrough_01_bf2
+ObjectTemplate.geometry xp2_cowtrough_01_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_desertshack_02_bf2
+ObjectTemplate.geometry xp2_desertshack_02_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_fenceset_01_bf2
+ObjectTemplate.geometry xp2_fenceset_01_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_fenceset_02_bf2
+ObjectTemplate.geometry xp2_fenceset_02_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_fenceset_04_bf2
+ObjectTemplate.geometry xp2_fenceset_04_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_fenceset_10_bf2
+ObjectTemplate.geometry xp2_fenceset_10_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_fenceset_14_bf2
+ObjectTemplate.geometry xp2_fenceset_14_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_grainelevator_01_bf2
+ObjectTemplate.geometry xp2_grainelevator_01_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_house_small_ruin_bf2
+ObjectTemplate.geometry xp2_house_small_ruin_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_hydrowires_set2_bf2
+ObjectTemplate.geometry xp2_hydrowires_set2_bf2
+ObjectTemplate.hasCollisionPhysics 0
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_hydrowires_set3_bf2
+ObjectTemplate.geometry xp2_hydrowires_set3_bf2
+ObjectTemplate.hasCollisionPhysics 0
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_hydrowires_set4_bf2
+ObjectTemplate.geometry xp2_hydrowires_set4_bf2
+ObjectTemplate.hasCollisionPhysics 0
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_hydrowires_set5_bf2
+ObjectTemplate.geometry xp2_hydrowires_set5_bf2
+ObjectTemplate.hasCollisionPhysics 0
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_hydrowires_set6_bf2
+ObjectTemplate.geometry xp2_hydrowires_set6_bf2
+ObjectTemplate.hasCollisionPhysics 0
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_hydrowires_set7_bf2
+ObjectTemplate.geometry xp2_hydrowires_set7_bf2
+ObjectTemplate.hasCollisionPhysics 0
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_mailbox_01_bf2
+ObjectTemplate.geometry xp2_mailbox_01_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_militarytent_large_01_bf2
+ObjectTemplate.geometry xp2_militarytent_large_01_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_office_building_bf2
+ObjectTemplate.geometry xp2_office_building_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_plow_01_bf2
+ObjectTemplate.geometry xp2_plow_01_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_powerlines_01_bf2
+ObjectTemplate.geometry xp2_powerlines_01_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_railroadcrossing_01_bf2
+ObjectTemplate.geometry xp2_railroadcrossing_01_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_railroadgate_01_bf2
+ObjectTemplate.geometry xp2_railroadgate_01_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_railroadgate_02_bf2
+ObjectTemplate.geometry xp2_railroadgate_02_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_silo_02_bf2
+ObjectTemplate.geometry xp2_silo_02_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_silo_03_bf2
+ObjectTemplate.geometry xp2_silo_03_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_silo_04_bf2
+ObjectTemplate.geometry xp2_silo_04_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_silo_05_bf2
+ObjectTemplate.geometry xp2_silo_05_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_toolshed_open_bf2
+ObjectTemplate.geometry xp2_toolshed_open_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject xp2_train_rail_crossing_bf2
+ObjectTemplate.geometry xp2_train_rail_crossing_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+rem *** Additional Objects for Dalian Plant ***
+
+ObjectTemplate.create SimpleObject barrackdbl_01_bf2
+ObjectTemplate.geometry barrackdbl_01_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject barrackdbl_02_bf2
+ObjectTemplate.geometry barrackdbl_02_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject barrackdbl_03_bf2
+ObjectTemplate.geometry barrackdbl_03_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject barracksngl_02_bf2
+ObjectTemplate.geometry barracksngl_02_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject cabledrum_2m_bf2
+ObjectTemplate.geometry cabledrum_2m_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject ch_house_05_v2_bf2
+ObjectTemplate.geometry ch_house_05_v2_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject ch_house_05_v3_bf2
+ObjectTemplate.geometry ch_house_05_v3_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject concreteblock_generic_bf2
+ObjectTemplate.geometry concreteblock_generic_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject concrete_pillar_small_bf2
+ObjectTemplate.geometry concrete_pillar_small_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject concrete_pillar_wall_bf2
+ObjectTemplate.geometry concrete_pillar_wall_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject constructhouse_01_v2_bf2
+ObjectTemplate.geometry constructhouse_01_v2_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject container_cl_red_bf2
+ObjectTemplate.geometry container_cl_red_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject container_cl_yellow_bf2
+ObjectTemplate.geometry container_cl_yellow_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject container_dr_yellow_bf2
+ObjectTemplate.geometry container_dr_yellow_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject container_op_yellow_bf2
+ObjectTemplate.geometry container_op_yellow_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject dock_straight_10m_bf2
+ObjectTemplate.geometry dock_straight_10m_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject fence_corrugated_3x48m_bf2
+ObjectTemplate.geometry fence_corrugated_3x48m_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject ladder_10m_bf2
+ObjectTemplate.geometry ladder_10m_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject ladder_2_5m_bf2
+ObjectTemplate.geometry ladder_2_5m_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject lamppost_highway_01_bf2
+ObjectTemplate.geometry lamppost_highway_01_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject lrgfactorybuilding_bf2
+ObjectTemplate.geometry lrgfactorybuilding_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.aiTemplate buildingAI
+
+ObjectTemplate.create SimpleObject lrgstrgbuilding_01_bf2
+ObjectTemplate.geometry lrgstrgbuilding_01_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject lrgstrgbuilding_03_bf2
+ObjectTemplate.geometry lrgstrgbuilding_03_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject lrgstrgbuilding_04_bf2
+ObjectTemplate.geometry lrgstrgbuilding_04_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject lrg_trash_dumpster_bf2
+ObjectTemplate.geometry lrg_trash_dumpster_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject mi_barrack_mech_bf2
+ObjectTemplate.geometry mi_barrack_mech_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject mi_plane_stair_bf2
+ObjectTemplate.geometry mi_plane_stair_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject mi_sandbags_4m_bf2
+ObjectTemplate.geometry mi_sandbags_4m_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject mi_sandbags_corner_2m_bf2
+ObjectTemplate.geometry mi_sandbags_corner_2m_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject mi_sandbags_corner_4m_bf2
+ObjectTemplate.geometry mi_sandbags_corner_4m_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject mi_sandbags_shelter_mirror_bf2
+ObjectTemplate.geometry mi_sandbags_shelter_mirror_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject mi_vehicle_shelter_bf2
+ObjectTemplate.geometry mi_vehicle_shelter_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject office_building_bf2
+ObjectTemplate.geometry office_building_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.aiTemplate buildingAI
+
+ObjectTemplate.create SimpleObject pallet_bf2
+ObjectTemplate.geometry pallet_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject palletstack_bf2
+ObjectTemplate.geometry palletstack_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject pipeline_30m_bf2
+ObjectTemplate.geometry pipeline_30m_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject pipeline_curve90deg_bf2
+ObjectTemplate.geometry pipeline_curve90deg_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject pipeline_curvedown_bf2
+ObjectTemplate.geometry pipeline_curvedown_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject pipeline_curvedown_combi_bf2
+ObjectTemplate.geometry pipeline_curvedown_combi_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject pipeline_rig_bf2
+ObjectTemplate.geometry pipeline_rig_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject plankstack_big_01_bf2
+ObjectTemplate.geometry plankstack_big_01_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject powerline_bf2
+ObjectTemplate.geometry powerline_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject power_station_pt_2_bf2
+ObjectTemplate.geometry power_station_pt_2_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject power_station_pt_3_bf2
+ObjectTemplate.geometry power_station_pt_3_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject power_station_pt_6_bf2
+ObjectTemplate.geometry power_station_pt_6_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject rock2m_bf2
+ObjectTemplate.geometry rock2m_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject rockpile_1_bf2
+ObjectTemplate.geometry rockpile_1_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject rockpile_medium_bf2
+ObjectTemplate.geometry rockpile_medium_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject silo_02_bf2
+ObjectTemplate.geometry silo_02_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject wheelbarrow_bf2
+ObjectTemplate.geometry wheelbarrow_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject woodencrate_3m_bf2
+ObjectTemplate.geometry woodencrate_3m_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject wpipe_10m_bf2
+ObjectTemplate.geometry wpipe_10m_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject wpipe_support_bf2
+ObjectTemplate.geometry wpipe_support_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject wpipe_valve_bf2
+ObjectTemplate.geometry wpipe_valve_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject wpipe_yinter_bf2
+ObjectTemplate.geometry wpipe_yinter_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject wirefence_48m_col_bf2
+ObjectTemplate.geometry wirefence_48m_col_bf2
+ObjectTemplate.createInvisible 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.createInvisible 1
+ObjectTemplate.addToCollisionGroup c_CGProjectiles
+
+ObjectTemplate.create SimpleObject wirefence_72m_col_bf2
+ObjectTemplate.geometry wirefence_72m_col_bf2
+ObjectTemplate.createInvisible 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.addToCollisionGroup c_CGProjectiles
+
+ObjectTemplate.create SimpleObject dam_powerbase_col2_bf2
+ObjectTemplate.geometry dam_powerbase_col2_bf2
+ObjectTemplate.createInvisible 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.addToCollisionGroup c_CGProjectiles
+
+rem
+rem  *** Additional Objects for Srike at Karkand ***
+rem
+
+ObjectTemplate.create SimpleObject beam_01_bf2
+ObjectTemplate.geometry beam_01_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject brickwall_bf2
+ObjectTemplate.geometry brickwall_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject brickwall_20m_bf2
+ObjectTemplate.geometry brickwall_20m_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject brickwall_30m_bf2
+ObjectTemplate.geometry brickwall_30m_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject brickwall_60m_bf2
+ObjectTemplate.geometry brickwall_60m_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject brickwall_broken_bf2
+ObjectTemplate.geometry brickwall_broken_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject brickwall_broken_20m_bf2
+ObjectTemplate.geometry brickwall_broken_20m_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject brickwall_broken_30m_bf2
+ObjectTemplate.geometry brickwall_broken_30m_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject brick_pillar_bf2
+ObjectTemplate.geometry brick_pillar_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject cart_dest_bf2
+ObjectTemplate.geometry cart_dest_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject cityblock_square_30x30_markings_bf2
+ObjectTemplate.geometry cityblock_square_30x30_markings_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject concretebags_01_bf2
+ObjectTemplate.geometry concretebags_01_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject concretebarrier_2_bf2
+ObjectTemplate.geometry concretebarrier_2_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject construct_metal_plate_bf2
+ObjectTemplate.geometry construct_metal_plate_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject container_cl_green_trash_bf2
+ObjectTemplate.geometry container_cl_green_trash_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject container_op_blue_bf2
+ObjectTemplate.geometry container_op_blue_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject container_op_green_bf2
+ObjectTemplate.geometry container_op_green_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject fence_corrugated_3x12m_end_bf2
+ObjectTemplate.geometry fence_corrugated_3x12m_end_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject gasstation_sign_bf2
+ObjectTemplate.geometry gasstation_sign_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject gas_station_bf2
+ObjectTemplate.geometry gas_station_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject house_detached_01_bf2
+ObjectTemplate.geometry house_detached_01_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject house_detached_02_bf2
+ObjectTemplate.geometry house_detached_02_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject house_detached_03_bf2
+ObjectTemplate.geometry house_detached_03_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject house_double_03_bf2
+ObjectTemplate.geometry house_double_03_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject house_high_02_v2_bf2
+ObjectTemplate.geometry house_high_02_v2_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject house_high_05_bf2
+ObjectTemplate.geometry house_high_05_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject house_high_06_bf2
+ObjectTemplate.geometry house_high_06_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject house_low_01_bf2
+ObjectTemplate.geometry house_low_01_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject house_low_02_v2_bf2
+ObjectTemplate.geometry house_low_02_v2_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject house_medium_02_bf2
+ObjectTemplate.geometry house_medium_02_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject ind_powerstation_01_bf2
+ObjectTemplate.geometry ind_powerstation_01_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject lamppost_highway_02_bf2
+ObjectTemplate.geometry lamppost_highway_02_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject marketstand_1_bf2
+ObjectTemplate.geometry marketstand_1_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject marketstand_2_bf2
+ObjectTemplate.geometry marketstand_2_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject midfactorybuilding_fence_bf2
+ObjectTemplate.geometry midfactorybuilding_fence_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.addToCollisionGroup c_CGProjectiles
+
+ObjectTemplate.create SimpleObject parkbench_bf2
+ObjectTemplate.geometry parkbench_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject pedestrian_railing_12m_ends_bf2
+ObjectTemplate.geometry pedestrian_railing_12m_ends_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject pedestrian_railing_24m_ends_bf2
+ObjectTemplate.geometry pedestrian_railing_24m_ends_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject pedestrian_railing_6m_ends_bf2
+ObjectTemplate.geometry pedestrian_railing_6m_ends_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject phonebooth_bf2
+ObjectTemplate.geometry phonebooth_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject pipeline_60m_bf2
+ObjectTemplate.geometry pipeline_60m_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject plankstack_big_version_02_bf2
+ObjectTemplate.geometry plankstack_big_version_02_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject plankstack_big_version_03_bf2
+ObjectTemplate.geometry plankstack_big_version_03_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject refug_bf2
+ObjectTemplate.geometry refug_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.addToCollisionGroup c_CGStaticObjects
+
+ObjectTemplate.create SimpleObject refug_2_bf2
+ObjectTemplate.geometry refug_2_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.addToCollisionGroup c_CGStaticObjects
+
+ObjectTemplate.create SimpleObject refug_3_bf2
+ObjectTemplate.geometry refug_3_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.addToCollisionGroup c_CGStaticObjects
+
+ObjectTemplate.create SimpleObject refug_4_bf2
+ObjectTemplate.geometry refug_4_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.addToCollisionGroup c_CGStaticObjects
+
+ObjectTemplate.create SimpleObject rock10m_bf2
+ObjectTemplate.geometry rock10m_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject rock5m_bf2
+ObjectTemplate.geometry rock5m_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject rockpile_medium_02_bf2
+ObjectTemplate.geometry rockpile_medium_02_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject rockpile_small_bf2
+ObjectTemplate.geometry rockpile_small_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject roundabout_bf2
+ObjectTemplate.geometry roundabout_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject sidewalk_1_bf2
+ObjectTemplate.geometry sidewalk_1_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.addToCollisionGroup c_CGStaticObjects
+
+ObjectTemplate.create SimpleObject sidewalk_1_34m_bf2
+ObjectTemplate.geometry sidewalk_1_34m_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.addToCollisionGroup c_CGStaticObjects
+
+ObjectTemplate.create SimpleObject sidewalk_2_bf2
+ObjectTemplate.geometry sidewalk_2_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.addToCollisionGroup c_CGStaticObjects
+
+ObjectTemplate.create SimpleObject sidewalk_3_bf2
+ObjectTemplate.geometry sidewalk_3_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.addToCollisionGroup c_CGStaticObjects
+
+ObjectTemplate.create SimpleObject sidewalk_3_34m_bf2
+ObjectTemplate.geometry sidewalk_3_34m_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.addToCollisionGroup c_CGStaticObjects
+
+ObjectTemplate.create SimpleObject sidewalk_4_bf2
+ObjectTemplate.geometry sidewalk_4_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.addToCollisionGroup c_CGStaticObjects
+
+ObjectTemplate.create SimpleObject sidewalk_rightturn_bf2
+ObjectTemplate.geometry sidewalk_rightturn_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.addToCollisionGroup c_CGStaticObjects
+
+ObjectTemplate.create SimpleObject steelrailing_bf2
+ObjectTemplate.geometry steelrailing_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject stnwalls_10m_bf2
+ObjectTemplate.geometry stnwalls_10m_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.addToCollisionGroup c_CGStaticObjects
+
+ObjectTemplate.create SimpleObject stnwalls_10m_none_bf2
+ObjectTemplate.geometry stnwalls_10m_none_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.addToCollisionGroup c_CGStaticObjects
+
+ObjectTemplate.create SimpleObject stnwalls_10m_stairs_bf2
+ObjectTemplate.geometry stnwalls_10m_stairs_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.addToCollisionGroup c_CGStaticObjects
+
+ObjectTemplate.create SimpleObject stnwalls_10m_up_bf2
+ObjectTemplate.geometry stnwalls_10m_up_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.addToCollisionGroup c_CGStaticObjects
+
+ObjectTemplate.create SimpleObject stnwalls_20m_bf2
+ObjectTemplate.geometry stnwalls_20m_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.addToCollisionGroup c_CGStaticObjects
+
+ObjectTemplate.create SimpleObject stnwalls_20m_up_bf2
+ObjectTemplate.geometry stnwalls_20m_up_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.addToCollisionGroup c_CGStaticObjects
+
+ObjectTemplate.create SimpleObject stnwalls_30m_bf2
+ObjectTemplate.geometry stnwalls_30m_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.addToCollisionGroup c_CGStaticObjects
+
+ObjectTemplate.create SimpleObject stnwalls_30m_up_bf2
+ObjectTemplate.geometry stnwalls_30m_up_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.addToCollisionGroup c_CGStaticObjects
+
+ObjectTemplate.create SimpleObject stnwalls_40m_bf2
+ObjectTemplate.geometry stnwalls_40m_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.addToCollisionGroup c_CGStaticObjects
+
+ObjectTemplate.create SimpleObject stnwalls_50m_bf2
+ObjectTemplate.geometry stnwalls_50m_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.addToCollisionGroup c_CGStaticObjects
+
+ObjectTemplate.create SimpleObject stnwalls_50m_up_bf2
+ObjectTemplate.geometry stnwalls_50m_up_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.addToCollisionGroup c_CGStaticObjects
+
+ObjectTemplate.create SimpleObject stnwalls_corner_10m_bf2
+ObjectTemplate.geometry stnwalls_corner_10m_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.addToCollisionGroup c_CGStaticObjects
+
+ObjectTemplate.create SimpleObject stnwalls_corner_10m_up_bf2
+ObjectTemplate.geometry stnwalls_corner_10m_up_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.addToCollisionGroup c_CGStaticObjects
+
+ObjectTemplate.create SimpleObject stnwalls_innersloope_30m_invert_up_bf2
+ObjectTemplate.geometry stnwalls_innersloope_30m_invert_up_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.addToCollisionGroup c_CGStaticObjects
+
+ObjectTemplate.create SimpleObject stnwalls_invert_corner_10m_bf2
+ObjectTemplate.geometry stnwalls_invert_corner_10m_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.addToCollisionGroup c_CGStaticObjects
+
+ObjectTemplate.create SimpleObject stnwalls_invert_corner_10m_up_bf2
+ObjectTemplate.geometry stnwalls_invert_corner_10m_up_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.addToCollisionGroup c_CGStaticObjects
+
+ObjectTemplate.create SimpleObject stnwalls_sloope_30m_bf2
+ObjectTemplate.geometry stnwalls_sloope_30m_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.addToCollisionGroup c_CGStaticObjects
+
+ObjectTemplate.create SimpleObject stnwalls_sloope_30m_invert_bf2
+ObjectTemplate.geometry stnwalls_sloope_30m_invert_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.addToCollisionGroup c_CGStaticObjects
+
+ObjectTemplate.create SimpleObject stnwalls_sloope_30m_invert_up_bf2
+ObjectTemplate.geometry stnwalls_sloope_30m_invert_up_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.addToCollisionGroup c_CGStaticObjects
+
+ObjectTemplate.create SimpleObject stnwalls_sloope_30m_up_bf2
+ObjectTemplate.geometry stnwalls_sloope_30m_up_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.addToCollisionGroup c_CGStaticObjects
+
+ObjectTemplate.create SimpleObject stonefence_5m_bf2
+ObjectTemplate.geometry stonefence_5m_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject stonefence_end_5m_bf2
+ObjectTemplate.geometry stonefence_end_5m_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject toolshed_bf2
+ObjectTemplate.geometry toolshed_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject traffic_oversign_01_bf2
+ObjectTemplate.geometry traffic_oversign_01_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject traffic_oversign_post_bf2
+ObjectTemplate.geometry traffic_oversign_post_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject train_engine_bf2
+ObjectTemplate.geometry train_engine_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject train_rail_crossing_bf2
+ObjectTemplate.geometry train_rail_crossing_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject trashcan_small_bf2
+ObjectTemplate.geometry trashcan_small_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject wallend_bf2
+ObjectTemplate.geometry wallend_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject wallhigh01_bf2
+ObjectTemplate.geometry wallhigh01_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject wallhigh02_bf2
+ObjectTemplate.geometry wallhigh02_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject wirefence_12m_col_bf2
+ObjectTemplate.geometry wirefence_12m_col_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.createInvisible 1
+ObjectTemplate.addToCollisionGroup c_CGProjectiles
+
+ObjectTemplate.create SimpleObject wirefence_24m_hole_col_bf2
+ObjectTemplate.geometry wirefence_24m_hole_col_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.createInvisible 1
+ObjectTemplate.addToCollisionGroup c_CGProjectiles
+
+ObjectTemplate.create SimpleObject wirefence_6m_col_bf2
+ObjectTemplate.geometry wirefence_6m_col_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.createInvisible 1
+ObjectTemplate.addToCollisionGroup c_CGProjectiles
+
+ObjectTemplate.create SimpleObject wirefence_l_col_bf2
+ObjectTemplate.geometry wirefence_l_col_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.createInvisible 1
+ObjectTemplate.addToCollisionGroup c_CGProjectiles
+
+ObjectTemplate.create SimpleObject woodencrate_destructible_bf2
+ObjectTemplate.geometry woodencrate_destructible_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject wpipe_construct_bf2
+ObjectTemplate.geometry wpipe_construct_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject wreck_btr90_hull_bf2
+ObjectTemplate.geometry wreck_btr90_hull_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject gasstation_cistern_NoChildren
+ObjectTemplate.geometry gasstation_cistern_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject house_double_01_NoChildren
+ObjectTemplate.geometry house_double_01_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject house_double_02_NoChildren
+ObjectTemplate.geometry house_double_02_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject house_high_01_NoChildren
+ObjectTemplate.geometry house_high_01_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject house_high_02_v2_NoChildren
+ObjectTemplate.geometry house_high_02_v2_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject house_low_02_NoChildren
+ObjectTemplate.geometry house_low_02_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject house_low_03_NoChildren
+ObjectTemplate.geometry house_low_03_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject office_03_NoChildren
+ObjectTemplate.geometry office_03_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject service_station_NoChildren
+ObjectTemplate.geometry service_station_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject train_cargowag_01_closed_NoChildren
+ObjectTemplate.geometry train_cargowag_01_closed_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject train_cargowag_01_NoChildren
+ObjectTemplate.geometry train_cargowag_01_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject train_cargowag_02_closed_NoChildren
+ObjectTemplate.geometry train_cargowag_02_closed_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject train_cargowag_02_NoChildren
+ObjectTemplate.geometry train_cargowag_02_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject train_cargowag_03_NoChildren
+ObjectTemplate.geometry train_cargowag_03_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.cullRadiusScale 5

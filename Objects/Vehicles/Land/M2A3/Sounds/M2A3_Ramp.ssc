@@ -1,0 +1,11 @@
+#templateLevel HIGH
+
+	#include ALL/Lcvp_Ramp.ssc
+	
+#templateLevel MEDIUM
+
+	#include ALL/Lcvp_Ramp.ssc
+	
+#templateLevel LOW
+
+	#include ALL/Lcvp_Ramp.ssc

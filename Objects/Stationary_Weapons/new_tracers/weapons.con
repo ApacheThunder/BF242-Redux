@@ -1,0 +1,221 @@
+rem -sdc cut out t_light_iraqi.sm until it is in sm file
+
+
+rem >>>>> 556 tracers <<<<<<< 
+ObjectTemplate.create Projectile 556x45_Tracer
+ObjectTemplate.geometry TLight_m1
+ObjectTemplate.timeToLive CRD_NONE/2/0/0
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.gravityModifier 1
+ObjectTemplate.hasStartEffect 0
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.hasOnTimeEffect 0
+ObjectTemplate.invisibleAtEndEffect 1
+ObjectTemplate.dieAfterColl 1
+ObjectTemplate.stopAtEndEffect 1
+ObjectTemplate.tracerScaler 80
+ObjectTemplate.invisible 0
+ObjectTemplate.material 580
+ObjectTemplate.minDamage 0.7
+ObjectTemplate.distToStartLoseDamage 80
+ObjectTemplate.distToMinDamage 150
+ObjectTemplate.loadSoundScript ..\..\common\Sounds\projectile.ssc
+
+rem >>>>> bullet for tracers that uses a weak bullet <<<<<<< 
+ObjectTemplate.create Projectile 762x54_Tracer_Projectile
+ObjectTemplate.geometry TLight_m1
+ObjectTemplate.timeToLive CRD_NONE/2/0/0
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.gravityModifier 1
+ObjectTemplate.hasStartEffect 0
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.hasOnTimeEffect 0
+ObjectTemplate.invisibleAtEndEffect 1
+ObjectTemplate.dieAfterColl 1
+ObjectTemplate.stopAtEndEffect 1
+ObjectTemplate.tracerScaler 90
+ObjectTemplate.invisible 0
+ObjectTemplate.material 581
+ObjectTemplate.minDamage 0.5
+ObjectTemplate.distToStartLoseDamage 80
+ObjectTemplate.distToMinDamage 150
+ObjectTemplate.loadSoundScript ..\..\common\Sounds\projectile.ssc
+
+rem >>>>>  .50cal uses 762mmtracer damage <<<<<<< 
+ObjectTemplate.create Projectile 50cal_Tracer_Projectile
+ObjectTemplate.geometry TLight_m1
+ObjectTemplate.timeToLive CRD_NONE/2/0/0
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.gravityModifier 1
+ObjectTemplate.hasStartEffect 0
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.hasOnTimeEffect 0
+ObjectTemplate.invisibleAtEndEffect 1
+ObjectTemplate.dieAfterColl 1
+ObjectTemplate.stopAtEndEffect 1
+ObjectTemplate.tracerScaler 90
+ObjectTemplate.invisible 0
+ObjectTemplate.material 581
+ObjectTemplate.minDamage 0.5
+ObjectTemplate.distToStartLoseDamage 100
+ObjectTemplate.distToMinDamage 200
+ObjectTemplate.loadSoundScript ..\..\common\Sounds\projectile.ssc
+
+rem >>>>> 762mmHEI tracer <<<<<<< 
+ObjectTemplate.create Projectile Minigun_Tracer
+ObjectTemplate.geometry TLight_m1
+ObjectTemplate.timeToLive CRD_NONE/2/0/0
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.gravityModifier 1
+ObjectTemplate.hasStartEffect 0
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.hasOnTimeEffect 0
+ObjectTemplate.invisibleAtEndEffect 1
+ObjectTemplate.dieAfterColl 1
+ObjectTemplate.stopAtEndEffect 1
+ObjectTemplate.tracerScaler 90
+ObjectTemplate.invisible 0
+ObjectTemplate.material 589
+ObjectTemplate.loadSoundScript ..\..\common\Sounds\projectile.ssc
+
+
+rem >>>>> 20mm Impact tracerfx <<<<<<< 
+ObjectTemplate.create Projectile 20mm_Tracer_Projectile
+ObjectTemplate.geometry TLight_m1
+ObjectTemplate.timeToLive CRD_NONE/2/0/0
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.gravityModifier 1
+ObjectTemplate.hasStartEffect 0
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.hasOnTimeEffect 0
+ObjectTemplate.invisibleAtEndEffect 1
+ObjectTemplate.dieAfterColl 1
+ObjectTemplate.stopAtEndEffect 1
+ObjectTemplate.tracerScaler 90
+ObjectTemplate.invisible 0
+ObjectTemplate.material 582
+ObjectTemplate.minDamage 0.90
+ObjectTemplate.distToStartLoseDamage 100
+ObjectTemplate.distToMinDamage 200
+ObjectTemplate.loadSoundScript ..\..\common\Sounds\projectile.ssc
+
+rem >>>>> 25mmHEDP tracer hedpfx system <<<<<<< 
+ObjectTemplate.create Projectile 20mmHEDP_Tracer_Projectile
+ObjectTemplate.geometry TLight_m1
+ObjectTemplate.timeToLive CRD_NONE/2/0/0
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.gravityModifier 1
+ObjectTemplate.hasStartEffect 0
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.hasOnTimeEffect 0
+ObjectTemplate.invisibleAtEndEffect 1
+ObjectTemplate.dieAfterColl 1
+ObjectTemplate.stopAtEndEffect 1
+ObjectTemplate.tracerScaler 90
+ObjectTemplate.invisible 0
+ObjectTemplate.material 583
+ObjectTemplate.minDamage 0.50
+ObjectTemplate.distToStartLoseDamage 100
+ObjectTemplate.distToMinDamage 200
+ObjectTemplate.loadSoundScript ..\..\common\Sounds\projectile.ssc
+
+
+rem >>>>> 20mmtracer damage, IRAQI VERSION <<<<<<< 
+ObjectTemplate.create Projectile 20mm_Tracer_Projectile_iraqi
+ObjectTemplate.geometry TLight_m1
+rem ObjectTemplate.geometry TLight_m1_iraqi
+ObjectTemplate.timeToLive CRD_NONE/2/0/0
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.gravityModifier 1
+ObjectTemplate.hasStartEffect 0
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.hasOnTimeEffect 0
+ObjectTemplate.invisibleAtEndEffect 1
+ObjectTemplate.dieAfterColl 1
+ObjectTemplate.stopAtEndEffect 1
+ObjectTemplate.tracerScaler 100
+ObjectTemplate.invisible 0
+ObjectTemplate.material 582
+ObjectTemplate.minDamage 0.50
+ObjectTemplate.distToStartLoseDamage 100
+ObjectTemplate.distToMinDamage 200
+ObjectTemplate.loadSoundScript ..\..\common\Sounds\projectile.ssc
+
+
+rem >>>>> 762tracerdamage, IRAQI VERSION <<<<<<< 
+ObjectTemplate.create Projectile Tracer_Projectile_iraqi
+ObjectTemplate.geometry TLight_m1
+ObjectTemplate.timeToLive CRD_NONE/3/0/0
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.gravityModifier 0.0
+ObjectTemplate.hasStartEffect 0
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.hasOnTimeEffect 0
+ObjectTemplate.invisibleAtEndEffect 1
+ObjectTemplate.dieAfterColl 1
+ObjectTemplate.stopAtEndEffect 1
+ObjectTemplate.invisible 1
+ObjectTemplate.material 581
+ObjectTemplate.tracerScaler 80.0
+ObjectTemplate.minDamage 0.4
+ObjectTemplate.distToStartLoseDamage 100
+ObjectTemplate.distToMinDamage 100
+ObjectTemplate.invisible 0
+ObjectTemplate.loadSoundScript ..\..\common\Sounds\projectile.ssc
+
+rem >>>>> 556tracer damage IRAQI VERSION <<<<<<< 
+ObjectTemplate.create Projectile 762x54_Tracer_Projectile_iraqi
+ObjectTemplate.geometry TLight_m1
+ObjectTemplate.timeToLive CRD_NONE/2/0/0
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.gravityModifier 0
+ObjectTemplate.hasStartEffect 0
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.hasOnTimeEffect 0
+ObjectTemplate.invisibleAtEndEffect 1
+ObjectTemplate.dieAfterColl 1
+ObjectTemplate.stopAtEndEffect 1
+ObjectTemplate.tracerScaler 100
+ObjectTemplate.invisible 0
+ObjectTemplate.material 580
+ObjectTemplate.minDamage 0.4
+ObjectTemplate.distToStartLoseDamage 80
+ObjectTemplate.distToMinDamage 150
+ObjectTemplate.loadSoundScript ..\..\common\Sounds\projectile.ssc
+
+rem >>>>> Special tracer for AA Chainguns <<<<<<< 
+rem >>>>> uses 30mmAP for extra mat63 damage <<<<<
+ObjectTemplate.create Projectile 30mmAP_Tracer
+ObjectTemplate.geometry TLight_m1
+ObjectTemplate.timeToLive CRD_NONE/2/0/0
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.gravityModifier 1
+ObjectTemplate.hasStartEffect 0
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.hasOnTimeEffect 0
+ObjectTemplate.invisibleAtEndEffect 1
+ObjectTemplate.dieAfterColl 1
+ObjectTemplate.stopAtEndEffect 1
+ObjectTemplate.tracerScaler 140
+ObjectTemplate.invisible 0
+ObjectTemplate.material 584
+ObjectTemplate.loadSoundScript ..\..\common\Sounds\projectile.ssc
+
+
+rem *** special large tracer for ac130 vulcan** 
+rem uses 25mmHEDPtracer damagefx
+ObjectTemplate.create Projectile Vulcan_Tracer_Projectile
+ObjectTemplate.geometry TLight_m1
+ObjectTemplate.timeToLive CRD_NONE/2/0/0
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.gravityModifier 0
+ObjectTemplate.hasStartEffect 0
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.hasOnTimeEffect 0
+ObjectTemplate.invisibleAtEndEffect 1
+ObjectTemplate.dieAfterColl 1
+ObjectTemplate.stopAtEndEffect 1
+ObjectTemplate.tracerScaler 180
+ObjectTemplate.invisible 0
+ObjectTemplate.material 583
+ObjectTemplate.loadSoundScript ..\..\common\Sounds\projectile.ssc

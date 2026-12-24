@@ -1,0 +1,122 @@
+rem *** e_Minigun_RichoDust ***
+ObjectTemplate.create EffectBundle e_Minigun_RichoDust
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.loadSoundScript ../e_RichoGround/Sounds/Richoground.ssc
+rem -------------------------------------
+ObjectTemplate.addTemplate Em_minigun_DustCloud
+ObjectTemplate.addTemplate Em_minigun_DustSmoke
+rem -------------------------------------
+
+rem *** e_Minigun_RichoDustHard ***
+ObjectTemplate.create EffectBundle e_Minigun_RichoDustHard
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.loadSoundScript ../e_RichoGround/Sounds/Richoground.ssc
+rem -------------------------------------
+ObjectTemplate.addTemplate Em_minigun_DustCloud
+ObjectTemplate.addTemplate Em_minigun_DustSmoke
+ObjectTemplate.addTemplate Em_Expl_sparksSmall_hedp
+ObjectTemplate.addTemplate Em_minigun_TracerBall
+ObjectTemplate.timeToLive CRD_NONE/3/0/0
+rem -------------------------------------
+
+rem *** e_Minigun_RichoMetal ***
+ObjectTemplate.create EffectBundle e_Minigun_RichoMetal
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.loadSoundScript ../e_RichoMetalHeavy/Sounds/richometal.ssc
+rem -------------------------------------
+ObjectTemplate.addTemplate Em_richoPHeavy
+ObjectTemplate.addTemplate Em_richoWBasic_smoke
+ObjectTemplate.addTemplate Em_richoPHeavy_Base
+ObjectTemplate.setRotation 45/0/0.02
+ObjectTemplate.setStartOnEffects 1
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+ObjectTemplate.addTemplate Em_50cal_Impact_flash
+ObjectTemplate.addTemplate Em_Expl_sparksSmall_hedp
+ObjectTemplate.addTemplate Em_minigun_TracerBall
+ObjectTemplate.timeToLive CRD_NONE/3/0/0
+rem -------------------------------------
+
+rem *** e_Minigun_RichoDustStone ***
+ObjectTemplate.create EffectBundle e_Minigun_RichoDustStone
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.loadSoundScript ../e_RichoStoneHeavy/Sounds/richostone.ssc
+rem -------------------------------------
+ObjectTemplate.addTemplate Em_richoBasic
+ObjectTemplate.addTemplate Em_richoStone
+ObjectTemplate.addTemplate Em_richoStone1
+ObjectTemplate.addTemplate Em_richoStone2
+ObjectTemplate.addTemplate Em_RichoStoneMesh
+ObjectTemplate.addTemplate Em_richoStoneBase
+ObjectTemplate.addTemplate Em_RichoBaseHeavy
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+ObjectTemplate.addTemplate Em_DCR_concretesmoke
+ObjectTemplate.addTemplate Em_Expl_sparksSmall_hedp
+ObjectTemplate.addTemplate Em_minigun_TracerBall
+ObjectTemplate.timeToLive CRD_NONE/3/0/0
+rem -------------------------------------
+
+rem ===========================================================
+
+rem *** Em_minigun_DustSmoke ***
+ObjectTemplate.create Emitter Em_minigun_DustSmoke
+ObjectTemplate.template Fx_minigun_DustSmoke
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 800
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+ObjectTemplate.intensity CRD_NONE/8/0/0
+ObjectTemplate.relativePositionInRight CRD_UNIFORM/-2/2/0
+ObjectTemplate.relativePositionInUp CRD_UNIFORM/-1/1/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/4/12/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/0.1/0/0
+ObjectTemplate.startRotation CRD_UNIFORM/1/180/0
+rem *** Fx_minigun_DustSmoke ***
+ObjectTemplate.create SpriteParticle Fx_minigun_DustSmoke
+ObjectTemplate.timeToLive CRD_UNIFORM/1.5/2.3/0
+ObjectTemplate.size CRD_UNIFORM/6/8/0
+ObjectTemplate.gravityModifier CRD_NONE/0/0/0
+ObjectTemplate.drag CRD_UNIFORM/0.3/0.4/0
+ObjectTemplate.sizeOverTime 0/0|53/0.239998|100/0.400006
+ObjectTemplate.texture e_dustwind_I
+ObjectTemplate.initRotation CRD_UNIFORM/1/180/1
+ObjectTemplate.destBlendMode BMInvSourceAlpha
+ObjectTemplate.rotationSpeed CRD_UNIFORM/20/300/1
+ObjectTemplate.colorRGBAOverTime 0/141/125/95/2|6/195/180/152/85|82/198/186/150/60|100/51/35/5/0
+
+rem -----------------------------------------------------
+
+rem *** Em_minigun_DustCloud ***
+ObjectTemplate.create Emitter Em_minigun_DustCloud
+ObjectTemplate.template Fx_minigun_DustCloud
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_NONE/20/0/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/0/1/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+rem *** Fx_minigun_DustCloud ***
+ObjectTemplate.create SpriteParticle Fx_minigun_DustCloud
+ObjectTemplate.timeToLive CRD_UNIFORM/1/1.5/0
+ObjectTemplate.size CRD_UNIFORM/1/1.5/0
+ObjectTemplate.gravityModifier CRD_NONE/0/0/0
+ObjectTemplate.drag CRD_NONE/1/0/0
+ObjectTemplate.sizeOverTime 0/0|15/2.4001|100/3.94989
+ObjectTemplate.texture e_flak2
+ObjectTemplate.initRotation CRD_UNIFORM/1/180/1
+ObjectTemplate.destBlendMode BMInvSourceAlpha
+ObjectTemplate.colorRGBAOverTime 0/37/36/24/80|27/139/125/101/118|100/181/167/147/0
+
+rem -----------------------------------------------
+
+rem *** Em_TracerBall_1 ***
+ObjectTemplate.create Emitter Em_minigun_TracerBall
+ObjectTemplate.template TracerBall_m1
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 450
+ObjectTemplate.startProbability 0.5
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_NONE/12/0/0
+ObjectTemplate.relativePositionInDof CRD_NONE/0.1/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/20/-20/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/15/0/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/20/-20/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0

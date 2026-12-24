@@ -1,0 +1,20 @@
+newPatch
+############
+### Near ###
+############
+load @ROOT/Sound/@RTD/Handweapon/stinger/stinger_loop.wav
+loop
+minDistance 1
+relativePosition 0.5/0/0
+volume 1
+priority -5
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 2
+	param 2
+	param 1
+	param -1	
+endEffect

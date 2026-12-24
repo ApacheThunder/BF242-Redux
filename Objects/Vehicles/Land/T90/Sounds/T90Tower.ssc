@@ -1,0 +1,11 @@
+#templateLevel HIGH
+
+	#include High/T90_Tower.ssc
+	
+#templateLevel MEDIUM
+
+	#include Mid/T90_Tower.ssc
+	
+#templateLevel LOW
+
+	#include Mid/T90_Tower.ssc

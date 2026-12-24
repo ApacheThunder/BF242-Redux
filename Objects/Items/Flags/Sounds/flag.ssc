@@ -1,0 +1,16 @@
+newPatch
+load @ROOT/Sound/@RTD/flagbf2.wav
+loop
+minDistance 4
+volume 0.75
+priority -9
+
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 3
+	param 8
+	param 1
+	param -1	
+endEffect

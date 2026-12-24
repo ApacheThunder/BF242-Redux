@@ -1,0 +1,13 @@
+GeometryTemplate.create StandardMesh usmin_claymoreShade_m1
+GeometryTemplate.file BF2/Weapons/usmin_claymore/usmin_ClaymoreShade
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 50
+GeometryTemplate.setLodDistance 2 100
+
+GeometryTemplate.create StandardMesh usmin_claymore_m1
+GeometryTemplate.file BF2/Weapons/usmin_claymore/usmin_claymore
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 50
+GeometryTemplate.setLodDistance 2 100

@@ -1,0 +1,152 @@
+rem *** Mi8DummyEngine ***
+ObjectTemplate.create Engine Mi8DummyEngine
+rem -------------------------------------
+ObjectTemplate.addTemplate lodMi8Propeller
+rem ObjectTemplate.setPosition 0/0/2.111
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/0/500
+ObjectTemplate.setMaxRotation 0/0/500
+ObjectTemplate.setMaxSpeed 0/0/1000
+ObjectTemplate.setAcceleration 0/0/1000
+ObjectTemplate.setEngineType c_ETPlane
+ObjectTemplate.setTorque .001
+ObjectTemplate.setDifferential 0
+ObjectTemplate.setNoPropellerEffectAtSpeed 150
+
+rem *** Mi8DummyRearEngine ***
+ObjectTemplate.create Engine Mi8DummyRearEngine
+rem -------------------------------------
+ObjectTemplate.addTemplate lodMi8RearPropeller
+ObjectTemplate.setRotation -90/0/0
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/0/500
+ObjectTemplate.setMaxRotation 0/0/500
+ObjectTemplate.setMaxSpeed 0/0/1000
+ObjectTemplate.setAcceleration 0/0/1000
+ObjectTemplate.setEngineType c_ETPlane
+ObjectTemplate.setTorque .001
+ObjectTemplate.setDifferential 0
+ObjectTemplate.setNoPropellerEffectAtSpeed 150
+
+
+rem *** Mi8HoverEngine1 ***
+ObjectTemplate.create Engine Mi8HoverEngine1
+ObjectTemplate.setNetworkableInfo Mi8_engine_info
+ObjectTemplate.loadSoundScript Sounds/Mi8_Engine.ssc
+rem -------------------------------------
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/0/1000
+ObjectTemplate.setMaxRotation 0/0/5000
+ObjectTemplate.setMaxSpeed 0/0/9500
+ObjectTemplate.setAcceleration 0/0/6500
+ObjectTemplate.setInputToRoll c_PIThrottle
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setEngineType c_ETPlane
+ObjectTemplate.setTorque 18
+ObjectTemplate.setDifferential 5
+
+rem *** Mi8HoverEngine2 ***
+ObjectTemplate.create Engine Mi8HoverEngine2
+ObjectTemplate.setNetworkableInfo Mi8_engine_info
+rem -------------------------------------
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/0/1000
+ObjectTemplate.setMaxRotation 0/0/5000
+ObjectTemplate.setMaxSpeed 0/0/9500
+ObjectTemplate.setAcceleration 0/0/6500
+ObjectTemplate.setInputToRoll c_PIThrottle
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setEngineType c_ETPlane
+ObjectTemplate.setTorque 18
+ObjectTemplate.setDifferential 5
+
+rem *** Mi8HoverEngine3 ***
+ObjectTemplate.create Engine Mi8HoverEngine3
+ObjectTemplate.setNetworkableInfo Mi8_engine_info
+rem -------------------------------------
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/0/1000
+ObjectTemplate.setMaxRotation 0/0/5000
+ObjectTemplate.setMaxSpeed 0/0/9500
+ObjectTemplate.setAcceleration 0/0/6500
+ObjectTemplate.setInputToRoll c_PIThrottle
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setEngineType c_ETPlane
+ObjectTemplate.setTorque 18
+ObjectTemplate.setDifferential 5
+
+rem *** lift_Body_Wing ***
+ObjectTemplate.create Wing Mi8_Front_Wing
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setPositionOffset 0/0/0
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setWingLift 0.8
+ObjectTemplate.setFlapLift 0.0
+
+rem *** lift_Body_Wing ***
+ObjectTemplate.create Wing Mi8_Rear_Wing
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setPositionOffset 0/0/0
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setWingLift 1.1
+ObjectTemplate.setFlapLift 0.0
+
+rem *** Body_Wing ***
+ObjectTemplate.create Wing Mi8_Wing_Right
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setPositionOffset 0/0/0
+ObjectTemplate.setWingLift 1.3
+ObjectTemplate.setFlapLift 0.0
+
+rem *** Body_Wing ***
+ObjectTemplate.create Wing Mi8_Wing_Left
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setPositionOffset 0/0/0
+ObjectTemplate.setWingLift 1.3
+ObjectTemplate.setFlapLift 0.0
+
+
+rem *** lift_from_Dive_Wing ***
+ObjectTemplate.create Wing Mi8_Dive_Wing
+ObjectTemplate.setNetworkableInfo Mi8_wing_info
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setPositionOffset 0/0/0
+ObjectTemplate.setMinRotation 0/-20/0
+ObjectTemplate.setMaxRotation 0/20/0
+ObjectTemplate.setMaxSpeed 0/90/0
+ObjectTemplate.setAcceleration 0/-90/0
+ObjectTemplate.setInputToPitch c_PIPitch
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setWingLift 0.45
+ObjectTemplate.setFlapLift 0.35
+
+
+rem *** Mi8FrontWheelSpring ***
+ObjectTemplate.create Spring Mi8FrontWheelSpring
+ObjectTemplate.geometry Mi8_Front_W
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFDummyGrip
+ObjectTemplate.setStrength 20
+ObjectTemplate.setDamping 6
+
+rem *** Mi8BackWheelSpring ***
+ObjectTemplate.create Spring Mi8BackWheelSpring
+ObjectTemplate.geometry Mi8_Back_W
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFDummyGrip
+ObjectTemplate.setStrength 20
+ObjectTemplate.setDamping 6
+
+rem *** Mi8BackWheelSpring ***
+ObjectTemplate.create Spring Mi8TrainingWheelSpring
+ObjectTemplate.geometry Mi8_Training_W
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFDummyGrip
+ObjectTemplate.setStrength 20
+ObjectTemplate.setDamping 6

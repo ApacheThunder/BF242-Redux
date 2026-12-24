@@ -1,0 +1,168 @@
+ObjectTemplate.create HandFireArms SmokeGrenade_BLUE
+ObjectTemplate.itemIndex 6
+ObjectTemplate.networkableInfo HandFireArmsInfo
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.projectileTemplate SmokeGrenade_BLUEProjectile
+ObjectTemplate.projectilePosition 0/0/0
+ObjectTemplate.ForceOnExplosion 10
+ObjectTemplate.magSize 3
+ObjectTemplate.numOfMag 1
+ObjectTemplate.magType 0
+ObjectTemplate.reloadtime 2
+ObjectTemplate.roundOfFire 1
+ObjectTemplate.fireOnce 1
+rem ObjectTemplate.altFireOnce 1
+ObjectTemplate.hasArmor 1
+ObjectTemplate.material 70
+ObjectTemplate.hitpoints 10000
+ObjectTemplate.maxhitpoints 10000
+ObjectTemplate.AmmoType	2
+
+ObjectTemplate.autoReload 1
+ObjectTemplate.GUIIndex 13
+ObjectTemplate.setHudAmmoType ATIconAndStrengthBar
+ObjectTemplate.setAmmoIcon "Ammo/grenade.tga"
+rem ** BF242 Ammo HUD
+ObjectTemplate.setAmmoBar "Ingame/Bars/empty.tga"
+ObjectTemplate.setAmmoBarFill "Ingame/Bars/oneShotAmmoBar.tga"
+ObjectTemplate.setAmmoBarSize 78
+ObjectTemplate.setAmmoBarPosX 24
+ObjectTemplate.setAmmoBarPosY 9
+ObjectTemplate.setAmmoBarTextPosX 110
+ObjectTemplate.setAmmoBarTextPosY -8
+rem **
+ObjectTemplate.setCrossHairType CHTIcon
+ObjectTemplate.setHasMag 0
+
+ObjectTemplate.rotationalSpeed 0/0/0
+rem *** Tan reduced velocity to prevent overthrowing ***
+rem ObjectTemplate.velocity 25
+ObjectTemplate.velocity 20
+
+ObjectTemplate.minDeviation 0
+ObjectTemplate.maxDeviation 0.08
+ObjectTemplate.fireInCameraDof 1
+ObjectTemplate.hideDuringFireTime 0.4
+ObjectTemplate.fireDelay 1
+objectTemplate.aiTemplate SmokeGrenadeAI
+ObjectTemplate.soldierCameraPosition 0/-0.03/0.2
+ObjectTemplate.cantSelectWhenNoAmmo 1
+ObjectTemplate.changeWeaponWhenNoAmmo 1
+
+ObjectTemplate.velocityDependentOnHeat 1
+ObjectTemplate.heatAddWhenFire 0.03
+rem ObjectTemplate.coolDownPerSec 0.05
+ObjectTemplate.changeWeaponWhenNoAmmo 1
+
+ObjectTemplate.createSkeleton animations/SmokeGrenade.ske
+ObjectTemplate.useSkeletonPartAsMain Base
+ObjectTemplate.addTemplate SmokeGrenade_BLUELod
+
+ObjectTemplate.loadSoundScript ../SmokeGrenade/Sounds/SmokeGrenade.ssc
+
+rem
+rem ** SimpleObjects
+rem
+ObjectTemplate.create SimpleObject SmokeGrenade_BLUEPigg
+ObjectTemplate.geometry SmokeGrenadePigg
+
+ObjectTemplate.create SimpleObject SmokeGrenade_BLUESprint
+ObjectTemplate.geometry SmokeGrenadeSprint
+
+ObjectTemplate.create SimpleObject SmokeGrenade_BLUESimple
+ObjectTemplate.geometry Shad_SmokeGrenade_BLUE
+
+ObjectTemplate.create AnimatedBundle SmokeGrenade_BLUEComplex
+ObjectTemplate.createSkeleton animations/SmokeGrenade.ske
+ObjectTemplate.geometry SmokeGrenade_BLUE
+ObjectTemplate.addTemplate SmokeGrenade_BLUESprint
+ObjectTemplate.bindToSkeletonPart sprint
+ObjectTemplate.addTemplate SmokeGrenade_BLUEPigg
+ObjectTemplate.bindToSkeletonPart pigg
+
+ObjectTemplate.create LodObject SmokeGrenade_BLUELod
+ObjectTemplate.lodselector HandWeaponLodSelector
+ObjectTemplate.addTemplate SmokeGrenade_BLUEComplex
+ObjectTemplate.addTemplate SmokeGrenade_BLUESimple
+
+ObjectTemplate.create Projectile SmokeGrenade_BLUEProjectile
+ObjectTemplate.setnetworkableInfo ProjectileInfo
+ObjectTemplate.geometry SmokeGrenade_BLUE
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.setHasMobilePhysics 1
+ObjectTemplate.setHasCollisionPhysics 1
+ObjectTemplate.setHasResponsePhysics 1
+ObjectTemplate.setHasPointPhysics 0
+ObjectTemplate.hasCollisionEffect 0
+ObjectTemplate.invisibleAtEndEffect 1
+ObjectTemplate.hasArmor 1
+ObjectTemplate.hitPoints 9999
+ObjectTemplate.maxHitPoints 9999
+ObjectTemplate.explosionDamage 0
+ObjectTemplate.timeToLive CRD_NONE/30/0/0
+ObjectTemplate.dieAfterColl 0
+ObjectTemplate.radius 0.0
+ObjectTemplate.hasOnTimeEffect 1
+ObjectTemplate.material 93
+ObjectTemplate.material2 93
+ObjectTemplate.useMMOnEndEffect 1
+ObjectTemplate.damageType 1
+ObjectTemplate.startEffectTemplate e_SmokeGrenade_BLUE
+ObjectTemplate.noFFSound 1
+rem *** tan gave mass to add drag ***
+ObjectTemplate.mass 10
+
+rem ---------------------------------------------
+rem BLUE SMOKE NADE PCO VERSION
+rem ----------------------------------------------
+ObjectTemplate.create PlayerControlObject SmokeGrenade_BLUEPCO
+ObjectTemplate.setnetworkableInfo BlueSG_Projectile_Info
+ObjectTemplate.geometry SmokeGrenade_BLUE
+ObjectTemplate.saveInSeparateFile 1
+objectTemplate.cullRadiusScale 3
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.drag 0
+ObjectTemplate.mass 1500
+ObjectTemplate.inertiaModifier 1.5/1.5/1.5
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.radius 0
+ObjectTemplate.ForceOnExplosion 0
+ObjectTemplate.explosionRadius 0
+ObjectTemplate.explosionDamage 0
+ObjectTemplate.explosionForceMod 0
+ObjectTemplate.damageType 1
+ObjectTemplate.hasArmor 1
+ObjectTemplate.angleMod 1
+ObjectTemplate.speedMod 2
+rem ObjectTemplate.material 701
+rem ObjectTemplate.material2 700
+ObjectTemplate.material 851
+ObjectTemplate.material2 850
+ObjectTemplate.hitpoints 30
+ObjectTemplate.maxhitpoints 30
+ObjectTemplate.criticalDamage 30
+ObjectTemplate.hpLostWhileCriticalDamage 1
+ObjectTemplate.hpLostWhileUpSideDown 1
+ObjectTemplate.hpLostWhileDamageFromWater 30
+ObjectTemplate.timeToLiveAfterDeath 0
+ObjectTemplate.fadeAtTimeToLiveAfterDeath 0
+ObjectTemplate.timeToStartFadeAfterDeath 0
+ObjectTemplate.addArmorEffect 30 e_SmokeGrenade_BLUE 0/0/0
+ObjectTemplate.addArmorEffect 28 e_SmokeGrenade_BLUE 0/0/0
+ObjectTemplate.addArmorEffect 26 e_SmokeGrenade_BLUE 0/0/0
+ObjectTemplate.addArmorEffect 24 e_SmokeGrenade_BLUE 0/0/0
+ObjectTemplate.addArmorEffect 22 e_SmokeGrenade_BLUE 0/0/0
+ObjectTemplate.addArmorEffect 20 e_SmokeGrenade_BLUE 0/0/0
+ObjectTemplate.addArmorEffect 18 e_SmokeGrenade_BLUE 0/0/0
+ObjectTemplate.addArmorEffect 16 e_SmokeGrenade_BLUE 0/0/0
+ObjectTemplate.addArmorEffect 14 e_SmokeGrenade_BLUE 0/0/0
+ObjectTemplate.addArmorEffect 12 e_SmokeGrenade_BLUE 0/0/0
+ObjectTemplate.addArmorEffect 10 e_SmokeGrenade_BLUE 0/0/0
+ObjectTemplate.addArmorEffect 8 e_SmokeGrenade_BLUE 0/0/0
+ObjectTemplate.addArmorEffect 6 e_SmokeGrenade_BLUE 0/0/0
+ObjectTemplate.addArmorEffect 4 e_SmokeGrenade_BLUE 0/0/0
+ObjectTemplate.addArmorEffect 2 e_SmokeGrenade_BLUE 0/0/0
+ObjectTemplate.addArmorEffect 0 e_SmokeGrenade_BLUE 0/0/0
+ObjectTemplate.destroyOnExit 1

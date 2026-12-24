@@ -1,0 +1,119 @@
+renderer.beginGlobalCluster AH64
+
+GeometryTemplate.create StandardMesh AH64_Fus_M1
+GeometryTemplate.file Vehicle/AH64/AH64_Fus_m1
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh AH64_Flap
+GeometryTemplate.file Vehicle/AH64/AH64_Flap
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh AH64_M230_Cannon
+GeometryTemplate.file Vehicle/AH64/AH64_M230_Cannon
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10
+GeometryTemplate.setLodDistance 2 40
+
+GeometryTemplate.create StandardMesh AH64_M230_Mount
+GeometryTemplate.file Vehicle/AH64/AH64_M230_Mount
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10
+GeometryTemplate.setLodDistance 2 40
+
+GeometryTemplate.create StandardMesh AH64_Nose_Mount
+GeometryTemplate.file Vehicle/AH64/AH64_Nose_Mount
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 80
+
+GeometryTemplate.create StandardMesh DCX_AH64_chain_gun
+GeometryTemplate.file /DC_Extended/AH64_MK2/ah64_cannon
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh DCX_AH64_gun_mount
+GeometryTemplate.file /DC_Extended/AH64_MK2/ah64_gun_mount
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh AH64_Nose_Sensors
+GeometryTemplate.file Vehicle/AH64/AH64_Nose_Sensors
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 80
+
+GeometryTemplate.create StandardMesh AH64_Hydras
+GeometryTemplate.file Vehicle/AH64/AH64_Hydras
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh AH64_Prop
+GeometryTemplate.file Vehicle/AH64/AH64_Prop
+
+GeometryTemplate.create StandardMesh AH64_Prop_Blur
+GeometryTemplate.file Vehicle/AH64/AH64_Prop_Blur
+GeometryTemplate.alphaLodDistance 750
+
+GeometryTemplate.create StandardMesh AH64_RearProp
+GeometryTemplate.file Vehicle/AH64/AH64_RearProp
+
+GeometryTemplate.create StandardMesh AH64_RearProp_Blur
+GeometryTemplate.file Vehicle/AH64/AH64_RearProp_Blur
+GeometryTemplate.alphaLodDistance 750
+
+GeometryTemplate.create StandardMesh AH64_whe_left
+GeometryTemplate.file Vehicle/AH64/AH64_whe_left
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+rem GeometryTemplate.setLodDistance 2 60
+rem GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh AH64_whe_right
+GeometryTemplate.file Vehicle/AH64/AH64_whe_right
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+rem GeometryTemplate.setLodDistance 2 60
+rem GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh AH64_whe_rear
+GeometryTemplate.file Vehicle/AH64/AH64_whe_rear
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10
+
+renderer.endGlobalCluster
+
+GeometryTemplate.create StandardMesh AH64_1p
+GeometryTemplate.file Vehicle/AH64/AH64_1p
+
+GeometryTemplate.create StandardMesh AH64_Fus_L1
+GeometryTemplate.file Vehicle/AH64/AH64_Fus_L1
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh AH64_Wreck
+GeometryTemplate.file Vehicle/AH64/AH64_Wreck
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 200
+GeometryTemplate.setLodDistance 2 250
+GeometryTemplate.setLodDistance 3 300

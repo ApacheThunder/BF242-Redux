@@ -1,0 +1,33 @@
+ObjectTemplate.create Kit China_AT
+ObjectTemplate.setType AT
+ObjectTemplate.setKitTeam 1
+ObjectTemplate.geometry BF2_CH_Kit7
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.setHasCollisionPhysics 1
+ObjectTemplate.networkableInfo KitInfo
+ObjectTemplate.addTemplate Jap_Hip_Pack
+ObjectTemplate.addTemplate China_Helmet
+
+ObjectTemplate.setHealthBarIcon "Ingame/Bars/empty.tga"
+ObjectTemplate.setHealthBarFullIcon "Ingame/Bars/longHealthSprintBar.tga"
+
+ObjectTemplate.addWeaponIcon "Weapon/KNI_KNIFE.tga"
+ObjectTemplate.addWeaponIcon "Weapon/CHPIS_QSZ92.tga"
+ObjectTemplate.addWeaponIcon "Weapon/CHRIF_type85.tga"
+ObjectTemplate.addWeaponIcon "weapon/CHAT_ERYX.tga"
+ObjectTemplate.addWeaponIcon "Empty.tga"
+ObjectTemplate.addWeaponIcon "Empty.tga"
+ObjectTemplate.addWeaponIcon "Weapon/SupplyDrop.tga"
+
+ObjectTemplate.setKitIcon 2 "kits/icon_CH_AT_selected.tga"
+ObjectTemplate.setKitName 2 "RESPAWN_AT"
+ObjectTemplate.setKitActiveName 2 "RESPAWN_ACTIVE_AT"
+
+rem ObjectTemplate.addTemplate eryx
+ObjectTemplate.addTemplate chat_eryx
+ObjectTemplate.addTemplate AK74
+ObjectTemplate.addTemplate BrowningHipo
+ObjectTemplate.addTemplate KnifeAxis
+ObjectTemplate.addTemplate RequestSupplyDrop_Axis
+
+ObjectTemplate.aiTemplate AT

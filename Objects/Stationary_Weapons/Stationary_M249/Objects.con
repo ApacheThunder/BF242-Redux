@@ -1,0 +1,188 @@
+rem ******************************************
+rem - BF242
+rem - Stationary_M249 and M249_Unlimited
+rem ******************************************
+
+ObjectTemplate.create PlayerControlObject Stationary_M249
+ObjectTemplate.networkableInfo Stationary_M249_BodyInfo
+ObjectTemplate.setSoldierExitLocation -0.5/0/-0.8 0/0/0
+ObjectTemplate.geometry tripod_stick_m1
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.aiTemplate Stationary_M249
+ObjectTemplate.setPcoId 0
+ObjectTemplate.HasArmor 1
+ObjectTemplate.HitPoints 45
+ObjectTemplate.MaxHitPoints 45
+ObjectTemplate.Material 45
+Objecttemplate.GUIIndex 81
+
+rem damage effect added. Highway
+ObjectTemplate.addArmorEffect 15 e_Browning_Damage 0/0.1/0.8
+ObjectTemplate.addArmorEffect 0 e_Browning_Destroy 0/0.1/0.8
+
+ObjectTemplate.setVehicleIcon "Weapon/Icon_M249.tga"
+ObjectTemplate.setNumberOfWeaponIcons 1
+ObjectTemplate.setPrimaryAmmoIcon "Ammo/Icon_bullet.tga"
+ObjectTemplate.setPrimaryAmmoBar ABHeatBarOnly
+ObjectTemplate.setCrossHairType CHTCrossHair
+ObjectTemplate.setVehicleCategory VCLand
+ObjectTemplate.setVehicleType VTStationaryMG
+ObjectTemplate.timetoliveafterdeath 4
+ObjectTemplate.fadeAtTimeToLiveAfterDeath 0
+ObjectTemplate.setMinimapIcon "Minimap/minimap_icon_stationary_16x16.tga"
+
+ObjectTemplate.setHasCollisionPhysics 1
+ObjectTemplate.setHasResponsePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate StationaryM249Point
+rem ObjectTemplate.setPosition 0/0.15/-0.08 
+ObjectTemplate.setPosition 0/0.06/-0.08 
+ObjectTemplate.setRotation 0/0/0
+ObjectTemplate.addTemplate StationaryM249Seat
+ObjectTemplate.setPosition 0.04/0.0/-0.70
+ObjectTemplate.setRotation 0/0/0
+ObjectTemplate.addTemplate StationaryM249Entry
+ObjectTemplate.setPosition 0/-0.1/-1
+ObjectTemplate.setRotation 0/0/0
+rem -------------------------------------
+
+rem
+rem *** StationaryM249point ***
+rem
+ObjectTemplate.create RotationalBundle StationaryM249Point
+ObjectTemplate.networkableInfo Stationary_M249_TurretInfo
+rem -------------------------------------
+ObjectTemplate.addTemplate StationaryM249PointRotation
+ObjectTemplate.setPosition 0/0/0
+ObjectTemplate.setRotation 0/0/0
+rem -------------------------------------
+ObjectTemplate.setMinRotation -70/0/0
+ObjectTemplate.setMaxRotation 70/0/0
+ObjectTemplate.setPivotPosition 0/0/0
+ObjectTemplate.setMaxSpeed 70/0/0
+ObjectTemplate.setAcceleration 5000/0/0
+ObjectTemplate.setContinousRotationSpeed 0/0/0
+ObjectTemplate.setInputToYaw 4
+ObjectTemplate.setInputToRoll c_PINone
+
+ObjectTemplate.create SimpleObject StationaryM249Holder
+ObjectTemplate.geometry tripod_stick_2_m1
+rem
+rem *** StationaryM249point ***
+rem
+ObjectTemplate.create RotationalBundle StationaryM249PointRotation
+ObjectTemplate.networkableInfo Stationary_M249_TurretInfo
+rem -------------------------------------
+ObjectTemplate.addTemplate StationaryM249Holder
+ObjectTemplate.setPosition 0/0/0.085
+ObjectTemplate.addTemplate M249_Unlimited
+ObjectTemplate.setPosition 0/0.08/-0.1
+ObjectTemplate.setRotation 0/0/0
+ObjectTemplate.addTemplate StationaryM249Camera
+ObjectTemplate.setPosition 0/0.28/-0.25
+ObjectTemplate.setRotation 0/0/0
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/-70/0
+ObjectTemplate.setMaxRotation 0/30/0
+ObjectTemplate.setPivotPosition 0/0/0
+ObjectTemplate.setMaxSpeed 0/70/0
+ObjectTemplate.setAcceleration 0/5000/0
+ObjectTemplate.setContinousRotationSpeed 0/0/0
+ObjectTemplate.setInputToPitch 5
+ObjectTemplate.setInputToRoll c_PINone
+
+rem
+rem *** StationaryM249Camera ***
+rem
+ObjectTemplate.create Camera StationaryM249Camera
+rem -------------------------------------
+rem -------------------------------------
+ObjectTemplate.OutsideHudOffset 0/0.05/0
+ObjectTemplate.setMinRotation 0/0/0
+ObjectTemplate.setMaxRotation 0/0/0
+ObjectTemplate.setPivotPosition 0/0/0
+ObjectTemplate.setMaxSpeed 0/0/0
+ObjectTemplate.setAcceleration 0/0/0
+ObjectTemplate.setContinousRotationSpeed 0/0/0
+ObjectTemplate.setInputToYaw c_PINone
+ObjectTemplate.setInputToPitch c_PINone
+ObjectTemplate.setInputToRoll c_PINone
+ObjectTemplate.setHasTarget 0
+rem
+rem *** StationaryM249Entry ***
+rem
+ObjectTemplate.create EntryPoint StationaryM249Entry
+ObjectTemplate.setEntryRadius 2.5
+
+rem
+rem *** StationaryM249Seat ***
+rem
+ObjectTemplate.create SeatObject StationaryM249Seat
+ObjectTemplate.seatFlags c_SeatShowStandingSoldier
+ObjectTemplate.seatFlags c_SeatIsOutside
+
+
+
+rem ******************************************
+rem - BF242   
+rem - M249_Unlimited
+rem ******************************************
+
+ObjectTemplate.create FireArms M249_unlimited
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.geometry M249_stationary
+ObjectTemplate.aiTemplate M249Unlimited 
+ObjectTemplate.projectileTemplate 556_Projectile
+ObjectTemplate.setTracerTemplate 556x45_Tracer CRD_NONE/4/0/0
+ObjectTemplate.projectilePosition 0/0/0
+ObjectTemplate.magSize -1
+ObjectTemplate.numOfMag 1
+ObjectTemplate.magType 0
+ObjectTemplate.reloadtime 4
+ObjectTemplate.roundOfFire 14.5
+ObjectTemplate.recoilSpeed 50.0
+ObjectTemplate.autoReload 1
+ObjectTemplate.addDevFire 0
+ObjectTemplate.setFireCameraShakeAnimationState FireMachineGunShake
+
+Rem *** Deviation Begin *****
+
+ObjectTemplate.velocity 900
+
+ObjectTemplate.setFireDev 0.5 0.55 0.08
+ObjectTemplate.setMinDev 0.45
+
+Rem *** Deviation  End *****
+
+ObjectTemplate.fireInCameraDof 1
+
+objectTemplate.heatAddWhenFire 0.0225
+objectTemplate.coolDownPerSec 0.25
+objectTemplate.timeDelayOnOverHeat 1
+
+
+ObjectTemplate.addSkeletonIK Bip01_R_Hand 0.03/-0.01/-0.08 0/80/90
+
+ObjectTemplate.addSkeletonIK Bip01_L_Hand -0.04/0.12/-0.22 0/-160/-20
+
+ObjectTemplate.addTemplate e_MuzzSG44
+ObjectTemplate.setInputId -1
+ObjectTemplate.startoneffects 0
+ObjectTemplate.setPosition .0121/0.0875/.5519
+ObjectTemplate.setRotation 0/0/0
+
+ObjectTemplate.addTemplate e_MuzzMachineGun
+ObjectTemplate.setInputId -1
+ObjectTemplate.startoneffects 0
+ObjectTemplate.setPosition .0121/0.0875/.5519
+ObjectTemplate.setRotation 0/0/0
+
+ObjectTemplate.addTemplate e_shell792mm
+ObjectTemplate.setInputId -1
+ObjectTemplate.startoneffects 1
+ObjectTemplate.setPosition 0/0.04/0.30
+ObjectTemplate.setRotation 0/0/0
+
+rem *** Sound Browning ***
+ObjectTemplate.loadSoundScript ../../Handweapons/M249/Sounds/M249.ssc
+

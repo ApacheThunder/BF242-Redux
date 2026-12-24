@@ -1,0 +1,62 @@
+rem ** AI probably will get lost with this
+rem ** but needs a plugin or they will crash your game!!
+
+rem *** Plugins ***
+aiTemplatePlugIn.create Unit RemoteCameraUnit
+aiTemplatePlugIn.equipmentType 1
+aiTemplatePlugIn.setStrategicStrength 0 1
+aiTemplatePlugIn.setStrategicStrength 1 1
+
+aiTemplatePlugIn.create Cover RemoteCameraCover
+aiTemplatePlugIn.coverValue 1.0
+
+aiTemplatePlugIn.create Physical RemoteCameraPhysical
+aiTemplatePlugIn.setStrType Air
+
+aiTemplatePlugIn.create ControlInfo3d RemoteCameraCtrl
+aiTemplatePlugIn.driveTurnControl     PIRoll
+aiTemplatePlugIn.driveThrottleControl PIPitch
+aiTemplatePlugIn.aimHorizontalControl PIRoll
+aiTemplatePlugIn.aimVerticalControl   PIPitch
+aiTemplatePlugIn.driveRollControl     PIRoll
+aiTemplatePlugIn.drivePitchControl    PIPitch
+aiTemplatePlugIn.aimRollControl       PIRoll
+aiTemplatePlugIn.aimThrottleControl   PIPitch
+aiTemplatePlugIn.throttleSensitivity -0.1
+aiTemplatePlugIn.pitchSensitivity     0.1
+aiTemplatePlugIn.rollSensitivity      0.1
+aiTemplatePlugIn.yawSensitivity       0.1
+aiTemplatePlugIn.throttleLookAhead    1.0
+aiTemplatePlugIn.pitchLookAhead       1.0
+aiTemplatePlugIn.rollLookAhead        1.0
+aiTemplatePlugIn.yawLookAhead         0.1
+aiTemplatePlugIn.throttleScale        1.0
+rem *** Angle in radians ***
+aiTemplatePlugIn.pitchScale           0.0060
+aiTemplatePlugIn.rollScale            0.0060
+aiTemplatePlugIn.yawScale             0.0000
+aiTemplatePlugIn.maxRollAngle         0.0000
+aiTemplatePlugIn.maxClimbAngle        0.0000
+
+aiTemplatePlugIn.create Mobile RemoteCameraMobile
+aiTemplatePlugIn.vehicleNumber -1
+aiTemplatePlugIn.maxSpeed 50.0
+aiTemplatePlugIn.turnRadius 25.0
+
+aiTemplatePlugIn.create Armament RemoteCameraArms
+
+rem *** AITemplate ***
+aiTemplate.create RemoteCameraAI
+aiTemplate.addType ITUnit
+aiTemplate.addType ITMobile
+aiTemplate.addType ITAir
+aiTemplate.degeneration 5
+aiTemplate.allowedTimeDiff 0.5
+aiTemplate.basicTemp 5
+aiTemplate.commonKnowledge 0
+aiTemplate.addPlugIn RemoteCameraUnit
+aiTemplate.addPlugIn RemoteCameraPhysical
+aiTemplate.addPlugIn RemoteCameraCtrl
+aiTemplate.addPlugIn RemoteCameraCover
+aiTemplate.addPlugIn RemoteCameraMobile
+aiTemplate.addPlugIn RemoteCameraArms

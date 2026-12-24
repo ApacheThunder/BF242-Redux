@@ -1,0 +1,35 @@
+ObjectTemplate.create Kit China_Medic
+ObjectTemplate.setType Medic
+ObjectTemplate.setKitTeam 1
+ObjectTemplate.geometry BF2_CH_Kit3
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.setHasCollisionPhysics 1
+ObjectTemplate.networkableInfo KitInfo
+ObjectTemplate.addTemplate Medichelm_jap
+ObjectTemplate.addTemplate Jap_Medic_hippack
+
+ObjectTemplate.setHealthBarIcon "Ingame/Bars/empty.tga"
+ObjectTemplate.setHealthBarFullIcon "Ingame/Bars/longHealthSprintBar.tga"
+
+ObjectTemplate.addWeaponIcon "Weapon/KNI_KNIFE.tga"
+ObjectTemplate.addWeaponIcon "Weapon/RUPIS_Baghira.tga"
+ObjectTemplate.addWeaponIcon "Weapon/RURIF_AK47.tga"
+ObjectTemplate.addWeaponIcon "Weapon/USHG_M67.tga"
+ObjectTemplate.addWeaponIcon "Weapon/Medkit.tga"
+ObjectTemplate.addWeaponIcon "Empty.tga"
+ObjectTemplate.addWeaponIcon "Weapon/Medkit.tga"
+
+
+ObjectTemplate.setKitIcon 3 "kits/Icon_CH_Medic_selected.tga"
+ObjectTemplate.setKitName 3 "RESPAWN_MEDIC"
+ObjectTemplate.setKitActiveName 3 "RESPAWN_ACTIVE_MEDIC"
+
+ObjectTemplate.addTemplate AK47
+ObjectTemplate.addTemplate BrowningHipo
+ObjectTemplate.addTemplate KnifeAxis
+ObjectTemplate.addTemplate GrenadeAllies
+ObjectTemplate.addTemplate MedPack
+ObjectTemplate.addTemplate MedikitAxis
+
+ObjectTemplate.aitemplate Medic
+

@@ -1,0 +1,36 @@
+ObjectTemplate.create FireArms CallArtillary
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.magType 2
+ObjectTemplate.numOfMag 1
+ObjectTemplate.magSize -1
+ObjectTemplate.fireOnce 1
+ObjectTemplate.projectileTemplate BinocularsProjectile
+ObjectTemplate.projectile2Template BinocularsProjectile2
+ObjectTemplate.fireInCameraDof 1
+ObjectTemplate.projectilePosition 0/0/2
+ObjectTemplate.GUIIndex 84
+
+ObjectTemplate.create FireArms AltCallArtillary
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.magType 2
+ObjectTemplate.numOfMag 1
+ObjectTemplate.magSize -1
+ObjectTemplate.fireOnce 1
+ObjectTemplate.altFireOnce 1
+ObjectTemplate.projectileTemplate BinocularsProjectile
+ObjectTemplate.projectile2Template BinocularsProjectile2
+ObjectTemplate.fireInCameraDof 1
+ObjectTemplate.projectilePosition 0/0/2
+ObjectTemplate.setInputFire c_PIAltFire
+ObjectTemplate.GUIIndex 84
+
+
+
+
+
+
+
+
+
+
+

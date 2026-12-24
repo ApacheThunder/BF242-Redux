@@ -1,0 +1,38 @@
+rem *** Add TOW Rocket Launcher *** 
+weaponTemplate.create M6AAGun
+weaponTemplate.burst 0 
+weaponTemplate.indirect 0 
+weaponTemplate.minRange 70.0 
+weaponTemplate.maxRange 800.0 
+weaponTemplate.exitVelocity 940
+weaponTemplate.useAimeronly 1 
+weaponTemplate.weaponActivate PINone 
+weaponTemplate.weaponFire PIAltFire
+weaponTemplate.setStrength Infantry     0.0 
+weaponTemplate.setStrength LightArmour  0.0 
+weaponTemplate.setStrength HeavyArmour  0.0 
+weaponTemplate.setStrength NavalArmour  0.0 
+weaponTemplate.setStrength Submarine    0.0 
+weaponTemplate.setStrength Air          9.0 
+weaponTemplate.setSoundSphereRadius 180.0 
+
+
+
+rem *** Add gun ***
+weaponTemplate.create M6MainGunAIW
+weaponTemplate.burst 1
+weaponTemplate.indirect 0
+weaponTemplate.minRange 5.0
+weaponTemplate.maxRange 650.0
+weaponTemplate.deviation 5.0
+weaponTemplate.useAimeronly 1
+weaponTemplate.exitVelocity 200
+weaponTemplate.deviationCorrectionTime 0.4
+weaponTemplate.weaponActivate PINone
+weaponTemplate.weaponFire PIFire
+weaponTemplate.setStrength Infantry     9.0
+weaponTemplate.setStrength LightArmour  7.0
+weaponTemplate.setStrength HeavyArmour  3.0
+weaponTemplate.setStrength NavalArmour  0.0
+weaponTemplate.setStrength Submarine    0.0
+weaponTemplate.setStrength Air          6.0

@@ -1,0 +1,35 @@
+ObjectTemplate.create Kit MEC_Squad_Kit2
+ObjectTemplate.setType AT
+ObjectTemplate.setKitTeam 1
+ObjectTemplate.geometry Kit_RG6
+ObjectTemplate.setHasCollisionPhysics 1
+ObjectTemplate.networkableInfo KitInfo
+ObjectTemplate.addTemplate MEC_Helmet
+ObjectTemplate.addTemplate German_hippack
+ObjectTemplate.addTemplate MEC_Squadleader_BackPack2
+
+ObjectTemplate.setHealthBarIcon "Ingame/Bars/empty.tga"
+ObjectTemplate.setHealthBarFullIcon "Ingame/Bars/longHealthSprintBar.tga"
+
+ObjectTemplate.addWeaponIcon "Weapon/KNI_KNIFE.tga"
+ObjectTemplate.addWeaponIcon "Weapon/RUPIS_Baghira.tga"
+ObjectTemplate.addWeaponIcon "Weapon/RURIF_Bizon.tga"
+ObjectTemplate.addWeaponIcon "Weapon/RUGL_RG6.tga"
+ObjectTemplate.addWeaponIcon "Weapon/Simrad.tga"
+ObjectTemplate.addWeaponIcon "Weapon/Paraspawn.tga"
+ObjectTemplate.addWeaponIcon "Weapon/SupplyDrop.tga"
+
+
+ObjectTemplate.setKitIcon 2 "kits/Icon_MEC_AT_selected.tga"
+ObjectTemplate.setKitName 2 "RESPAWN_AT"
+ObjectTemplate.setKitActiveName 2 "RESPAWN_ACTIVE_AT"
+
+ObjectTemplate.addTemplate RG-6
+ObjectTemplate.addTemplate BizonSMG
+ObjectTemplate.addTemplate BrowningHipo
+ObjectTemplate.addTemplate KnifeAxis
+ObjectTemplate.addTemplate Binoculars
+ObjectTemplate.addTemplate MEC_SmokeGrenade_VehicleDrop
+ObjectTemplate.addTemplate RequestSupplyDrop_Axis
+
+ObjectTemplate.aiTemplate AT

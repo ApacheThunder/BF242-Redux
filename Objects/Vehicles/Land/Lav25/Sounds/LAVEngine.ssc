@@ -1,0 +1,11 @@
+#templateLevel HIGH
+
+	#include LAVEngineHigh.ssc
+	
+#templateLevel MEDIUM
+
+	#include LAVEngineMid.ssc
+	
+#templateLevel LOW
+
+	#include LAVEngineMid.ssc

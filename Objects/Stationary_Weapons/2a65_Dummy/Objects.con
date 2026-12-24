@@ -1,0 +1,82 @@
+
+rem *** MEC Howitzer Dummy guns ***
+
+
+ObjectTemplate.create Bundle 2a65DummyHowitzer
+ObjectTemplate.saveInSeparateFile 1
+rem ---------------------------------------------------
+ObjectTemplate.addTemplate 2a65Dummy_Base
+ObjectTemplate.setPosition 0/0.05/0
+rem ---------------------------------------------------
+
+
+
+rem *** 2a65Dummy_Complex ***
+rem ObjectTemplate.create RotationalBundle 2a65Dummy_Complex
+ObjectTemplate.create RotationalBundle 2a65Dummy_Base
+ObjectTemplate.setnetworkableInfo 2a65Dummy_BodyInfo
+ObjectTemplate.geometry 2a65_Main_m1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.setAttachToListener 1
+ObjectTemplate.loadSoundScript Sounds/M-109Turret.ssc
+rem -------------------------------------
+ObjectTemplate.addTemplate 2a65DummyYaw
+ObjectTemplate.setPosition 0.0139/0.7689/-0.4983
+ObjectTemplate.addTemplate 2a65-S_Fntleg
+ObjectTemplate.setPosition 0.0139/0.2355/0.504
+ObjectTemplate.addTemplate 2a65-S_L_Rrleg
+ObjectTemplate.setPosition -0.4061/-0.0865/-0.658
+ObjectTemplate.addTemplate 2a65-S_R_Rrleg
+ObjectTemplate.setPosition 0.4339/-0.0865/-0.658
+rem --------------------------------------
+ObjectTemplate.setminRotation 0/0/0
+ObjectTemplate.setmaxRotation 0/0/0
+ObjectTemplate.setMaxSpeed 35/0/0
+ObjectTemplate.setAcceleration 1000/0/0
+ObjectTemplate.setinputToYaw c_PIMouseLookX
+
+
+rem *** 2a65DummyYaw ***
+ObjectTemplate.create Bundle 2a65DummyYaw
+ObjectTemplate.geometry 2a65_Shield_m1
+ObjectTemplate.hasCollisionPhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate 2a65DummyPitch
+ObjectTemplate.setPosition 0/0.2051/-0.2297
+rem --------------------------------------
+
+
+
+rem *** 2a65DummyPitch ***
+ObjectTemplate.create RotationalBundle 2a65DummyPitch
+ObjectTemplate.setnetworkableInfo 2a65Dummy_BodyInfo
+ObjectTemplate.geometry 2a65_GunBase_m1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.setAttachToListener 1
+ObjectTemplate.loadSoundScript Sounds/M-109gunbase.ssc
+rem -------------------------------------
+ObjectTemplate.addTemplate 2a65Dummy_FX_Cannon
+ObjectTemplate.setPosition 0/0/0
+rem -------------------------------------
+ObjectTemplate.setminRotation 0/-30/0
+ObjectTemplate.setmaxRotation 0/0/0
+ObjectTemplate.setmaxSpeed 0/45/0
+ObjectTemplate.setacceleration 0/1000/0
+ObjectTemplate.setinputToPitch c_PIMouseLookY
+
+
+
+rem *** 2a65-S_Fntleg ***
+ObjectTemplate.create SimpleObject 2a65-S_Fntleg
+ObjectTemplate.geometry 2a65_Leg_Front_m1
+ObjectTemplate.hasCollisionPhysics 1
+
+rem *** 2a65-S_L_Rrleg ***
+ObjectTemplate.create SimpleObject 2a65-S_L_Rrleg
+ObjectTemplate.geometry 2a65_Leg_L_m1
+ObjectTemplate.hasCollisionPhysics 1
+
+rem *** 2a65-S_R_Rrleg ***
+ObjectTemplate.create SimpleObject 2a65-S_R_Rrleg
+ObjectTemplate.geometry 2a65_Leg_R_m1
+ObjectTemplate.hasCollisionPhysics 1

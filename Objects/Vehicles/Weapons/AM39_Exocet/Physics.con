@@ -1,0 +1,37 @@
+
+ObjectTemplate.create Engine Exocet_Engine
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.setMinRotation 0/0/0
+ObjectTemplate.setMaxRotation 0/0/2000
+ObjectTemplate.setMaxSpeed 0/0/2000
+ObjectTemplate.setAcceleration 0/0/500
+ObjectTemplate.setInputToRoll c_PIThrottle
+ObjectTemplate.setEngineType c_ETRocket
+ObjectTemplate.setTorque 18.0
+ObjectTemplate.setNoPropellerEffectAtSpeed 70
+ObjectTemplate.setDifferential 8.0
+ObjectTemplate.loadSoundScript Sounds/TomahawkEngine.ssc
+
+ObjectTemplate.create Engine Exocet_Engine2
+ObjectTemplate.setMinRotation 0/0/0
+ObjectTemplate.setMaxRotation 0/0/5000
+ObjectTemplate.setPivotPosition 0/0/0
+ObjectTemplate.setMaxSpeed 0/0/10000
+ObjectTemplate.setAcceleration 0/0/10000
+ObjectTemplate.setInputToRoll c_PIThrottle
+ObjectTemplate.setEngineType c_ETTorpedo
+ObjectTemplate.setTorque 18.0
+ObjectTemplate.setNoPropellerEffectAtSpeed 120
+ObjectTemplate.setDifferential 8
+ObjectTemplate.setAutomaticReset 1
+
+ObjectTemplate.create FloatingBundle Exocet_Floater
+ObjectTemplate.setHullHeight 8.0
+ObjectTemplate.setFloatMinLift 6.0
+ObjectTemplate.setFloatMaxLift 6.0
+
+ObjectTemplate.create Wing Exocet_Wing
+ObjectTemplate.setPitchOffset 0
+ObjectTemplate.setPositionOffset 0/0/0
+ObjectTemplate.setWingLift 0.2
+ObjectTemplate.setFlapLift 0

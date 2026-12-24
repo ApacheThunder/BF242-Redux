@@ -1,0 +1,135 @@
+
+rem *** CIWS_Phalanx ***
+ObjectTemplate.create Bundle CIWS_Phalanx
+ObjectTemplate.saveInSeparateFile 1
+rem ---------------------------------------------------
+ObjectTemplate.addTemplate CIWS_Phalanx_Entry
+ObjectTemplate.setPosition 0/0/0
+ObjectTemplate.setRotation 0/0/0
+ObjectTemplate.addTemplate CIWS_Phalanx_Turret
+ObjectTemplate.setPosition 0/0/0
+ObjectTemplate.setRotation 0/0/0
+ObjectTemplate.addTemplate CIWS_Phalanx_Base
+ObjectTemplate.setPosition 0/0/0
+ObjectTemplate.setRotation -90/0/0
+rem ---------------------------------------------------
+
+rem ***
+rem ***
+rem *** CIWS_Camera ***
+ObjectTemplate.create Camera CIWS_Phalanx_Camera
+ObjectTemplate.setMinRotation 0/0/0
+ObjectTemplate.setMaxRotation 0/0/0
+ObjectTemplate.setPivotPosition 0/0/0
+ObjectTemplate.setMaxSpeed 0/0/0
+ObjectTemplate.setAcceleration 0/0/0
+ObjectTemplate.setContinousRotationSpeed 0/0/0
+ObjectTemplate.setInputToYaw c_PIMouseLookX
+ObjectTemplate.setInputToPitch c_PIMouseLookY
+ObjectTemplate.setInputToRoll c_PINone
+ObjectTemplate.setHasTarget 0
+
+
+rem *** CIWS_Entry ***
+ObjectTemplate.create EntryPoint CIWS_Phalanx_Entry
+ObjectTemplate.setEntryRadius 8.5
+
+
+rem *** CIWS_Phalanx_Mount ***
+ObjectTemplate.create RotationalBundle CIWS_Phalanx_Turret
+ObjectTemplate.setNetworkableInfo CIWS_Phalanx_TurretInfo
+rem ObjectTemplate.geometry CIWS_Mount1_m1
+ObjectTemplate.setMinRotation -90/0/0
+ObjectTemplate.setMaxRotation 90/0/0
+ObjectTemplate.setPivotPosition 0/0/0
+ObjectTemplate.setMaxSpeed 60/0/0
+ObjectTemplate.setAcceleration 1000/0/0
+ObjectTemplate.setInputToYaw c_PIMouseLookX
+rem -------------------------------------
+ObjectTemplate.addTemplate CIWS_Phalanx_Mount
+ObjectTemplate.setPosition 0/0/0
+ObjectTemplate.setRotation 0/0/0
+ObjectTemplate.addTemplate CIWS_Phalanx_Gun
+ObjectTemplate.setPosition 0/0/0
+ObjectTemplate.setRotation 0/-5/0
+rem -------------------------------------
+ObjectTemplate.setAttachToListener 1
+ObjectTemplate.loadSoundScript Sounds/CIWS_Tower.ssc
+
+
+rem *** CIWS_Phalanx_Gun ***
+ObjectTemplate.create RotationalBundle CIWS_Phalanx_Gun
+ObjectTemplate.setNetworkableInfo CIWS_Phalanx_GunInfo
+ObjectTemplate.setAttachToListener 1
+ObjectTemplate.loadSoundScript Sounds/CIWS_GunBase.ssc
+rem -------------------------------------
+ObjectTemplate.addTemplate lodCIWS_Cockpit
+ObjectTemplate.addTemplate CIWS_GunBarrel
+ObjectTemplate.setPosition 0/0/0.41
+ObjectTemplate.addTemplate CIWS_GunBox
+ObjectTemplate.setPosition 0/0/0
+ObjectTemplate.setRotation -180/0/0
+ObjectTemplate.addTemplate CIWS_Phalanx_Camera
+ObjectTemplate.setPosition 0/.5/.3
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/-29/0
+rem ObjectTemplate.setMaxRotation 0/80/0
+ObjectTemplate.setMaxRotation 0/19/0
+ObjectTemplate.setMaxSpeed 0/60/0
+ObjectTemplate.setAcceleration 0/1000/0
+ObjectTemplate.setInputToPitch c_PIMouseLookY
+
+
+rem *** CIWS_Barrel ***
+ObjectTemplate.create RotationalBundle CIWS_Phalanx_Barrel
+ObjectTemplate.setNetworkableInfo CIWS_Phalanx_TurretInfo
+ObjectTemplate.setAttachToListener 1
+ObjectTemplate.loadSoundScript Sounds/CIWS_Barrel.ssc
+ObjectTemplate.geometry CIWS_Barrel
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.setMaxSpeed 0/0/-10000
+ObjectTemplate.setAcceleration 0/0/-10000
+ObjectTemplate.setInputToRoll c_PIFire
+
+
+rem *** CIWS_GunBox ***
+ObjectTemplate.create SimpleObject CIWS_GunBox
+ObjectTemplate.geometry CIWS_Gun1_m1
+ObjectTemplate.setHasCollisionPhysics 1
+
+
+rem *** CIWS_Mount ***
+ObjectTemplate.create SimpleObject CIWS_Phalanx_Mount
+ObjectTemplate.geometry CIWS_Mount1_m1
+ObjectTemplate.setHasCollisionPhysics 1
+
+
+rem *** CIWS_Base ***
+ObjectTemplate.create SimpleObject CIWS_Phalanx_Base
+ObjectTemplate.geometry CIWS_Base1_m1
+ObjectTemplate.setHasCollisionPhysics 1
+
+
+rem *** CIWS_Seat ***
+ObjectTemplate.create SeatObject CIWS_Seat
+ObjectTemplate.seatFlags c_SeatShowHalfBodySoldier
+ObjectTemplate.seatFlags c_SeatIsOutside
+
+
+rem *** lodCIWS_Cockpit ***
+ObjectTemplate.create LodObject lodCIWS_Cockpit
+rem -------------------------------------
+ObjectTemplate.addTemplate CIWS_CockpitExternal
+rem ObjectTemplate.setPosition 0/0/0
+ObjectTemplate.addTemplate CIWS_CockpitExternal
+rem ObjectTemplate.setPosition 0/0/0
+rem -------------------------------------
+ObjectTemplate.lodSelector CIWS_cockpitSelector
+
+
+rem *** CIWS_CockpitExternal ***
+ObjectTemplate.create SimpleObject CIWS_CockpitExternal
+ObjectTemplate.geometry CIWS_Cannon_m1
+ObjectTemplate.hasCollisionPhysics 1
+LodSelectorTemplate.create DistCompareSelector CIWS_cockpitSelector
+LodSelectorTemplate.addLodComparison 0.5

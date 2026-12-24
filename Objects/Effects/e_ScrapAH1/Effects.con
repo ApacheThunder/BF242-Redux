@@ -1,0 +1,98 @@
+
+rem *** e_ScrapAH1***
+ObjectTemplate.create EffectBundle e_ScrapAH1
+ObjectTemplate.saveInSeparateFile 1
+rem -------------------------------------
+ObjectTemplate.addTemplate Em_ScrapAH1_1
+ObjectTemplate.addTemplate Em_ScrapAH1_2
+ObjectTemplate.addTemplate Em_ScrapAH1_3
+ObjectTemplate.addTemplate Em_ScrapAH1_4
+ObjectTemplate.addTemplate Em_ScrapAH1_5
+ObjectTemplate.addTemplate Em_ScrapAH1_7
+ObjectTemplate.timeToLive CRD_NONE/1.8/0/0
+rem -------------------------------------
+
+rem *** Em_ScrapAH1_1 ***
+ObjectTemplate.create Emitter Em_ScrapAH1_1
+ObjectTemplate.template AH1_Toss1
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 375
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+ObjectTemplate.intensity CRD_NONE/1/0/0
+ObjectTemplate.relativePositionInDof CRD_NONE/0.1/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/10/0/1
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/20/15/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/10/0/1
+ObjectTemplate.startRotation CRD_UNIFORM/1/100/0
+
+rem *** Em_ScrapAH1_2 ***
+ObjectTemplate.create Emitter Em_ScrapAH1_2
+ObjectTemplate.template AH1_Toss2
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 375
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+ObjectTemplate.intensity CRD_NONE/1/0/0
+ObjectTemplate.relativePositionInDof CRD_NONE/0.1/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/10/0/1
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/20/15/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/10/0/1
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+
+rem *** Em_ScrapAH1_3 ***
+ObjectTemplate.create Emitter Em_ScrapAH1_3
+ObjectTemplate.template AH1_Toss3
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 375
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+ObjectTemplate.intensity CRD_NONE/1/0/0
+ObjectTemplate.relativePositionInDof CRD_NONE/0.1/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/10/0/1
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/20/15/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/10/0/1
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+
+rem *** Em_ScrapAH1_4 ***
+ObjectTemplate.create Emitter Em_ScrapAH1_4
+ObjectTemplate.template AH1_Toss4
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 375
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+ObjectTemplate.intensity CRD_NONE/1/0/0
+ObjectTemplate.relativePositionInDof CRD_NONE/0.1/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/10/0/1
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/20/15/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/10/0/1
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+
+rem *** Em_ScrapAH1_5 ***
+ObjectTemplate.create Emitter Em_ScrapAH1_5
+ObjectTemplate.template AH1_Toss5
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 375
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+ObjectTemplate.intensity CRD_NONE/1/0/0
+ObjectTemplate.relativePositionInDof CRD_NONE/0.1/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/10/0/1
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/20/15/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/10/0/1
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+
+
+rem *** Em_ScrapAH1_7 ***
+ObjectTemplate.create Emitter Em_ScrapAH1_7
+ObjectTemplate.template AH1_Toss7
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 375
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+ObjectTemplate.intensity CRD_NONE/1/0/0
+ObjectTemplate.relativePositionInDof CRD_NONE/0.1/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/10/0/1
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/20/15/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/10/0/1
+ObjectTemplate.startRotation CRD_NONE/1/0/0

@@ -1,0 +1,66 @@
+rem *** Plugins ***
+aiTemplatePlugIn.create Unit Mi8RocketTUnit
+aiTemplatePlugIn.equipmentType 18
+aiTemplatePlugIn.setStrategicStrength 0 7
+aiTemplatePlugIn.setStrategicStrength 1 5
+aiTemplatePlugIn.setSelectKey PIMenuSelect1
+
+aiTemplatePlugIn.create Cover Mi8RocketTCover
+aiTemplatePlugIn.coverValue 2.0
+
+aiTemplatePlugIn.create Physical Mi8RocketTPhysical
+aiTemplatePlugIn.setStrType Submarine
+
+
+aiTemplatePlugIn.create ControlInfo3d Mi8RocketTCtrl
+aiTemplatePlugIn.driveTurnControl     PIYaw
+aiTemplatePlugIn.driveThrottleControl PIThrottle
+aiTemplatePlugIn.aimHorizontalControl PIYaw
+aiTemplatePlugIn.aimVerticalControl   PIPitch
+aiTemplatePlugIn.driveRollControl     PIRoll
+aiTemplatePlugIn.drivePitchControl    PIPitch
+aiTemplatePlugIn.aimRollControl       PIRoll
+aiTemplatePlugIn.aimThrottleControl  PIThrottle
+aiTemplatePlugIn.throttleSensitivity -0.3
+aiTemplatePlugIn.pitchSensitivity     0.17
+aiTemplatePlugIn.rollSensitivity      0.323
+aiTemplatePlugIn.yawSensitivity       0.224
+aiTemplatePlugIn.throttleLookAhead    0.9
+aiTemplatePlugIn.pitchLookAhead       0.6
+aiTemplatePlugIn.rollLookAhead        0.2
+aiTemplatePlugIn.yawLookAhead         0.4
+aiTemplatePlugIn.throttleScale        4.5
+rem *** Angle in radians ***
+aiTemplatePlugIn.pitchScale           0.0114
+aiTemplatePlugIn.rollScale            0.0014
+aiTemplatePlugIn.yawScale             0.0020
+aiTemplatePlugIn.maxRollAngle         0.0001
+aiTemplatePlugIn.maxClimbAngle        0.0001
+
+aiTemplatePlugIn.create Mobile Mi8RocketTMobile
+aiTemplatePlugIn.vehicleNumber 1
+aiTemplatePlugIn.maxSpeed 50.0
+aiTemplatePlugIn.turnRadius 35.0
+aiTemplatePlugIn.avoidCollisionLookAhead 250.0
+
+aiTemplatePlugIn.create Armament Mi8RocketTArms
+aiTemplatePlugIn.setIsAntiAircraft 1
+
+rem *** AITemplate ***
+aiTemplate.create Mi8RocketT
+aiTemplate.addType ITUnit
+aiTemplate.addType ITMobile
+aiTemplate.addType ITAir
+rem aiTemplate.addType ITCover
+aiTemplate.degeneration 5
+aiTemplate.allowedTimeDiff 0.5
+aiTemplate.basicTemp 15
+aiTemplate.commonKnowledge 0
+aiTemplate.addPlugIn Mi8RocketTUnit
+aiTemplate.addPlugIn Mi8RocketTCover
+aiTemplate.addPlugIn Mi8RocketTPhysical
+aiTemplate.addPlugIn Mi8RocketTCtrl
+aiTemplate.addPlugIn Mi8RocketTMobile
+aiTemplate.addPlugIn Mi8RocketTArms
+
+

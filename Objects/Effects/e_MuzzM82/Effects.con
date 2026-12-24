@@ -1,0 +1,131 @@
+
+
+rem *** e_MuzzGun ***
+ObjectTemplate.create EffectBundle e_MuzzM82
+ObjectTemplate.saveInSeparateFile 1
+rem -------------------------------------
+ObjectTemplate.addTemplate em_MuzzGunm
+ObjectTemplate.addTemplate em_1P_MuzzGunm
+rem ObjectTemplate.addTemplate em_MuzzGun_glowm
+ObjectTemplate.addTemplate em_MuzzSG44_glow2m
+ObjectTemplate.addTemplate Em_MuzzSmoke_smokem
+ObjectTemplate.setRotation -90.999/0/0
+ObjectTemplate.addTemplate Em_MuzzSmoke_smokem
+ObjectTemplate.setRotation 90.999/0/0
+ObjectTemplate.timeToLive CRD_NONE/-1/0/0
+rem -------------------------------------
+
+
+rem *** em_MuzzGunm ***
+ObjectTemplate.create Emitter em_MuzzGunm
+ObjectTemplate.template fx_MuzzGun2m
+ObjectTemplate.lodDistance 400
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_NONE/10/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/0/0/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/0/0/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/0/0/0
+ObjectTemplate.startRotation CRD_UNIFORM/0/180/1
+ObjectTemplate.noPhysics 1
+ObjectTemplate.addChild 1
+ObjectTemplate.showInThirdPerson 1
+
+
+rem *** fx_MuzzGun2m ***
+ObjectTemplate.create Particle fx_MuzzGun2m
+ObjectTemplate.geometry muzzGun_m1
+ObjectTemplate.timeToLive CRD_NONE/0.07/0/0
+ObjectTemplate.gravityModifier CRD_NONE/0/0/0
+
+
+rem *** em_1P_MuzzGunm ***
+ObjectTemplate.create Emitter em_1P_MuzzGunm
+ObjectTemplate.template FX_1P_MuzzGunm
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_NONE/10/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/0/0/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/0/0/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/0/0/0
+ObjectTemplate.startRotation CRD_UNIFORM/0/180/1
+ObjectTemplate.noPhysics 1
+ObjectTemplate.addChild 1
+ObjectTemplate.showInFirstPerson 1
+
+
+rem *** fx_1p_MuzzGunm ***
+ObjectTemplate.create Particle fx_1p_MuzzGunm
+ObjectTemplate.geometry e_muzzGun_m1
+ObjectTemplate.timeToLive CRD_NONE/0.07/0/0
+ObjectTemplate.size CRD_NONE/0.2/0/0
+ObjectTemplate.gravityModifier CRD_NONE/0/0/0
+ObjectTemplate.sizeModifier 1/1/1
+
+
+rem *** em_MuzzGun_glowm ***
+ObjectTemplate.create Emitter em_MuzzGun_glowm
+ObjectTemplate.template fx_MuzzGun_glowm
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.relativePositionInDof CRD_NONE/0.03/0/0
+ObjectTemplate.relativePositionInUp CRD_NONE/0.05/0/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+ObjectTemplate.showInThirdPerson 1
+
+
+rem *** fx_MuzzGun_glowm ***
+ObjectTemplate.create SpriteParticle fx_MuzzGun_glowm
+ObjectTemplate.timeToLive CRD_NONE/0.07/0.07/0
+ObjectTemplate.size CRD_NONE/0.12/0/0
+ObjectTemplate.gravityModifier CRD_NONE/0/0/0
+ObjectTemplate.texture e_fire4
+ObjectTemplate.initRotation CRD_NONE/1/0/0
+ObjectTemplate.destBlendMode BMOne
+ObjectTemplate.colorRGBAOverTime 0/255/255/128/255|77/255/157/29/172|100/255/128/0/65
+
+rem *** Em_MuzzSmoke_smokem ***
+ObjectTemplate.create Emitter Em_MuzzSmoke_smokem
+ObjectTemplate.template FX_MuzzSmoke_smokem
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.timeToLive CRD_NONE/0.2/0/0
+ObjectTemplate.intensity CRD_NONE/7/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/0/0/0
+ObjectTemplate.positionalSpeedInUp CRD_NONE/0.5/0/0
+rem *** FX_MuzzSmoke_smokem ***
+ObjectTemplate.create SpriteParticle FX_MuzzSmoke_smokem
+ObjectTemplate.timeToLive CRD_UNIFORM/0.3/1/0
+ObjectTemplate.gravityModifier CRD_NONE/0/0/0
+ObjectTemplate.sizeOverTime 0/0.2|50/0.4|100/1
+rem ObjectTemplate.Drag CRD_NONE/1/0/0
+ObjectTemplate.texture e_difus1
+ObjectTemplate.initRotation CRD_NONE/1/0/0
+ObjectTemplate.XYSizeRatio CRD_NORMAL/1/0.5/0
+ObjectTemplate.destBlendMode BMInvSourceAlpha
+rem ObjectTemplate.rotationSpeed CRD_UNIFORM/15/75/1
+rem ObjectTemplate.rotationSpeedOverTime 0/0.100009|100/1
+ObjectTemplate.colorRGBAOverTime 0/155/155/155/30|87/150/150/150/30|100/150/150/150/0
+
+
+rem *** em_MuzzSG44_glow2m ***
+ObjectTemplate.create Emitter em_MuzzSG44_glow2m
+ObjectTemplate.template fx_MuzzSG44_glow2m
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.relativePositionInDof CRD_NONE/0.1/0/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+ObjectTemplate.showInThirdPerson 1
+
+
+rem *** fx_MuzzSG44_glow 2m***
+ObjectTemplate.create SpriteParticle fx_MuzzSG44_glow2m
+ObjectTemplate.timeToLive CRD_NONE/0.008/0.01/0
+rem ObjectTemplate.size CRD_NONE/0.35/0/0
+ObjectTemplate.size CRD_Uniform/4/6/0
+ObjectTemplate.gravityModifier CRD_NONE/0/0/0
+ObjectTemplate.texture e_fire4
+ObjectTemplate.initRotation CRD_NONE/1/0/0
+ObjectTemplate.XYSizeRatio CRD_UNIFORM/1/1.5/0
+ObjectTemplate.destBlendMode BMOne
+ObjectTemplate.colorRGBAOverTime 0/255/255/128/35|77/255/157/29/22|100/255/128/0/0

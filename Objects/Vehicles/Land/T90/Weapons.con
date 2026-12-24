@@ -1,0 +1,47 @@
+rem *** t90GunBarrel ***
+ObjectTemplate.create FireArms DCX_T90GunBarrel
+ObjectTemplate.setNetworkableInfo TankFireArmInfo
+ObjectTemplate.loadSoundScript Sounds/T90Cannon.ssc
+ObjectTemplate.geometry DCX_T90_BARREL
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.aiTemplate DCX_T90MainGun
+rem -------------------------------------
+ObjectTemplate.addTemplate e_MuzztankGun1
+ObjectTemplate.setPosition 0/0/3.6
+ObjectTemplate.setRotation -179.999/0/0
+rem -------------------------------------
+ObjectTemplate.projectileTemplate 120mmSABOT
+ObjectTemplate.projectilePosition -0.78/0/4.0
+ObjectTemplate.magSize 45
+ObjectTemplate.numOfMag 1
+ObjectTemplate.velocity 290
+ObjectTemplate.autoReload 1
+ObjectTemplate.reloadtime 0.1
+ObjectTemplate.roundOfFire 0.3
+ObjectTemplate.fireingForce 55
+ObjectTemplate.recoilSpeed 10
+ObjectTemplate.recoilSize 15
+
+
+
+rem *** T90Projectile ***
+ObjectTemplate.create Projectile 120mmSabot
+ObjectTemplate.createNotInGrid 1
+ObjectTemplate.loadSoundScript ../../Common/Sounds/Projectile.ssc
+ObjectTemplate.geometry tracklight_M1
+ObjectTemplate.tracerScaler 180.0
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.timeToLive CRD_NONE/10/0/0
+ObjectTemplate.damageType 1
+ObjectTemplate.gravityModifier 0.78
+ObjectTemplate.radius 12.5
+ObjectTemplate.material 604
+ObjectTemplate.material2 602
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.ForceOnExplosion 20
+ObjectTemplate.addTemplate e_sabotflare
+

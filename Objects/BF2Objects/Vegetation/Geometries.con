@@ -1,0 +1,145 @@
+GeometryTemplate.create StandardMesh nc_birch01_bf2
+GeometryTemplate.file BF2/StaticObjects/nc_birch01_bf2
+
+GeometryTemplate.create StandardMesh nc_birch02_bf2
+GeometryTemplate.file BF2/StaticObjects/nc_birch02_bf2
+
+GeometryTemplate.create StandardMesh nc_birch_cluster01_bf2
+GeometryTemplate.file BF2/StaticObjects/nc_birch_cluster01_bf2
+
+GeometryTemplate.create StandardMesh nc_birch_cluster02_bf2
+GeometryTemplate.file BF2/StaticObjects/nc_birch_cluster02_bf2
+
+GeometryTemplate.create StandardMesh nc_fern01_bf2
+GeometryTemplate.file BF2/StaticObjects/nc_fern01_bf2
+
+GeometryTemplate.create StandardMesh nc_oak01_bf2
+GeometryTemplate.file BF2/StaticObjects/nc_oak01_bf2
+
+GeometryTemplate.create StandardMesh nc_oak02_bf2
+GeometryTemplate.file BF2/StaticObjects/nc_oak02_bf2
+
+GeometryTemplate.create StandardMesh nc_pinebig02_bf2
+GeometryTemplate.file BF2/StaticObjects/nc_pinebig02_bf2
+
+GeometryTemplate.create StandardMesh nc_pinebig03_bf2
+GeometryTemplate.file BF2/StaticObjects/nc_pinebig03_bf2
+
+GeometryTemplate.create StandardMesh nc_pine_cluster01_bf2
+GeometryTemplate.file BF2/StaticObjects/nc_pine_cluster01_bf2
+
+GeometryTemplate.create StandardMesh nc_weeping02_bf2
+GeometryTemplate.file BF2/StaticObjects/nc_weeping02_bf2
+
+GeometryTemplate.create Standardmesh nc_medbush01_bf2
+GeometryTemplate.file BF2/StaticObjects/nc_medbush01_bf2
+
+GeometryTemplate.create Standardmesh nc_pinebig01_bf2
+GeometryTemplate.file BF2/StaticObjects/nc_pinebig01_bf2
+
+GeometryTemplate.create Standardmesh nc_pinebig04_bf2
+GeometryTemplate.file BF2/StaticObjects/nc_pinebig04_bf2
+
+GeometryTemplate.create Standardmesh nc_pine_cluster02_bf2
+GeometryTemplate.file BF2/StaticObjects/nc_pine_cluster02_bf2
+
+GeometryTemplate.create Standardmesh nc_slybush01_bf2
+GeometryTemplate.file BF2/StaticObjects/nc_slybush01_bf2
+
+
+GeometryTemplate.create StandardMesh xp2_bush_01_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_bush_01_bf2
+
+GeometryTemplate.create StandardMesh xp2_bush_02_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_bush_02_bf2
+
+GeometryTemplate.create StandardMesh xp2_oaktree_01_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_oaktree_01_bf2
+
+GeometryTemplate.create StandardMesh xp2_oaktree_02_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_oaktree_02_bf2
+
+GeometryTemplate.create StandardMesh xp2_oaktree_03_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_oaktree_03_bf2
+
+GeometryTemplate.create StandardMesh xp2_pinetreecluster_01_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_pinetreecluster_01_bf2
+
+GeometryTemplate.create StandardMesh xp2_sprucetree_cluster01_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_sprucetree_cluster01_bf2
+
+GeometryTemplate.create StandardMesh xp2_appletreecluster01_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_appletreecluster01_bf2
+
+GeometryTemplate.create StandardMesh xp2_appletree_01_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_appletree_01_bf2
+
+GeometryTemplate.create StandardMesh xp2_appletree_02_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_appletree_02_bf2
+
+GeometryTemplate.create StandardMesh xp2_harvestclutster01_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_harvestclutster01_bf2
+
+GeometryTemplate.create StandardMesh xp2_sprucetree_02_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_sprucetree_02_bf2
+
+
+GeometryTemplate.create StandardMesh me_deadlog01_bf2
+GeometryTemplate.file BF2/StaticObjects/me_deadlog01_bf2
+
+GeometryTemplate.create StandardMesh me_deadtree02_bf2
+GeometryTemplate.file BF2/StaticObjects/me_deadtree02_bf2
+
+GeometryTemplate.create StandardMesh me_flowerpot01_bf2
+GeometryTemplate.file BF2/StaticObjects/me_flowerpot01_bf2
+
+GeometryTemplate.create StandardMesh me_highleafbush01_bf2
+GeometryTemplate.file BF2/StaticObjects/me_highleafbush01_bf2
+
+GeometryTemplate.create StandardMesh me_olive03_bf2
+GeometryTemplate.file BF2/StaticObjects/me_olive03_bf2
+
+GeometryTemplate.create StandardMesh me_olive04_bf2
+GeometryTemplate.file BF2/StaticObjects/me_olive04_bf2
+
+GeometryTemplate.create StandardMesh me_olive05_bf2
+GeometryTemplate.file BF2/StaticObjects/me_olive05_bf2
+
+GeometryTemplate.create StandardMesh me_olivebig01_bf2
+GeometryTemplate.file BF2/StaticObjects/me_olivebig01_bf2
+
+GeometryTemplate.create StandardMesh me_olivebig02_bf2
+GeometryTemplate.file BF2/StaticObjects/me_olivebig02_bf2
+
+GeometryTemplate.create StandardMesh me_palmtree01_bf2
+GeometryTemplate.file BF2/StaticObjects/me_palmtree01_bf2
+
+GeometryTemplate.create StandardMesh me_palmtree02_bf2
+GeometryTemplate.file BF2/StaticObjects/me_palmtree02_bf2
+
+GeometryTemplate.create StandardMesh me_palmtree03_bf2
+GeometryTemplate.file BF2/StaticObjects/me_palmtree03_bf2
+
+GeometryTemplate.create StandardMesh me_palm_cluster01_bf2
+GeometryTemplate.file BF2/StaticObjects/me_palm_cluster01_bf2
+
+GeometryTemplate.create StandardMesh me_pinebush01_bf2
+GeometryTemplate.file BF2/StaticObjects/me_pinebush01_bf2
+
+GeometryTemplate.create StandardMesh me_shortpalm01_bf2
+GeometryTemplate.file BF2/StaticObjects/me_shortpalm01_bf2
+
+GeometryTemplate.create StandardMesh me_tropicalplant01_bf2
+GeometryTemplate.file BF2/StaticObjects/me_tropicalplant01_bf2
+
+GeometryTemplate.create StandardMesh me_tropicalplant02_bf2
+GeometryTemplate.file BF2/StaticObjects/me_tropicalplant02_bf2
+
+GeometryTemplate.create StandardMesh me_tropicalplant03_bf2
+GeometryTemplate.file BF2/StaticObjects/me_tropicalplant03_bf2
+
+GeometryTemplate.create StandardMesh me_vines01_bf2
+GeometryTemplate.file BF2/StaticObjects/me_vines01_bf2
+
+GeometryTemplate.create StandardMesh me_wildbush01_bf2
+GeometryTemplate.file BF2/StaticObjects/me_wildbush01_bf2

@@ -1,0 +1,64 @@
+ObjectTemplate.create HandFireArms Ammokit
+ObjectTemplate.networkableInfo HandFireArmsInfo
+ObjectTemplate.loadSoundScript Sounds/Ammokit.ssc
+ObjectTemplate.itemIndex 5
+ObjectTemplate.projectileTemplate AlliesAmmobagProjectile
+ObjectTemplate.projectilePosition 0/.2/1
+ObjectTemplate.projectileVisible 0
+ObjectTemplate.numOfMag 3
+ObjectTemplate.magSize 1
+ObjectTemplate.magType 0
+ObjectTemplate.fireOnce 1
+ObjectTemplate.GUIIndex 14
+ObjectTemplate.setHudAmmoType ATAmmoBar
+ObjectTemplate.setAmmoIcon "Ammo/Icon_ammokit_64x32.tga"
+rem ** BF242 Ammo HUD
+ObjectTemplate.setAmmoBar "Ingame/Bars/empty.tga"
+ObjectTemplate.setAmmoBarFill "Ingame/Bars/oneShotAmmoBar.tga"
+ObjectTemplate.setAmmoBarSize 78
+ObjectTemplate.setAmmoBarPosX 24
+ObjectTemplate.setAmmoBarPosY 9
+ObjectTemplate.setAmmoBarTextPosX 110
+ObjectTemplate.setAmmoBarTextPosY -8
+rem **
+ObjectTemplate.setCrossHairType CHTIcon
+ObjectTemplate.setHasMag 1
+ObjectTemplate.velocity 5
+ObjectTemplate.fireInCameraDof 1
+ObjectTemplate.hideDuringFireTime 0.2
+ObjectTemplate.fireDelay 0.4
+ObjectTemplate.cantSelectWhenNoAmmo 1
+ObjectTemplate.changeWeaponWhenNoAmmo 1
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.hasArmor 1
+ObjectTemplate.material 70
+ObjectTemplate.hitpoints 100
+ObjectTemplate.maxhitpoints 100
+ObjectTemplate.AmmoType 16
+rem ObjectTemplate.aitemplate AmmokitAI
+ObjectTemplate.soldierCameraPosition 0/-0.05/0.3
+ObjectTemplate.reloadtime 1
+ObjectTemplate.roundOfFire 10
+ObjectTemplate.autoReload 1
+ObjectTemplate.createSkeleton animations/Ammokit.ske
+ObjectTemplate.useSkeletonPartAsMain base
+ObjectTemplate.addTemplate AmmoPackLod
+
+rem *** Objects ***
+ObjectTemplate.create SimpleObject AmmoPackSimple
+ObjectTemplate.geometry Shad_Ammokit_m1
+ObjectTemplate.hasDynamicShadow 1
+
+ObjectTemplate.create AnimatedBundle AmmoPackComplex
+ObjectTemplate.geometry Ammokit_m1
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.createSkeleton animations/Ammokit.ske
+
+ObjectTemplate.create LodObject AmmoPackLod
+ObjectTemplate.lodselector HandWeaponLodSelector
+ObjectTemplate.addTemplate AmmoPackComplex
+ObjectTemplate.addTemplate AmmoPackSimple
+ObjectTemplate.addTemplate AlliesAmmobag_SupplyDepot
+
+ObjectTemplate.create SimpleObject Ammobag_Bullets
+ObjectTemplate.geometry Ammobag_bullets_m1

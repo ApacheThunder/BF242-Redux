@@ -1,0 +1,132 @@
+rem ******************************************
+rem - BF242
+rem - AK47 GP25
+rem - Based on DC AK47 GP30
+rem ******************************************
+rem updated to use new m203 material 707 and 708
+rem added AutoRedload = false, increased reload time, - FD 8/6/2003
+rem reduced radius of blast -FD
+rem reduced Mag to 1 - FD 8/10/2003
+rem added, can't select when no ammo
+rem reduced blast force - Tan Oct 17 2003
+rem increased magcount to 3 - Tan Oct 17 2003
+
+ObjectTemplate.create HandFireArms AK47GP25
+ObjectTemplate.itemIndex 4
+ObjectTemplate.networkableInfo HandFireArmsInfo
+ObjectTemplate.projectileTemplate AK47GP25Projectile
+ObjectTemplate.projectilePosition 0/0/0
+ObjectTemplate.magSize 1
+ObjectTemplate.numOfMag 6
+ObjectTemplate.magType 0
+ObjectTemplate.reloadtime 3.2
+ObjectTemplate.roundOfFire 1
+ObjectTemplate.fireOnce 1
+ObjectTemplate.altFireOnce 1
+objectTemplate.aiTemplate AK47GP25AI
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.soldierZoomFov 0.6 
+ObjectTemplate.addRootSpeed 0
+ObjectTemplate.ammoType 1
+
+ObjectTemplate.firedelay .15
+ObjectTemplate.autoReload 1
+ObjectTemplate.changeWeaponWhenNoAmmo 1
+ObjectTemplate.cantSelectWhenNoAmmo 1
+ObjectTemplate.GUIIndex 13
+ObjectTemplate.setHudAmmoType ATAmmoBar
+ObjectTemplate.setAmmoIcon "Ammo/Icon_m203.tga"
+rem ** BF242 Ammo HUD
+ObjectTemplate.setAmmoBar "Ingame/Bars/empty.tga"
+ObjectTemplate.setAmmoBarFill "Ingame/Bars/oneShotAmmoBar.tga"
+ObjectTemplate.setAmmoBarSize 78
+ObjectTemplate.setAmmoBarPosX 24
+ObjectTemplate.setAmmoBarPosY 9
+ObjectTemplate.setAmmoBarTextPosX 110
+ObjectTemplate.setAmmoBarTextPosY -8
+rem **
+ObjectTemplate.setCrossHairType CHTCrossHair
+
+
+rem *** added Gp30 ironsight ***
+ObjectTemplate.useScope 1
+ObjectTemplate.setScopeIcon "Crosshairs/gp30_sight.tga"
+ObjectTemplate.setSightIcon "scope_blank.tga"
+ObjectTemplate.setSniperSight 0
+ObjectTemplate.zoomFov 0.75
+ObjectTemplate.soldierZoomPosition -0.04/-0.01/0
+ObjectTemplate.soldierCameraPosition -0.02/-0.04/0.03
+
+Rem *** Deviation Begin *****
+
+ObjectTemplate.velocity 80
+
+ObjectTemplate.setRecoilForceUp CRD_UNIFORM/0.25/0.35/0
+ObjectTemplate.setRecoilForceLeftRight CRD_UNIFORM/-0.2/0.2/0
+ObjectTemplate.setHasRecoilForce 0
+ObjectTemplate.setGoBackOnRecoil 0
+ObjectTemplate.setFireDev 3 0 0.1
+ObjectTemplate.setDevMod 1.4 0.65 0.5
+ObjectTemplate.setTurnDev 1.1 0.125 0.12 0.15
+ObjectTemplate.setSpeedDev 1.1 0.2 0.12 0.15
+ObjectTemplate.setMiscDev 3 3 0.15
+ObjectTemplate.setMinDev 0.3
+
+Rem *** Deviation  End *****
+
+ObjectTemplate.fireInCameraDof 1
+ObjectTemplate.loadSoundScript Sounds/AK47GP25.ssc
+
+ObjectTemplate.createSkeleton animations/AK47GP25.ske
+ObjectTemplate.useSkeletonPartAsMain Base
+
+rem *** LodObject must be located as first child to work on handweapons.
+ObjectTemplate.addTemplate AK47GP25Lod
+
+ObjectTemplate.addTemplate e_rocketFumeBack
+ObjectTemplate.setInputId -1
+ObjectTemplate.startoneffects 0
+ObjectTemplate.setPosition 0/0.0742/0.1
+ObjectTemplate.setRotation -179.00/0/0
+
+ObjectTemplate.create SimpleObject AK47GP25Simple
+ObjectTemplate.geometry AK47GP25Simple
+
+ObjectTemplate.create SimpleObject AK47GP25Magasin
+ObjectTemplate.geometry AK47GP25Magasin
+
+ObjectTemplate.create SimpleObject AK47GP25trigger
+ObjectTemplate.geometry AK47GP25trigger
+
+ObjectTemplate.create AnimatedBundle AK47GP25Complex
+ObjectTemplate.createSkeleton animations/AK47GP25.ske
+ObjectTemplate.geometry AK47GP25
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.addTemplate AK47trigger
+ObjectTemplate.bindToSkeletonPart Trigger
+ObjectTemplate.addTemplate AK47Magasin
+ObjectTemplate.bindToSkeletonPart mag
+
+ObjectTemplate.create LodObject AK47GP25Lod
+ObjectTemplate.lodselector HandWeaponLodSelector
+ObjectTemplate.addTemplate AK47GP25Complex
+ObjectTemplate.addTemplate AK47GP25Simple
+
+rem *** AK47GP25Projectile ***
+ObjectTemplate.create Projectile AK47GP25Projectile
+ObjectTemplate.createNotInGrid 1
+ObjectTemplate.geometry projectile_m1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.timeToLive CRD_NONE/15/0/0
+ObjectTemplate.gravityModifier 0.7
+ObjectTemplate.damageType 1
+ObjectTemplate.material 708
+ObjectTemplate.material2 707
+ObjectTemplate.ForceOnExplosion 18
+ObjectTemplate.Radius 14
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.addTemplate e_SmallShootTrail
+ObjectTemplate.loadSoundScript ../Vehicles/air/common/Sounds/Bomb.ssc
+

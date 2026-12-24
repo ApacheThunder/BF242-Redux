@@ -1,0 +1,325 @@
+newPatch
+##############
+### impact ###
+##############
+
+load @ROOT/Sound/@RTD/Weapon/hedp/default1.wav
+minDistance 10
+randomStartPitch 0.05 / 0.05
+priority 7
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 30
+	param 125
+	param 1
+	param -1
+endEffect
+
+load @ROOT/Sound/@RTD/Weapon/hedp/default2.wav
+minDistance 10
+randomStartPitch 0.05 / 0.05
+priority 7
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 30
+	param 125
+	param 1
+	param -1
+endEffect
+
+load @ROOT/Sound/@RTD/Weapon/hedp/default3.wav
+minDistance 10
+randomStartPitch 0.05 / 0.05
+priority 7
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 30
+	param 125
+	param 1
+	param -1
+endEffect
+
+load @ROOT/Sound/@RTD/Weapon/hedp/default4.wav
+minDistance 10
+randomStartPitch 0.05 / 0.05
+priority 7
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 30
+	param 125
+	param 1
+	param -1
+endEffect
+
+randomPlay 1
+
+#############
+###debrie ###
+#############
+#include ../../Common/Sounds/debrie.ssc
+
+################################################################################################
+### Distance 100 ###
+####################
+newPatch
+
+load @ROOT/Sound/@RTD/explmed.wav
+minDistance 50
+randomStartPitch 0.05 / 0.05
+priority 2
+*** Start Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 50
+	param 125
+	param 0
+	param 1
+endEffect
+
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 150
+	param 150
+	param 1
+	param -1
+endEffect
+
+*** Offset Pitch ***
+beginEffect
+	controlDestination Pitch
+	controlSource Default
+	envelope Linear
+	param 0.9
+	param 0
+endEffect
+
+*** Time Delay ***
+beginEffect
+	controlDestination Volume
+	controlSource Time
+	envelope Ramp
+	param 0.3
+	param 0.3
+	param 0
+	param 1
+endEffect
+
+trigger Volume
+
+
+####################
+### Distance 150 ###
+####################
+
+load @ROOT/Sound/@RTD/expldst.wav
+minDistance 100
+randomStartPitch 0.05 / 0.05
+priority -1
+*** Start Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 150
+	param 150
+	param 0
+	param 1
+endEffect
+
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 300
+	param 300
+	param 1
+	param -1
+endEffect
+
+*** Offset Pitch ***
+beginEffect
+	controlDestination Pitch
+	controlSource Default
+	envelope Linear
+	param 0.9
+	param 0
+endEffect
+
+*** Time Delay ***
+beginEffect
+	controlDestination Volume
+	controlSource Time
+	envelope Ramp
+	param 0.55
+	param 0.55
+	param 0
+	param 1
+endEffect
+
+trigger Volume
+
+####################
+### Distance 300 ###
+####################
+
+load @ROOT/Sound/@RTD/explfar.wav
+minDistance 150
+randomStartPitch 0.05 / 0.05
+priority -1
+*** Start Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 300
+	param 300
+	param 0
+	param 1
+endEffect
+
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 300
+	param 400
+	param 1
+	param -1
+endEffect
+
+*** Offset Pitch ***
+beginEffect
+	controlDestination Pitch
+	controlSource Default
+	envelope Linear
+	param 0.9
+	param 0
+endEffect
+
+*** Time Delay ***
+beginEffect
+	controlDestination Volume
+	controlSource Time
+	envelope Ramp
+	param 0.75
+	param 0.75
+	param 0
+	param 1
+endEffect
+
+trigger Volume
+
+
+#####################################################################################################
+### Reverb ###
+##############
+
+##################
+### Reverb 100 ###
+##################
+load @ROOT/Sound/@RTD/explrevdist2.wav
+minDistance 70
+randomStartPitch 0.05 / 0.05
+priority -1
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 200
+	param 200
+	param 1
+	param -1
+endEffect
+
+*** Offset Pitch ***
+beginEffect
+	controlDestination Pitch
+	controlSource Default
+	envelope Linear
+	param 0.9
+	param 0
+endEffect
+
+*** Time Delay ***
+beginEffect
+	controlDestination Volume
+	controlSource Time
+	envelope Ramp
+	param 0.7
+	param 0.7
+	param 0
+	param 1
+endEffect
+
+trigger Volume
+
+##################
+### Reverb 200 ###
+##################
+load @ROOT/Sound/@RTD/explrevdist3.wav
+minDistance 80
+randomStartPitch 0.05 / 0.05
+priority -1
+*** Start Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 200
+	param 200
+	param 0
+	param 1
+endEffect
+
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 200
+	param 400
+	param 1
+	param -1
+endEffect
+
+*** Offset Pitch ***
+beginEffect
+	controlDestination Pitch
+	controlSource Default
+	envelope Linear
+	param 0.9
+	param 0
+endEffect
+
+*** Time Delay ***
+beginEffect
+	controlDestination Volume
+	controlSource Time
+	envelope Ramp
+	param 0.9
+	param 0.9
+	param 0
+	param 1
+endEffect
+
+trigger Volume

@@ -1,0 +1,45 @@
+ObjectTemplate.create Bundle glow3
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.cullRadiusScale 5
+rem ----------------------------------
+ObjectTemplate.addTemplate NULL
+ObjectTemplate.setPosition 0/-256/0
+ObjectTemplate.addTemplate NULL
+ObjectTemplate.setPosition 0/256/0
+ObjectTemplate.addTemplate NULL
+ObjectTemplate.setPosition -256/0/-256
+ObjectTemplate.addTemplate NULL
+ObjectTemplate.setPosition 256/0/256
+rem -----------------------------------
+ObjectTemplate.addTemplate e_glow3
+
+
+ObjectTemplate.create EffectBundle e_glow3
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.cullRadiusScale 5
+rem ------------------------------------
+ObjectTemplate.addTemplate Em_glow3
+rem ------------------------------------
+ObjectTemplate.timeToLive CRD_NONE/-1/0/0
+
+ObjectTemplate.create Emitter Em_glow3
+ObjectTemplate.template Fx_glow3
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.lodDistance 450
+ObjectTemplate.timeToLive CRD_NONE/1.001/0/0
+ObjectTemplate.intensity CRD_NONE/1/0/0
+ObjectTemplate.looping 1
+ObjectTemplate.noPhysics 1
+ObjectTemplate.startProbability 1
+ObjectTemplate.startAtCreation 1
+
+ObjectTemplate.create SpriteParticle Fx_glow3
+ObjectTemplate.texture glow3
+ObjectTemplate.useMipMaps 0
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.timeToLive CRD_NONE/1.001/0/0
+ObjectTemplate.size CRD_NONE/2/0/0
+ObjectTemplate.gravityModifier CRD_NONE/0/0/0
+ObjectTemplate.rotationSpeed CRD_NONE/0/0
+ObjectTemplate.destBlendMode BMOne
+ObjectTemplate.hasStaticColor 1

@@ -1,0 +1,11 @@
+#templateLevel HIGH
+
+	#include High/VulcanBarrel.ssc
+	
+#templateLevel MEDIUM
+
+	#include Mid/VulcanBarrel.ssc
+	
+#templateLevel LOW
+
+	#include Mid/VulcanBarrel.ssc

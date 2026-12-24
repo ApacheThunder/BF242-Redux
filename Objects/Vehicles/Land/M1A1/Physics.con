@@ -1,0 +1,144 @@
+
+
+rem *** M1A1Engine ***
+rem *** TopSpeed: 52 km/h
+ObjectTemplate.create Engine M1A1Engine
+ObjectTemplate.setNetworkableInfo M1A1EngineInfo
+ObjectTemplate.setAttachToListener 1
+ObjectTemplate.loadSoundScript Sounds/M1A1Engine.ssc
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate M1A1TrackL
+ObjectTemplate.setPosition -1.35/-.1/0.2
+ObjectTemplate.addTemplate M1A1TrackR
+ObjectTemplate.setPosition 1.39/-.1/0.2
+rem -------------------------------------
+ObjectTemplate.setMinRotation -1/0/-1
+ObjectTemplate.setMaxRotation 1/0/1
+ObjectTemplate.setMaxSpeed 4/0/20
+ObjectTemplate.setAcceleration 4/0/20
+ObjectTemplate.setInputToYaw c_PIYaw
+ObjectTemplate.setInputToRoll c_PIThrottle
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setEngineType c_ETTank
+ObjectTemplate.setTorque 8.5
+ObjectTemplate.setDifferential 5
+ObjectTemplate.setNumberOfGears 5
+ObjectTemplate.setGearUp 0.95
+ObjectTemplate.setGearDown 0.45
+ObjectTemplate.setGearChangeTime 0.05
+
+
+rem *** M1A1WheelL3Dummy ***
+ObjectTemplate.create Spring M1A1WheelL3Dummy
+ObjectTemplate.geometry M1A1_Wheel_Left
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFEngineDummyGrip
+ObjectTemplate.setStrength 0
+ObjectTemplate.setDamping 0
+
+rem *** M1A1Wheel_BR_Dummy ***
+ObjectTemplate.create Spring M1A1_BR
+ObjectTemplate.geometry M1A1_Back_Wheel_Right
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFEngineDummyGrip
+ObjectTemplate.setStrength 0
+ObjectTemplate.setDamping 0
+
+rem *** M1A1Wheel_BL_Dummy ***
+ObjectTemplate.create Spring M1A1_BL
+ObjectTemplate.geometry M1A1_Back_Wheel_Left
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFEngineDummyGrip
+ObjectTemplate.setStrength 0
+ObjectTemplate.setDamping 0
+
+rem raised damping after moving drive wheels
+
+rem *** M1A1WheelL3 ***
+ObjectTemplate.create Spring M1A1WheelL3
+ObjectTemplate.setNetworkableInfo SpringInfo
+ObjectTemplate.geometry M1A1_Wheel_Left
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFEngineGrip
+ObjectTemplate.setStrength 15
+ObjectTemplate.setDamping 8
+
+
+rem *** M1A1WheelL3DummySmoke ***
+ObjectTemplate.create Spring M1A1WheelL3DummySmoke
+ObjectTemplate.geometry M1A1_Wheel_Left
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFEngineDummyGrip
+rem -------------------------------------
+ObjectTemplate.addTemplate e_wdustPanzL
+ObjectTemplate.addTemplate e_wdustPanz
+ObjectTemplate.addTemplate e_treadDryDirt_PoE
+ObjectTemplate.addTemplate e_treadsand_PoE
+ObjectTemplate.addTemplate e_treadgrass_PoE
+ObjectTemplate.addTemplate e_treadmud_PoE
+ObjectTemplate.addTemplate e_treadStone_PoE
+ObjectTemplate.addTemplate e_treadwetsand_PoE
+ObjectTemplate.addTemplate e_treadwetgrass_PoE
+ObjectTemplate.addTemplate e_treadwetdirt_PoE
+rem -------------------------------------
+ObjectTemplate.setStrength 0
+ObjectTemplate.setDamping 0
+
+
+rem *** M1A1WheelR3Dummy ***
+ObjectTemplate.create Spring M1A1WheelR3Dummy
+ObjectTemplate.geometry M1A1_Wheel_Right
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFEngineDummyGrip
+ObjectTemplate.setStrength 0
+ObjectTemplate.setDamping 0
+
+
+rem *** M1A1WheelR3 ***
+ObjectTemplate.create Spring M1A1WheelR3
+ObjectTemplate.setNetworkableInfo SpringInfo
+ObjectTemplate.geometry M1A1_Wheel_Right
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFEngineGrip
+ObjectTemplate.setStrength 15
+ObjectTemplate.setDamping 8
+
+
+rem *** M1A1WheelR3DummySmoke ***
+ObjectTemplate.create Spring M1A1WheelR3DummySmoke
+ObjectTemplate.geometry M1A1_Wheel_Right
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFEngineDummyGrip
+rem -------------------------------------
+ObjectTemplate.addTemplate e_wdustPanzL
+ObjectTemplate.addTemplate e_wdustPanz
+ObjectTemplate.addTemplate e_treadDryDirt_PoE
+ObjectTemplate.addTemplate e_treadsand_PoE
+ObjectTemplate.addTemplate e_treadgrass_PoE
+ObjectTemplate.addTemplate e_treadmud_PoE
+ObjectTemplate.addTemplate e_treadStone_PoE
+ObjectTemplate.addTemplate e_treadwetsand_PoE
+ObjectTemplate.addTemplate e_treadwetgrass_PoE
+ObjectTemplate.addTemplate e_treadwetdirt_PoE
+rem -------------------------------------
+ObjectTemplate.setStrength 0
+ObjectTemplate.setDamping 0

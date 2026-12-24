@@ -1,0 +1,11 @@
+#templateLevel HIGH
+
+	#include ALL/T98MG.ssc
+	
+#templateLevel MEDIUM
+
+	#include ALL/T98MG.ssc
+	
+#templateLevel LOW
+
+	#include ALL/T98MG.ssc

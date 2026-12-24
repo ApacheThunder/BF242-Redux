@@ -1,0 +1,83 @@
+rem
+rem  *** Destructibles ***
+rem
+
+GeometryTemplate.create StandardMesh fence_corrugated_partsPCO_bf2
+GeometryTemplate.file BF2/StaticObjects/fence_corrugated_partsPCO_bf2
+
+GeometryTemplate.create StandardMesh barrel_yellow_bf2
+GeometryTemplate.file BF2/StaticObjects/barrel_yellow_bf2
+
+GeometryTemplate.create StandardMesh fueltankwagon_bf2
+GeometryTemplate.file BF2/StaticObjects/fueltankwagon_bf2
+
+rem *** Non-Lightmapped Version for PCO use ***
+GeometryTemplate.create StandardMesh fueltankwagon_pco_bf2
+GeometryTemplate.file BF2/StaticObjects/fueltankwagon_pco_bf2
+
+GeometryTemplate.create StandardMesh fueltankwagon_wreck_bf2
+GeometryTemplate.file BF2/StaticObjects/fueltankwagon_wreck_bf2
+
+GeometryTemplate.create StandardMesh sign_streetcrossing_dest_bf2
+GeometryTemplate.file BF2/StaticObjects/sign_streetcrossing_dest_bf2
+
+GeometryTemplate.create StandardMesh sign_streetcrossing_dest_w_bf2
+GeometryTemplate.file BF2/StaticObjects/sign_streetcrossing_dest_w_bf2
+GeometryTemplate.hasDynamicShadow 1
+
+GeometryTemplate.create StandardMesh xp2_highway_exit_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_highway_exit_bf2
+GeometryTemplate.hasDynamicShadow 1
+
+GeometryTemplate.create StandardMesh xp2_highway_exit_w_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_highway_exit_w_bf2
+GeometryTemplate.hasDynamicShadow 1
+
+GeometryTemplate.create StandardMesh xp2_sign_01_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_sign_01_bf2
+GeometryTemplate.hasDynamicShadow 1
+
+GeometryTemplate.create StandardMesh xp2_sign_01_w_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_sign_01_w_bf2
+GeometryTemplate.hasDynamicShadow 1
+
+GeometryTemplate.create StandardMesh sign_parking_dest_bf2
+GeometryTemplate.file BF2/StaticObjects/sign_parking_dest_bf2
+GeometryTemplate.hasDynamicShadow 1
+
+GeometryTemplate.create StandardMesh sign_parking_dest_w_bf2
+GeometryTemplate.file BF2/StaticObjects/sign_parking_dest_w_bf2
+GeometryTemplate.hasDynamicShadow 1
+
+GeometryTemplate.create StandardMesh sign_yieldright_dest_bf2
+GeometryTemplate.file BF2/StaticObjects/sign_yieldright_dest_bf2
+GeometryTemplate.hasDynamicShadow 1
+
+GeometryTemplate.create StandardMesh sign_yieldright_dest_w_bf2
+GeometryTemplate.file BF2/StaticObjects/sign_yieldright_dest_w_bf2
+GeometryTemplate.hasDynamicShadow 1
+
+GeometryTemplate.create StandardMesh xp2_sign_amish_01_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_sign_amish_01_bf2
+GeometryTemplate.hasDynamicShadow 1
+
+GeometryTemplate.create StandardMesh xp2_alaskan_sign_04_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_alaskan_sign_04_bf2
+GeometryTemplate.hasDynamicShadow 1
+
+GeometryTemplate.create StandardMesh xp2_alaskasign03_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_alaskasign03_bf2
+GeometryTemplate.hasDynamicShadow 1
+
+
+GeometryTemplate.create StandardMesh parkingmeter_dest_bf2
+GeometryTemplate.file BF2/StaticObjects/parkingmeter_dest_bf2
+GeometryTemplate.hasDynamicShadow 1
+
+GeometryTemplate.create StandardMesh sign_stop_dest_bf2
+GeometryTemplate.file BF2/StaticObjects/sign_stop_dest_bf2
+GeometryTemplate.hasDynamicShadow 1
+
+GeometryTemplate.create StandardMesh trafficlight_dest_bf2
+GeometryTemplate.file BF2/StaticObjects/trafficlight_dest_bf2
+GeometryTemplate.hasDynamicShadow 1

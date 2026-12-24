@@ -1,0 +1,61 @@
+rem ******************************************
+rem - BF242
+rem ******************************************
+rem *** Tan converted to new tracer system - 25 Oct 2003***
+
+
+
+rem *** F15CMissileRack ***
+ObjectTemplate.create FireArms F15CAim9Rack
+ObjectTemplate.setNetworkableInfo PlaneFireArmInfo
+ObjectTemplate.aiTemplate F15CBombs
+ObjectTemplate.setAsynchronyFire 1
+ObjectTemplate.projectileTemplate Aim9sidewinder
+ObjectTemplate.projectilePosition 0/0/10
+ObjectTemplate.visibleDummyProjectileTemplate Aim9Dummy
+ObjectTemplate.autoReload 1
+ObjectTemplate.magSize 8
+ObjectTemplate.numOfMag 6
+ObjectTemplate.velocity 400
+ObjectTemplate.roundOfFire 3
+ObjectTemplate.reloadtime 5
+ObjectTemplate.setInputFire c_PIAltFire
+ObjectTemplate.AmmoType	7
+
+Rem ** First Set
+ObjectTemplate.addFireArmsPosition -3.468/-0.132/-0.426 0/0/0
+ObjectTemplate.addFireArmsPosition  3.468/-0.132/-0.426 0/0/0
+ObjectTemplate.addFireArmsPosition -2.680/-0.132/-0.426 0/0/0
+ObjectTemplate.addFireArmsPosition  2.680/-0.132/-0.426 0/0/0
+ObjectTemplate.addFireArmsPosition -1.505/-0.950/0.962 0/0/0
+ObjectTemplate.addFireArmsPosition  1.505/-0.950/0.962 0/0/0
+ObjectTemplate.addFireArmsPosition -1.505/-0.950/-1.870 0/0/0
+ObjectTemplate.addFireArmsPosition  1.505/-0.950/-1.870 0/0/0
+
+rem *** F15CGunBarrel ***
+ObjectTemplate.create FireArms F15CGuns
+ObjectTemplate.setAsynchronyFire 0
+ObjectTemplate.setNetworkableInfo PlaneFireArmInfo
+ObjectTemplate.loadSoundScript Sounds/F15fire.ssc
+ObjectTemplate.aiTemplate F15CMachineGun
+rem -------------------------------------
+ObjectTemplate.visibleBarrelTemplate e_MuzzHeavy
+rem -------------------------------------
+ObjectTemplate.projectileTemplate 30mm_Projectile
+ObjectTemplate.projectilePosition 0/0/2
+ObjectTemplate.setTracerTemplate 20mm_Tracer_Projectile CRD_NONE/4/0/0
+ObjectTemplate.magSize 1500
+ObjectTemplate.numOfMag 1
+ObjectTemplate.velocity 1000
+ObjectTemplate.roundOfFire 18
+ObjectTemplate.reloadtime .01
+ObjectTemplate.autoReload 1
+ObjectTemplate.addFireArmsPosition 1.954/0.292/1.987 0/0/0
+ObjectTemplate.addFireArmsPosition -1.954/0.292/1.987 0/0/0
+ObjectTemplate.AmmoType	8
+
+
+
+
+
+

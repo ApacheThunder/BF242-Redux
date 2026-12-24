@@ -1,0 +1,14 @@
+newPatch
+load @ROOT/Sound/@RTD/freezer.wav
+loop
+minDistance 2
+priority -9
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 3
+	param 10
+	param 1
+	param -1	
+endEffect

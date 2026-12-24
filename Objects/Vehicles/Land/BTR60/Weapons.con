@@ -1,0 +1,26 @@
+rem ====== BTR60_CannonFire ======
+rem ** Main cannon/barrel
+ObjectTemplate.create FireArms BTR60_CannonFire
+ObjectTemplate.setNetworkableInfo TankFireArmInfo
+ObjectTemplate.loadSoundScript Sounds/BTR60Cannon.ssc
+ObjectTemplate.geometry BTR60_barrel
+ObjectTemplate.aiTemplate btr60MainGun
+rem -------------------------------------
+ObjectTemplate.addTemplate e_MuzzSG44
+ObjectTemplate.setPosition 0/0/2.0
+rem -------------------------------------
+ObjectTemplate.projectileTemplate 25mmChaingunProjectile
+ObjectTemplate.setTracerTemplate 20mmHEDP_Tracer_Projectile CRD_NONE/5/0/0
+ObjectTemplate.projectilePosition -0.3/0.055/3
+ObjectTemplate.magSize 500
+ObjectTemplate.numOfMag 5
+ObjectTemplate.reloadtime 4.5
+ObjectTemplate.magType 0
+ObjectTemplate.velocity 500
+ObjectTemplate.roundOfFire 5.9
+ObjectTemplate.autoReload 1
+ObjectTemplate.fireingForce 0
+ObjectTemplate.recoilSpeed 20
+ObjectTemplate.recoilSize 3
+
+

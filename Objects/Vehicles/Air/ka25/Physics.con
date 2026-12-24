@@ -1,0 +1,168 @@
+rem *** H6DummyEngine ***
+ObjectTemplate.create Engine KA25_DummyEngine
+ObjectTemplate.hasCollisionPhysics 0
+ObjectTemplate.setNetworkableInfo KA25_engine_info
+ObjectTemplate.loadSoundScript Sounds/KA25Engine.ssc
+rem -------------------------------------
+ObjectTemplate.addTemplate lodKA25MainRotor
+ObjectTemplate.setPosition 0/0/0
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/0/50
+ObjectTemplate.setMaxRotation 0/0/500
+ObjectTemplate.setMaxSpeed 0/0/5
+ObjectTemplate.setAcceleration 50/50/100
+ObjectTemplate.setInputToRoll c_PIThrottle
+ObjectTemplate.setAutomaticReset 0
+ObjectTemplate.setEngineType c_ETPlane
+ObjectTemplate.setTorque .1
+ObjectTemplate.setDifferential .1
+ObjectTemplate.setNoPropellerEffectAtSpeed 50
+
+beginrem
+rem *** H6DummyEngine ***
+ObjectTemplate.create Engine KA25_DummyRearEngine
+ObjectTemplate.hasCollisionPhysics 0
+ObjectTemplate.setNetworkableInfo KA25_engine_info
+rem ObjectTemplate.loadSoundScript Sounds/KA25Engine.ssc
+rem -------------------------------------
+ObjectTemplate.addTemplate lodKA25RearRotor
+ObjectTemplate.setPosition 0/0/0
+ObjectTemplate.setRotation 0/-90/0
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/0/500
+ObjectTemplate.setMaxRotation 0/0/50
+ObjectTemplate.setMaxSpeed 0/0/5
+ObjectTemplate.setAcceleration 50/50/100
+ObjectTemplate.setInputToRoll c_PIThrottle
+ObjectTemplate.setAutomaticReset 0
+ObjectTemplate.setEngineType c_ETPlane
+ObjectTemplate.setTorque .1
+ObjectTemplate.setDifferential .1
+ObjectTemplate.setNoPropellerEffectAtSpeed 50
+endrem
+
+rem *** H6DummyRearEngine ***
+ObjectTemplate.create Engine KA25_DummyRearEngine
+ObjectTemplate.setNetworkableInfo KA25_engine_info
+rem -------------------------------------
+ObjectTemplate.addTemplate lodKA25RearRotor
+ObjectTemplate.setPosition 0.0/0.0/0.0
+ObjectTemplate.setRotation 0/90/0
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/0/50
+ObjectTemplate.setMaxRotation 0/0/500
+ObjectTemplate.setMaxSpeed 0/0/1
+ObjectTemplate.setAcceleration 0/0/100
+ObjectTemplate.setInputToRoll c_PIThrottle
+ObjectTemplate.setAutomaticReset 0
+ObjectTemplate.setEngineType c_ETPlane
+ObjectTemplate.setTorque .1
+ObjectTemplate.setDifferential .1
+ObjectTemplate.setNoPropellerEffectAtSpeed 50
+
+
+
+rem *** H6HoverEngine1 ***
+ObjectTemplate.create Engine KA25_HoverEngine1
+ObjectTemplate.setNetworkableInfo KA25_engine_info
+ObjectTemplate.setMinRotation -5000/-5000/1
+ObjectTemplate.setMaxRotation 5000/5000/1
+ObjectTemplate.setMaxSpeed 50/50/9500
+ObjectTemplate.setAcceleration 50/50/25000
+ObjectTemplate.setInputToRoll c_PIThrottle
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setEngineType c_ETPlane
+ObjectTemplate.setTorque 12
+ObjectTemplate.setDifferential 3.5
+ObjectTemplate.setNoPropellerEffectAtSpeed 3000
+
+rem *** H6HoverEngine2 ***
+ObjectTemplate.create Engine KA25_HoverEngine2
+ObjectTemplate.setNetworkableInfo KA25_engine_info
+ObjectTemplate.setMinRotation -5000/-5000/1
+ObjectTemplate.setMaxRotation 5000/5000/1
+ObjectTemplate.setMaxSpeed 50/50/9500
+ObjectTemplate.setAcceleration 50/50/25000
+ObjectTemplate.setInputToRoll c_PIThrottle
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setEngineType c_ETPlane
+ObjectTemplate.setTorque 12
+ObjectTemplate.setDifferential 3.5
+ObjectTemplate.setNoPropellerEffectAtSpeed 3000
+
+rem *** H6HoverEngine3 ***
+ObjectTemplate.create Engine KA25_HoverEngine3
+ObjectTemplate.setNetworkableInfo KA25_engine_info
+ObjectTemplate.setMinRotation -5000/-5000/500
+ObjectTemplate.setMaxRotation 5000/5000/5000
+ObjectTemplate.setMaxSpeed 50/50/9500
+ObjectTemplate.setAcceleration 50/50/2500
+ObjectTemplate.setInputToRoll c_PIThrottle
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setEngineType c_ETPlane
+ObjectTemplate.setTorque 60
+ObjectTemplate.setDifferential 18.5
+ObjectTemplate.setNoPropellerEffectAtSpeed 3000
+
+rem *** H6Skid ***
+ObjectTemplate.create Spring KA25FrontSkid_spr
+ObjectTemplate.geometry H6_Skid
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate e_WaterTouchPlane
+ObjectTemplate.addTemplate e_wdustPlane
+ObjectTemplate.addTemplate e_wdustPlaneL
+rem -------------------------------------
+ObjectTemplate.Grip c_PGFRollGripWhenOccupied
+ObjectTemplate.setStrength 25
+ObjectTemplate.setDamping 5
+
+rem *** H6Skid ***
+ObjectTemplate.create Spring KA25RearSkid
+ObjectTemplate.geometry H6_Skid
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate e_WaterTouchPlane
+ObjectTemplate.addTemplate e_wdustPlane
+ObjectTemplate.addTemplate e_wdustPlaneL
+rem -------------------------------------
+ObjectTemplate.Grip c_PGFRollGripWhenOccupied
+ObjectTemplate.setStrength 25
+ObjectTemplate.setDamping 5
+
+rem **** FrontGearRotation ***
+ObjectTemplate.create RotationalBundle KA25FrontSkid
+ObjectTemplate.loadSoundScript ../Common/Sounds/LandingGear.ssc
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 0
+ObjectTemplate.hasResponsePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate KA25FrontSkid_spr
+rem -------------------------------------
+ObjectTemplate.setMinRotation -90/0/0
+ObjectTemplate.setMaxRotation 90/0/0
+ObjectTemplate.setMaxSpeed 40/0/0
+ObjectTemplate.setAcceleration 40/0/0
+ObjectTemplate.setInputToYaw c_PIYaw
+ObjectTemplate.setAutomaticReset 1
+
+ObjectTemplate.create Wing KA25_LiftWing
+rem ObjectTemplate.setNetworkableInfo AH1_Wing_info
+
+beginrem
+ObjectTemplate.setMinRotation 0/-10/0
+ObjectTemplate.setMaxRotation 0/10/0
+ObjectTemplate.setMaxSpeed 0/60/0
+ObjectTemplate.setAcceleration 0/60/0
+ObjectTemplate.setInputToPitch c_PIPitch
+ObjectTemplate.setAutomaticReset 1
+rem ObjectTemplate.setPositionOffset 0.5/0/0
+ObjectTemplate.rememberExcessInput 1
+endrem
+
+ObjectTemplate.setWingLift .3
+ObjectTemplate.setFlapLift .3

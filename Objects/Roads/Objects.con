@@ -1,0 +1,30 @@
+ObjectTemplate.create Bundle oman_cross_intersection_bf2
+ObjectTemplate.geometry oman_cross_intersection_bf2
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.createNotInGrid 0
+rem -----------------------------------------------
+ObjectTemplate.addTemplate oman_cross_intersection_markings_bf2
+
+ObjectTemplate.create SimpleObject oman_cross_intersection_markings_bf2
+ObjectTemplate.geometry oman_cross_intersection_markings_bf2
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.createNotInGrid 0
+
+
+ObjectTemplate.create Bundle oman_t_intersection_45degree_bf2
+ObjectTemplate.geometry oman_t_intersection_45degree_bf2
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.createNotInGrid 0
+rem ----------------------------------------------------
+ObjectTemplate.addTemplate oman_t_intersection_45degree_markings_bf2
+
+ObjectTemplate.create SimpleObject oman_t_intersection_45degree_markings_bf2
+ObjectTemplate.geometry oman_t_intersection_45degree_markings_bf2
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.createNotInGrid 0
+
+
+ObjectTemplate.create SimpleObject t_intersection_bf2
+ObjectTemplate.geometry t_intersection_bf2
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.createNotInGrid 0

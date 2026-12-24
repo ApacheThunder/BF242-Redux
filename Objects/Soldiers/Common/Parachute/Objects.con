@@ -1,0 +1,16 @@
+rem *** New Parachute replaces this one! ***
+rem *** Now visible in 1p view! ***
+
+ObjectTemplate.create Bundle Parachute
+ObjectTemplate.name Parachute
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------
+ObjectTemplate.addTemplate BF2Parachute
+ObjectTemplate.hasDynamicShadow 1
+
+
+ObjectTemplate.create AnimatedBundle BF2Parachute
+ObjectTemplate.setGeometry BF2Parachute_m1
+ObjectTemplate.createSkeleton animations/BF2Parachute_m1.ske
+ObjectTemplate.setAnimationState BF2OpenParachute
+ObjectTemplate.hasDynamicShadow 1

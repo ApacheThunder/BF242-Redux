@@ -1,0 +1,211 @@
+
+rem *** Fixed wrong names of wingouterdoors
+rem *** didn't point to actual sm files/ sdc
+
+renderer.beginGlobalCluster AV-8A
+
+rem *** AV8 Geometries.con 1-16-04-brianb ***
+
+GeometryTemplate.create StandardMesh AV8_Fus_M1
+GeometryTemplate.file Vehicle/AV8/AV8_Fus_M1
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+GeometryTemplate.setLodDistance 4 180
+GeometryTemplate.setLodDistance 5 320
+
+GeometryTemplate.create StandardMesh av8_decals_M1
+GeometryTemplate.file Vehicle/AV8/av8_decals
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 35
+GeometryTemplate.setLodDistance 2 85
+GeometryTemplate.setLodDistance 3 120
+
+GeometryTemplate.create StandardMesh av8_glass_M1
+GeometryTemplate.file Vehicle/AV8/av8_glass
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 40
+GeometryTemplate.setLodDistance 3 75
+
+GeometryTemplate.create StandardMesh av8_minipit_M1
+GeometryTemplate.file Vehicle/AV8/av8_minipit
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 15
+GeometryTemplate.setLodDistance 2 30
+GeometryTemplate.setLodDistance 3 70
+
+GeometryTemplate.create StandardMesh AV8_Aileron_L
+GeometryTemplate.file Vehicle/AV8/AV8_Aileron_L
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 25
+GeometryTemplate.setLodDistance 2 50
+
+GeometryTemplate.create StandardMesh AV8_Aileron_R
+GeometryTemplate.file Vehicle/AV8/AV8_Aileron_R
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 25
+GeometryTemplate.setLodDistance 2 50
+
+GeometryTemplate.create StandardMesh AV8_FrontExhaust_L
+GeometryTemplate.file Vehicle/AV8/AV8_FrontExhaust_L
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 25
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh AV8_FrontExhaust_R
+GeometryTemplate.file Vehicle/AV8/AV8_FrontExhaust_R
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 25
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh AV8_RearExhaust_L
+GeometryTemplate.file Vehicle/AV8/AV8_RearExhaust_L
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 25
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh AV8_RearExhaust_R
+GeometryTemplate.file Vehicle/AV8/AV8_RearExhaust_R
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 25
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh AV8_FrontGear
+GeometryTemplate.file Vehicle/AV8/AV8_FrontGear
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 25
+GeometryTemplate.setLodDistance 2 50
+
+GeometryTemplate.create StandardMesh AV8_FrontWhe
+GeometryTemplate.file Vehicle/AV8/AV8_FrontWhe
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 25
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh AV8_FrontDoor_L
+GeometryTemplate.file Vehicle/AV8/AV8_FrontDoor_L
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 25
+GeometryTemplate.setLodDistance 2 50
+
+GeometryTemplate.create StandardMesh AV8_FrontDoor_R
+GeometryTemplate.file Vehicle/AV8/AV8_FrontDoor_R
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 25
+GeometryTemplate.setLodDistance 2 50
+
+GeometryTemplate.create StandardMesh AV8_Tank
+GeometryTemplate.file Vehicle/AV8/AV8_Tank
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 25
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh AV8_Flap_L
+GeometryTemplate.file Vehicle/AV8/AV8_Flap_L
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 25
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh AV8_Flap_R
+GeometryTemplate.file Vehicle/AV8/AV8_Flap_R
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 25
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh AV8_RearGear
+GeometryTemplate.file Vehicle/AV8/AV8_RearGear
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 25
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh AV8_RearWhe
+GeometryTemplate.file Vehicle/AV8/AV8_RearWhe
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 25
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh AV8_RearDoor_L
+GeometryTemplate.file Vehicle/AV8/AV8_RearDoor_L
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 25
+GeometryTemplate.setLodDistance 2 50
+
+GeometryTemplate.create StandardMesh AV8_RearDoor_R
+GeometryTemplate.file Vehicle/AV8/AV8_RearDoor_R
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 25
+GeometryTemplate.setLodDistance 2 50
+
+GeometryTemplate.create StandardMesh AV8_Rudder
+GeometryTemplate.file Vehicle/AV8/AV8_Rudder
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 25
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh AV8_WingGear
+GeometryTemplate.file Vehicle/AV8/AV8_WingGear
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 25
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh AV8_WingInnerDoor_L
+GeometryTemplate.file Vehicle/AV8/AV8_WingDoorin_L
+
+GeometryTemplate.create StandardMesh AV8_WingInnerDoor_R
+GeometryTemplate.file Vehicle/AV8/AV8_WingDoorin_R
+
+GeometryTemplate.create StandardMesh AV8_WingOuterDoor_L
+GeometryTemplate.file Vehicle/AV8/AV8_WingDoorout_L
+
+GeometryTemplate.create StandardMesh AV8_WingOuterDoor_R
+GeometryTemplate.file Vehicle/AV8/AV8_WingDoorout_R
+
+GeometryTemplate.create StandardMesh AV8_WingWhe
+GeometryTemplate.file Vehicle/AV8/AV8_WingWhe
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 25
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh AV8_1P
+GeometryTemplate.file Vehicle/AV8/AV8B_Cockpit
+
+rem renderer.endGlobalCluster
+
+
+GeometryTemplate.create StandardMesh AV8_Wreck
+GeometryTemplate.file Vehicle/AV8/AV8_Wreck
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 25
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 75
+GeometryTemplate.setLodDistance 4 100
+GeometryTemplate.setLodDistance 5 200
+
+GeometryTemplate.create StandardMesh AV8_Fus_L1
+GeometryTemplate.file Vehicle/AV8/AV8_Fus_L1
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 300
+GeometryTemplate.setLodDistance 2 350
+GeometryTemplate.setLodDistance 3 400
+GeometryTemplate.setLodDistance 4 500
+GeometryTemplate.setLodDistance 5 650
+rem GeometryTemplate.setLodDistance 6 400
+

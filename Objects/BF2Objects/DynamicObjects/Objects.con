@@ -1,0 +1,295 @@
+ObjectTemplate.create Bundle barrel_blue_bf2
+ObjectTemplate.saveInSeparateFile 1
+rem ------------------------------------------
+if v_arg1 == host
+ObjectTemplate.addTemplate barrel_blue_bf2Spawner
+else
+endIf
+
+ObjectTemplate.create Bundle fence_bf2
+ObjectTemplate.saveInSeparateFile 1
+rem ------------------------------------------
+if v_arg1 == host
+ObjectTemplate.addTemplate fence_bf2Spawner
+else
+endIf
+
+ObjectTemplate.create Bundle fence_dest_bf2
+ObjectTemplate.saveInSeparateFile 1
+rem ------------------------------------------
+if v_arg1 == host
+ObjectTemplate.addTemplate fence_dest_bf2Spawner
+else
+endIf
+
+ObjectTemplate.create Bundle trestle01_dest_bf2
+ObjectTemplate.saveInSeparateFile 1
+rem ------------------------------------------
+if v_arg1 == host
+ObjectTemplate.addTemplate trestle01_dest_Spawner
+else
+endIf
+
+ObjectTemplate.create Bundle train_rail_bar_des_bf2
+ObjectTemplate.saveInSeparateFile 1
+rem ------------------------------------------
+if v_arg1 == host
+ObjectTemplate.addTemplate train_rail_bar_des_bf2Spawner
+else
+endIf
+
+
+ObjectTemplate.create ObjectSpawner barrel_blue_bf2Spawner
+ObjectTemplate.setObjectTemplate 0 barrel_blue_PCO
+ObjectTemplate.minSpawnDelay 30
+ObjectTemplate.maxSpawnDelay 40
+ObjectTemplate.timeToLive 10
+ObjectTemplate.distance 10
+ObjectTemplate.setTeam 0
+ObjectTemplate.maxNrOfObjectSpawned 1
+ObjectTemplate.damageWhenLost 0
+ObjectTemplate.radius 1
+
+ObjectTemplate.create ObjectSpawner fence_bf2Spawner
+ObjectTemplate.setObjectTemplate 0 fence_bf2_PCO
+ObjectTemplate.minSpawnDelay 60
+ObjectTemplate.maxSpawnDelay 61
+ObjectTemplate.timeToLive 10
+ObjectTemplate.distance 10
+ObjectTemplate.setTeam 0
+ObjectTemplate.maxNrOfObjectSpawned 1
+ObjectTemplate.damageWhenLost 0
+ObjectTemplate.radius 1
+
+ObjectTemplate.create ObjectSpawner fence_dest_bf2Spawner
+ObjectTemplate.setObjectTemplate 0 fence_dest_bf2_PCO
+ObjectTemplate.minSpawnDelay 60
+ObjectTemplate.maxSpawnDelay 61
+ObjectTemplate.timeToLive 10
+ObjectTemplate.distance 10
+ObjectTemplate.setTeam 0
+ObjectTemplate.maxNrOfObjectSpawned 1
+ObjectTemplate.damageWhenLost 0
+ObjectTemplate.radius 1
+
+ObjectTemplate.create ObjectSpawner trestle01_dest_Spawner
+ObjectTemplate.setObjectTemplate 0 trestle01_dest_PCO
+ObjectTemplate.minSpawnDelay 60
+ObjectTemplate.maxSpawnDelay 61
+ObjectTemplate.timeToLive 10
+ObjectTemplate.distance 10
+ObjectTemplate.setTeam 0
+ObjectTemplate.maxNrOfObjectSpawned 1
+ObjectTemplate.damageWhenLost 0
+ObjectTemplate.radius 1
+
+ObjectTemplate.create ObjectSpawner train_rail_bar_des_bf2Spawner
+ObjectTemplate.setObjectTemplate 0 train_rail_bar_des_PCO
+ObjectTemplate.minSpawnDelay 60
+ObjectTemplate.maxSpawnDelay 61
+ObjectTemplate.timeToLive 10
+ObjectTemplate.distance 10
+ObjectTemplate.setTeam 0
+ObjectTemplate.maxNrOfObjectSpawned 1
+ObjectTemplate.damageWhenLost 0
+ObjectTemplate.radius 1
+
+
+ObjectTemplate.create PlayerControlObject barrel_blue_PCO
+ObjectTemplate.setNetworkableInfo DynamicObjectInfo
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.explosionForceMod 0
+ObjectTemplate.explosionRadius 0
+ObjectTemplate.explosionDamage 0
+ObjectTemplate.hasArmor 1
+ObjectTemplate.hitpoints 1
+ObjectTemplate.maxhitpoints 1
+ObjectTemplate.criticalDamage 0.5
+ObjectTemplate.hpLostWhileCriticalDamage 0.1
+ObjectTemplate.material 43
+ObjectTemplate.hpLostWhileUpSideDown 0
+ObjectTemplate.hpLostWhileDamageFromWater 1
+ObjectTemplate.fadeAtTimeToLiveAfterDeath 0
+ObjectTemplate.damageFromWater 0
+ObjectTemplate.timeToLiveAfterDeath 1
+ObjectTemplate.noCollisionAsDestroyed c_True
+ObjectTemplate.setMinimapIcon "Empty.tga"
+ObjectTemplate.addArmorEffect 0 e_barrel_blue_w 0/0/0
+ObjectTemplate.addArmorEffect -1 e_barrel_blue_w 0/0/0
+rem -----------------------------------------------
+ObjectTemplate.addTemplate lodbarrel_blue
+
+ObjectTemplate.create LodObject lodbarrel_blue
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -----------------------------------
+ObjectTemplate.addTemplate barrel_blue_bf2Complex
+ObjectTemplate.addTemplate NULL
+rem -----------------------------------
+ObjectTemplate.lodSelector DestructibleSelector
+
+ObjectTemplate.create SimpleObject barrel_blue_bf2Complex
+ObjectTemplate.geometry barrel_blue_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+
+
+
+ObjectTemplate.create PlayerControlObject fence_bf2_PCO
+ObjectTemplate.setNetworkableInfo DynamicObject2Info
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.explosionForceMod 0
+ObjectTemplate.explosionRadius 0
+ObjectTemplate.explosionDamage 0
+ObjectTemplate.hasArmor 1
+ObjectTemplate.hitpoints 1
+ObjectTemplate.maxhitpoints 1
+ObjectTemplate.criticalDamage 0.5
+ObjectTemplate.hpLostWhileCriticalDamage 0.1
+ObjectTemplate.material 43
+ObjectTemplate.hpLostWhileUpSideDown 0
+ObjectTemplate.hpLostWhileDamageFromWater 1
+ObjectTemplate.fadeAtTimeToLiveAfterDeath 0
+ObjectTemplate.damageFromWater 0
+ObjectTemplate.timeToLiveAfterDeath 1
+ObjectTemplate.noCollisionAsDestroyed c_True
+ObjectTemplate.setMinimapIcon "Empty.tga"
+ObjectTemplate.addArmorEffect 0 e_fence_bf2 0/0/0
+rem -----------------------------------------------
+ObjectTemplate.addTemplate lodfence_bf2
+
+ObjectTemplate.create LodObject lodfence_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -----------------------------------
+ObjectTemplate.addTemplate fence_bf2_Complex
+ObjectTemplate.addTemplate NULL
+rem -----------------------------------
+ObjectTemplate.lodSelector DestructibleSelector
+
+ObjectTemplate.create SimpleObject fence_bf2_Complex
+ObjectTemplate.geometry fence_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+
+
+ObjectTemplate.create PlayerControlObject fence_dest_bf2_PCO
+ObjectTemplate.setNetworkableInfo DynamicObject3Info
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.explosionForceMod 0
+ObjectTemplate.explosionRadius 0
+ObjectTemplate.explosionDamage 0
+ObjectTemplate.hasArmor 1
+ObjectTemplate.hitpoints 1
+ObjectTemplate.maxhitpoints 1
+ObjectTemplate.criticalDamage 0.5
+ObjectTemplate.hpLostWhileCriticalDamage 0.1
+ObjectTemplate.material 43
+ObjectTemplate.hpLostWhileUpSideDown 0
+ObjectTemplate.hpLostWhileDamageFromWater 1
+ObjectTemplate.fadeAtTimeToLiveAfterDeath 0
+ObjectTemplate.damageFromWater 0
+ObjectTemplate.timeToLiveAfterDeath 1
+ObjectTemplate.noCollisionAsDestroyed c_True
+ObjectTemplate.setMinimapIcon "Empty.tga"
+ObjectTemplate.addArmorEffect 0 e_fence_dest_bf2 0/0/0
+rem -----------------------------------------------
+ObjectTemplate.addTemplate lodfence_dest_bf2
+
+ObjectTemplate.create LodObject lodfence_dest_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -----------------------------------
+ObjectTemplate.addTemplate fence_bf2_dest_Complex
+ObjectTemplate.addTemplate NULL
+rem -----------------------------------
+ObjectTemplate.lodSelector DestructibleSelector
+
+ObjectTemplate.create SimpleObject fence_bf2_dest_Complex
+ObjectTemplate.geometry fence_dest_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+
+
+ObjectTemplate.create PlayerControlObject trestle01_dest_PCO
+ObjectTemplate.geometry trestle01_dest_bf2
+ObjectTemplate.setNetworkableInfo DynamicObject5Info
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.explosionForceMod 0
+ObjectTemplate.explosionRadius 0
+ObjectTemplate.explosionDamage 0
+ObjectTemplate.mass 1000
+ObjectTemplate.hasArmor 1
+ObjectTemplate.hitpoints 25
+ObjectTemplate.maxhitpoints 25
+ObjectTemplate.criticalDamage 5
+ObjectTemplate.hpLostWhileCriticalDamage 1
+ObjectTemplate.material 45
+ObjectTemplate.hpLostWhileUpSideDown 0
+ObjectTemplate.hpLostWhileDamageFromWater 1
+ObjectTemplate.fadeAtTimeToLiveAfterDeath 1
+ObjectTempalte.timeToStartFadeAfterDeath 18
+ObjectTemplate.damageFromWater 0
+ObjectTemplate.timeToLiveAfterDeath 20
+ObjectTemplate.noCollisionAsDestroyed c_True
+ObjectTemplate.setMinimapIcon "Empty.tga"
+rem -------------------------------------
+ObjectTemplate.addTemplate StaticObjectSpring
+ObjectTemplate.setPosition 0.7/-0.7/-0.3
+ObjectTemplate.addTemplate StaticObjectSpring
+ObjectTemplate.setPosition 0.7/-0.7/0.3
+ObjectTemplate.addTemplate StaticObjectSpring
+ObjectTemplate.setPosition -0.7/-0.7/0.3
+ObjectTemplate.addTemplate StaticObjectSpring
+ObjectTemplate.setPosition -0.7/-0.7/-0.3
+
+
+ObjectTemplate.create PlayerControlObject train_rail_bar_des_PCO
+ObjectTemplate.setNetworkableInfo DynamicObject6Info
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.explosionForceMod 0
+ObjectTemplate.explosionRadius 0
+ObjectTemplate.explosionDamage 0
+ObjectTemplate.damageMod 0
+ObjectTemplate.hasArmor 1
+ObjectTemplate.hitpoints 1
+ObjectTemplate.maxhitpoints 1
+ObjectTemplate.criticalDamage 0.5
+ObjectTemplate.hpLostWhileCriticalDamage 0.1
+ObjectTemplate.material 43
+ObjectTemplate.hpLostWhileUpSideDown 0
+ObjectTemplate.hpLostWhileDamageFromWater 1
+ObjectTemplate.fadeAtTimeToLiveAfterDeath 0
+ObjectTemplate.damageFromWater 0
+ObjectTemplate.timeToLiveAfterDeath 1
+ObjectTemplate.noCollisionAsDestroyed c_True
+ObjectTemplate.setMinimapIcon "Empty.tga"
+ObjectTemplate.addArmorEffect 0 e_train_rail_bar_des_bf2 0/0/0
+rem -----------------------------------------------
+ObjectTemplate.addTemplate lodtrain_rail_bar_des_bf2
+
+ObjectTemplate.create LodObject lodtrain_rail_bar_des_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -----------------------------------
+ObjectTemplate.addTemplate train_rail_bar_des_Complex
+ObjectTemplate.addTemplate NULL
+rem -----------------------------------
+ObjectTemplate.lodSelector DestructibleSelector
+
+ObjectTemplate.create SimpleObject train_rail_bar_des_Complex
+ObjectTemplate.geometry train_rail_bar_des_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1

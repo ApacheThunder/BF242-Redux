@@ -1,0 +1,61 @@
+newPatch
+load @ROOT/Sound/@RTD/VEALTTRACK.wav
+loop
+minDistance 5
+relativePosition 1/0/0
+priority 7
+
+*** to prevent the phaser effect ***
+*** Time Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Time
+	envelope Ramp
+	param 0.15
+	param 0.25
+	param 0
+	param 1	
+endEffect
+trigger Volume
+
+*** Speed Pitch ***
+beginEffect
+	controlDestination Pitch
+	controlSource Speed
+	envelope Linear
+	param 0.55
+	param 0.025
+endEffect
+
+*** Speed Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Speed
+	envelope Ramp
+	param 0
+	param 10
+	param 0
+	param 1
+endEffect
+
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 4
+	param 4
+	param 0.25
+	param 1
+endEffect
+
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 20
+	param 50
+	param 1
+	param -1
+endEffect
+

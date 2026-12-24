@@ -1,0 +1,27 @@
+ObjectTemplate.create FireArms CIWS_GunBarrel
+ObjectTemplate.setNetworkableInfo TankFireArmInfo
+ObjectTemplate.loadSoundScript ../Minigun/Sounds/Minigun_Cannon.ssc
+ObjectTemplate.aiTemplate CIWSMainGun
+rem -------------------------------------
+ObjectTemplate.addTemplate CIWS_Phalanx_Barrel
+ObjectTemplate.setPosition 0/0/-0.41
+ObjectTemplate.setRotation -180/0/0
+ObjectTemplate.addTemplate e_MuzzMinigun
+rem ObjectTemplate.setPosition 0/.05/1.17
+ObjectTemplate.setPosition 0/.0507/.82
+rem -------------------------------------
+ObjectTemplate.projectileTemplate CIWS_Projectile
+ObjectTemplate.setTracerTemplate 30mmAP_Tracer CRD_NONE/3/0/0
+ObjectTemplate.projectilePosition 0/0.5/1
+ObjectTemplate.autoFire 0
+ObjectTemplate.magSize -1
+ObjectTemplate.numOfMag 999
+ObjectTemplate.velocity 990
+ObjectTemplate.autoReload 1
+ObjectTemplate.reloadtime 1
+ObjectTemplate.roundOfFire 22
+ObjectTemplate.fireingForce 0
+ObjectTemplate.recoilSpeed 0
+ObjectTemplate.recoilSize 0
+ObjectTemplate.setFireDev 0.15 0.0 0.08
+ObjectTemplate.setMinDev 0.15

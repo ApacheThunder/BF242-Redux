@@ -1,0 +1,49 @@
+rem -----------------------------------------
+rem *** KA25_DepthChargeLauncher ***
+rem ----------------------------------------
+ObjectTemplate.create FireArms KA25_DepthChargeLauncher
+ObjectTemplate.setNetworkableInfo KA25_Firearm_info
+rem ObjectTemplate.geometry depth_charge_m1
+ObjectTemplate.setAsynchronyFire 1
+ObjectTemplate.aiTemplate KA25DepthAI
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.projectileTemplate DCX_Depthcharge
+ObjectTemplate.projectilePosition 0/-4/0
+rem ObjectTemplate.visibleDummyProjectileTemplate DCX_DepthchargeLauncherDummy
+ObjectTemplate.magSize 2
+ObjectTemplate.numOfMag 2
+ObjectTemplate.magType 0
+ObjectTemplate.autoReload 1
+ObjectTemplate.setInputFire c_PIAltFire
+ObjectTemplate.reloadtime 7
+ObjectTemplate.roundOfFire 0.75
+ObjectTemplate.velocity 5
+
+ObjectTemplate.addFireArmsPosition 2/-1.5/-4 0/-90/0
+ObjectTemplate.addFireArmsPosition -2/-1.5/-4 0/-90/0
+
+
+rem ---------------------------------------------------------------------
+rem KA25 TORP
+rem ---------------------------------------------------------------------
+
+rem *** SBD-TBombDummy ***
+ObjectTemplate.create FireArms KA25_TORP
+ObjectTemplate.setNetworkableInfo KA25_Firearm_info
+ObjectTemplate.setAsynchronyFire 1
+ObjectTemplate.aiTemplate KA25TorpAI
+ObjectTemplate.visibleDummyProjectileTemplate KA25_TORPDummy
+ObjectTemplate.projectileTemplate PTBoatTorpedo
+ObjectTemplate.projectilePosition 0/-1.6/0
+ObjectTemplate.magSize 2
+ObjectTemplate.numOfMag 3
+ObjectTemplate.velocity 0
+ObjectTemplate.reloadtime 10
+ObjectTemplate.roundOfFire 0.4
+ObjectTemplate.autoReload 1
+ObjectTemplate.setInputFire c_PIFire
+ObjectTemplate.AmmoType	9
+rem ObjectTemplate.addFireArmsPosition  0.00/-1.5/2.2 0/0/0
+ObjectTemplate.addFireArmsPosition -0.9/-1.1/.87 0/0/0
+ObjectTemplate.addFireArmsPosition  0.9/-1.1/.87 0/0/0
+rem ObjectTemplate.addFireArmsPosition  0.24/-1.6/0 0/0/0

@@ -1,0 +1,85 @@
+rem ******************************************
+rem - BF242
+rem ******************************************
+rem increased explosion radius
+rem lowered radius to 8
+
+ObjectTemplate.create Projectile Aim9sidewinder
+ObjectTemplate.geometry Rocket_Aim9
+ObjectTemplate.timeToLive CRD_NONE/44/0/0
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.setHasPointPhysics 0
+ObjectTemplate.drag .3
+ObjectTemplate.mass 25
+ObjectTemplate.gravityModifier 0
+ObjectTemplate.startEffectTemplate e_missilesmoke
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.hasOnTimeEffect 0
+ObjectTemplate.invisibleAtEndEffect 0
+ObjectTemplate.dieAfterColl 1
+ObjectTemplate.stopAtEndEffect 0
+ObjectTemplate.invisible 0
+ObjectTemplate.damageType 4
+ObjectTemplate.material 801
+ObjectTemplate.material2 800
+ObjectTemplate.radius 18
+ObjectTemplate.ForceOnExplosion 20
+ObjectTemplate.ProximityFusePrimer 0.2
+ObjectTemplate.explodeNearEnemyDistance 8
+ObjectTemplate.endEffectTemplate e_ExplGranade
+
+ObjectTemplate.addTemplate Aim9V_Wing
+ObjectTemplate.setPosition 0/0/-1.5
+ObjectTemplate.setRotation 0/0/0
+
+ObjectTemplate.addTemplate Aim9H_Wing
+ObjectTemplate.setPosition 0/0/-1.5
+ObjectTemplate.setRotation 0/0/90
+
+ObjectTemplate.addTemplate Aim9_Engine
+ObjectTemplate.setPosition 0/0/-2
+ObjectTemplate.setRotation 0/0/0
+
+
+ObjectTemplate.create Projectile Aim9HSeeker
+ObjectTemplate.geometry Rocket_Aim9
+ObjectTemplate.timeToLive CRD_NONE/20/0/0
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.setHasPointPhysics 0
+ObjectTemplate.drag .3
+ObjectTemplate.mass 20
+ObjectTemplate.gravityModifier 0
+ObjectTemplate.startEffectTemplate e_missilesmoke
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.hasOnTimeEffect 0
+ObjectTemplate.invisibleAtEndEffect 0
+ObjectTemplate.dieAfterColl 1
+ObjectTemplate.stopAtEndEffect 0
+ObjectTemplate.invisible 0
+ObjectTemplate.damageType 4
+ObjectTemplate.material 801
+ObjectTemplate.material2 800
+ObjectTemplate.radius 16
+ObjectTemplate.ForceOnExplosion 22
+ObjectTemplate.ProximityFusePrimer 0.2
+ObjectTemplate.explodeNearEnemyDistance 10
+ObjectTemplate.endEffectTemplate e_ExplGranade
+
+ObjectTemplate.addTemplate Aim9V_Wing
+ObjectTemplate.setPosition 0/0/-1.5
+ObjectTemplate.setRotation 0/0/0
+
+ObjectTemplate.addTemplate Aim9H_Wing
+ObjectTemplate.setPosition 0/0/-1.5
+ObjectTemplate.setRotation 0/0/90
+
+ObjectTemplate.addTemplate Aim9_Engine
+ObjectTemplate.setPosition 0/0/-2
+ObjectTemplate.setRotation 0/0/0
+
+ObjectTemplate.addTemplate DCX_Homies_Seeker
+ObjectTemplate.setPosition 0/0/-3
+
+rem *** Aim9Dummy ***
+ObjectTemplate.create SimpleObject Aim9Dummy
+ObjectTemplate.geometry Rocket_Aim9

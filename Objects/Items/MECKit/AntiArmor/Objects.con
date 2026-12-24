@@ -1,0 +1,34 @@
+ObjectTemplate.create Kit MEC_AT
+ObjectTemplate.setType AT
+ObjectTemplate.setKitTeam 1
+ObjectTemplate.geometry BF2_MEC_Kit7
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.setHasCollisionPhysics 1
+ObjectTemplate.networkableInfo KitInfo
+ObjectTemplate.addTemplate MEC_Helmet
+ObjectTemplate.addTemplate German_hippack
+ObjectTemplate.addTemplate MEC_SMAW_Backpack
+
+ObjectTemplate.setHealthBarIcon "Ingame/Bars/empty.tga"
+ObjectTemplate.setHealthBarFullIcon "Ingame/Bars/longHealthSprintBar.tga"
+
+ObjectTemplate.addWeaponIcon "Weapon/KNI_KNIFE.tga"
+ObjectTemplate.addWeaponIcon "Weapon/RUPIS_Baghira.tga"
+ObjectTemplate.addWeaponIcon "Weapon/RURIF_Bizon.tga"
+ObjectTemplate.addWeaponIcon "weapon/CHAT_ERYX.tga"
+ObjectTemplate.addWeaponIcon "Empty.tga"
+ObjectTemplate.addWeaponIcon "Empty.tga"
+ObjectTemplate.addWeaponIcon "Weapon/SupplyDrop.tga"
+
+ObjectTemplate.setKitIcon 2 "kits/Icon_MEC_AT_selected.tga"
+ObjectTemplate.setKitName 2 "RESPAWN_AT"
+ObjectTemplate.setKitActiveName 2 "RESPAWN_ACTIVE_AT"
+
+rem ObjectTemplate.addTemplate eryx
+ObjectTemplate.addTemplate chat_eryx
+ObjectTemplate.addTemplate BizonSMG
+ObjectTemplate.addTemplate BrowningHipo
+ObjectTemplate.addTemplate KnifeAxis
+ObjectTemplate.addTemplate RequestSupplyDrop_Axis
+
+ObjectTemplate.aiTemplate AT

@@ -1,0 +1,48 @@
+GeometryTemplate.create StandardMesh CIWS_Base1_m1
+GeometryTemplate.file Weapon/CIWS/CIWS_Base1_m1
+GeometryTemplate.scale 1.0
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 25
+GeometryTemplate.setLodDistance 2 40
+GeometryTemplate.setLodDistance 3 105
+GeometryTemplate.setLodDistance 4 300
+GeometryTemplate.setLodDistance 5 600
+
+
+GeometryTemplate.create StandardMesh CIWS_Mount1_m1
+GeometryTemplate.file Weapon/CIWS/CIWS_Mount1_m1
+GeometryTemplate.scale 1.0
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 25
+GeometryTemplate.setLodDistance 2 40
+GeometryTemplate.setLodDistance 3 105
+GeometryTemplate.setLodDistance 4 300
+GeometryTemplate.setLodDistance 5 600
+
+
+GeometryTemplate.create StandardMesh CIWS_Gun1_m1
+GeometryTemplate.file Weapon/CIWS/CIWS_Gun3_m1
+GeometryTemplate.scale 1.0
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 25
+GeometryTemplate.setLodDistance 2 40
+GeometryTemplate.setLodDistance 3 105
+GeometryTemplate.setLodDistance 4 300
+GeometryTemplate.setLodDistance 5 600
+
+GeometryTemplate.create StandardMesh CIWS_Barrel
+GeometryTemplate.file Weapon/CIWS/CIWS_Barrel
+GeometryTemplate.scale 1.0
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 25
+GeometryTemplate.setLodDistance 2 40
+GeometryTemplate.setLodDistance 3 105
+GeometryTemplate.setLodDistance 4 300
+GeometryTemplate.setLodDistance 5 600
+
+GeometryTemplate.create StandardMesh CIWS_Cannon_m1
+GeometryTemplate.file Vehicle/M163/M163_Gun_Base
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 100
+GeometryTemplate.setLodDistance 3 200

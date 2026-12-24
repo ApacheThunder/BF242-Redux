@@ -1,0 +1,5 @@
+ObjectTemplate.create AnimatedBundle SupplyDropParachute
+ObjectTemplate.geometry BF2Parachute_M1
+ObjectTemplate.createSkeleton animations/BF2Parachute_M1.ske
+ObjectTemplate.setAnimationState OpenSupplyParachute
+ObjectTemplate.hasDynamicShadow 1

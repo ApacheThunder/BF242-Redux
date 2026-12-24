@@ -1,0 +1,2 @@
+NetworkableInfo.createNewInfo BlueSG_Projectile_Info
+NetworkableInfo.setPredictionMode PMLinear

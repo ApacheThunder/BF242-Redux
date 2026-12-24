@@ -1,0 +1,7 @@
+
+ObjectTemplate.create KitPart Seal_Helmet
+ObjectTemplate.geometry seal_Helmet
+ObjectTemplate.SetPosition 0/-.1/0
+ObjectTemplate.setBoneName A
+ObjectTemplate.setCopyLinksCount 0
+

@@ -1,0 +1,120 @@
+rem ******************************************
+rem - BF242 Supply Drop
+rem - 
+rem - Supply drops for each team
+rem - 
+rem - called from the drop marker projectile
+rem ******************************************
+
+rem -----------------------------------------------
+rem US
+rem -----------------------------------------------
+
+ObjectTemplate.create ObjectSpawner US_SupplyChuteSpawner
+ObjectTemplate.setObjectTemplate 2 US_SupplyDrop
+ObjectTemplate.minSpawnDelay 9999
+ObjectTemplate.maxSpawnDelay 9999
+ObjectTemplate.TimeToLive 60
+ObjectTemplate.Distance 0
+ObjectTemplate.DamageWhenLost 2
+ObjectTemplate.team 2
+
+rem -----------------------------------------------
+rem MEC/China
+rem -----------------------------------------------
+
+ObjectTemplate.create ObjectSpawner MEC_SupplyChuteSpawner
+ObjectTemplate.setObjectTemplate 1 MEC_SupplyDrop
+ObjectTemplate.minSpawnDelay 9999
+ObjectTemplate.maxSpawnDelay 9999
+ObjectTemplate.TimeToLive 60
+ObjectTemplate.Distance 0
+ObjectTemplate.DamageWhenLost 2
+ObjectTemplate.team 1
+
+ObjectTemplate.create PlayerControlObject US_SupplyDrop
+ObjectTemplate.setNetworkableInfo US_SupplyDropInfo
+ObjectTemplate.saveInSeparateFile 1
+objectTemplate.cullRadiusScale 3.0
+ObjectTemplate.geometry supplycratebase_m1
+ObjectTemplate.drag 24
+ObjectTemplate.mass 700
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.hpLostWhileUpSideDown 1
+ObjectTemplate.hpLostWhileDamageFromWater 1
+ObjectTemplate.hasArmor 1
+ObjectTemplate.hitpoints 1
+ObjectTemplate.maxhitpoints 1
+ObjectTemplate.material 1085
+ObjectTemplate.criticalDamage 0.9
+ObjectTemplate.hpLostWhileCriticalDamage 1
+ObjectTemplate.explosionRadius 0
+ObjectTemplate.explosionDamage 0
+ObjectTemplate.timetoliveafterdeath 0
+ObjectTemplate.speedMod 200
+ObjectTemplate.angleMod 1
+rem -------------------------------------------
+rem ObjectTemplate.inertiaModifier 0/0/0
+rem -------------------------------------------
+ObjectTemplate.addTemplate SupplyDropParachute
+ObjectTemplate.setPosition 0/1.4/0
+ObjectTemplate.addTemplate SupplyDropWing
+ObjectTemplate.setPosition 0/2.0/-1
+ObjectTemplate.setRotation 10/90/7
+ObjectTemplate.addTemplate SupplyDropWing
+ObjectTemplate.setPosition -2/2/1
+ObjectTemplate.setRotation 130/90/7
+ObjectTemplate.addTemplate SupplyDropWing
+ObjectTemplate.setPosition 2/2/1
+ObjectTemplate.setRotation 250/90/7
+ObjectTemplate.addTemplate US_SupplyCrateSpawner
+rem -----------------------------------------------
+rem ObjectTemplate.setMinimapIcon "Minimap/icon_SupplyDrop.dds"
+ObjectTemplate.setMinimapIcon "Empty.tga"
+ObjectTEmplate.setMinimapIconSize 15
+
+ObjectTemplate.create PlayerControlObject MEC_SupplyDrop
+ObjectTemplate.setNetworkableInfo MEC_SupplyDropInfo
+ObjectTemplate.saveInSeparateFile 1
+objectTemplate.cullRadiusScale 3.0
+ObjectTemplate.geometry supplycratebase_m1
+ObjectTemplate.drag 20
+ObjectTemplate.mass 700
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.hpLostWhileUpSideDown 1
+ObjectTemplate.hpLostWhileDamageFromWater 1
+ObjectTemplate.hasArmor 1
+ObjectTemplate.hitpoints 1
+ObjectTemplate.maxhitpoints 1
+ObjectTemplate.material 1085
+ObjectTemplate.criticalDamage 0.9
+ObjectTemplate.hpLostWhileCriticalDamage 1
+ObjectTemplate.explosionRadius 0
+ObjectTemplate.explosionDamage 0
+ObjectTemplate.timetoliveafterdeath 0
+ObjectTemplate.speedMod 200
+ObjectTemplate.angleMod 1
+rem -------------------------------------------
+rem ObjectTemplate.inertiaModifier 0/0/0
+rem -------------------------------------------
+ObjectTemplate.addTemplate SupplyDropParachute
+ObjectTemplate.setPosition 0/1.4/0
+ObjectTemplate.addTemplate SupplyDropWing
+ObjectTemplate.setPosition 0/2.0/-1
+ObjectTemplate.setRotation 10/90/7
+ObjectTemplate.addTemplate SupplyDropWing
+ObjectTemplate.setPosition -2/2/1
+ObjectTemplate.setRotation 130/90/7
+ObjectTemplate.addTemplate SupplyDropWing
+ObjectTemplate.setPosition 2/2/1
+ObjectTemplate.setRotation 250/90/7
+ObjectTemplate.addTemplate MEC_SupplycrateSpawner
+rem -----------------------------------------------
+ObjectTemplate.setMinimapIcon "Empty.tga"
+ObjectTEmplate.setMinimapIconSize 15

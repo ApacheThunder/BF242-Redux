@@ -1,0 +1,6 @@
+GeometryTemplate.create StandardMesh AS-7_Bomb
+GeometryTemplate.file Weapon/AS-7/AS-7_Bomb
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 800
+
+

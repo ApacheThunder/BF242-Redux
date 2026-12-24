@@ -1,0 +1,343 @@
+
+rem ******************************************
+rem AV8A (AG Gun and Aim9 Sidewinder Missiles)
+rem ******************************************
+
+rem *** Plugins ***
+aiTemplatePlugIn.create Unit AV8AUnit
+aiTemplatePlugIn.equipmentType 1
+aiTemplatePlugIn.setStrategicStrength 0 4
+aiTemplatePlugIn.setStrategicStrength 1 2
+
+aiTemplatePlugIn.create Cover AV8ACover
+aiTemplatePlugIn.coverValue 2.0
+
+aiTemplatePlugIn.create Physical AV8APhysical
+aiTemplatePlugIn.setStrType Air
+
+aiTemplatePlugIn.create ControlInfo3d AV8ACtrl
+aiTemplatePlugIn.driveTurnControl     PIYaw
+aiTemplatePlugIn.driveThrottleControl PIThrottle
+aiTemplatePlugIn.aimHorizontalControl PIYaw
+aiTemplatePlugIn.aimVerticalControl   PIPitch
+aiTemplatePlugIn.driveRollControl     PIRoll
+aiTemplatePlugIn.drivePitchControl    PIPitch
+aiTemplatePlugIn.aimRollControl       PIRoll
+aiTemplatePlugIn.aimThrottleControl   PIThrottle
+aiTemplatePlugIn.throttleSensitivity -3.0
+aiTemplatePlugIn.pitchSensitivity    -1.0
+aiTemplatePlugIn.rollSensitivity     -1.3
+aiTemplatePlugIn.yawSensitivity       0.3
+aiTemplatePlugIn.throttleLookAhead    1.0
+aiTemplatePlugIn.pitchLookAhead       1.2
+aiTemplatePlugIn.rollLookAhead        1.5
+aiTemplatePlugIn.yawLookAhead         0.3
+aiTemplatePlugIn.throttleScale        1.0
+rem *** Angle in radians ***
+aiTemplatePlugIn.pitchScale           0.0620
+aiTemplatePlugIn.rollScale            0.0680
+aiTemplatePlugIn.yawScale             0.0275
+aiTemplatePlugIn.maxRollAngle         0.9000
+aiTemplatePlugIn.maxClimbAngle        0.3050
+
+aiTemplatePlugIn.create Mobile AV8AMobile
+aiTemplatePlugIn.vehicleNumber -1
+aiTemplatePlugIn.maxSpeed 80.0
+aiTemplatePlugIn.turnRadius 25.0
+aiTemplatePlugIn.avoidCollisionLookAhead 200.0
+
+aiTemplatePlugIn.create Armament AV8AArms
+aiTemplatePlugIn.setIsAntiAircraft 1
+
+
+rem *** AITemplate ***
+aiTemplate.create AV8A
+aiTemplate.addType ITUnit
+aiTemplate.addType ITMobile
+aiTemplate.addType ITAir
+rem aiTemplate.addType ITCover
+aiTemplate.degeneration 5
+aiTemplate.allowedTimeDiff 0.5
+aiTemplate.basicTemp 19
+aiTemplate.commonKnowledge 0
+aiTemplate.addPlugIn AV8AUnit
+aiTemplate.addPlugIn AV8ACover
+aiTemplate.addPlugIn AV8APhysical
+aiTemplate.addPlugIn AV8ACtrl
+aiTemplate.addPlugIn AV8AMobile
+aiTemplate.addPlugIn AV8AArms
+
+
+rem ******************************************
+rem AV8B (AG Gun and MK83 Bombs)
+rem ******************************************
+
+rem *** Plugins ***
+aiTemplatePlugIn.create Unit AV8BUnit
+aiTemplatePlugIn.equipmentType 1
+aiTemplatePlugIn.setStrategicStrength 0 4
+aiTemplatePlugIn.setStrategicStrength 1 2
+
+aiTemplatePlugIn.create Cover AV8BCover
+aiTemplatePlugIn.coverValue 2.0
+
+aiTemplatePlugIn.create Physical AV8BPhysical
+aiTemplatePlugIn.setStrType Air
+
+aiTemplatePlugIn.create ControlInfo3d AV8BCtrl
+aiTemplatePlugIn.driveTurnControl     PIYaw
+aiTemplatePlugIn.driveThrottleControl PIThrottle
+aiTemplatePlugIn.aimHorizontalControl PIYaw
+aiTemplatePlugIn.aimVerticalControl   PIPitch
+aiTemplatePlugIn.driveRollControl     PIRoll
+aiTemplatePlugIn.drivePitchControl    PIPitch
+aiTemplatePlugIn.aimRollControl       PIRoll
+aiTemplatePlugIn.aimThrottleControl   PIThrottle
+aiTemplatePlugIn.throttleSensitivity -3.0
+aiTemplatePlugIn.pitchSensitivity    -1.0
+aiTemplatePlugIn.rollSensitivity     -1.3
+aiTemplatePlugIn.yawSensitivity       0.3
+aiTemplatePlugIn.throttleLookAhead    1.0
+aiTemplatePlugIn.pitchLookAhead       1.2
+aiTemplatePlugIn.rollLookAhead        1.5
+aiTemplatePlugIn.yawLookAhead         0.3
+aiTemplatePlugIn.throttleScale        1.0
+rem *** Angle in radians ***
+aiTemplatePlugIn.pitchScale           0.0620
+aiTemplatePlugIn.rollScale            0.0680
+aiTemplatePlugIn.yawScale             0.0275
+aiTemplatePlugIn.maxRollAngle         0.9000
+aiTemplatePlugIn.maxClimbAngle        0.3050
+
+aiTemplatePlugIn.create Mobile AV8BMobile
+aiTemplatePlugIn.vehicleNumber -1
+aiTemplatePlugIn.maxSpeed 80.0
+aiTemplatePlugIn.turnRadius 25.0
+aiTemplatePlugIn.avoidCollisionLookAhead 180.0
+
+aiTemplatePlugIn.create Armament AV8BArms
+aiTemplatePlugIn.setIsAntiAircraft 1
+
+
+rem *** AITemplate ***
+aiTemplate.create AV8B
+aiTemplate.addType ITUnit
+aiTemplate.addType ITMobile
+aiTemplate.addType ITAir
+rem aiTemplate.addType ITCover
+aiTemplate.degeneration 5
+aiTemplate.allowedTimeDiff 0.5
+aiTemplate.basicTemp 19
+aiTemplate.commonKnowledge 0
+aiTemplate.addPlugIn AV8BUnit
+aiTemplate.addPlugIn AV8BCover
+aiTemplate.addPlugIn AV8BPhysical
+aiTemplate.addPlugIn AV8BCtrl
+aiTemplate.addPlugIn AV8BMobile
+aiTemplate.addPlugIn AV8BArms
+
+
+rem ******************************************
+rem AV8C (AG Gun and Cluster Bombs)
+rem ******************************************
+
+rem *** Plugins ***
+aiTemplatePlugIn.create Unit AV8CUnit
+aiTemplatePlugIn.equipmentType 1
+aiTemplatePlugIn.setStrategicStrength 0 4
+aiTemplatePlugIn.setStrategicStrength 1 2
+
+aiTemplatePlugIn.create Cover AV8CCover
+aiTemplatePlugIn.coverValue 2.0
+
+aiTemplatePlugIn.create Physical AV8CPhysical
+aiTemplatePlugIn.setStrType Air
+
+aiTemplatePlugIn.create ControlInfo3d AV8CCtrl
+aiTemplatePlugIn.driveTurnControl     PIYaw
+aiTemplatePlugIn.driveThrottleControl PIThrottle
+aiTemplatePlugIn.aimHorizontalControl PIYaw
+aiTemplatePlugIn.aimVerticalControl   PIPitch
+aiTemplatePlugIn.driveRollControl     PIRoll
+aiTemplatePlugIn.drivePitchControl    PIPitch
+aiTemplatePlugIn.aimRollControl       PIRoll
+aiTemplatePlugIn.aimThrottleControl   PIThrottle
+aiTemplatePlugIn.throttleSensitivity -3.0
+aiTemplatePlugIn.pitchSensitivity    -1.0
+aiTemplatePlugIn.rollSensitivity     -1.3
+aiTemplatePlugIn.yawSensitivity       0.3
+aiTemplatePlugIn.throttleLookAhead    1.0
+aiTemplatePlugIn.pitchLookAhead       1.2
+aiTemplatePlugIn.rollLookAhead        1.5
+aiTemplatePlugIn.yawLookAhead         0.3
+aiTemplatePlugIn.throttleScale        1.0
+rem *** Angle in radians ***
+aiTemplatePlugIn.pitchScale           0.0620
+aiTemplatePlugIn.rollScale            0.0680
+aiTemplatePlugIn.yawScale             0.0275
+aiTemplatePlugIn.maxRollAngle         0.9000
+aiTemplatePlugIn.maxClimbAngle        0.3050
+
+aiTemplatePlugIn.create Mobile AV8CMobile
+aiTemplatePlugIn.vehicleNumber -1
+aiTemplatePlugIn.maxSpeed 80.0
+aiTemplatePlugIn.turnRadius 25.0
+aiTemplatePlugIn.avoidCollisionLookAhead 190.0
+
+aiTemplatePlugIn.create Armament AV8CArms
+aiTemplatePlugIn.setIsAntiAircraft 1
+
+
+rem *** AITemplate ***
+aiTemplate.create AV8C
+aiTemplate.addType ITUnit
+aiTemplate.addType ITMobile
+aiTemplate.addType ITAir
+rem aiTemplate.addType ITCover
+aiTemplate.degeneration 5
+aiTemplate.allowedTimeDiff 0.5
+aiTemplate.basicTemp 19
+aiTemplate.commonKnowledge 0
+aiTemplate.addPlugIn AV8CUnit
+aiTemplate.addPlugIn AV8CCover
+aiTemplate.addPlugIn AV8CPhysical
+aiTemplate.addPlugIn AV8CCtrl
+aiTemplate.addPlugIn AV8CMobile
+aiTemplate.addPlugIn AV8CArms
+
+
+rem ******************************************
+rem AV8H (AG Gun and Hydra Missiles)
+rem ******************************************
+
+rem *** Plugins ***
+aiTemplatePlugIn.create Unit AV8HFUnit
+aiTemplatePlugIn.equipmentType 1
+aiTemplatePlugIn.setStrategicStrength 0 5
+aiTemplatePlugIn.setStrategicStrength 1 2
+
+aiTemplatePlugIn.create Cover AV8HFCover
+aiTemplatePlugIn.coverValue 2.0
+
+aiTemplatePlugIn.create Physical AV8HFPhysical
+aiTemplatePlugIn.setStrType Air
+
+aiTemplatePlugIn.create ControlInfo3d AV8HFCtrl
+aiTemplatePlugIn.driveTurnControl     PIYaw
+aiTemplatePlugIn.driveThrottleControl PIThrottle
+aiTemplatePlugIn.aimHorizontalControl PIYaw
+aiTemplatePlugIn.aimVerticalControl   PIPitch
+aiTemplatePlugIn.driveRollControl     PIRoll
+aiTemplatePlugIn.drivePitchControl    PIPitch
+aiTemplatePlugIn.aimRollControl       PIRoll
+aiTemplatePlugIn.aimThrottleControl   PIThrottle
+aiTemplatePlugIn.throttleSensitivity -3.0
+aiTemplatePlugIn.pitchSensitivity    -1.0
+aiTemplatePlugIn.rollSensitivity     -1.3
+aiTemplatePlugIn.yawSensitivity       0.3
+aiTemplatePlugIn.throttleLookAhead    1.0
+aiTemplatePlugIn.pitchLookAhead       1.5
+aiTemplatePlugIn.rollLookAhead        1.5
+aiTemplatePlugIn.yawLookAhead         0.3
+aiTemplatePlugIn.throttleScale        1.0
+rem *** Angle in radians ***
+aiTemplatePlugIn.pitchScale           0.0620
+aiTemplatePlugIn.rollScale            0.0680
+aiTemplatePlugIn.yawScale             0.0275
+aiTemplatePlugIn.maxRollAngle         0.9000
+aiTemplatePlugIn.maxClimbAngle        0.3050
+
+aiTemplatePlugIn.create Mobile AV8HFMobile
+aiTemplatePlugIn.vehicleNumber -1
+aiTemplatePlugIn.maxSpeed 80.0
+aiTemplatePlugIn.turnRadius 25.0
+aiTemplatePlugIn.avoidCollisionLookAhead 180.0
+
+aiTemplatePlugIn.create Armament AV8HFArms
+aiTemplatePlugIn.setIsAntiAircraft 1
+
+
+rem *** AITemplate ***
+aiTemplate.create AV8HAI
+aiTemplate.addType ITUnit
+aiTemplate.addType ITMobile
+aiTemplate.addType ITAir
+aiTemplate.degeneration 5
+aiTemplate.allowedTimeDiff 0.5
+aiTemplate.basicTemp 19
+aiTemplate.commonKnowledge 0
+aiTemplate.addPlugIn AV8HFUnit
+aiTemplate.addPlugIn AV8HFCover
+aiTemplate.addPlugIn AV8HFPhysical
+aiTemplate.addPlugIn AV8HFCtrl
+aiTemplate.addPlugIn AV8HFMobile
+aiTemplate.addPlugIn AV8HFArms
+
+
+rem ******************************************
+rem AV8M (AG Gun and Maverick Missiles)
+rem ******************************************
+
+rem *** Plugins ***
+aiTemplatePlugIn.create Unit AV8MUnit
+aiTemplatePlugIn.equipmentType 1
+aiTemplatePlugIn.setStrategicStrength 0 4
+aiTemplatePlugIn.setStrategicStrength 1 2
+
+aiTemplatePlugIn.create Cover AV8MCover
+aiTemplatePlugIn.coverValue 2.0
+
+aiTemplatePlugIn.create Physical AV8MPhysical
+aiTemplatePlugIn.setStrType Air
+
+aiTemplatePlugIn.create ControlInfo3d AV8MCtrl
+aiTemplatePlugIn.driveTurnControl     PIYaw
+aiTemplatePlugIn.driveThrottleControl PIThrottle
+aiTemplatePlugIn.aimHorizontalControl PIYaw
+aiTemplatePlugIn.aimVerticalControl   PIPitch
+aiTemplatePlugIn.driveRollControl     PIRoll
+aiTemplatePlugIn.drivePitchControl    PIPitch
+aiTemplatePlugIn.aimRollControl       PIRoll
+aiTemplatePlugIn.aimThrottleControl   PIThrottle
+aiTemplatePlugIn.throttleSensitivity -3.0
+aiTemplatePlugIn.pitchSensitivity    -1.0
+aiTemplatePlugIn.rollSensitivity     -1.3
+aiTemplatePlugIn.yawSensitivity       0.3
+aiTemplatePlugIn.throttleLookAhead    1.0
+aiTemplatePlugIn.pitchLookAhead       1.2
+aiTemplatePlugIn.rollLookAhead        1.5
+aiTemplatePlugIn.yawLookAhead         0.3
+aiTemplatePlugIn.throttleScale        1.0
+rem *** Angle in radians ***
+aiTemplatePlugIn.pitchScale           0.0620
+aiTemplatePlugIn.rollScale            0.0680
+aiTemplatePlugIn.yawScale             0.0275
+aiTemplatePlugIn.maxRollAngle         0.9000
+aiTemplatePlugIn.maxClimbAngle        0.3050
+
+aiTemplatePlugIn.create Mobile AV8MMobile
+aiTemplatePlugIn.vehicleNumber -1
+aiTemplatePlugIn.maxSpeed 80.0
+aiTemplatePlugIn.turnRadius 25.0
+aiTemplatePlugIn.avoidCollisionLookAhead 180.0
+
+aiTemplatePlugIn.create Armament AV8MArms
+aiTemplatePlugIn.setIsAntiAircraft 1
+
+
+rem *** AITemplate ***
+aiTemplate.create AV8M
+aiTemplate.addType ITUnit
+aiTemplate.addType ITMobile
+aiTemplate.addType ITAir
+rem aiTemplate.addType ITCover
+aiTemplate.degeneration 5
+aiTemplate.allowedTimeDiff 0.5
+aiTemplate.basicTemp 19
+aiTemplate.commonKnowledge 0
+aiTemplate.addPlugIn AV8MUnit
+aiTemplate.addPlugIn AV8MCover
+aiTemplate.addPlugIn AV8MPhysical
+aiTemplate.addPlugIn AV8MCtrl
+aiTemplate.addPlugIn AV8MMobile
+aiTemplate.addPlugIn AV8MArms

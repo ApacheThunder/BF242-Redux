@@ -1,0 +1,31 @@
+ObjectTemplate.create Kit CHN_Squad_Kit1
+ObjectTemplate.setType Medic
+ObjectTemplate.setKitTeam 1
+ObjectTemplate.geometry SA80_Kit
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.setHasCollisionPhysics 1
+ObjectTemplate.networkableInfo KitInfo
+ObjectTemplate.addTemplate CHN_Squadleader_BackPack
+ObjectTemplate.addTemplate Jap_Hip_Pack
+ObjectTemplate.addTemplate China_Helmet
+
+ObjectTemplate.setHealthBarIcon "Ingame/Bars/empty.tga"
+ObjectTemplate.setHealthBarFullIcon "Ingame/Bars/longHealthSprintBar.tga"
+
+ObjectTemplate.addWeaponIcon "Weapon/KNI_KNIFE.tga"
+ObjectTemplate.addWeaponIcon "Weapon/CHPIS_QSZ92_Silenser.tga"
+ObjectTemplate.addWeaponIcon "Weapon/USRIF_SA80.tga"
+ObjectTemplate.addWeaponIcon "Weapon/USHG_M67.tga"
+ObjectTemplate.addWeaponIcon "Weapon/Medkit.tga"
+ObjectTemplate.addWeaponIcon "Weapon/Paraspawn.tga"
+ObjectTemplate.addWeaponIcon "Weapon/Medkit.tga"
+
+ObjectTemplate.addTemplate l85a1
+ObjectTemplate.addTemplate PSS
+ObjectTemplate.addTemplate GrenadeAllies
+ObjectTemplate.addTemplate KnifeAxis
+ObjectTemplate.addTemplate MedPack
+ObjectTemplate.addTemplate MedikitAxis
+ObjectTemplate.addTemplate CHI_SmokeGrenade_VehicleDrop
+
+ObjectTemplate.aiTemplate Medic

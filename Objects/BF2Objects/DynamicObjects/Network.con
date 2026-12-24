@@ -1,0 +1,23 @@
+NetworkableInfo.createNewInfo DynamicObjectInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo DynamicObject2Info
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo DynamicObject3Info
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo DynamicObject4Info
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo DynamicObject5Info
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo DynamicObject6Info
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo DynamicObject7Info
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo DynamicObject8Info
+NetworkableInfo.setPredictionMode PMLinear

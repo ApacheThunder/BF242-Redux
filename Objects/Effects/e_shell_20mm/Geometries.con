@@ -1,0 +1,19 @@
+GeometryTemplate.create StandardMesh shell_20mmHiVis_m1
+GeometryTemplate.file shellAirLw_m1
+GeometryTemplate.scale 0.75/0.75/0.75
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 50
+GeometryTemplate.setLodDistance 2 100
+GeometryTemplate.setLodDistance 3 200
+GeometryTemplate.setLodDistance 4 400
+GeometryTemplate.setLodDistance 5 800
+
+GeometryTemplate.create StandardMesh shell_20mmLoVis_m1
+GeometryTemplate.file shellAirLw_m1
+GeometryTemplate.scale 0.5/0.5/0.5
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10
+GeometryTemplate.setLodDistance 2 25
+GeometryTemplate.setLodDistance 3 50
+GeometryTemplate.setLodDistance 4 100
+GeometryTemplate.setLodDistance 5 200

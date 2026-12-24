@@ -1,0 +1,11 @@
+#templateLevel HIGH
+
+	#include High_semi.ssc
+	
+#templateLevel MEDIUM
+
+	#include Medium_semi.ssc
+	
+#templateLevel LOW
+
+	#include Low_semi.ssc

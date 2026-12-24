@@ -1,0 +1,463 @@
+rem *** e_sabothit_gen ***
+ObjectTemplate.create EffectBundle e_sabothit_gen
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.lodDistance 900
+ObjectTemplate.loadSoundScript Sounds/default/sabothit.ssc
+rem -------------------------------------
+ObjectTemplate.addTemplate e_TankShellImpactBase
+ObjectTemplate.addTemplate e_TankShellDamageBase
+ObjectTemplate.addTemplate Em_sabothit_flash
+ObjectTemplate.addTemplate Em_sabothit_Cloud
+ObjectTemplate.addTemplate Em_ExplDrySand_Smoke
+ObjectTemplate.addTemplate Em_Expl_sparks
+ObjectTemplate.lodDistance 900
+ObjectTemplate.timeToLive CRD_NONE/1.8/0/0
+rem -------------------------------------
+
+rem *** e_sabothit_armor ***
+ObjectTemplate.create EffectBundle e_sabothit_armor
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.lodDistance 900
+ObjectTemplate.loadSoundScript Sounds/armor/sabothit.ssc
+rem -------------------------------------
+ObjectTemplate.addTemplate Em_sabothit_flash
+ObjectTemplate.addTemplate Em_Expl_sparks
+ObjectTemplate.timeToLive CRD_NONE/1.8/0/0
+ObjectTemplate.addTemplate Em_richoMetal_FlyingSparks
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.addTemplate Em_richoMetal_FlyingSparks
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.addTemplate Em_Expl_sparks
+ObjectTemplate.lodDistance 900
+ObjectTemplate.timeToLive CRD_NONE/1.8/0/0
+rem -------------------------------------
+
+rem *** Em_sabothit_Cloud ***
+ObjectTemplate.create Emitter Em_sabothit_Cloud
+ObjectTemplate.template Fx_sabothit_Cloud
+ObjectTemplate.timeToLive CRD_NONE/0.3/0/0
+ObjectTemplate.intensity CRD_NONE/20/0/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+rem *** Fx_sabothit_Cloud ***
+ObjectTemplate.create SpriteParticle Fx_sabothit_Cloud
+ObjectTemplate.timeToLive CRD_NONE/2/0/0
+ObjectTemplate.size CRD_UNIFORM/1/1.5/0
+ObjectTemplate.gravityModifier CRD_UNIFORM/-0.01/0.02/0
+ObjectTemplate.sizeOverTime 0/0.720084|28/1.34999|100/3.14997
+ObjectTemplate.texture e_smoke5
+ObjectTemplate.initRotation CRD_UNIFORM/1/180/1
+ObjectTemplate.destBlendMode BMInvSourceAlpha
+ObjectTemplate.colorRGBAOverTime 0/37/36/24/22|27/139/125/101/91|100/181/167/147/0
+
+rem *** Em_sabothit_Smoke ***
+ObjectTemplate.create Emitter Em_sabothit_Smoke
+ObjectTemplate.template Fx_sabothit_Smoke
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.delay CRD_NONE/0.2/0/0
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_NONE/10/0/0
+ObjectTemplate.relativePositionInDof CRD_NONE/1/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/-2/-4/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/0/0/0
+ObjectTemplate.rotationalSpeedInDof CRD_NONE/0/0/0
+ObjectTemplate.rotationalSpeedInUp CRD_NONE/0/0/0
+ObjectTemplate.rotationalSpeedInRight CRD_NONE/0/0/0
+ObjectTemplate.startRotation CRD_UNIFORM/100/0/0
+rem *** Fx_sabothit_Smoke ***
+ObjectTemplate.create SpriteParticle Fx_sabothit_Smoke
+ObjectTemplate.timeToLive CRD_NONE/8/0/0
+ObjectTemplate.size CRD_UNIFORM/1/2/0
+ObjectTemplate.gravityModifier CRD_NONE/0.1/0/0
+ObjectTemplate.sizeOverTime 0/1|100/4
+ObjectTemplate.texture e_muzs3_I
+ObjectTemplate.initRotation CRD_UNIFORM/1/180/0
+ObjectTemplate.XYSizeRatio CRD_NONE/1.1/0/0
+ObjectTemplate.destBlendMode BMInvSourceAlpha
+ObjectTemplate.rotationSpeed CRD_NONE/0/0/0
+ObjectTemplate.rotationSpeedOverTime 0/2.04004|26/3.36|64/3.84002|100/6
+ObjectTemplate.colorRGBAOverTime 0/214/185/141/230|55/255/255/255/210|100/0/0/0/0
+
+rem *** Em_sabothit_flash ***
+ObjectTemplate.create Emitter Em_sabothit_flash
+ObjectTemplate.template Fx_sabothit_flash
+ObjectTemplate.lodDistance 900
+ObjectTemplate.timeToLive CRD_NONE/0.25/0/0
+ObjectTemplate.intensity CRD_NONE/20/0/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+ObjectTemplate.relativePositionInDof CRD_NONE/-2/0/0
+
+rem *** Fx_sabothit_flash ***
+ObjectTemplate.create SpriteParticle Fx_sabothit_flash
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+ObjectTemplate.size CRD_NONE/2.5/0/0
+ObjectTemplate.gravityModifier CRD_NONE/0.1/0/0
+ObjectTemplate.sizeOverTime 0/0|6/1|100/1.5
+ObjectTemplate.texture e_fire4
+ObjectTemplate.useMipMaps 0
+ObjectTemplate.initRotation CRD_NONE/1/0/0
+ObjectTemplate.destBlendMode BMOne
+ObjectTemplate.colorRGBAOverTime 0/254/232/156/255|73/255/255/162/193|100/255/255/128/0
+
+rem *** Em_RichoCascadesMetal1_sabothit ***
+ObjectTemplate.create Emitter Em_RichoCascadesMetal1_sabothit
+ObjectTemplate.template scrap_metal1_m1
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 450
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_UNIFORM/10/30/0
+ObjectTemplate.relativePositionInDof CRD_NONE/0.1/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/20/-5/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/10/10/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/20/-5/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+
+rem *** Em_RichoCascadesMetal2_sabothit ***
+ObjectTemplate.create Emitter Em_RichoCascadesMetal2_sabothit
+ObjectTemplate.template scrap_metal3_m1
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 450
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_UNIFORM/10/30/0
+ObjectTemplate.relativePositionInDof CRD_NONE/0.1/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/5/-5/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/24/10/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/5/-5/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+
+
+rem ---- added for bigger bang ------------------
+
+rem *** e_TankShellImpactBase ***
+ObjectTemplate.create EffectBundle e_TankShellImpactBase
+ObjectTemplate.saveInSeparateFile 1
+rem -------------------------------------
+ObjectTemplate.addTemplate Em_explTankgrenade_Dust
+ObjectTemplate.addTemplate Em_explTankgrenade_Center
+ObjectTemplate.addTemplate Em_richoMetal_FlyingSparks 
+ObjectTemplate.timeToLive CRD_NONE/1.8/0/0
+rem -------------------------------------
+
+rem *** Em_explTankgrenade_Dust ***
+ObjectTemplate.create Emitter Em_explTankgrenade_Dust
+ObjectTemplate.template Fx_explTankgrenade_Dust
+ObjectTemplate.lodDistance 1000
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_NONE/20/0/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+
+rem *** Fx_explTankgrenade_Dust***
+ObjectTemplate.create SpriteParticle Fx_explTankgrenade_Dust
+ObjectTemplate.timeToLive CRD_UNIFORM/0.2/0.1/0
+ObjectTemplate.size CRD_NONE/0.1/0/0
+ObjectTemplate.gravityModifier CRD_NONE/0/0/0
+ObjectTemplate.sizeOverTime 0/1|100/10
+ObjectTemplate.texture e_DirtAni03
+ObjectTemplate.initRotation CRD_UNIFORM/1/180/0
+ObjectTemplate.destBlendMode BMDestAlpha
+
+rem *** Em_explTankgrenade_Center ***
+ObjectTemplate.create Emitter Em_explTankgrenade_Center
+ObjectTemplate.template Fx_explTankgrenade_Center
+ObjectTemplate.lodDistance 1000
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_NONE/10/0/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+
+rem *** Fx_explTankgrenade_Center ***
+ObjectTemplate.create SpriteParticle Fx_explTankgrenade_Center
+ObjectTemplate.timeToLive CRD_UNIFORM/0.4/0.2/0
+ObjectTemplate.size CRD_NONE/0.5/0/0
+ObjectTemplate.gravityModifier CRD_NONE/0/0/0
+ObjectTemplate.texture e_fire4
+ObjectTemplate.initRotation CRD_UNIFORM/1/180/0
+ObjectTemplate.destBlendMode BMDestAlpha
+ObjectTemplate.colorRGBAOverTime 0/255/255/128/120|80/255/255/255/54|100/255/255/255/0
+
+rem *** Em_richoMetal_FlyingSparks ***
+ObjectTemplate.create Emitter Em_richoMetal_FlyingSparks 
+ObjectTemplate.template Fx_richoMetal_FlyingSparks 
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.startProbability 1
+ObjectTemplate.lodDistance 150
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_UNIFORM/100/200/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/4/0.4/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/4/0.4/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/0.2/2/1
+ObjectTemplate.rotationalSpeedInUp CRD_UNIFORM/2/0/0
+
+rem *** Fx_richoMetal_FlyingSparks ***
+ObjectTemplate.create SpriteParticle Fx_richoMetal_FlyingSparks
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+ObjectTemplate.size CRD_UNIFORM/0.5/0.8/0
+ObjectTemplate.gravityModifier CRD_UNIFORM/0.4/1/0
+ObjectTemplate.drag CRD_UNIFORM/1/0.5/0
+ObjectTemplate.sizeOverTime 0/1|100/1
+ObjectTemplate.dragOverTime 0/0.059999|100/1
+ObjectTemplate.texture E_richoMetal_I
+ObjectTemplate.useMipMaps 1
+ObjectTemplate.turnsInMovingDirection 1
+ObjectTemplate.srcBlendMode BMSourceAlpha
+ObjectTemplate.destBlendMode BMOne
+ObjectTemplate.rotationSpeed CRD_NONE/1/0/0
+ObjectTemplate.colorRGBAOverTime 0/255/255/255/255|86/255/255/128/255|100/255/255/255/51
+
+
+rem *** e_TankShellBounce ***
+ObjectTemplate.create EffectBundle e_TankShellBounce
+ObjectTemplate.saveInSeparateFile 1
+rem ------------------------------------- 
+ObjectTemplate.addTemplate Em_richoMetal_ShellBounce
+ObjectTemplate.timeToLive CRD_NONE/1.8/0/0
+rem -------------------------------------
+
+rem *** Em_richoMetal_ShellBounce ***
+ObjectTemplate.create Emitter Em_richoMetal_ShellBounce 
+ObjectTemplate.template Fx_richoMetal_ShellBounce 
+ObjectTemplate.startProbability 1
+ObjectTemplate.lodDistance 700
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_NONE/10/0/0
+ObjectTemplate.relativePositionInDof CRD_NONE/0.1/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/80/100/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/10/-10/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/10/-10/0
+rem ObjectTemplate.rotationalSpeedInUp CRD_UNIFORM/1/10/0
+rem ObjectTemplate.rotationalSpeedInRight CRD_UNIFORM/20/0/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+
+rem *** Fx_richoMetal_ShellBounce ***
+ObjectTemplate.create Particle Fx_richoMetal_ShellBounce 
+ObjectTemplate.geometry projectile_m1
+ObjectTemplate.timeToLive CRD_UNIFORM/1/2/0
+ObjectTemplate.gravityModifier CRD_NONE/0.1/0/0
+
+
+rem *** e_TankShellExtraSparks ***
+ObjectTemplate.create EffectBundle e_TankShellExtraSparks
+ObjectTemplate.saveInSeparateFile 1
+rem ------------------------------------- 
+ObjectTemplate.addTemplate Em_richoMetal_ExtraSparks
+ObjectTemplate.timeToLive CRD_NONE/1.8/0/0
+rem -------------------------------------
+
+rem *** Em_richoMetal_ExtraSparks ***
+ObjectTemplate.create Emitter Em_richoMetal_ExtraSparks 
+ObjectTemplate.template Fx_richoMetal_ExtraSparks 
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.startProbability 1
+ObjectTemplate.lodDistance 150
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_UNIFORM/200/400/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/4/0.4/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/4/0.4/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/0.2/2/1
+ObjectTemplate.rotationalSpeedInUp CRD_UNIFORM/2/0/0
+
+rem *** Fx_richoMetal_ExtraSparks ***
+ObjectTemplate.create SpriteParticle Fx_richoMetal_ExtraSparks
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+ObjectTemplate.size CRD_UNIFORM/0.4/0.9/0
+ObjectTemplate.gravityModifier CRD_UNIFORM/0.4/1/0
+ObjectTemplate.drag CRD_UNIFORM/1/0.5/0
+ObjectTemplate.sizeOverTime 0/1|100/1
+ObjectTemplate.dragOverTime 0/0.059999|100/1
+ObjectTemplate.texture E_richoMetal_I
+ObjectTemplate.useMipMaps 1
+ObjectTemplate.turnsInMovingDirection 1
+ObjectTemplate.srcBlendMode BMSourceAlpha
+ObjectTemplate.destBlendMode BMOne
+ObjectTemplate.rotationSpeed CRD_NONE/1/0/0
+ObjectTemplate.colorRGBAOverTime 0/255/255/255/255|86/255/255/128/255|100/255/255/255/51
+
+
+rem *** e_TankShellDamageBase ***
+ObjectTemplate.create EffectBundle e_TankShellDamageBase
+ObjectTemplate.saveInSeparateFile 1
+rem -------------------------------------
+ObjectTemplate.addTemplate Em_DmgMetal_Flame
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.addTemplate Em_DmgMetal_Shrapnel1
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.addTemplate Em_DmgMetal_Shrapnel2
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.addTemplate Em_DmgMetal_BigShrapnel1
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+rem -------------------------------------
+
+rem *** Em_DmgMetal_Smoke ***
+ObjectTemplate.create Emitter Em_DmgMetal_Smoke
+ObjectTemplate.template Fx_DmgMetal_Smoke
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 800
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_NONE/50/70/0
+ObjectTemplate.positionalSpeedInDof CRD_NONE/0.4/0.22/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/0.2/0.1/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/0.2/-0.2/0
+ObjectTemplate.rotationalSpeedInDof CRD_NONE/0/0/0
+ObjectTemplate.rotationalSpeedInUp CRD_NONE/0/0/0
+ObjectTemplate.rotationalSpeedInRight CRD_NONE/0/0/0
+ObjectTemplate.startRotation CRD_UNIFORM/100/0/0
+
+rem *** Fx_DmgMetal_Smoke ***
+ObjectTemplate.create SpriteParticle Fx_DmgMetal_Smoke
+ObjectTemplate.timeToLive CRD_UNIFORM/4/6/0
+ObjectTemplate.size CRD_NONE/5/0/0
+ObjectTemplate.gravityModifier CRD_NONE/0/0/0
+ObjectTemplate.sizeOverTime 0/0|50/0.75|100/1
+ObjectTemplate.DragOverTime 0/0.5|33/2|100/4
+ObjectTemplate.texture e_smoke
+ObjectTemplate.useMipMaps 0
+ObjectTemplate.initRotation CRD_UNIFORM/1/180/0
+ObjectTemplate.XYSizeRatio CRD_NONE/1.1/0/0
+ObjectTemplate.destBlendMode BMInvSourceAlpha
+ObjectTemplate.rotationSpeed CRD_NONE/0/0/0
+ObjectTemplate.rotationSpeedOverTime 0/2.04004|26/3.36|64/3.84002|100/6
+ObjectTemplate.colorRGBAOverTime 0/128/128/128/0|25/128/128/128/100|75/128/128/128/0
+
+rem *** Em_DmgMetal_Flame ***
+ObjectTemplate.create Emitter Em_DmgMetal_Flame
+ObjectTemplate.template Fx_DmgMetal_Flame
+ObjectTemplate.lodDistance 1000
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_NONE/100/0/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+
+rem *** Fx_DmgMetal_Flame ***
+ObjectTemplate.create SpriteParticle Fx_DmgMetal_Flame
+ObjectTemplate.timeToLive CRD_UNIFORM/0.2/0.4/0
+ObjectTemplate.size CRD_NONE/0.05/0/0
+ObjectTemplate.gravityModifier CRD_NONE/0/0/0
+ObjectTemplate.sizeOverTime 0/1|100/5
+ObjectTemplate.texture e_FireEngine256
+ObjectTemplate.numAnimationFrames 16
+ObjectTemplate.relativePositionInDof CRD_NONE/0.1/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/22/18/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/5/-5/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/5/-5/0
+ObjectTemplate.initRotation CRD_UNIFORM/1/180/0
+ObjectTemplate.destBlendMode BMDestAlpha
+
+rem *** Em_DmgMetal_Shrapnel1 ***
+ObjectTemplate.create Emitter Em_DmgMetal_Shrapnel1
+ObjectTemplate.template Gibb_Mroof15_m1
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.startProbability 1
+ObjectTemplate.lodDistance 700
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_UNIFORM/50/70/0
+ObjectTemplate.relativePositionInDof CRD_NONE/0.1/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/5/-5/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/10/5/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/5/-5/0
+ObjectTemplate.rotationalSpeedInUp CRD_UNIFORM/1/10/0
+ObjectTemplate.rotationalSpeedInRight CRD_UNIFORM/1/2/0
+ObjectTemplate.startRotation CRD_UNIFORM/70/0/0
+
+rem *** Em_DmgMetal_Shrapnel2 ***
+ObjectTemplate.create Emitter Em_DmgMetal_Shrapnel2
+ObjectTemplate.template Gibb_Mroof30_m1
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.startProbability 1
+ObjectTemplate.lodDistance 700
+ObjectTemplate.delay CRD_NONE/0/0/0
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_UNIFORM/35/50/0
+ObjectTemplate.relativePositionInDof CRD_NONE/0.1/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/5/-5/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/8/4/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/5/-5/0
+ObjectTemplate.rotationalSpeedInDof CRD_UNIFORM/10/0/0
+ObjectTemplate.rotationalSpeedInUp CRD_UNIFORM/1/10/0
+ObjectTemplate.rotationalSpeedInRight CRD_UNIFORM/1/50/0
+ObjectTemplate.startRotation CRD_UNIFORM/1/20/0
+
+rem *** Em_DmgMetal_BigShrapnel1 ***
+ObjectTemplate.create Emitter Em_DmgMetal_BigShrapnel1
+ObjectTemplate.template Fx_DmgMetal_BigShrapnel1
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.startProbability 1
+ObjectTemplate.lodDistance 700
+ObjectTemplate.delay CRD_NONE/0/0/0
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_UNIFORM/10/20/0
+ObjectTemplate.intensityOverTime 
+ObjectTemplate.relativePositionInDof CRD_NONE/0.1/0/0
+ObjectTemplate.relativePositionInUp CRD_NONE/0/0/0
+ObjectTemplate.relativePositionInRight CRD_NONE/0/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/1/-1/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/2/0/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/3/-3/0
+ObjectTemplate.rotationalSpeedInDof CRD_NONE/1/0/0
+ObjectTemplate.rotationalSpeedInUp CRD_UNIFORM/1/10/0
+ObjectTemplate.rotationalSpeedInRight CRD_UNIFORM/1/20/0
+ObjectTemplate.startRotation CRD_UNIFORM/10/0/0
+
+rem *** Fx_DmgMetal_BigShrapnel1 ***
+ObjectTemplate.create Particle Fx_DmgMetal_BigShrapnel1
+ObjectTemplate.geometry Gibb_concret20_m1
+ObjectTemplate.timeToLive CRD_UNIFORM/1/2/0
+ObjectTemplate.size CRD_NONE/1/0/0
+ObjectTemplate.gravityModifier CRD_NONE/0.6/-0.3/0
+ObjectTemplate.sizeOverTime 0/0|100/1
+
+rem *** Em_DmgMetal_BigShrapnel2 ***
+ObjectTemplate.create Emitter Em_DmgMetal_BigShrapnel2
+ObjectTemplate.template Fx_DmgMetal_BigShrapnel2
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.startProbability 1
+ObjectTemplate.lodDistance 700
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_UNIFORM/10/40/0
+ObjectTemplate.relativePositionInDof CRD_NONE/0.1/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/1/-1/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/15/1/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/5/-3/0
+ObjectTemplate.rotationalSpeedInUp CRD_UNIFORM/1/10/0
+ObjectTemplate.rotationalSpeedInRight CRD_UNIFORM/20/0/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+
+rem *** Fx_DmgMetal_BigShrapnel2 ***
+ObjectTemplate.create Particle Fx_DmgMetal_BigShrapnel2
+ObjectTemplate.geometry Gibb_concret20_m1
+ObjectTemplate.timeToLive CRD_UNIFORM/1/2/0
+ObjectTemplate.size CRD_NONE/1/0/0
+ObjectTemplate.gravityModifier CRD_NONE/0.6/-0.3/0
+ObjectTemplate.sizeOverTime 0/0|100/1
+
+
+rem *** e_TankShellExtraShrapnel ***
+ObjectTemplate.create EffectBundle e_TankShellExtraShrapnel
+ObjectTemplate.saveInSeparateFile 1
+rem ------------------------------------- 
+ObjectTemplate.addTemplate Em_DmgMetal_ExtraShrapnel
+ObjectTemplate.timeToLive CRD_NONE/0.8/0/0
+rem -------------------------------------
+
+rem *** Em_DmgMetal_ExtraShrapnel ***
+ObjectTemplate.create Emitter Em_DmgMetal_ExtraShrapnel
+ObjectTemplate.template Gibb_Mroof15_m1
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.startProbability 1
+ObjectTemplate.lodDistance 700
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_UNIFORM/20/80/0
+ObjectTemplate.relativePositionInDof CRD_NONE/0.1/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/1/-1/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/15/1/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/5/-3/0
+ObjectTemplate.rotationalSpeedInUp CRD_UNIFORM/1/10/0
+ObjectTemplate.rotationalSpeedInRight CRD_UNIFORM/1/2/0
+ObjectTemplate.startRotation CRD_UNIFORM/70/0/0

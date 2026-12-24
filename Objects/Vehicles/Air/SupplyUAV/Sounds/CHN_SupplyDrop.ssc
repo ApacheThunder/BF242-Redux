@@ -1,0 +1,11 @@
+#templateLevel HIGH
+
+	#include ALL/CHN_SupplyDrop_ALL.ssc
+	
+#templateLevel MEDIUM
+
+	#include ALL/CHN_SupplyDrop_ALL.ssc
+	
+#templateLevel LOW
+
+	#include ALL/CHN_SupplyDrop_ALL.ssc

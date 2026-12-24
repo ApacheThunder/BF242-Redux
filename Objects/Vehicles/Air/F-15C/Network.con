@@ -1,0 +1,13 @@
+rem ******************************************
+rem - BF242
+rem ******************************************
+
+NetworkableInfo.createNewInfo F15C_wing_info
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo F15C_engine_info
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo F15C_body_info
+NetworkableInfo.setPredictionMode PMLinear
+

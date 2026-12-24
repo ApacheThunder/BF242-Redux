@@ -1,0 +1,38 @@
+newPatch
+#############
+### Shell ###
+#############
+
+load @ROOT/Sound/@RTD/USEnglish/COMMSL_ADV_dropinitiated.wav
+minDistance 10
+dopplerOff
+priority -2
+relativePosition 0/0/0
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 50
+	param 1
+	param -1	
+endEffect
+
+load @ROOT/Sound/@RTD/USEnglish/COMMSL_ADV_dropinitiated_alt.wav
+minDistance 10
+dopplerOff
+priority -2
+relativePosition 0/0/0
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 50
+	param 1
+	param -1	
+endEffect
+
+randomPlay 1

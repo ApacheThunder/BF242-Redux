@@ -1,0 +1,55 @@
+rem ******************************************
+rem - DesertCombat
+rem - Version .39e
+rem - July 21st
+rem - Revision 2
+rem ******************************************
+rem lowered radius to 8
+
+ObjectTemplate.create Projectile AMRAAMRocket
+ObjectTemplate.geometry AMRAAM
+ObjectTemplate.timeToLive CRD_NONE/60/0/0
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.setHasPointPhysics 0
+ObjectTemplate.drag .3
+ObjectTemplate.mass 40
+ObjectTemplate.startEffectTemplate e_RPGsmoke
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.hasOnTimeEffect 0
+ObjectTemplate.invisibleAtEndEffect 0
+ObjectTemplate.dieAfterColl 1
+ObjectTemplate.stopAtEndEffect 0
+ObjectTemplate.invisible 0
+ObjectTemplate.damageType 4
+ObjectTemplate.material 801
+ObjectTemplate.material2 800
+ObjectTemplate.radius 16
+ObjectTemplate.ForceOnExplosion 20
+ObjectTemplate.ProximityFusePrimer 0.2
+ObjectTemplate.explodeNearEnemyDistance 8
+ObjectTemplate.endEffectTemplate e_ExplGranade
+
+rem *** DVC added to remove drop ***
+ObjectTemplate.gravityModifier 0
+
+
+ObjectTemplate.addTemplate AMRAAM_Wing
+ObjectTemplate.setPosition 0/0/-1.5
+ObjectTemplate.setRotation 0/0/0
+
+ObjectTemplate.addTemplate AMRAAMH_Wing
+ObjectTemplate.setPosition 0/0/-1.5
+ObjectTemplate.setRotation 0/0/90
+
+
+ObjectTemplate.addTemplate AMRAAM_Engine
+ObjectTemplate.setPosition 0/0/-2
+ObjectTemplate.setRotation 0/0/0
+
+ObjectTemplate.addTemplate DCX_Homies_Seeker
+ObjectTemplate.setPosition 0/0/-2
+
+
+rem *** F15CBombDummy
+ObjectTemplate.create SimpleObject AMRAAMDummy
+ObjectTemplate.geometry AMRAAM

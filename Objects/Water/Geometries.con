@@ -1,0 +1,7 @@
+GeometryTemplate.create StandardMesh waterplane_128_bf2
+GeometryTemplate.file BF2/Water/waterplane_128_bf2
+GeometryTemplate.alphaLodDistance 2048
+
+GeometryTemplate.create StandardMesh poolwater_big_bf2
+GeometryTemplate.file BF2/Water/poolwater_big_bf2
+GeometryTemplate.alphaLodDistance 2048

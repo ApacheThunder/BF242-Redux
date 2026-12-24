@@ -1,0 +1,69 @@
+ObjectTemplate.create KitPart Ch_beret
+ObjectTemplate.geometry Ch_Beret_M1
+ObjectTemplate.SetPosition 0/0.25/0
+ObjectTemplate.setBoneName A
+ObjectTemplate.setCopyLinksCount 0
+
+ObjectTemplate.create KitPart China_Helmet
+ObjectTemplate.geometry China_Helmet
+ObjectTemplate.SetPosition 0/-.1/0
+ObjectTemplate.setBoneName A
+ObjectTemplate.setCopyLinksCount 0
+
+ObjectTemplate.create KitPart Ch_Engineer_Hat
+ObjectTemplate.geometry Baseballcap
+ObjectTemplate.SetPosition 0/-.1/0
+ObjectTemplate.setBoneName A
+ObjectTemplate.setCopyLinksCount 0
+
+ObjectTemplate.create KitPart CHN_Squadleader_BackPack
+ObjectTemplate.geometry BacpacBig_jap
+ObjectTemplate.setBoneName backpack
+ObjectTemplate.setCopyLinksCount 0
+ObjectTemplate.addTemplate MEC_SquadSpawn
+ObjectTemplate.setRandomGeometries 3
+
+ObjectTemplate.create KitPart CHN_Squadleader_BackPack2
+ObjectTemplate.geometry BacpacBig_jap
+ObjectTemplate.setBoneName backpack
+ObjectTemplate.setCopyLinksCount 0
+ObjectTemplate.addTemplate MEC_SquadSpawnALT
+ObjectTemplate.setRandomGeometries 3
+
+ObjectTemplate.create KitPart Jap_Helmet
+ObjectTemplate.geometry Jap_Helmet
+ObjectTemplate.setBoneName A
+ObjectTemplate.setCopyLinksCount 0
+
+ObjectTemplate.create KitPart Jap_Hip_Pack
+ObjectTemplate.geometry Jap_Hip_Pack
+ObjectTemplate.setBoneName HipPack
+ObjectTemplate.setCopyLinksCount 0
+
+ObjectTemplate.create KitPart BacpacBig_jap
+ObjectTemplate.geometry BacpacBig_jap
+ObjectTemplate.setBoneName backpack
+ObjectTemplate.setCopyLinksCount 0
+
+ObjectTemplate.create KitPart Jap_Medic_hippack
+ObjectTemplate.geometry Jap_Medic_hippack
+ObjectTemplate.setBoneName HipPack
+ObjectTemplate.setCopyLinksCount 0
+
+ObjectTemplate.create KitPart Medichelm_jap
+ObjectTemplate.geometry Medichelm_jap
+ObjectTemplate.setBoneName A
+ObjectTemplate.setCopyLinksCount 0
+
+beginRem
+ObjectTemplate.create KitPart Radio
+ObjectTemplate.geometry Radio
+ObjectTemplate.setBoneName backpack
+ObjectTemplate.setCopyLinksCount 0
+endRem
+
+ObjectTemplate.create KitPart Jap_ScoutHelm
+ObjectTemplate.geometry Jap_ScoutHelm
+ObjectTemplate.setBoneName A
+ObjectTemplate.setCopyLinksCount 0
+

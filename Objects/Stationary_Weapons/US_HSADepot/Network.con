@@ -1,0 +1,2 @@
+NetworkableInfo.createNewInfo USVAPOInfo
+NetworkableInfo.setPredictionMode PMLinear

@@ -1,0 +1,15 @@
+ObjectTemplate.create Projectile RPG7Projectile 
+ObjectTemplate.geometry rpg_projectile
+ObjectTemplate.timeToLive CRD_NONE/12/0/0
+ObjectTemplate.timeOnEndEffect 2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.gravityModifier 0.4
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.invisibleAtEndEffect 1
+ObjectTemplate.damageType 1
+ObjectTemplate.material 491
+ObjectTemplate.material2 490
+ObjectTemplate.radius 9
+ObjectTemplate.ForceOnExplosion 20
+ObjectTemplate.addTemplate e_RPGsmoke
+ObjectTemplate.loadSoundScript Sounds\RPG7_rkt.ssc

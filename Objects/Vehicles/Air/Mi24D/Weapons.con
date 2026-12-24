@@ -1,0 +1,157 @@
+rem *** Mi24D ***
+rem ******************************************
+rem - BF242
+rem ******************************************
+rem Added 2 more mags to AT rockets to balance against Apache
+
+rem ------------------------------------------------
+rem *** GGunCannon ***
+ObjectTemplate.create FireArms Mi24DGGunCannon
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.setNetworkableInfo PlaneFireArmInfo
+ObjectTemplate.loadSoundScript /Sounds/Minigun_Cannon.ssc
+ObjectTemplate.aiTemplate Mi24DMachineGun
+ObjectTemplate.projectileTemplate Hind_20mmProjectile
+ObjectTemplate.setTracerTemplate 20mmHEDP_Tracer_Projectile CRD_NONE/8/0/0
+ObjectTemplate.projectilePosition 0/0/2
+ObjectTemplate.magSize 2800
+ObjectTemplate.numOfMag 1
+ObjectTemplate.magType 0
+ObjectTemplate.reloadtime 0.001
+ObjectTemplate.recoilSpeed 50.0
+ObjectTemplate.roundOfFire 20
+ObjectTemplate.autoReload 1
+ObjectTemplate.AmmoType	8
+ObjectTemplate.setInputFire c_PIFire
+ObjectTemplate.velocity 990
+
+ObjectTemplate.setFireDev 0.3 0.25 0.05
+ObjectTemplate.setMinDev 0.2
+ObjectTemplate.fireInCameraDof 1
+
+ObjectTemplate.addTemplate e_MuzzAutocannon
+ObjectTemplate.startoneffects 1
+ObjectTemplate.setPosition 0/0/0
+ObjectTemplate.setRotation 0/0/0
+
+ObjectTemplate.addTemplate e_shell792mm
+ObjectTemplate.startoneffects 1
+ObjectTemplate.setPosition 0.02/-0.06/-0.418
+ObjectTemplate.setRotation 0/0/0
+
+rem =================== AT 2===========================
+
+rem *** AT2Arms Dummy ***
+ObjectTemplate.create FireArms Mi24D_AT2ArmsDummy
+ObjectTemplate.setNetworkableInfo PlaneFireArmInfo
+ObjectTemplate.setAsynchronyFire 1
+ObjectTemplate.projectileTemplate ATBlank_Projectile
+ObjectTemplate.projectilePosition 0/0/0
+ObjectTemplate.visibleDummyProjectileTemplate Mi24D_AT2Dummy
+ObjectTemplate.magSize 4
+ObjectTemplate.numOfMag 8
+ObjectTemplate.velocity 200
+ObjectTemplate.autoReload 1
+ObjectTemplate.reloadtime 5
+ObjectTemplate.roundOfFire 2
+ObjectTemplate.setInputFire c_PIAltFire
+ObjectTemplate.AmmoType	8
+ObjectTemplate.addFireArmsPosition -4.145/-0.521/-0.23 1.1/0/0
+ObjectTemplate.addFireArmsPosition  4.145/-0.521/-0.23 -1.1/0/0
+ObjectTemplate.addFireArmsPosition -3.465/-0.521/-0.23 1.1/0/0
+ObjectTemplate.addFireArmsPosition  3.465/-0.521/-0.23 -1.1/0/0
+
+
+rem -------- Copilot Rockets --------------------------
+
+
+rem *** Mi24D_AT2Arms ***
+ObjectTemplate.create FireArms Mi24D_AT2Arms
+ObjectTemplate.setNetworkableInfo PlaneFireArmInfo
+ObjectTemplate.loadSoundScript ../common/Sounds/hellfire.ssc
+ObjectTemplate.setAsynchronyFire 1
+ObjectTemplate.aiTemplate Mi24DAT2
+ObjectTemplate.projectileTemplate Rocket_9M17P
+ObjectTemplate.projectilePosition 0/0/0
+ObjectTemplate.magSize 4
+ObjectTemplate.numOfMag 8
+ObjectTemplate.velocity 290
+ObjectTemplate.autoReload 1
+ObjectTemplate.reloadtime 5
+ObjectTemplate.roundOfFire 2
+ObjectTemplate.fireingForce 0
+ObjectTemplate.setInputFire c_PIAltFire
+ObjectTemplate.addRootSpeed 0
+ObjectTemplate.addFireArmsPosition -1/0/0 0.2/0/0
+ObjectTemplate.addFireArmsPosition 1/0/0 -0.2/0/0
+
+beginrem
+ObjectTemplate.addFireArmsPosition -4.145/-0.521/0.5 1.2/0/0
+ObjectTemplate.addFireArmsPosition  4.145/-0.521/0.5 -1.2/0/0
+ObjectTemplate.addFireArmsPosition -3.465/-0.521/0.5 1.2/0/0
+ObjectTemplate.addFireArmsPosition  3.465/-0.521/0.5 -1.2/0/0
+endrem
+
+ObjectTemplate.AmmoType	8
+
+
+
+rem ------------------------------------------------
+rem *** Mi24D_S5Arms
+ObjectTemplate.create FireArms Mi24D_S5Arms
+ObjectTemplate.setNetworkableInfo PlaneFireArmInfo
+ObjectTemplate.setAsynchronyFire 1
+ObjectTemplate.aiTemplate Mi25DS5
+ObjectTemplate.projectileTemplate FFAR_53mm
+ObjectTemplate.projectilePosition 0/0/2
+ObjectTemplate.magSize 64
+ObjectTemplate.numOfMag 4
+ObjectTemplate.velocity 250
+ObjectTemplate.autoReload 1
+ObjectTemplate.reloadtime 6
+ObjectTemplate.roundOfFire 8
+ObjectTemplate.fireingForce 1
+ObjectTemplate.setInputFire c_PIFire
+ObjectTemplate.visibleBarrelTemplate e_Hydrafire
+ObjectTemplate.addRootSpeed 0
+ObjectTemplate.addFireArmsPosition -2.689/-0.310/0.5 0.5/0/0
+ObjectTemplate.addFireArmsPosition  2.689/-0.310/0.5 -0.5/0/0
+ObjectTemplate.addFireArmsPosition -2.119/-0.140/0.5 0.5/0/0
+ObjectTemplate.addFireArmsPosition  2.119/-0.140/0.5 -0.5/0/0
+
+ObjectTemplate.AmmoType	8
+
+
+
+
+rem ============= HYDRAS 80mm ==============================
+rem *** Mi24D_S8Arms
+ObjectTemplate.create FireArms Mi24D_S8Arms
+ObjectTemplate.setNetworkableInfo PlaneFireArmInfo
+ObjectTemplate.setAsynchronyFire 1
+ObjectTemplate.aiTemplate Mi25HY8
+ObjectTemplate.projectileTemplate FFAR_80mm
+ObjectTemplate.projectilePosition 0/0/2
+ObjectTemplate.magSize 40
+ObjectTemplate.numOfMag 5
+ObjectTemplate.velocity 230
+ObjectTemplate.autoReload 1
+ObjectTemplate.reloadtime 10
+rem *** Tan mod increased fire rate ***
+ObjectTemplate.roundOfFire 6
+ObjectTemplate.setInputFire c_PIAltFire
+ObjectTemplate.addRootSpeed 0
+rem ***********added for launch effect**********
+
+ObjectTemplate.visibleBarrelTemplate e_Hydrafire
+
+rem *** Added Convergance ***
+ObjectTemplate.addFireArmsPosition -2.119/-0.140/1 0.5/0/0
+ObjectTemplate.addFireArmsPosition  2.119/-0.140/1 -0.5/0/0
+
+ObjectTemplate.AmmoType	8
+
+
+
+
+

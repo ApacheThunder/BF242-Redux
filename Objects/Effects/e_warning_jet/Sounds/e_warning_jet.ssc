@@ -1,0 +1,18 @@
+newPatch
+load @ROOT/Sound/@RTD/Environment/Warning/warning_jet.wav
+loop
+minDistance 3
+dopplerOff
+priority 5
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 2
+	param 10
+	param 1
+	param -1	
+endEffect
+
+

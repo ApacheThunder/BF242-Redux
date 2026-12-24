@@ -1,0 +1,34 @@
+rem *** Fake Weapon So bots will follow targets ***
+
+ObjectTemplate.create FireArms UH-60BotFollowWeapon
+rem not sure if a fake weapon needs any netinfo
+rem ObjectTemplate.setNetworkableInfo PlaneFireArmInfo
+ObjectTemplate.aiTemplate UH60cannonAI
+ObjectTemplate.projectileTemplate ATBlank_Projectile
+ObjectTemplate.projectilePosition 0/0/2
+ObjectTemplate.magSize 20
+ObjectTemplate.numOfMag -1
+ObjectTemplate.velocity 1
+ObjectTemplate.autoReload 1
+ObjectTemplate.reloadtime 10
+ObjectTemplate.roundOfFire 0.1
+ObjectTemplate.AmmoType	8
+
+rem *** regular artillery marker projectile ***
+
+ObjectTemplate.create FireArms UH-60_AltCallArtillary
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.aiTemplate UH60ArtilleryAI
+ObjectTemplate.magType 2
+ObjectTemplate.numOfMag 1
+ObjectTemplate.magSize -1
+ObjectTemplate.fireOnce 1
+ObjectTemplate.altFireOnce 1
+ObjectTemplate.reloadtime 15
+ObjectTemplate.roundOfFire 0.1
+ObjectTemplate.projectileTemplate BinocularsProjectile
+ObjectTemplate.projectile2Template BinocularsProjectile2
+ObjectTemplate.fireInCameraDof 1
+ObjectTemplate.projectilePosition 0/0/2
+ObjectTemplate.setInputFire c_PIAltFire
+ObjectTemplate.GUIIndex 84

@@ -1,0 +1,16 @@
+newPatch
+load @ROOT/Sound/@RTD/BF2/truck_horn.wav
+minDistance 10
+dopplerOff
+priority 1
+stop FinishSample
+
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 100
+	param 150
+	param 1
+	param -1	
+endEffect

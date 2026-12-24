@@ -1,0 +1,522 @@
+rem ******************************************
+rem - LAV25
+rem - BF242
+rem ******************************************
+
+rem BF2 positions
+rem vehicleIconPos 35/13
+rem Rearpassenger_L 17/2
+rem Rearpassenger_R 17/25
+rem Rearpassenger_BL 4/7
+rem Rearpassenger_BR 4/18
+
+
+ObjectTemplate.create PlayerControlObject Lav25
+ObjectTemplate.NameTagOffset -0.3/-0.2/0
+ObjectTemplate.setnetworkableInfo LAV25BodyInfo
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.explosionRadius 5
+ObjectTemplate.explosionDamage 5
+ObjectTemplate.damageFromWater 0
+ObjectTemplate.drag 2.4
+ObjectTemplate.mass 12000
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.HasArmor 1
+ObjectTemplate.speedMod 0.55
+ObjectTemplate.exitTimer 0.75
+ObjectTemplate.Hitpoints 300
+ObjectTemplate.maxHitPoints 300
+ObjectTemplate.material 53
+ObjectTemplate.criticalDamage 35
+ObjectTemplate.explosionForceMod 5
+ObjectTemplate.explosionRadius 5
+ObjectTemplate.explosionDamage 2
+ObjectTemplate.hpLostWhileCriticalDamage 1.8
+ObjectTemplate.hpLostWhileUpSideDown 10
+ObjectTemplate.hpLostWhileDamageFromWater 0
+ObjectTemplate.addArmorEffect 50 e_PanzDamage 0/1/-2.2
+ObjectTemplate.addArmorEffect 40 e_PanzDamage 0/1/-2.2
+ObjectTemplate.addArmorEffect 35 e_warning_tank1 0/0.5/0
+ObjectTemplate.addArmorEffect 25 e_warning_tank1 0/0.5/0
+ObjectTemplate.addArmorEffect 35 e_PanzDamage 0/1/-2.2
+ObjectTemplate.addArmorEffect 30 e_PanzFire 0/1/-2
+ObjectTemplate.addArmorEffect 20 e_PanzFire 0/1/-2
+ObjectTemplate.addArmorEffect 10 e_warning_tank2 0/0.5/0
+ObjectTemplate.addArmorEffect 5 e_PanzFire 0/1/-2
+ObjectTemplate.addArmorEffect 0 e_ExplGas_tank 0/0/0
+ObjectTemplate.addArmorEffect 0 e_scrapmetal 0/0/0
+ObjectTemplate.addArmorEffect -1 WaterWaterExplosion 0/0/0
+ObjectTemplate.damageFromWater 0
+ObjectTemplate.aiTemplate LAVAI
+rem -------------------------------------
+ObjectTemplate.addTemplate lodLAV25
+rem -------------------------------------
+ObjectTemplate.setSoldierExitLocation 2.8/-0.5/0 0/0/0
+ObjectTemplate.GUIIndex 99
+ObjectTemplate.setVehicleIcon "Vehicle/lav25.tga"
+ObjectTemplate.setVehicleIconPos 35/13
+ObjectTemplate.setNumberOfWeaponIcons 2
+ObjectTemplate.setPrimaryAmmoIcon "Ammo/Icon_30mmDU.tga"
+ObjectTemplate.setPrimaryAmmoBar ABAmmoBarOnly
+ObjectTemplate.setSecondaryAmmoIcon "Ammo/Icon_bullet792.tga"
+ObjectTemplate.setSecondaryAmmoBar ABAmmoBarHeatBar
+ObjectTemplate.setHasTurretIcon 1
+rem ObjectTemplate.setCrossHairType CHTCrossHair
+ObjectTemplate.setCrossHairType CHTNone
+ObjectTemplate.setVehicleCategory VCLand
+ObjectTemplate.setVehicleType  VTLightTank
+ObjectTemplate.setToolTipType  TTLightTank
+ObjectTemplate.hasRestrictedExit 1
+ObjectTemplate.setMinimapIcon "Minimap/minimap_icon_apc_16x16.dds"
+rem ---------------------------------
+ObjectTemplate.addTemplate Lav_Floater
+ObjectTemplate.setPosition 2.5/.57/-3
+ObjectTemplate.addTemplate Lav_Floater
+ObjectTemplate.setPosition -2.5/.57/-3
+ObjectTemplate.addTemplate Lav_Floater
+ObjectTemplate.setPosition 2.5/.53/3.0
+ObjectTemplate.addTemplate Lav_Floater
+ObjectTemplate.setPosition -2.5/.53/3.0
+ObjectTemplate.addTemplate e_BRDM2WaterBackSmall
+ObjectTemplate.setPosition 1.2/-.9/-1.25
+ObjectTemplate.addTemplate e_BRDM2WaterBackSmall
+ObjectTemplate.setPosition -1.2/-.9/-1.25
+rem -----------------------------------
+
+
+rem *** lodLAV25 ***
+ObjectTemplate.create LodObject lodLAV25
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate LAV25Complex
+ObjectTemplate.addTemplate LAV25Simple
+ObjectTemplate.addTemplate LAV25Wreck
+rem -------------------------------------
+ObjectTemplate.lodSelector LAV25LodSelector
+
+rem *** Lav25Complex ***
+ObjectTemplate.create Bundle Lav25Complex
+ObjectTemplate.geometry lav25_Hull
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -----------------------------------------
+ObjectTemplate.addtemplate Lav25Entry
+ObjectTemplate.SetPosition 0.5/0/0.228
+ObjectTemplate.addtemplate Lav25Entry
+ObjectTemplate.SetPosition -0.5/0/0.228
+rem -----------------------------------------
+rem ***engines****
+ObjectTemplate.addtemplate Lav25Engine
+ObjectTemplate.setPosition 0/-0.5/2.2
+ObjectTemplate.addTemplate LAV25_WaterEngine 
+ObjectTemplate.setPosition 0/-1.0/-2.5 
+ObjectTemplate.addTemplate LAV25_RudderStern 
+ObjectTemplate.setPosition 0/-.55/2.75
+ObjectTemplate.setRotation 0/0/-90 
+ObjectTemplate.addTemplate LAV25_RudderAft 
+ObjectTemplate.setPosition 0/-.55/-2.55
+ObjectTemplate.setRotation 0/0/-90 
+ObjectTemplate.addtemplate Lav25_Tower
+ObjectTemplate.SetPosition -0.05/0.489/-1.0
+
+ObjectTemplate.addtemplate Lav25PassengerPCO1
+ObjectTemplate.addtemplate Lav25PassengerPCO2
+
+ObjectTemplate.addTemplate LAV25_SupplyDepot
+ObjectTemplate.setPosition 0/0/-1.75
+rem *** misc****
+ObjectTemplate.addTemplate LAV25_Glass
+ObjectTemplate.addTemplate LAV25_suspension
+ObjectTemplate.addTemplate LAV25_Exhaust
+rem ---------------------------------------
+
+rem *** LAV25Glass ***
+ObjectTemplate.create SimpleObject LAV25_Glass
+ObjectTemplate.geometry LAV25_Glass
+
+rem *** LAV25 Suspension ***
+ObjectTemplate.create SimpleObject LAV25_Suspension
+ObjectTemplate.geometry LAV25_Suspension
+
+rem *** LAV25_Exhaust ***
+ObjectTemplate.create SimpleObject LAV25_Exhaust
+ObjectTemplate.geometry lav25_exhaust
+
+rem *** LAV25Seat ***
+ObjectTemplate.create SeatObject LAV25Seat
+ObjectTemplate.seatFlags c_SeatShowHalfBodySoldier
+ObjectTemplate.seatFlags c_SeatIsOutside
+
+rem ----------------------------------------------
+
+rem *** Lav25_Tower ***
+ObjectTemplate.create RotationalBundle Lav25_Tower
+ObjectTemplate.setnetworkableInfo LAV25TurretInfo
+ObjectTemplate.setAttachToListener 1
+ObjectTemplate.loadSoundScript ../M2A3/Sounds/M2A3Tower.ssc
+ObjectTemplate.geometry lav25_turret
+ObjectTemplate.hasCollisionPhysics 1
+rem -------------------------------------
+ObjectTemplate.addtemplate LAV25_GunBase
+ObjectTemplate.SetPosition 0.138/0.38/0.92
+ObjectTemplate.addTemplate LAV25_M240_PCO
+ObjectTemplate.setPosition 0.4/0.75/0.08
+rem --------------------------------------
+ObjectTemplate.setMaxSpeed 40/0/0
+ObjectTemplate.setAcceleration 800/0/0
+ObjectTemplate.setInputToYaw c_PIMouseLookX
+ObjectTemplate.setAutomaticYawStabilization 1
+
+rem *** Lav25_Gunbase ***
+ObjectTemplate.create RotationalBundle LAV25_GunBase
+ObjectTemplate.setnetworkableInfo LAV25GunInfo
+ObjectTemplate.setAttachToListener 1
+ObjectTemplate.loadSoundScript ../M2A3/Sounds/M2A3GunBase.ssc
+rem -------------------------------------
+ObjectTemplate.addTemplate lodLAV25Cockpit
+ObjectTemplate.addTemplate LAV25GunBarrel
+ObjectTemplate.setPosition -0.118/0.01/0.2
+ObjectTemplate.addtemplate LAV25_Camera
+ObjectTemplate.SetPosition -0.385/0.35/0.065
+ObjectTemplate.addTemplate LavM240
+ObjectTemplate.setPosition 0.184/-0.011/-0.54
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/-45/0
+ObjectTemplate.setMaxRotation 0/8.5/0
+ObjectTemplate.setMaxSpeed 0/10/0
+ObjectTemplate.setAcceleration 0/400/0
+ObjectTemplate.setInputToPitch c_PIMouseLookY
+ObjectTemplate.setAutomaticPitchStabilization 1
+
+
+rem *** lodLAV25Cockpit ***
+ObjectTemplate.create LodObject lodLAV25Cockpit
+rem -------------------------------------
+ObjectTemplate.addTemplate LAV25CockpitExternal
+ObjectTemplate.addTemplate LAV25CockpitInternal
+ObjectTemplate.SetPosition -0.381/0.3265/0.25
+rem -------------------------------------
+ObjectTemplate.lodSelector LAV25CockpitSelector
+
+rem *** LAV25CockpitExternal ***
+ObjectTemplate.create SimpleObject LAV25CockpitExternal
+ObjectTemplate.geometry lav25_bmount
+ObjectTemplate.hasCollisionPhysics 1
+
+rem *** LAV25CockpitInternal ***
+ObjectTemplate.create SimpleObject LAV25CockpitInternal
+ObjectTemplate.geometry 1p_Lav25_Gunner_m1
+
+rem *** LAV25CockpitSelector ***
+LodSelectorTemplate.create DistCompareSelector LAV25CockpitSelector
+LodSelectorTemplate.addLodDistance 1
+LodSelectorTemplate.addLodComparison 0.50
+
+rem *** LAV25_Camera ***
+ObjectTemplate.create Camera LAV25_Camera
+ObjectTemplate.setMaxSpeed 0/0/0
+ObjectTemplate.setAcceleration 0/0/0
+rem ObjectTemplate.OutsideHudOffset 0/0/0
+
+rem *** LAV25Entry ***
+ObjectTemplate.create EntryPoint LAV25Entry
+ObjectTemplate.setEntryRadius 2.4
+
+
+rem *** LAV25_CameraRotation ***   !!! UNUSED !!!
+ObjectTemplate.create RotationalBundle LAV25_CameraRotation
+ObjectTemplate.setnetworkableInfo LAV25GunInfo
+ObjectTemplate.setAttachToListener 1
+rem -------------------------------------
+ObjectTemplate.addTemplate M2A3_reticle_AP
+ObjectTemplate.addTemplate 0.11/-0.35/1.0
+ObjectTemplate.addTemplate LAV25_Gun_Camera
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/-45/0
+ObjectTemplate.setMaxRotation 0/8.5/0
+ObjectTemplate.setMaxSpeed 0/20/0
+ObjectTemplate.setAcceleration 0/400/0
+ObjectTemplate.setInputToPitch c_PIMouseLookY
+ObjectTemplate.setAutomaticPitchStabilization 1
+
+rem *** LAV25_Gun_Camera ***
+ObjectTemplate.create Camera LAV25_Gun_Camera
+ObjectTemplate.setMinRotation 0/-45/0
+ObjectTemplate.setMaxRotation 0/8.5/0
+ObjectTemplate.setMaxSpeed 0/20/0
+ObjectTemplate.setAcceleration 0/400/0
+rem ObjectTemplate.setInputToPitch c_PIMouseLookY
+rem ObjectTemplate.OutsideHudOffset 0.11/-0.35/1.0
+ObjectTemplate.OutsideHudOffset 0/0/0
+
+
+rem ----------------Turret Gunner----------------------------
+rem *** LAV25_M240_PCO ***
+ObjectTemplate.create PlayerControlObject LAV25_M240_PCO
+ObjectTemplate.setNetworkableInfo LAV25BodyInfo
+ObjectTemplate.aiTemplate LavTopMG
+rem -------------------------------------
+ObjectTemplate.addtemplate Lav25Entry
+ObjectTemplate.SetPosition -0.5/0/0.228
+ObjectTemplate.addTemplate LAV25_M240_Holder
+rem -------------------------------------
+ObjectTemplate.setPcoId 1
+ObjectTemplate.setSoldierExitLocation 2.5/-0.5/0 0/0/0
+ObjectTemplate.GUIIndex 107
+ObjectTemplate.setVehicleIcon "Vehicle/lav25.tga"
+ObjectTemplate.setVehicleIconPos 52/111
+ObjectTemplate.setNumberOfWeaponIcons 1
+ObjectTemplate.setPrimaryAmmoIcon "Ammo/Icon_bullet792.tga"
+ObjectTemplate.setPrimaryAmmoBar ABAmmoBarHeatBar
+ObjectTemplate.setCrossHairType CHTCrossHair
+ObjectTemplate.setVehicleCategory VCLand
+ObjectTemplate.setVehicleType  VTLightTank
+ObjectTemplate.setToolTipType  TTLightTank
+ObjectTemplate.hasRestrictedExit 1
+
+rem *** LAV25_M240_Holder ***
+ObjectTemplate.create RotationalBundle LAV25_M240_Holder
+ObjectTemplate.setNetworkableInfo LAV25TurretInfo
+rem -------------------------------------
+ObjectTemplate.addTemplate LAV25_M240_console
+ObjectTemplate.setPosition 0/0/0.3
+ObjectTemplate.addTemplate LAV25_M240_mount2
+ObjectTemplate.setPosition 0/0/0.26
+ObjectTemplate.setRotation 180.999/0/0
+ObjectTemplate.addTemplate LAV25_M240_Seat
+ObjectTemplate.setPosition 0/-0.12/0
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/0/0
+ObjectTemplate.setMaxRotation 0/0/0
+ObjectTemplate.setMaxSpeed 90/0/0
+ObjectTemplate.setAcceleration 800/0/0
+ObjectTemplate.setInputToYaw c_PIMouseLookX
+ObjectTemplate.setAutomaticYawStabilization 1
+
+rem *** LAV25_M240_console ***
+ObjectTemplate.create RotationalBundle LAV25_M240_console
+ObjectTemplate.setNetworkableInfo LAV25GunInfo
+rem ObjectTemplate.geometry T72_MGun_mount_M1
+rem -------------------------------------
+ObjectTemplate.addTemplate Mounted_M249
+ObjectTemplate.setPosition 0/.038/0.3
+ObjectTemplate.addTemplate LAV25_top_Camera
+ObjectTemplate.setPosition 0/0.31/-0.22
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/-20/0
+ObjectTemplate.setMaxRotation 0/15/0
+ObjectTemplate.setMaxSpeed 0/90/0
+ObjectTemplate.setAcceleration 0/500/0
+ObjectTemplate.setInputToPitch c_PIMouseLookY
+ObjectTemplate.setAutomaticPitchStabilization 1
+
+rem *** LAV25_M240_mount1 ***
+ObjectTemplate.create SimpleObject LAV25_M240_mount1
+ObjectTemplate.geometry T72_Mgun_con_m1
+
+rem *** LAV25_M240_mount2 ***
+ObjectTemplate.create SimpleObject LAV25_M240_mount2
+ObjectTemplate.geometry T72_MGun_mount_M1
+
+rem *** LAV25_M240_Seat ***
+ObjectTemplate.create SeatObject LAV25_M240_Seat
+ObjectTemplate.seatFlags c_SeatShowHalfBodySoldier
+ObjectTemplate.seatFlags c_SeatIsOutside
+
+rem *** LAV25_topgunner_Camera ***
+ObjectTemplate.create Camera LAV25_top_Camera
+ObjectTemplate.setMaxSpeed 0/0/0
+ObjectTemplate.setAcceleration 0/0/0
+ObjectTemplate.setInputToYaw c_PIMouseLookX
+ObjectTemplate.setInputToPitch c_PIMouseLookY
+
+rem ---------------------------------------------
+
+rem  ***passengers*****
+
+
+rem *** Lav25PassengerPCO1 ***
+ObjectTemplate.create PlayerControlObject Lav25PassengerPCO1
+ObjectTemplate.setnetworkableInfo LAV25BodyInfo
+ObjectTemplate.aiTemplate lav25Passenger
+rem ----------------------------------
+ObjectTemplate.addTemplate lodLAV25PassengerCockpit
+ObjectTemplate.addtemplate Lav25PassengerCamera
+ObjectTemplate.SetPosition -0.60/0.3/-1.45
+ObjectTemplate.setRotation 90/0/0
+ObjectTemplate.addtemplate Lav25Entry
+ObjectTemplate.SetPosition -0.60/0/-2.5
+ObjectTemplate.addtemplate Lav25PassengerSeat
+ObjectTemplate.SetPosition -0.60/-0.15/-1.45
+ObjectTemplate.setRotation 90/0/0
+rem -------------------------------------------
+ObjectTemplate.setSoldierExitLocation -0.5/0/-5.5 180/0/0
+ObjectTemplate.GUIIndex 53
+ObjectTemplate.setVehicleIcon "Vehicle/lav25.tga"
+ObjectTemplate.setVehicleIconPos 94/95
+ObjectTemplate.setPrimaryAmmoBar ABNone
+ObjectTemplate.setCrossHairType CHTNone
+ObjectTemplate.setVehicleCategory VCLand
+ObjectTemplate.setVehicleType  VTApc
+ObjectTemplate.setToolTipType  TTApc
+ObjectTemplate.hasRestrictedExit 1
+
+rem *** Lav25PassengerCamera ***
+ObjectTemplate.create Camera Lav25PassengerCamera
+ObjectTemplate.setMinRotation -45/-20/0
+ObjectTemplate.setMaxRotation 45/10/0
+ObjectTemplate.setMaxSpeed 90/90/0
+ObjectTemplate.setAcceleration 500/500/0
+ObjectTemplate.setInputToYaw c_PIMouseLookX
+ObjectTemplate.setInputToPitch c_PIMouseLookY
+
+rem *** Lav25PassengerSeat ***
+ObjectTemplate.create SeatObject Lav25PassengerSeat
+ObjectTemplate.seatFlags c_SeatShowFullBodySoldier
+ObjectTemplate.seatFlags c_SeatIsOutside
+ObjectTemplate.seatAnimationUpperBody Ub_PassengerInWilly
+ObjectTemplate.seatAnimationLowerBody Lb_PassengerInWilly
+
+rem *** Lav25PassengerPCO2 ***
+ObjectTemplate.create PlayerControlObject Lav25PassengerPCO2
+ObjectTemplate.setnetworkableInfo LAV25PassengerInfo
+ObjectTemplate.aiTemplate lav25Passenger2
+rem --------------------------------------
+ObjectTemplate.addTemplate lodLAV25PassengerCockpit
+ObjectTemplate.addtemplate Lav25Entry
+ObjectTemplate.SetPosition 0.60/0/-2.5
+ObjectTemplate.addtemplate Lav25PassengerCamera
+ObjectTemplate.SetPosition 0.60/0.3/-2.45
+ObjectTemplate.setRotation -90/0/0
+ObjectTemplate.addtemplate Lav25PassengerSeat
+ObjectTemplate.SetPosition 0.60/-0.15/-2.45
+ObjectTemplate.setRotation -90/0/0
+rem ----------------------------------------
+ObjectTemplate.setSoldierExitLocation 0.5/0/-5.5 180/0/0
+ObjectTemplate.GUIIndex 53
+ObjectTemplate.setVehicleIcon "Vehicle/lav25.tga"
+ObjectTemplate.setVehicleIconPos 17/113
+ObjectTemplate.setPrimaryAmmoBar ABNone
+ObjectTemplate.setCrossHairType CHTNone
+ObjectTemplate.setVehicleCategory VCLand
+ObjectTemplate.setVehicleType  VTApc
+ObjectTemplate.setToolTipType  TTApc
+ObjectTemplate.hasRestrictedExit 1
+
+rem *** lodLAV25passengerCockpit ***
+ObjectTemplate.create LodObject lodLAV25PassengerCockpit
+rem -------------------------------------
+ObjectTemplate.addTemplate LAV25PassengerCockpitExternal
+ObjectTemplate.addTemplate LAV25PassengerCockpitInternal
+ObjectTemplate.SetPosition 0/-0.55/0
+rem -------------------------------------
+ObjectTemplate.lodSelector LAV25PassengerCockpitSelector
+
+rem *** LAV25PassengerCockpitExternal ***
+ObjectTemplate.create SimpleObject LAV25PassengerCockpitExternal
+
+rem *** LAV25PassengerCockpitInternal ***
+ObjectTemplate.create SimpleObject LAV25PassengerCockpitInternal
+ObjectTemplate.geometry Lav25_Interior
+
+rem *** LAV25PassengerCockpitSelector ***
+LodSelectorTemplate.create DistCompareSelector LAV25PassengerCockpitSelector
+LodSelectorTemplate.addLodComparison 0.5
+
+rem -----------------wheels--------------------------
+
+rem --- THIS IS THE VERY FRONT ROW OF WHEELS THAT TURNS ---
+rem *** LAV25Steering1_R ***
+ObjectTemplate.create RotationalBundle LAV25Steering1_R
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate LAV25Spring_R
+rem -------------------------------------
+ObjectTemplate.setMinRotation -50/0/0
+ObjectTemplate.setMaxRotation 50/0/0
+ObjectTemplate.setMaxSpeed 200/0/0
+ObjectTemplate.setAcceleration 200/0/0
+ObjectTemplate.setInputToYaw c_PIYaw
+ObjectTemplate.setAutomaticReset 1
+
+rem *** LAV25Steering1_L ***
+ObjectTemplate.create RotationalBundle LAV25Steering1_L
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate LAV25Spring_L
+rem -------------------------------------
+ObjectTemplate.setMinRotation -50/0/0
+ObjectTemplate.setMaxRotation 50/0/0
+ObjectTemplate.setMaxSpeed 200/0/0
+ObjectTemplate.setAcceleration 200/0/0
+ObjectTemplate.setInputToYaw c_PIYaw
+ObjectTemplate.setAutomaticReset 1
+
+rem --- THIS IS THE SECOND ROW OF WHEELS THAT TURNS ---
+rem *** LAV25Steering2_R ***
+ObjectTemplate.create RotationalBundle LAV25Steering2_R
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate LAV25Spring_Rf
+rem -------------------------------------
+ObjectTemplate.setMinRotation -25/0/0
+ObjectTemplate.setMaxRotation 25/0/0
+ObjectTemplate.setMaxSpeed 100/0/0
+ObjectTemplate.setAcceleration 100/0/0
+ObjectTemplate.setInputToYaw c_PIYaw
+ObjectTemplate.setAutomaticReset 1
+
+rem *** LAV25Steering2_L ***
+ObjectTemplate.create RotationalBundle LAV25Steering2_L
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate LAV25Spring_Lf
+rem -------------------------------------
+ObjectTemplate.setMinRotation -25/0/0
+ObjectTemplate.setMaxRotation 25/0/0
+ObjectTemplate.setMaxSpeed 100/0/0
+ObjectTemplate.setAcceleration 100/0/0
+ObjectTemplate.setInputToYaw c_PIYaw
+ObjectTemplate.setAutomaticReset 1
+
+rem -----------------------------------------------------
+
+rem *** LAV25_SupplyDepot ***
+ObjectTemplate.create SupplyDepot LAV25_SupplyDepot
+ObjectTemplate.radius 1.2
+ObjectTemplate.team 2
+ObjectTemplate.setHealth -1 4.0 0
+ObjectTemplate.addAmmoType 1 -1 15 0
+ObjectTemplate.addAmmoType 2 -1 1.2 0
+ObjectTemplate.addAmmoType 3 -1 1.2 0
+ObjectTemplate.workOnVehicles 0
+ObjectTemplate.workOnSoldiers 1
+ObjectTemplate.loadSoundScript ../../../Common/Sounds/SupplyDepot.ssc
+
+rem *** Lav25Simple ***
+ObjectTemplate.create SimpleObject Lav25Simple
+ObjectTemplate.geometry Lav25_Hull_L1
+
+rem *** Lav25Wreck ***
+ObjectTemplate.create SimpleObject Lav25Wreck
+ObjectTemplate.geometry LAV25_wreck
+
+rem *** LAV25LodSelector ***
+LodSelectorTemplate.create DistCompareSelector2 LAV25LodSelector
+LodSelectorTemplate.hasDestroyedLod 1
+LodSelectorTemplate.addLodDistance 300

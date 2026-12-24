@@ -1,0 +1,9 @@
+GeometryTemplate.create StandardMesh coolingtower_01_deathbox_bf2
+GeometryTemplate.file BF2/StaticObjects/coolingtower_01_deathbox_bf2
+GeometryTemplate.scale 0.95
+
+GeometryTemplate.create Standardmesh house_high_04_collision_bf2
+GeometryTemplate.file BF2/StaticObjects/house_high_04_collision_bf2
+
+GeometryTemplate.create StandardMesh xp2_highwayfence_01_bf2
+GeometryTemplate.file BF2/StaticObjects/xp2_highwayfence_01_bf2

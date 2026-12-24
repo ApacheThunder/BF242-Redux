@@ -1,0 +1,7 @@
+ObjectTemplate.create SupplyDepot T90SmokeGrenadeDmg
+ObjectTemplate.radius 4
+ObjectTemplate.team 0
+ObjectTemplate.workOnVehicles 1
+ObjectTemplate.workOnSoldiers 1
+ObjectTemplate.setHealth -1 -10 0
+ObjectTemplate.timeToLive CRD_NONE/40/0/0

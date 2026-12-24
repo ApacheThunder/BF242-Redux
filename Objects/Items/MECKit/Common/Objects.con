@@ -1,0 +1,60 @@
+ObjectTemplate.create KitPart MEC_Helmet
+ObjectTemplate.geometry MEC_Helmet
+ObjectTemplate.setBoneName A
+ObjectTemplate.setCopyLinksCount 0
+
+ObjectTemplate.create KitPart Medic_helm_MEC
+ObjectTemplate.geometry Medic_helm_MEC
+ObjectTemplate.setBoneName A
+ObjectTemplate.setCopyLinksCount 0
+
+ObjectTemplate.create KitPart German_hippack
+ObjectTemplate.geometry German_hippack
+ObjectTemplate.setBoneName HipPack
+ObjectTemplate.setCopyLinksCount 0
+
+ObjectTemplate.create KitPart Watchcap
+ObjectTemplate.geometry Watchcap
+ObjectTemplate.SetPosition 0/-.1/0
+ObjectTemplate.setBoneName A
+ObjectTemplate.setCopyLinksCount 0
+
+ObjectTemplate.create KitPart MEC_beret
+ObjectTemplate.geometry MEC_Beret_M1
+ObjectTemplate.SetPosition 0/0.25/0
+ObjectTemplate.setBoneName A
+ObjectTemplate.setCopyLinksCount 0
+
+ObjectTemplate.create KitPart MEC_Squadleader_BackPack
+ObjectTemplate.geometry Bacpac_Big_ger
+ObjectTemplate.setBoneName backpack
+ObjectTemplate.setCopyLinksCount 0
+ObjectTemplate.addTemplate MEC_SquadSpawn
+ObjectTemplate.setRandomGeometries 3
+
+ObjectTemplate.create KitPart MEC_Squadleader_BackPack2
+ObjectTemplate.geometry Bacpac_Big_ger
+ObjectTemplate.setBoneName backpack
+ObjectTemplate.setCopyLinksCount 0
+ObjectTemplate.addTemplate MEC_SquadSpawnALT
+ObjectTemplate.setRandomGeometries 3
+
+ObjectTemplate.create KitPart Bacpac_Big_ger
+ObjectTemplate.geometry Bacpac_Big_ger
+ObjectTemplate.setBoneName backpack
+ObjectTemplate.setCopyLinksCount 0
+
+ObjectTemplate.create KitPart German_Scout_Helm
+ObjectTemplate.geometry ger_Scout_helm
+ObjectTemplate.setBoneName A
+ObjectTemplate.setCopyLinksCount 0
+
+ObjectTemplate.create KitPart German_Medic_hippack
+ObjectTemplate.geometry German_Medic_hippack
+ObjectTemplate.setBoneName hippack
+ObjectTemplate.setCopyLinksCount 0
+
+ObjectTemplate.create KitPart MEC_SMAW_Backpack
+ObjectTemplate.geometry MEC_SMAW_Backpack
+ObjectTemplate.setBoneName backpack
+ObjectTemplate.setCopyLinksCount 0

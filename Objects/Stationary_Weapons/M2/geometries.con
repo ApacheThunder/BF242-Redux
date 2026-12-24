@@ -1,0 +1,27 @@
+GeometryTemplate.create StandardMesh M2Browning_MG_m1
+GeometryTemplate.file Weapon/Browning/RiBro_Body_m1
+geometryTemplate.cullFactor 0.15
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 1
+GeometryTemplate.setLodDistance 2 2
+GeometryTemplate.setLodDistance 3 4
+GeometryTemplate.setLodDistance 4 5
+GeometryTemplate.setLodDistance 5 100
+
+GeometryTemplate.create StandardMesh Browning_l1
+GeometryTemplate.file Weapons/Browning/Browning_l1
+geometryTemplate.cullFactor 0.15
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 1
+GeometryTemplate.setLodDistance 2 2
+GeometryTemplate.setLodDistance 3 4
+GeometryTemplate.setLodDistance 4 5
+GeometryTemplate.setLodDistance 5 100
+
+
+GeometryTemplate.create StandardMesh RemoteBrowning
+GeometryTemplate.file Weapons/Browning/w_remotebrowning_m1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100

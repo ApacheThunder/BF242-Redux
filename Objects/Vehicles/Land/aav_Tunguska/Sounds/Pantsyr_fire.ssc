@@ -1,0 +1,11 @@
+#templateLevel HIGH
+
+	#include High/Pantsyr_fire.ssc
+	
+#templateLevel MEDIUM
+
+	#include Mid/Pantsyr_fire.ssc
+	
+#templateLevel LOW
+
+	#include Mid/Pantsyr_fire.ssc

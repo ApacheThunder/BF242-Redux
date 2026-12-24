@@ -1,0 +1,65 @@
+newPatch
+load @ROOT/Sound/@RTD/haxxar.wav
+loop
+minDistance 10
+randomStartPitch 0.05/0.05
+priority 4
+*** Engine start ***
+beginEffect
+	controlDestination Volume
+	controlSource Time
+	envelope Ramp
+	param 0.1
+	param 0.2
+	param 0
+	param 1
+endEffect
+
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 5
+	param 50
+	param 1
+	param -1
+endEffect
+
+load @ROOT/Sound/@RTD/rcktlp1.wav
+loop
+minDistance 16
+randomStartPitch 0.15 / 0.15
+priority 9
+*** Engine start ***
+beginEffect
+	controlDestination Volume
+	controlSource Time
+	envelope Ramp
+	param 0.06
+	param 0.1
+	param 0
+	param 1
+endEffect
+
+*** Engine end ***
+beginEffect
+	controlDestination Volume
+	controlSource Time
+	envelope Ramp
+	param 4
+	param 4
+	param 1
+	param 0
+endEffect
+
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 50
+	param 1
+	param -1
+endEffect

@@ -1,0 +1,11 @@
+#templateLevel HIGH
+
+	#include M621_FireHigh.ssc
+	
+#templateLevel MEDIUM
+
+	#include M621_FireMedium.ssc
+	
+#templateLevel LOW
+
+	#include M621_FireMedium.ssc

@@ -1,0 +1,887 @@
+###################################
+### IStayOnDefense		###
+###################################
+*** Sorry ***
+newPatch
+load @ROOT/Sound/@RTD/@Language/Local/PLAYER_CONFIRM_TM_sorry_alt.wav
+dopplerOff
+priority 11
+minDistance 3
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 55
+	param 1
+	param -1	
+endEffect
+
+load @ROOT/Sound/@RTD/@Language/Local/PLAYER_CONFIRM_SL_sorry.wav
+minDistance 3
+dopplerOff
+priority 11
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 55
+	param 1
+	param -1	
+endEffect
+
+load @ROOT/Sound/@RTD/@Language/Local/PLAYER_CONFIRM_SL_sorry_alt.wav
+minDistance 3
+dopplerOff
+priority 11
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 55
+	param 1
+	param -1	
+endEffect
+
+randomPlay 1
+
+
+###################################
+### IWillAttack			###
+###################################
+*** Thanks ***
+newPatch
+load @ROOT/Sound/@RTD/@Language/Local/PLAYER_CONFIRM_SL_thankyou.wav
+dopplerOff
+priority 11
+minDistance 3
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 55
+	param 1
+	param -1	
+endEffect
+
+load @ROOT/Sound/@RTD/@Language/Local/PLAYER_CONFIRM_SL_thankyou_alt.wav
+dopplerOff
+priority 11
+minDistance 3
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 55
+	param 1
+	param -1	
+endEffect
+
+load @ROOT/Sound/@RTD/@Language/Local/PLAYER_CONFIRM_TM_thankyou.wav
+minDistance 3
+dopplerOff
+priority 11
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 55
+	param 1
+	param -1	
+endEffect
+
+load @ROOT/Sound/@RTD/@Language/Local/PLAYER_CONFIRM_TM_thankyou_alt.wav
+minDistance 3
+dopplerOff
+priority 11
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 55
+	param 1
+	param -1	
+endEffect
+
+randomPlay 1
+
+###################################
+### Negative			###
+###################################
+newPatch
+load @ROOT/Sound/@RTD/@Language/Local/PLAYER_CONFIRM_SL_negative.wav
+dopplerOff
+priority 11
+minDistance 3
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 55
+	param 1
+	param -1	
+endEffect
+
+load @ROOT/Sound/@RTD/@Language/Local/PLAYER_CONFIRM_SL_negative_alt.wav
+dopplerOff
+priority 11
+minDistance 3
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 55
+	param 1
+	param -1	
+endEffect
+
+load @ROOT/Sound/@RTD/@Language/Local/PLAYER_CONFIRM_TM_negative.wav
+dopplerOff
+priority 11
+minDistance 3
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 55
+	param 1
+	param -1	
+endEffect
+
+load @ROOT/Sound/@RTD/@Language/Local/PLAYER_CONFIRM_TM_negative_alt.wav
+dopplerOff
+priority 11
+minDistance 3
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 55
+	param 1
+	param -1	
+endEffect
+
+randomPlay 1
+
+###################################
+### RogerThat			###
+###################################
+newPatch
+load @ROOT/Sound/@RTD/@Language/Local/PLAYER_CONFIRM_SL_rogerthat.wav
+minDistance 3
+dopplerOff
+priority 11
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 55
+	param 1
+	param -1	
+endEffect
+
+load @ROOT/Sound/@RTD/@Language/Local/PLAYER_CONFIRM_SL_rogerthat_alt.wav
+dopplerOff
+priority 11
+minDistance 3
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 55
+	param 1
+	param -1	
+endEffect
+
+load @ROOT/Sound/@RTD/@Language/Local/PLAYER_CONFIRM_TM_rogerthat.wav
+minDistance 3
+dopplerOff
+priority 11
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 55
+	param 1
+	param -1	
+endEffect
+
+load @ROOT/Sound/@RTD/@Language/Local/PLAYER_CONFIRM_TM_rogerthat_alt.wav
+dopplerOff
+priority 11
+minDistance 3
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 55
+	param 1
+	param -1	
+endEffect
+
+
+randomPlay 1
+
+###################################
+### Wait			###
+###################################
+newPatch
+load @ROOT/Sound/@RTD/Radio_filter_Ground.wav
+dopplerOff
+priority 11
+minDistance 3
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 55
+	param 1
+	param -1	
+endEffect
+
+###################################
+### GoGoGo			###
+###################################
+newPatch
+load @ROOT/Sound/@RTD/@Language/Local/PLAYER_TACTICS_SL_gogogo.wav
+dopplerOff
+priority 11
+minDistance 3
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 55
+	param 1
+	param -1	
+endEffect
+
+load @ROOT/Sound/@RTD/@Language/Local/PLAYER_TACTICS_SL_gogogo_alt.wav
+dopplerOff
+priority 11
+minDistance 3
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 55
+	param 1
+	param -1	
+endEffect
+
+load @ROOT/Sound/@RTD/@Language/Local/PLAYER_TACTICS_TM_gogogo.wav
+dopplerOff
+priority 11
+minDistance 3
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 55
+	param 1
+	param -1	
+endEffect
+
+load @ROOT/Sound/@RTD/@Language/Local/PLAYER_TACTICS_TM_gogogo_alt.wav
+dopplerOff
+priority 11
+minDistance 3
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 55
+	param 1
+	param -1	
+endEffect
+
+randomPlay 1
+
+###################################
+### FollowMe			###
+###################################
+newPatch
+load @ROOT/Sound/@RTD/@Language/Local/PLAYER_TACTICS_TM_followme.wav
+dopplerOff
+priority 11
+minDistance 3
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 55
+	param 1
+	param -1	
+endEffect
+
+load @ROOT/Sound/@RTD/@Language/Local/PLAYER_TACTICS_SL_followme.wav
+dopplerOff
+priority 11
+minDistance 3
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 55
+	param 1
+	param -1	
+endEffect
+
+randomPlay 1
+
+###################################
+### StickTogether		###
+###################################
+newPatch
+load @ROOT/Sound/@RTD/@Language/Local/PLAYER_TACTICS_SL_gather.wav
+dopplerOff
+priority 11
+minDistance 3
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 55
+	param 1
+	param -1	
+endEffect
+
+###################################
+### GetIn			###
+###################################
+newPatch
+load @ROOT/Sound/@RTD/@Language/Local/PLAYER_REQUEST_SL_getin.wav
+dopplerOff
+priority 11
+minDistance 3
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 55
+	param 1
+	param -1	
+endEffect
+
+load @ROOT/Sound/@RTD/@Language/Local/PLAYER_REQUEST_SL_getin_alt.wav
+dopplerOff
+priority 11
+minDistance 3
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 55
+	param 1
+	param -1	
+endEffect
+
+load @ROOT/Sound/@RTD/@Language/Local/PLAYER_REQUEST_TM_getin_alt.wav
+dopplerOff
+priority 11
+minDistance 3
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 55
+	param 1
+	param -1	
+endEffect
+
+randomPlay 1
+
+###################################
+### FireInTheHole		###
+###################################
+newPatch
+load @ROOT/Sound/@RTD/@Language/Local/AUTO_MOODGP_TM_incominggrenade.wav
+dopplerOff
+priority 11
+minDistance 3
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 55
+	param 1
+	param -1	
+endEffect
+
+load @ROOT/Sound/@RTD/@Language/Local/AUTO_MOODGP_TM_incominggrenade_alt.wav
+dopplerOff
+priority 11
+minDistance 3
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 55
+	param 1
+	param -1	
+endEffect
+
+randomPlay 1
+
+###################################
+### TakeCover			###
+###################################
+newPatch
+load @ROOT/Sound/@RTD/@Language/Local/AUTO_MOODGP_TM_reloading.wav
+dopplerOff
+priority 11
+minDistance 3
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 55
+	param 1
+	param -1	
+endEffect
+
+load @ROOT/Sound/@RTD/@Language/Local/AUTO_MOODGP_TM_reloading_alt.wav
+dopplerOff
+priority 11
+minDistance 3
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 55
+	param 1
+	param -1	
+endEffect
+
+load @ROOT/Sound/@RTD/@Language/Local/AUTO_MOODGP_SL_reloading_alt.wav
+dopplerOff
+priority 11
+minDistance 3
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 55
+	param 1
+	param -1	
+endEffect
+
+randomPlay 1
+
+###################################
+### CheckYourSix		###
+###################################
+newPatch
+load @ROOT/Sound/@RTD/Radio_filter_Vehicle.wav
+dopplerOff
+priority 11
+minDistance 3
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 55
+	param 1
+	param -1	
+endEffect
+
+
+###################################
+### BailOut			###
+###################################
+newPatch
+load @ROOT/Sound/@RTD/@Language/Local/PLAYER_TACTICS_SL_bailout.wav
+dopplerOff
+priority 11
+minDistance 3
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 55
+	param 1
+	param -1	
+endEffect
+
+load @ROOT/Sound/@RTD/@Language/Local/PLAYER_TACTICS_SL_bailout_alt.wav
+dopplerOff
+priority 11
+minDistance 3
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 55
+	param 1
+	param -1	
+endEffect
+
+load @ROOT/Sound/@RTD/@Language/Local/PLAYER_TACTICS_TM_bailout.wav
+dopplerOff
+priority 11
+minDistance 3
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 55
+	param 1
+	param -1	
+endEffect
+
+load @ROOT/Sound/@RTD/@Language/Local/PLAYER_TACTICS_TM_bailout_alt.wav
+dopplerOff
+priority 11
+minDistance 3
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 55
+	param 1
+	param -1	
+endEffect
+
+randomPlay 1
+
+###################################
+### AbandonShip			###
+###################################
+newPatch
+load @ROOT/Sound/@RTD/@Language/Local/PLAYER_TACTICS_TM_getout.wav
+dopplerOff
+priority 11
+minDistance 3
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 55
+	param 1
+	param -1	
+endEffect
+
+load @ROOT/Sound/@RTD/@Language/Local/PLAYER_TACTICS_C_abandonship.wav
+dopplerOff
+priority 11
+minDistance 3
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 55
+	param 1
+	param -1	
+endEffect
+
+randomPlay 1
+
+###################################
+### CoverMe			###
+###################################
+*** Set Mines
+newPatch
+load @ROOT/Sound/@RTD/@Language/Local/COMMSL_SLORDERS_minethispos.wav
+minDistance 3
+dopplerOff
+priority 11
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 55
+	param 1
+	param -1	
+endEffect
+
+###################################
+### HoldThisPosition		###
+###################################
+newPatch
+load @ROOT/Sound/@RTD/@Language/Local/COMMSL_SLORDERS_defendthispos.wav
+dopplerOff
+priority 11
+minDistance 3
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 55
+	param 1
+	param -1	
+endEffect
+
+###################################
+### GoForTheFlag		###
+###################################
+newPatch
+load @ROOT/Sound/@RTD/@Language/Local/PLAYER_TACTICS_SL_moveout.wav
+dopplerOff
+priority 11
+minDistance 3
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 55
+	param 1
+	param -1	
+endEffect
+
+###################################
+### FallBack			###
+###################################
+newPatch
+load @ROOT/Sound/@RTD/@Language/Local/PLAYER_TACTICS_SL_retreat.wav
+dopplerOff
+priority 11
+minDistance 3
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 55
+	param 1
+	param -1	
+endEffect
+
+load @ROOT/Sound/@RTD/@Language/Local/PLAYER_TACTICS_SL_retreat_alt.wav
+dopplerOff
+priority 11
+minDistance 3
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 55
+	param 1
+	param -1	
+endEffect
+
+load @ROOT/Sound/@RTD/@Language/Local/PLAYER_TACTICS_TM_retreat.wav
+dopplerOff
+priority 11
+minDistance 3
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 55
+	param 1
+	param -1	
+endEffect
+
+load @ROOT/Sound/@RTD/@Language/Local/PLAYER_TACTICS_TM_retreat_alt.wav
+dopplerOff
+priority 11
+minDistance 3
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 55
+	param 1
+	param -1	
+endEffect
+
+randomPlay 1
+
+###################################
+### HoldYourFire		###
+###################################
+newPatch
+load @ROOT/Sound/@RTD/@Language/Local/AUTO_MOODGP_TM_friendlyfire.wav
+minDistance 3
+dopplerOff
+priority 11
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 55
+	param 1
+	param -1	
+endEffect
+
+load @ROOT/Sound/@RTD/@Language/Local/AUTO_MOODGP_TM_friendlyfire_alt.wav
+minDistance 3
+dopplerOff
+priority 11
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 55
+	param 1
+	param -1	
+endEffect
+
+randomPlay 1
+
+###################################
+### Fire			###
+###################################
+newPatch
+load @ROOT/Sound/@RTD/@Language/Local/AUTO_MOODGP_TM_fire.wav
+dopplerOff
+priority 11
+minDistance 3
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 55
+	param 1
+	param -1	
+endEffect
+
+###################################
+### Medic			###
+###################################
+newPatch
+load @ROOT/Sound/@RTD/@Language/Local/AUTO_MOODGP_SL_mandownscream_alt.wav
+dopplerOff
+priority 11
+minDistance 3
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 55
+	param 1
+	param -1	
+endEffect
+
+load @ROOT/Sound/@RTD/@Language/Local/AUTO_MOODGP_TM_mandownscream_alt.wav
+dopplerOff
+priority 11
+minDistance 3
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 55
+	param 1
+	param -1	
+endEffect
+
+randomPlay 1
+
+###################################
+### NeedRepairs			###
+###################################
+newPatch
+load @ROOT/Sound/@RTD/@Language/Local/PLAYER_REQUEST_TM_requestrepairs.wav
+dopplerOff
+priority 11
+minDistance 3
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 55
+	param 1
+	param -1	
+endEffect
+

@@ -1,0 +1,24 @@
+NetworkableInfo.createNewInfo AH1_engine_info
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo AH1_body_info
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo AH1_turret_info
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo AH1_stick_info
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo AH1_rack_info
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo AH1_firearm_info
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo AH1_Wing_info
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo AH1_passenger_info
+NetworkableInfo.setPredictionMode PMNone
+NetworkableInfo.setBasePriority 0

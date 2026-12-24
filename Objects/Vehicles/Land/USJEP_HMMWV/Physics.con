@@ -1,0 +1,128 @@
+rem *** HumveeEngine ***
+ObjectTemplate.create Engine HumveeEngine
+ObjectTemplate.setNetworkableInfo HumveeEngineInfo
+ObjectTemplate.setAttachToListener 1
+ObjectTemplate.loadSoundScript Sounds/HumveeEngine.ssc
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate HumveeFrontWheelL
+ObjectTemplate.setPosition -0.748/-0.526/1.766
+ObjectTemplate.addTemplate HumveeFrontWheelR
+ObjectTemplate.setPosition 0.761/-0.526/1.766
+rem -------------------------------------
+ObjectTemplate.addTemplate HumveeBackSpringL
+ObjectTemplate.setPosition -0.875/-0.526/-1.527
+ObjectTemplate.addTemplate HumveeBackSpringR
+ObjectTemplate.setPosition 0.888/-0.526/-1.527
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/0/-100
+ObjectTemplate.setMaxRotation 0/0/100
+ObjectTemplate.setMaxSpeed 0/0/100
+ObjectTemplate.setAcceleration 0/0/3000
+ObjectTemplate.setInputToRoll c_PIThrottle
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setEngineType c_ETCar
+ObjectTemplate.setTorque 10
+ObjectTemplate.setDifferential 7
+ObjectTemplate.setNumberOfGears 4
+ObjectTemplate.setGearUp 0.95
+ObjectTemplate.setGearDown 0.4
+ObjectTemplate.setGearChangeTime 0.01
+
+
+rem *** HumveeFrontSpringR ***
+ObjectTemplate.create Spring HumveeFrontSpringR
+ObjectTemplate.setNetworkableInfo SpringInfo
+ObjectTemplate.geometry Humvee_WheelR_M1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFEngineGrip
+rem -------------------------------------
+ObjectTemplate.addTemplate e_wdustWheelFL
+ObjectTemplate.addTemplate e_wdustWheelF
+ObjectTemplate.addTemplate e_wheeldust
+ObjectTemplate.addTemplate e_wheelsand
+ObjectTemplate.addTemplate e_wheelgrass
+ObjectTemplate.addTemplate e_wheelmud
+ObjectTemplate.addTemplate e_wheelgravel
+ObjectTemplate.addTemplate e_wheelwetsand
+ObjectTemplate.addTemplate e_wheelwetgrass
+ObjectTemplate.addTemplate e_wheelwetdirt
+rem -------------------------------------
+ObjectTemplate.setStrength 30
+ObjectTemplate.setDamping 5
+
+
+rem *** HumveeFrontSpringL ***
+ObjectTemplate.create Spring HumveeFrontSpringL
+ObjectTemplate.setNetworkableInfo SpringInfo
+ObjectTemplate.geometry Humvee_WheelL_M1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFEngineGrip
+rem -------------------------------------
+ObjectTemplate.addTemplate e_wdustWheelFL
+ObjectTemplate.addTemplate e_wdustWheelF
+ObjectTemplate.addTemplate e_wheeldust
+ObjectTemplate.addTemplate e_wheelsand
+ObjectTemplate.addTemplate e_wheelgrass
+ObjectTemplate.addTemplate e_wheelmud
+ObjectTemplate.addTemplate e_wheelgravel
+ObjectTemplate.addTemplate e_wheelwetsand
+ObjectTemplate.addTemplate e_wheelwetgrass
+ObjectTemplate.addTemplate e_wheelwetdirt
+rem -------------------------------------
+ObjectTemplate.setStrength 30
+ObjectTemplate.setDamping 5
+
+
+rem *** HumveeBackSpringR ***
+ObjectTemplate.create Spring HumveeBackSpringR
+ObjectTemplate.setNetworkableInfo SpringInfo
+ObjectTemplate.geometry Humvee_WheelR_M1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFEngineGrip
+rem -------------------------------------
+ObjectTemplate.addTemplate e_wdustWheelFL
+ObjectTemplate.addTemplate e_wdustWheelF
+ObjectTemplate.addTemplate e_wheeldust
+ObjectTemplate.addTemplate e_wheelsand
+ObjectTemplate.addTemplate e_wheelgrass
+ObjectTemplate.addTemplate e_wheelmud
+ObjectTemplate.addTemplate e_wheelgravel
+ObjectTemplate.addTemplate e_wheelwetsand
+ObjectTemplate.addTemplate e_wheelwetgrass
+ObjectTemplate.addTemplate e_wheelwetdirt
+rem -------------------------------------
+ObjectTemplate.setStrength 30
+ObjectTemplate.setDamping 5
+
+
+rem *** HumveeBackSpringL ***
+ObjectTemplate.create Spring HumveeBackSpringL
+ObjectTemplate.setNetworkableInfo SpringInfo
+ObjectTemplate.geometry Humvee_WheelL_M1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFEngineGrip
+rem -------------------------------------
+ObjectTemplate.addTemplate e_wdustWheelFL
+ObjectTemplate.addTemplate e_wdustWheelF
+ObjectTemplate.addTemplate e_wheeldust
+ObjectTemplate.addTemplate e_wheelsand
+ObjectTemplate.addTemplate e_wheelgrass
+ObjectTemplate.addTemplate e_wheelmud
+ObjectTemplate.addTemplate e_wheelgravel
+ObjectTemplate.addTemplate e_wheelwetsand
+ObjectTemplate.addTemplate e_wheelwetgrass
+ObjectTemplate.addTemplate e_wheelwetdirt
+rem -------------------------------------
+ObjectTemplate.setStrength 30
+ObjectTemplate.setDamping 5

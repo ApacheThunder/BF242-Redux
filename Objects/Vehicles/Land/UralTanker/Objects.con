@@ -1,0 +1,342 @@
+
+rem *** UralTanker ***
+ObjectTemplate.create PlayerControlObject UralTanker
+ObjectTemplate.setNetworkableInfo UralTankerBodyInfo
+ObjectTemplate.saveInSeparateFile 1
+objectTemplate.cullRadiusScale 5
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.explosionRadius 25
+ObjectTemplate.explosionDamage 80
+ObjectTemplate.drag 2
+ObjectTemplate.mass 15000
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.hasArmor 1
+ObjectTemplate.speedMod 1
+ObjectTemplate.hitpoints 160
+ObjectTemplate.Maxhitpoints 160
+ObjectTemplate.material 51
+ObjectTemplate.criticalDamage 6
+ObjectTemplate.explosionForceMod 20
+ObjectTemplate.hpLostWhileCriticalDamage 1
+ObjectTemplate.hpLostWhileUpSideDown 5
+ObjectTemplate.hpLostWhileDamageFromWater 5
+ObjectTemplate.addArmorEffect 30 e_KatyushaDamage 0/1.2/2.5
+ObjectTemplate.addArmorEffect 6 e_KatyushaFire 0/1.1/3
+ObjectTemplate.addArmorEffect 0 e_ExplTanker 0/-1/1
+ObjectTemplate.addArmorEffect 0 e_ExplGas 0/-1/-3
+ObjectTemplate.addArmorEffect 0 e_scrapmetal 0/-1/0
+ObjectTemplate.addArmorEffect -1 e_scrapmetal 0/-1/0
+ObjectTemplate.addArmorEffect -1 WaterWaterExplosion 0/-1/0
+ObjectTemplate.submarineData 0 0 0 100 110 1.5 5
+ObjectTemplate.damageFromWater 0
+ObjectTemplate.aiTemplate UralTanker
+rem -------------------------------------
+ObjectTemplate.addTemplate lodUralTanker
+rem -------------------------------------
+ObjectTemplate.setSoldierExitLocation -3.5/0/3 0/0/0
+ObjectTemplate.GUIIndex 20
+ObjectTemplate.setVehicleIcon "Vehicle/Icon_Tanker.dds"
+ObjectTemplate.setVehicleIconPos 89/113
+ObjectTemplate.setHasTurretIcon 0
+ObjectTemplate.setPrimaryAmmoBar ABNone
+ObjectTemplate.setCrossHairType CHTNone
+ObjectTemplate.setVehicleCategory VCLand
+ObjectTemplate.setVehicleType  VTScoutCar
+ObjectTemplate.setToolTipType  TTScoutCar
+ObjectTemplate.hasRestrictedExit 1
+ObjectTemplate.setMinimapIcon "Minimap/minimap_icon_apc_16x16.tga"
+
+rem *** lodUralTanker ***
+ObjectTemplate.create LodObject lodUralTanker
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate UralTankerComplex
+ObjectTemplate.addTemplate UralTankerSimple
+ObjectTemplate.addTemplate UralTankerWreck
+rem -------------------------------------
+ObjectTemplate.lodSelector UralTankerLodSelector
+
+
+rem *** UralTankerComplex ***
+ObjectTemplate.create Bundle UralTankerComplex
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate lodUralTankerCockpit
+ObjectTemplate.addTemplate UralTankerFireArms
+ObjectTemplate.addTemplate UralTankerSeat
+ObjectTemplate.setPosition -.65/1.5/2
+ObjectTemplate.addTemplate UralTanker_PassengerPCO
+ObjectTemplate.setPosition 0/.7/0
+ObjectTemplate.addTemplate UralTanker_Camera
+ObjectTemplate.setPosition -.6/1.8/2
+ObjectTemplate.addTemplate UralTanker_Entry
+ObjectTemplate.setPosition 0/1.3/1.3
+ObjectTemplate.addTemplate UralTanker_Entry
+ObjectTemplate.setPosition 0/1.3/-0.199
+ObjectTemplate.addTemplate UralTanker_Engine
+ObjectTemplate.setPosition 0/.7/0
+ObjectTemplate.addTemplate Ural_OilTank
+ObjectTemplate.setPosition 0/.7/-.2
+ObjectTemplate.addTemplate Ural_OilTank_Ladder
+ObjectTemplate.setPosition 0/.7/-4.7
+ObjectTemplate.setRotation 0/0/0
+ObjectTemplate.addTemplate UralTankerInteriorSteerDummy
+ObjectTemplate.setPosition -.66/.9/2.94
+ObjectTemplate.setRotation 0/-30/0
+rem ObjectTemplate.addTemplate Ural_SupplyDepot
+rem ObjectTemplate.setPosition -.1/1.45/-2.3
+rem -------------------------------------
+
+
+rem *** lodUralTankerCockpit ***
+ObjectTemplate.create LodObject lodUralTankerCockpit
+rem -------------------------------------
+ObjectTemplate.addTemplate UralTankerExterior
+ObjectTemplate.addTemplate UralTankerExterior
+rem ObjectTemplate.setPosition 0/2.01/2.48
+rem -------------------------------------
+ObjectTemplate.lodSelector UralTankerCockpitSelector
+
+
+rem *** UralTankerExterior ***
+ObjectTemplate.create SimpleObject UralTankerExterior
+ObjectTemplate.geometry UralTanker_vehicle_m1
+
+rem *** UralTankerInterior ***
+ObjectTemplate.create Bundle UralTankerInterior
+ObjectTemplate.geometry 1P_UralTanker_M1
+
+
+rem *** UralTankerSteeringDummy ***
+ObjectTemplate.create AnimatedBundle UralTankerInteriorSteerDummy
+rem -------------------------------------
+ObjectTemplate.addTemplate UralTankerInteriorSteer
+rem -------------------------------------
+ObjectTemplate.addSkeletonIK Bip01_R_Hand 0.24/0.9/0.0 -80/60/50
+ObjectTemplate.addSkeletonIK Bip01_L_Hand -0.26/0.9/-0.0 -80/-60/50
+
+
+rem *** UralTankerInterior ***
+ObjectTemplate.create RotationalBundle UralTankerInteriorSteer
+ObjectTemplate.setNetworkableInfo UralTankerSteering1Info
+rem ObjectTemplate.geometry 1P_UralTanker_Steer_M1
+ObjectTemplate.addTemplate lodUralTankerSteering
+ObjectTemplate.setMinRotation -40/0/0
+ObjectTemplate.setMaxRotation 40/0/0
+ObjectTemplate.setMaxSpeed 80/0/0
+ObjectTemplate.setAcceleration 80/0/0
+ObjectTemplate.setInputToYaw c_PIYaw
+ObjectTemplate.setAutomaticReset 1
+
+
+rem *** lodUralTankerSteering ***
+ObjectTemplate.create LodObject lodUralTankerSteering
+rem -------------------------------------
+ObjectTemplate.addTemplate UralTankerHighRSteering
+ObjectTemplate.addTemplate UralTankerLowSteering
+rem -------------------------------------
+ObjectTemplate.lodSelector UralTankerSteeringSelector
+
+
+rem *** UralTankerHighRSteering ***
+ObjectTemplate.create SimpleObject UralTankerHighRSteering
+ObjectTemplate.geometry 1P_UralTanker_Steer_M1
+
+rem *** UralTankerLowSteering ***
+ObjectTemplate.create SimpleObject UralTankerLowSteering
+rem ObjectTemplate.geometry UralTanker_Steer_M1
+
+LodSelectorTemplate.create DistanceSelector UralTankerSteeringSelector
+LodSelectorTemplate.addLodDistance 10
+
+
+rem *** UralTankerCockpitSelector ***
+LodSelectorTemplate.create DistCompareSelector UralTankerCockpitSelector
+LodSelectorTemplate.addLodDistance 15
+LodSelectorTemplate.addLodComparison 0.5
+
+
+rem *** UralTankerSeat ***
+ObjectTemplate.create SeatObject UralTankerSeat
+ObjectTemplate.seatFlags c_SeatShowFullBodySoldier
+
+
+rem *** UralTanker_Camera ***
+ObjectTemplate.create Camera UralTanker_Camera
+ObjectTemplate.setMinRotation -100/-15/0
+ObjectTemplate.setMaxRotation 100/60/0
+ObjectTemplate.setPivotPosition 0/0.25/0.2
+ObjectTemplate.setMaxSpeed 200/200/0
+ObjectTemplate.setAcceleration 100000/100000/0
+ObjectTemplate.setInputToYaw c_PIMouseLookX
+ObjectTemplate.setInputToPitch c_PIMouseLookY
+ObjectTemplate.setInputToRoll c_PIMenuSelect3
+
+
+rem *** UralTanker_Entry ***
+ObjectTemplate.create EntryPoint UralTanker_Entry
+ObjectTemplate.setEntryRadius 4
+
+
+rem *** UralTanker_PassengerPCO ***
+ObjectTemplate.create PlayerControlObject UralTanker_PassengerPCO
+ObjectTemplate.setNetworkableInfo UralTankerBodyInfo
+ObjectTemplate.aiTemplate TankerPassenger
+rem -------------------------------------
+ObjectTemplate.addTemplate UralTanker_Entry
+ObjectTemplate.setPosition 1/-0.35/1.25
+ObjectTemplate.addTemplate UralTanker_Entry
+ObjectTemplate.setPosition 1/-0.35/-0.75
+ObjectTemplate.addTemplate UralTanker_Camera
+ObjectTemplate.setPosition .6/1.1/2
+ObjectTemplate.addTemplate UralTanker_PassengerSeat
+ObjectTemplate.setPosition .65/0.8/2
+rem -------------------------------------
+ObjectTemplate.setSoldierExitLocation 1.5/0/-0.8 0/0/0
+rem ObjectTemplate.hasRestrictedExit 1
+rem ObjectTemplate.altSoldierExitPosition 5.5/0/0
+ObjectTemplate.GUIIndex 53
+ObjectTemplate.setVehicleIcon "Vehicle/Icon_Tanker.dds"
+ObjectTemplate.setVehicleIconPos 89/93
+ObjectTemplate.setPrimaryAmmoBar ABNone
+ObjectTemplate.setCrossHairType CHTNone
+ObjectTemplate.setVehicleCategory VCLand
+ObjectTemplate.setVehicleType  VTScoutCar
+ObjectTemplate.setToolTipType  TTScoutCar
+ObjectTemplate.hasRestrictedExit 1
+
+
+rem *** UralTanker_Wheel_FrontL ***
+ObjectTemplate.create RotationalBundle UralTanker_Wheel_FrontL
+ObjectTemplate.setNetworkableInfo UralTankerSteeringInfo
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate UralTanker_Spring_FrontL
+ObjectTemplate.setPosition 0/0/0
+ObjectTemplate.setRotation -179.999/0/0
+rem -------------------------------------
+ObjectTemplate.setMinRotation -50/0/0
+ObjectTemplate.setMaxRotation 50/0/0
+ObjectTemplate.setMaxSpeed 80/0/0
+ObjectTemplate.setAcceleration 80/0/0
+ObjectTemplate.setInputToYaw c_PIYaw
+ObjectTemplate.setAutomaticReset 1
+
+
+rem *** UralTanker_Wheel_FrontR ***
+ObjectTemplate.create RotationalBundle UralTanker_Wheel_FrontR
+ObjectTemplate.setNetworkableInfo UralTankerSteeringInfo
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate UralTanker_Spring_FrontR
+ObjectTemplate.setPosition 0/0/0
+rem -------------------------------------
+ObjectTemplate.setMinRotation -50/0/0
+ObjectTemplate.setMaxRotation 50/0/0
+ObjectTemplate.setMaxSpeed 80/0/0
+ObjectTemplate.setAcceleration 80/0/0
+ObjectTemplate.setInputToYaw c_PIYaw
+ObjectTemplate.setAutomaticReset 1
+
+
+rem *** UralTanker_Wheel_FrontL1 ***
+ObjectTemplate.create RotationalBundle UralTanker_Wheel_FrontL1
+rem ObjectTemplate.setNetworkableInfo UralTankerSteeringInfo
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate UralTanker_Spring_FrontL
+ObjectTemplate.setPosition 0/0/0
+ObjectTemplate.setRotation -179.999/0/0
+rem -------------------------------------
+ObjectTemplate.addTemplate e_wdustPanzL
+ObjectTemplate.addTemplate e_wdustPanz
+rem -------------------------------------
+ObjectTemplate.setMinRotation -30/0/0
+ObjectTemplate.setMaxRotation 30/0/0
+ObjectTemplate.setMaxSpeed 48/0/0
+ObjectTemplate.setAcceleration 48/0/0
+ObjectTemplate.setInputToYaw c_PIYaw
+ObjectTemplate.setAutomaticReset 1
+
+
+rem *** UralTanker_Wheel_FrontR1 ***
+ObjectTemplate.create RotationalBundle UralTanker_Wheel_FrontR1
+rem ObjectTemplate.setNetworkableInfo UralTankerSteeringInfo
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate UralTanker_Spring_FrontR
+ObjectTemplate.setPosition 0/0/0
+rem -------------------------------------
+ObjectTemplate.addTemplate e_wdustPanzL
+ObjectTemplate.addTemplate e_wdustPanz
+rem -------------------------------------
+ObjectTemplate.setMinRotation -30/0/0
+ObjectTemplate.setMaxRotation 30/0/0
+ObjectTemplate.setMaxSpeed 48/0/0
+ObjectTemplate.setAcceleration 48/0/0
+ObjectTemplate.setInputToYaw c_PIYaw
+ObjectTemplate.setAutomaticReset 1
+
+
+rem *** Ural_OilTank ***
+ObjectTemplate.create SimpleObject Ural_OilTank
+ObjectTemplate.geometry Ural_OilTank_m1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.hasDynamicShadow 1
+
+
+rem *** Ladder ***
+ObjectTemplate.create SimpleObject Ural_OilTank_Ladder
+ObjectTemplate.geometry OilTank_Ladder_m1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.addToCollisionGroup c_CGLadders
+
+
+rem *** UralTanker_PassengerSeat ***
+ObjectTemplate.create SeatObject UralTanker_PassengerSeat
+ObjectTemplate.seatFlags c_SeatShowFullBodySoldier
+ObjectTemplate.seatAnimationUpperBody Ub_PassengerInWilly
+ObjectTemplate.seatAnimationLowerBody Lb_PassengerInWilly
+
+
+rem *** UralTanker_Camera_PcoId1 ***
+ObjectTemplate.create Camera UralTanker_Camera_PcoId1
+ObjectTemplate.setPivotPosition 0/1.25/2.2
+ObjectTemplate.setMaxSpeed 0/0/0
+ObjectTemplate.setAcceleration 0/0/0
+ObjectTemplate.CVMExternTrace 1
+
+
+rem *** UralTankerSimple ***
+ObjectTemplate.create SimpleObject UralTankerSimple
+ObjectTemplate.geometry UralTanker_main_L1
+
+
+rem *** UralTankerWreck ***
+ObjectTemplate.create Bundle UralTankerWreck
+ObjectTemplate.geometry Wreck_UralTanker_m1
+ObjectTemplate.setHasCollisionPhysics 1
+ObjectTemplate.addTemplate e_ExFumeFact
+ObjectTemplate.startoneffects 1
+ObjectTemplate.setPosition 0/0/-1
+
+rem *** UralTankerLodSelector ***
+LodSelectorTemplate.create DistCompareSelector2 UralTankerLodSelector
+LodSelectorTemplate.hasDestroyedLod 1
+LodSelectorTemplate.addLodDistance 300

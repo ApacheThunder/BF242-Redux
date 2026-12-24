@@ -1,0 +1,11 @@
+#templateLevel HIGH
+
+	#include High/HydraulicsHIGH.ssc
+
+#templateLevel MEDIUM
+
+	#include HydraulicsMID.ssc
+
+#templateLevel LOW
+
+	#include Low/HydraulicsMID.ssc

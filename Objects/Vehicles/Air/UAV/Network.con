@@ -1,0 +1,8 @@
+NetworkableInfo.createNewInfo UAV_wing_info
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo UAV_engine_info
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo UAV_body_info
+NetworkableInfo.setPredictionMode PMLinear

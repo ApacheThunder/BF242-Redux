@@ -1,0 +1,5 @@
+GeometryTemplate.create StandardMesh SMAW_Case
+GeometryTemplate.file Armory\SMAW_Case
+GeometryTemplate.textureFadeMaxDist 70
+
+

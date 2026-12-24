@@ -1,0 +1,11 @@
+#templateLevel HIGH
+
+	#include EF2000EngineHigh.ssc
+	
+#templateLevel MEDIUM
+
+	#include EF2000EngineMedium.ssc
+	
+#templateLevel LOW
+
+	#include EF2000EngineLow.ssc

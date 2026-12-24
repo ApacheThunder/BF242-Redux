@@ -1,0 +1,395 @@
+rem ******************************************
+rem - DesertCombat - DC UNAUTHORIZED - BF242 Edition
+rem - Augest 27th 2009
+rem - Revision 6 - BF242 Revision 1
+rem ******************************************
+
+rem *** Now uses BF2 JEEP_FAAV chassis ***
+rem *** Converted from BF2 by: Apache Thunder ***
+
+ObjectTemplate.create PlayerControlObject Jeep_FAAV
+ObjectTemplate.NameTagOffset -0.29/0.72/-0.21
+ObjectTemplate.setNetworkableInfo DPVBodyInfo
+ObjectTemplate.saveInSeparateFile 1
+objectTemplate.cullRadiusScale 5
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.explosionRadius 2
+ObjectTemplate.explosionDamage 1
+ObjectTemplate.damageFromWater 1
+ObjectTemplate.drag 2.5
+ObjectTemplate.mass 3000
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.hasArmor 1
+ObjectTemplate.speedMod 1
+ObjectTemplate.exitTimer 0.75
+ObjectTemplate.hitpoints 125
+ObjectTemplate.maxhitpoints 125
+ObjectTemplate.material 45
+ObjectTemplate.criticalDamage 6
+ObjectTemplate.hpLostWhileCriticalDamage 2
+ObjectTemplate.explosionForceMod 1
+ObjectTemplate.hpLostWhileUpSideDown 1
+ObjectTemplate.hpLostWhileDamageFromWater 0
+ObjectTemplate.addArmorEffect 50 e_WillyDamage 0/1.7/-1.5
+ObjectTemplate.addArmorEffect 10 e_WillyFire 0/.5/-1.2
+ObjectTemplate.addArmorEffect 0 e_scrapmetal_willy 0/.5/0
+ObjectTemplate.addArmorEffect 0 e_ExplGas_car 0/1.7/0
+ObjectTemplate.addArmorEffect -1 WaterWaterExplosion  0/0/0
+ObjectTemplate.submarineData 0 0 0 100 110 0.3 10
+ObjectTemplate.aiTemplate DPV
+ObjectTemplate.fadeAtTimeToLiveAfterDeath 0
+ObjectTemplate.timeToLiveAfterDeath 30
+rem -------------------------------------
+ObjectTemplate.addTemplate lodDPV
+rem -------------------------------------
+ObjectTemplate.setSoldierExitLocation -1.5/0/-0.8 0/0/0
+ObjectTemplate.GUIIndex 26
+ObjectTemplate.setVehicleIcon "Vehicle/faav.tga"
+ObjectTemplate.setVehicleIconPos 34/9
+ObjectTemplate.setPrimaryAmmoBar ABNone
+ObjectTemplate.setCrossHairType CHTNone
+ObjectTemplate.setVehicleCategory VCLand
+ObjectTemplate.setVehicleType  VTScoutCar
+ObjectTemplate.setToolTipType  TTScoutCar
+ObjectTemplate.hasRestrictedExit 1
+
+rem *** lodDPV ***
+ObjectTemplate.create LodObject lodDPV
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate DPVComplex
+ObjectTemplate.addTemplate DPVSimple
+ObjectTemplate.addTemplate DPVWreck
+rem -------------------------------------
+ObjectTemplate.lodSelector DPVLodSelector
+
+
+rem *** DPVComplex ***
+ObjectTemplate.create Bundle DPVComplex
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate lodDPVCockpit
+ObjectTemplate.addTemplate DPVCamera
+ObjectTemplate.setPosition -0.289/0.725/-0.21
+ObjectTemplate.addTemplate DPVSeat
+ObjectTemplate.setPosition -0.289/0.5/0.04
+ObjectTemplate.setRotation 0/-5/0
+ObjectTemplate.addTemplate DPVEntry
+ObjectTemplate.setPosition -1/0.5/0
+ObjectTemplate.addTemplate DPVEntry
+ObjectTemplate.setPosition 1/0.5/0
+ObjectTemplate.addTemplate DPVM2_PCO1
+ObjectTemplate.addTemplate DPVMK19_PCO2
+ObjectTemplate.addTemplate DPVEngine
+ObjectTemplate.addTemplate DPVSteeringDummy
+ObjectTemplate.setPosition -0.268/0.57/0.631
+ObjectTemplate.setRotation -0.14/21.103/0.354
+ObjectTemplate.addTemplate CarHorn
+rem -------------------------------------
+
+
+rem *** lodDPVCockpit ***
+ObjectTemplate.create LodObject lodDPVCockpit
+rem -------------------------------------
+ObjectTemplate.addTemplate DPVCockpitExternal
+ObjectTemplate.addTemplate DPVCockpitInternal
+rem -------------------------------------
+ObjectTemplate.lodSelector DPVCockpitSelector1
+
+
+rem *** DPVCockpitExternal ***
+ObjectTemplate.create SimpleObject DPVCockpitExternal
+ObjectTemplate.hasDynamicShadow 0
+ObjectTemplate.geometry DPV_Hull_M1
+
+
+rem *** DPVCockpitInternal ***
+ObjectTemplate.create Bundle DPVCockpitInternal
+ObjectTemplate.geometry 1P_DPV_Hul_M1
+
+
+rem *** DPVCockpitSelector ***
+LodSelectorTemplate.create DistCompareSelector DPVCockpitSelector1
+LodSelectorTemplate.addLodDistance 3.05
+LodSelectorTemplate.addLodComparison 0.5
+
+
+rem *** DPVCamera ***
+ObjectTemplate.create Camera DPVCamera
+ObjectTemplate.setMinRotation -110/-30/0
+ObjectTemplate.setMaxRotation 110/12/0
+ObjectTemplate.setPivotPosition 0/0.25/0.3
+ObjectTemplate.setMaxSpeed 90/90/0
+ObjectTemplate.setAcceleration 5000/5000/0
+ObjectTemplate.setInputToYaw c_PIMouseLookX
+ObjectTemplate.setInputToPitch c_PIMouseLookY
+ObjectTemplate.CVMInside 1
+ObjectTemplate.CVMChase 1
+ObjectTemplate.CVMFrontChase 1
+ObjectTemplate.CVMFlyBy 1
+
+rem *** DPVCamera2 ***
+ObjectTemplate.create Camera DPVCamera2
+ObjectTemplate.setMaxSpeed 0/0/0
+ObjectTemplate.setAcceleration 0/0/0
+ObjectTemplate.setInputToYaw c_PIMouseLookX
+ObjectTemplate.setInputToPitch c_PIMouseLookY
+ObjectTemplate.CVMInside 1
+ObjectTemplate.CVMChase 1
+ObjectTemplate.CVMFrontChase 1
+ObjectTemplate.CVMFlyBy 1
+
+rem *** DPVSeat ***
+ObjectTemplate.create SeatObject DPVSeat
+ObjectTemplate.seatFlags c_SeatShowFullBodySoldier
+ObjectTemplate.seatFlags c_SeatIsOutside
+
+
+rem *** DPVEntry ***
+ObjectTemplate.create EntryPoint DPVEntry
+ObjectTemplate.setEntryRadius 2.3
+
+
+rem *** DPVM2_PCO1 ***
+ObjectTemplate.create PlayerControlObject DPVM2_PCO1
+ObjectTemplate.setNetworkableInfo DPVBodyInfo
+ObjectTemplate.aiTemplate DPVM2
+ObjectTemplate.NameTagOffset 0.298/0.8/0.133
+rem -------------------------------------
+ObjectTemplate.addTemplate DPVEntry
+ObjectTemplate.setPosition 1/0.3/0
+ObjectTemplate.addTemplate DPV50Cal_Base
+ObjectTemplate.setPosition 0.275/0.679/0.624
+ObjectTemplate.addTemplate DPV50CalSeat
+ObjectTemplate.setPosition 0.298/0.5/0.133
+ObjectTemplate.setRotation 0/-5/0
+rem *** Tan added arty call to this position ***
+ObjectTemplate.AddTemplate AltCallArtillary
+rem -------------------------------------
+ObjectTemplate.setSoldierExitLocation 1.5/0/-0.8 0/0/0
+ObjectTemplate.GUIIndex 53
+ObjectTemplate.setVehicleIcon "Vehicle/faav.tga"
+ObjectTemplate.setVehicleIconPos 34/18
+ObjectTemplate.setNumberOfWeaponIcons 1
+ObjectTemplate.setPrimaryAmmoIcon "Ammo/Icon_bullet.tga"
+ObjectTemplate.setPrimaryAmmoBar ABAmmoBarHeatBar
+ObjectTemplate.setCrossHairType CHTCrossHair
+ObjectTemplate.setVehicleCategory VCLand
+ObjectTemplate.setVehicleType  VTScoutCar
+ObjectTemplate.setToolTipType  TTScoutCar
+ObjectTemplate.hasRestrictedExit 1
+
+
+rem *** 50Cal_Holder ***
+ObjectTemplate.create RotationalBundle DPV50Cal_Base
+ObjectTemplate.setNetworkableInfo DPVTurretInfo
+ObjectTemplate.geometry FAAV_50Cal_Base
+rem -------------------------------------
+ObjectTemplate.addTemplate DPV_50Cal_Mount
+ObjectTemplate.setPosition 0/0.101/0.115
+rem -------------------------------------
+ObjectTemplate.setMinRotation -30/0/0
+ObjectTemplate.setMaxRotation 30/0/0
+ObjectTemplate.setMaxSpeed 90/0/0
+ObjectTemplate.setAcceleration 5000/0/0
+ObjectTemplate.setInputToYaw c_PIMouseLookX
+ObjectTemplate.setAutomaticYawStabilization 1
+
+
+rem *** DPV_50Cal_console ***
+ObjectTemplate.create RotationalBundle DPV_50Cal_Mount
+ObjectTemplate.setNetworkableInfo DPVGunInfo
+ObjectTemplate.geometry FAAV_50Cal_Mount
+rem -------------------------------------
+ObjectTemplate.addTemplate m249_stationary
+ObjectTemplate.setPosition 0/0/0.197
+ObjectTemplate.addTemplate DPVCamera2
+ObjectTemplate.setPosition 0/0.212/-0.2
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/-35/0
+ObjectTemplate.setMaxRotation 0/10/0
+ObjectTemplate.setMaxSpeed 0/90/0
+ObjectTemplate.setAcceleration 0/5000/0
+ObjectTemplate.setInputToPitch c_PIMouseLookY
+ObjectTemplate.setAutomaticPitchStabilization 1
+
+
+rem *** DPVMK19_PCO2 ***
+ObjectTemplate.create PlayerControlObject DPVMK19_PCO2
+ObjectTemplate.setNetworkableInfo DPVBodyInfo
+ObjectTemplate.aiTemplate DPVMk19
+ObjectTemplate.NameTagOffset 0.067/1.1/-0.732
+rem -------------------------------------
+ObjectTemplate.addTemplate DPVEntry
+ObjectTemplate.setPosition 0/1.19/0.794
+ObjectTemplate.addTemplate DPV_Mk19_Base
+ObjectTemplate.setPosition 0/1.296/-0.155
+ObjectTemplate.addTemplate DPV50CalSeat
+ObjectTemplate.setPosition 0.067/1.1/-0.732
+ObjectTemplate.setRotation 0/12/0
+rem -------------------------------------
+ObjectTemplate.setSoldierExitLocation -2.8/-0.5/0 0/0/0
+ObjectTemplate.GUIIndex 107
+ObjectTemplate.setVehicleIcon "Vehicle/faav.tga"
+ObjectTemplate.setVehicleIconPos 23/14
+ObjectTemplate.setNumberOfWeaponIcons 1
+ObjectTemplate.setPrimaryAmmoIcon "Ammo/Icon_bullet.tga"
+ObjectTemplate.setPrimaryAmmoBar ABAmmoBarHeatBar
+ObjectTemplate.setCrossHairType CHTCrossHair
+ObjectTemplate.setVehicleCategory VCLand
+ObjectTemplate.setVehicleType  VTScoutCar
+ObjectTemplate.setToolTipType  TTScoutCar
+ObjectTemplate.hasRestrictedExit 1
+
+
+rem *** DPV_Mk19_mount ***
+ObjectTemplate.create RotationalBundle DPV_Mk19_Base
+ObjectTemplate.setNetworkableInfo DPVTurretInfo
+ObjectTemplate.geometry FAAV_MK19_Base
+ObjectTemplate.hasCollisionPhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate DPV_Mk19_Mount
+ObjectTemplate.setPosition 0/0.066/-0.005
+rem -------------------------------------
+ObjectTemplate.setMinRotation -40/0/0
+ObjectTemplate.setMaxRotation 40/0/0
+ObjectTemplate.setMaxSpeed 90/0/0
+ObjectTemplate.setAcceleration 5000/0/0
+ObjectTemplate.setInputToYaw c_PIMouseLookX
+ObjectTemplate.setAutomaticYawStabilization 1
+
+
+rem *** DPV_Mk19_console ***
+ObjectTemplate.create RotationalBundle DPV_Mk19_Mount
+ObjectTemplate.setNetworkableInfo DPVGunInfo
+ObjectTemplate.geometry FAAV_MK19_Mount
+rem -------------------------------------
+ObjectTemplate.addTemplate Custom_Browning
+ObjectTemplate.setPosition -0.004/0.032/0.496
+ObjectTemplate.addTemplate DPVCamera2
+ObjectTemplate.setPosition 0/0.295/-0.293
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/-35/0
+ObjectTemplate.setMaxRotation 0/10/0
+ObjectTemplate.setMaxSpeed 0/90/0
+ObjectTemplate.setAcceleration 0/5000/0
+ObjectTemplate.setInputToPitch c_PIMouseLookY
+ObjectTemplate.setAutomaticPitchStabilization 1
+
+
+rem *** DPVEntry2 ***
+ObjectTemplate.create EntryPoint DPVEntry2
+ObjectTemplate.setEntryRadius 2.5
+
+
+rem *** DPV50CalSeat ***
+ObjectTemplate.create SeatObject DPV50CalSeat
+ObjectTemplate.seatFlags c_SeatShowSittingSoldier
+ObjectTemplate.seatFlags c_SeatIsOutside
+
+rem *** DPVFrontWheelR ***
+ObjectTemplate.create RotationalBundle DPVFrontWheelR
+ObjectTemplate.setNetworkableInfo DPVSteeringInfo
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate DPVFrontSpringR
+rem -------------------------------------
+ObjectTemplate.setMinRotation -30/0/0
+ObjectTemplate.setMaxRotation 30/0/0
+ObjectTemplate.setMaxSpeed 180/0/0
+ObjectTemplate.setAcceleration 180/0/0
+ObjectTemplate.setInputToYaw c_PIYaw
+ObjectTemplate.setAutomaticReset 1
+
+
+rem *** DPVFrontWheelL ***
+ObjectTemplate.create RotationalBundle DPVFrontWheelL
+ObjectTemplate.setNetworkableInfo DPVSteeringInfo
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate DPVFrontSpringL
+rem -------------------------------------
+ObjectTemplate.setMinRotation -30/0/0
+ObjectTemplate.setMaxRotation 30/0/0
+ObjectTemplate.setMaxSpeed 180/0/0
+ObjectTemplate.setAcceleration 180/0/0
+ObjectTemplate.setInputToYaw c_PIYaw
+ObjectTemplate.setAutomaticReset 1
+
+
+rem *** DPVSteeringDummy ***
+ObjectTemplate.create AnimatedBundle DPVSteeringDummy
+rem -------------------------------------
+ObjectTemplate.addTemplate DPVSteering
+rem -------------------------------------
+ObjectTemplate.addSkeletonIK Bip01_L_Hand -0.19/0/-0.35 -80/-60/50
+ObjectTemplate.addSkeletonIK Bip01_R_Hand 0.19/0/-0.35 -80/60/50
+
+
+rem *** DPVSteering ***
+ObjectTemplate.create RotationalBundle DPVSteering
+ObjectTemplate.setNetworkableInfo DPVSteeringInfo
+rem -------------------------------------
+ObjectTemplate.addTemplate lodDPVSteering
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/0/-60
+ObjectTemplate.setMaxRotation 0/0/60
+ObjectTemplate.setMaxSpeed 0/0/180
+ObjectTemplate.setAcceleration 0/0/-180
+ObjectTemplate.setInputToRoll c_PIYaw
+ObjectTemplate.setAutomaticReset 1
+
+
+rem *** lodDPVSteering ***
+ObjectTemplate.create LodObject lodDPVSteering
+rem -------------------------------------
+ObjectTemplate.addTemplate DPVHighRSteering
+ObjectTemplate.addTemplate DPVLowSteering
+rem -------------------------------------
+ObjectTemplate.lodSelector DPVSteeringSelector
+
+
+rem *** DPVHighRSteering ***
+ObjectTemplate.create SimpleObject DPVHighRSteering
+ObjectTemplate.geometry 1P_DPV_Str_M1
+
+
+rem *** DPVLowSteering ***
+ObjectTemplate.create SimpleObject DPVLowSteering
+ObjectTemplate.geometry DPV_Steering_M1
+
+
+LodSelectorTemplate.create DistanceSelector DPVSteeringSelector
+LodSelectorTemplate.addLodDistance 10
+
+
+rem *** DPVSimple ***
+ObjectTemplate.create SimpleObject DPVSimple
+ObjectTemplate.geometry DPV_Hull_L1
+
+
+
+rem *** DPVWreck ***
+ObjectTemplate.create Bundle DPVWreck
+ObjectTemplate.geometry Wreck_DPV_m1
+ObjectTemplate.destroyed 1
+ObjectTemplate.fadeAtTimeToLiveAfterDeath 0
+rem -----------------------------------
+ObjectTemplate.addTemplate e_ExFumeFact
+ObjectTemplate.startonEffects 1
+ObjectTemplate.setPosition 0/0.47/-1.471
+
+rem *** DPVLodSelector ***
+LodSelectorTemplate.create DistCompareSelector2 DPVLodSelector
+LodSelectorTemplate.hasDestroyedLod 1
+LodSelectorTemplate.addLodDistance 300

@@ -1,0 +1,100 @@
+ObjectTemplate.create HandFireArms Browninghipo
+ObjectTemplate.itemIndex 2
+ObjectTemplate.networkableInfo HandFireArmsInfo
+ObjectTemplate.projectileTemplate 9mm_MPProjectile
+ObjectTemplate.projectilePosition 0/0/0
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.magSize 13
+ObjectTemplate.numOfMag 4
+ObjectTemplate.magType 0
+ObjectTemplate.reloadtime 4
+ObjectTemplate.roundOfFire 6
+ObjectTemplate.fireOnce 1
+objectTemplate.aiTemplate BrowninghipoAI
+ObjectTemplate.zoomFov 0.7
+ObjectTemplate.altFireOnce 1
+ObjectTemplate.soldierZoomFov 0.5 
+ObjectTemplate.soldierZoomPosition -0.05/-0.01/0.1
+ObjectTemplate.soldierCameraPosition 0.025/0.0/0.06
+ObjectTemplate.AmmoType	1
+ObjectTemplate.addRootSpeed 0
+ObjectTemplate.autoReload 1
+
+Rem *** Deviation Begin *****
+
+ObjectTemplate.velocity 400
+ObjectTemplate.setRecoilForceUp CRD_UNIFORM/0.4/0.6/0
+ObjectTemplate.setRecoilForceLeftRight CRD_UNIFORM/-0.2/-0.2/0
+ObjectTemplate.setHasRecoilForce 1
+ObjectTemplate.setGoBackOnRecoil 1
+
+ObjectTemplate.setFireDev 1.5 1 0.1
+ObjectTemplate.setDevMod 1 0.85 0.75
+ObjectTemplate.setTurnDev 0 0 0 0
+ObjectTemplate.setSpeedDev 1.2 0.2 0.2 0.12
+ObjectTemplate.setMiscDev 2 1.5 0.1
+ObjectTemplate.setMinDev 0.65
+
+
+Rem *** Deviation  End *****
+
+ObjectTemplate.fireInCameraDof 1
+ObjectTemplate.loadSoundScript Sounds/Browning.ssc
+ObjectTemplate.GUIIndex 1
+ObjectTemplate.setHudAmmoType ATAmmoBar
+rem ** BF242 Ammo HUD
+ObjectTemplate.setAmmoBar "Ingame/Bars/empty.tga"
+ObjectTemplate.setAmmoBarFill "Ingame/Bars/shortHealthSprintBar.tga"
+ObjectTemplate.setAmmoBarSize 78
+ObjectTemplate.setAmmoBarPosX 24
+ObjectTemplate.setAmmoBarPosY 9
+ObjectTemplate.setAmmoBarTextPosX 110
+ObjectTemplate.setAmmoBarTextPosY -8
+rem **
+ObjectTemplate.setCrossHairType CHTCrossHair
+
+ObjectTemplate.createSkeleton animations/Browninghipo.ske
+ObjectTemplate.useSkeletonPartAsMain Browninghipo
+ObjectTemplate.addTemplate BrowninghipoLod
+
+ObjectTemplate.addTemplate e_MuzzGun
+ObjectTemplate.setInputId -1
+ObjectTemplate.startoneffects 0
+ObjectTemplate.setPosition 0.0026/0.0226/0.1743
+ObjectTemplate.setRotation 0/0/0
+
+ObjectTemplate.addTemplate e_Shell9mm
+ObjectTemplate.setInputId -1
+ObjectTemplate.startoneffects 0
+ObjectTemplate.setPosition 0.01/0.02/0.28
+ObjectTemplate.setRotation 0/0/0
+
+
+rem ** Objects
+
+ObjectTemplate.create SimpleObject BrowninghipoTrigger
+ObjectTemplate.geometry BrowninghipoTrigger
+
+rem ObjectTemplate.create SimpleObject BrowninghipoHane
+rem ObjectTemplate.geometry BrowninghipoHane
+
+rem ObjectTemplate.create SimpleObject BrowninghipoMantel
+rem ObjectTemplate.geometry BrowninghipoMantel
+
+ObjectTemplate.create SimpleObject BrowninghipoSimple
+ObjectTemplate.geometry Shad_Browninghipo
+
+ObjectTemplate.create AnimatedBundle BrowninghipoComplex
+ObjectTemplate.geometry Browninghipo
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.createSkeleton animations/Browninghipo.ske
+ObjectTemplate.addTemplate Gunmag
+ObjectTemplate.bindToSkeletonPart mag
+
+ObjectTemplate.create LodObject BrowninghipoLod
+ObjectTemplate.lodselector HandWeaponLodSelector
+ObjectTemplate.addTemplate BrowninghipoComplex
+ObjectTemplate.addTemplate BrowninghipoSimple
+
+
+

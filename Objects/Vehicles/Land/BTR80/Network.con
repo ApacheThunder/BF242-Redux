@@ -1,0 +1,14 @@
+NetworkableInfo.createNewInfo BTR80BodyInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo BTR80EngineInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo BTR80SpringInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo BTR80TurretInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+
+

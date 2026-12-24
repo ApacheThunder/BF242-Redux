@@ -1,0 +1,30 @@
+NetworkableInfo.createNewInfo LAV25EngineInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo Lav25WaterEngineInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo LAV25Steering1Info
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo LAV25Steering2Info
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo LAV25BodyInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo LAV25PassengerInfo
+NetworkableInfo.setPredictionMode PMNone
+NetworkableInfo.setBasePriority 0
+
+
+NetworkableInfo.createNewInfo LAV25TurretInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo LAV25GunInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo LAV25SpringInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+

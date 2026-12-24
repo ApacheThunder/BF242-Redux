@@ -1,0 +1,11 @@
+#templateLevel HIGH
+
+	#include ../../../../Stationary_weapons/Browning/sounds/High.ssc
+	
+#templateLevel MEDIUM
+
+	#include ../../../../Stationary_weapons/Browning/sounds/Medium.ssc
+	
+#templateLevel LOW
+
+	#include ../../../../Stationary_weapons/Browning/sounds/Low.ssc

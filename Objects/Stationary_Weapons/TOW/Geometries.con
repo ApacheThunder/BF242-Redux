@@ -1,0 +1,25 @@
+GeometryTemplate.create StandardMesh TOW_Body
+GeometryTemplate.file Weapon/TOW/TOW_Body
+geometryTemplate.cullFactor 0.15
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10
+GeometryTemplate.setLodDistance 2 25
+GeometryTemplate.setLodDistance 3 55
+GeometryTemplate.setLodDistance 4 65
+GeometryTemplate.setLodDistance 5 100
+
+GeometryTemplate.create StandardMesh TOW_Base
+GeometryTemplate.file Weapon/TOW/TOW_Base
+geometryTemplate.cullFactor 0.15
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10
+GeometryTemplate.setLodDistance 2 25
+GeometryTemplate.setLodDistance 3 55
+GeometryTemplate.setLodDistance 4 65
+GeometryTemplate.setLodDistance 5 100
+
+GeometryTemplate.create StandardMesh TOW_Projectile_Model
+GeometryTemplate.file Weapon/TOW/TOW_Projectile
+
+GeometryTemplate.create StandardMesh TOW_Dummy
+GeometryTemplate.file Weapon/TOW/TOW_Dummy

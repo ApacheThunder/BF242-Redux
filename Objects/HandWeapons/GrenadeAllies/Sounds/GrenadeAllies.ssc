@@ -1,0 +1,18 @@
+newPatch
+#################
+### Near left ###
+#################
+load @ROOT/Sound/@RTD/grenadepin.wav
+minDistance 1
+dopplerOff
+priority 2
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 1
+	param 1
+	param 1
+	param -1
+endEffect

@@ -1,0 +1,80 @@
+
+
+rem *** ForkliftEngine ***
+ObjectTemplate.create Engine ForkliftEngine
+ObjectTemplate.setNetworkableInfo ForkliftEngineInfo
+ObjectTemplate.setAttachToListener 1
+ObjectTemplate.loadSoundScript Sounds/ForkliftEngine.ssc
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate ForkliftFrontSpringL
+ObjectTemplate.setPosition -0.43/-0.07/1.0
+ObjectTemplate.addTemplate ForkliftFrontSpringR
+ObjectTemplate.setPosition 0.43/-0.07/1.0
+ObjectTemplate.addTemplate ForkliftBackWheelL
+ObjectTemplate.setPosition -0.45/-0.18/-.48
+ObjectTemplate.addTemplate ForkliftBackWheelR
+ObjectTemplate.setPosition 0.45/-0.18/-.48
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/0/-5000
+ObjectTemplate.setMaxRotation 0/0/5000
+ObjectTemplate.setMaxSpeed 0/0/55000
+ObjectTemplate.setAcceleration 0/0/55000
+ObjectTemplate.setInputToRoll c_PIThrottle
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setEngineType c_ETCar
+ObjectTemplate.setTorque 5.5
+ObjectTemplate.setDifferential 2
+ObjectTemplate.setNumberOfGears 2
+ObjectTemplate.setGearUp 0.95
+ObjectTemplate.setGearDown 0.4
+
+
+rem *** ForkliftFrontSpringL ***
+ObjectTemplate.create Spring ForkliftFrontSpringL
+ObjectTemplate.setNetworkableInfo SpringInfo
+ObjectTemplate.geometry Forklift_WheelFL_M1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFRollGrip
+ObjectTemplate.setStrength 30
+ObjectTemplate.setDamping 5
+
+
+rem *** ForkliftFrontSpringR ***
+ObjectTemplate.create Spring ForkliftFrontSpringR
+ObjectTemplate.setNetworkableInfo SpringInfo
+ObjectTemplate.geometry Forklift_WheelFR_M1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFRollGrip
+ObjectTemplate.setStrength 30
+ObjectTemplate.setDamping 5
+
+
+rem *** ForkliftBackSpringL ***
+ObjectTemplate.create Spring ForkliftBackSpringL
+ObjectTemplate.setNetworkableInfo SpringInfo
+ObjectTemplate.geometry Forklift_WheelRL_M1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFEngineGrip
+ObjectTemplate.setStrength 30
+ObjectTemplate.setDamping 5
+
+
+rem *** ForkliftBackSpringR ***
+ObjectTemplate.create Spring ForkliftBackSpringR
+ObjectTemplate.setNetworkableInfo SpringInfo
+ObjectTemplate.geometry Forklift_WheelRR_M1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFEngineGrip
+ObjectTemplate.setStrength 30
+ObjectTemplate.setDamping 5

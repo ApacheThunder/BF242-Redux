@@ -1,0 +1,3 @@
+ObjectTemplate.create SimpleObject shell40mmHi_m1
+ObjectTemplate.geometry shell40mm_m1
+ObjectTemplate.setHasCollisionPhysics 1

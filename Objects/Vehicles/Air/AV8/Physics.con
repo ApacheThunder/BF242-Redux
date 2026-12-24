@@ -1,0 +1,274 @@
+rem *** AV8 Physics.con version: 12 ***
+
+rem *** AV8ForwardEngine ***
+ObjectTemplate.create Engine AV8ForwardEngine
+ObjectTemplate.setNetworkableInfo AV8_engine_info
+ObjectTemplate.loadSoundScript Sounds/av8b_F_Engine.ssc
+rem -------------------------------------
+ObjectTemplate.addTemplate AV8FrontGear
+ObjectTemplate.setPosition 0/-0.546/5.222
+ObjectTemplate.addTemplate AV8FrontDoor_L
+ObjectTemplate.setPosition -0.234/-0.698/6.611
+ObjectTemplate.setRotation -1.1/-0.65/0
+ObjectTemplate.addTemplate AV8FrontDoor_R
+ObjectTemplate.setPosition 0.205/-0.698/6.611
+ObjectTemplate.setRotation  1.1/-0.65/0
+ObjectTemplate.addTemplate AV8RearGear
+ObjectTemplate.setPosition 0/-0.543/0.968
+ObjectTemplate.addTemplate AV8RearDoor_L
+ObjectTemplate.setPosition -0.421/-0.456/1.052
+ObjectTemplate.setRotation -3.64/0/0
+ObjectTemplate.addTemplate AV8RearDoor_R
+ObjectTemplate.setPosition 0.421/-0.456/1.052
+ObjectTemplate.setRotation 3.64/0/0
+ObjectTemplate.addTemplate AV8WingGear_L
+ObjectTemplate.setPosition -2.764/-0.050/0.182
+ObjectTemplate.addTemplate AV8WingGear_R
+ObjectTemplate.setPosition 2.764/-0.050/0.182
+ObjectTemplate.addTemplate AV8WingInnerDoor_L
+ObjectTemplate.setPosition -2.634/-0.192/0.409
+ObjectTemplate.addTemplate AV8WingInnerDoor_R
+ObjectTemplate.setPosition 2.634/-0.192/0.409
+ObjectTemplate.addTemplate AV8WingOuterDoor_L
+ObjectTemplate.setPosition -2.894/-0.192/0.322
+ObjectTemplate.addTemplate AV8WingOuterDoor_R
+ObjectTemplate.setPosition 2.894/-0.192/0.322
+rem -------------------------------------
+ObjectTemplate.setMinRotation -0.3/0/0
+ObjectTemplate.setMaxRotation 0.3/0/5000
+ObjectTemplate.setMaxSpeed 3000/0/5000
+ObjectTemplate.setAcceleration 1000/0/5000
+ObjectTemplate.setInputToRoll c_PIThrottle
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setEngineType c_ETPlane
+ObjectTemplate.setTorque 45
+ObjectTemplate.setDifferential 10
+ObjectTemplate.setGearUp 0.7
+ObjectTemplate.setGearDown 0.3
+ObjectTemplate.setNoPropellerEffectAtSpeed 150
+
+rem *** AV8ForwardVTOLEngine ***
+ObjectTemplate.create Engine AV8FrontVTOLEngine
+ObjectTemplate.setNetworkableInfo AV8_verticalengine_info
+ObjectTemplate.loadSoundScript Sounds/av8b_V_Engine.ssc
+rem -------------------------------------
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/0/0
+ObjectTemplate.setMaxRotation 0/0/5000
+ObjectTemplate.setMaxSpeed 0/0/1000
+ObjectTemplate.setAcceleration 0/0/-10000
+ObjectTemplate.setInputToRoll c_PIThrottle
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setEngineType c_ETPlane
+ObjectTemplate.setTorque 30
+ObjectTemplate.setDifferential 4.5
+ObjectTemplate.setGearUp 0.7
+ObjectTemplate.setGearDown 0.3
+ObjectTemplate.setNoPropellerEffectAtSpeed 150
+
+rem *** AV8MiddleVTOLEngine ***
+ObjectTemplate.create Engine AV8MiddleVTOLEngine
+ObjectTemplate.setNetworkableInfo AV8_verticalengine_info
+rem -------------------------------------
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/0/0
+ObjectTemplate.setMaxRotation 0/0/5000
+ObjectTemplate.setMaxSpeed 0/0/1000
+ObjectTemplate.setAcceleration 0/0/-10000
+ObjectTemplate.setInputToRoll c_PIThrottle
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setEngineType c_ETPlane
+ObjectTemplate.setTorque 30
+ObjectTemplate.setDifferential 4.5
+ObjectTemplate.setGearUp 0.7
+ObjectTemplate.setGearDown 0.3
+ObjectTemplate.setNoPropellerEffectAtSpeed 150
+
+rem *** AV8RearVTOLEngine ***
+ObjectTemplate.create Engine AV8RearVTOLEngine
+ObjectTemplate.setNetworkableInfo AV8_verticalengine_info
+rem -------------------------------------
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/0/0
+ObjectTemplate.setMaxRotation 0/0/5000
+ObjectTemplate.setMaxSpeed 0/0/1000
+ObjectTemplate.setAcceleration 0/0/-10000
+ObjectTemplate.setInputToRoll c_PIThrottle
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setEngineType c_ETPlane
+ObjectTemplate.setTorque 30
+ObjectTemplate.setDifferential 4.5
+ObjectTemplate.setGearUp 0.7
+ObjectTemplate.setGearDown 0.3
+ObjectTemplate.setNoPropellerEffectAtSpeed 150
+
+rem *** AV8RollWing_L ***
+ObjectTemplate.create Wing AV8RollWing_L
+ObjectTemplate.setNetworkableInfo AV8_wing_info
+ObjectTemplate.setMinRotation 0/-15/0
+ObjectTemplate.setMaxRotation 0/15/0
+ObjectTemplate.setMaxSpeed 0/30/0
+ObjectTemplate.setAcceleration 0/-60/0
+ObjectTemplate.setPitchOffset 0.38
+ObjectTemplate.setPositionOffset 0/0/0
+ObjectTemplate.setWingLift 2
+ObjectTemplate.setFlapLift 2
+ObjectTemplate.setInputToPitch c_PIRoll
+ObjectTemplate.setAutomaticReset 1
+
+rem *** AV8RollWing_R ***
+ObjectTemplate.create Wing AV8RollWing_R
+ObjectTemplate.setNetworkableInfo AV8_wing_info
+ObjectTemplate.setMinRotation 0/-15/0
+ObjectTemplate.setMaxRotation 0/15/0
+ObjectTemplate.setMaxSpeed 0/30/0
+ObjectTemplate.setAcceleration 0/60/0
+ObjectTemplate.setPitchOffset 0.38
+ObjectTemplate.setPositionOffset 0/0/0
+ObjectTemplate.setWingLift 2
+ObjectTemplate.setFlapLift 2
+ObjectTemplate.setInputToPitch c_PIRoll
+ObjectTemplate.setAutomaticReset 1
+
+rem *** AV8Wing_L ***
+ObjectTemplate.create Wing AV8Wing_L
+ObjectTemplate.setNetworkableInfo AV8_wing_info
+ObjectTemplate.setMinRotation 0/-15/0
+ObjectTemplate.setMaxRotation 0/15/0
+ObjectTemplate.setMaxSpeed 0/30/0
+ObjectTemplate.setAcceleration 0/-60/0
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setPitchOffset -0.5
+ObjectTemplate.setFlapLift 2
+ObjectTemplate.setWingLift 2
+
+rem *** AV8Wing_R ***
+ObjectTemplate.create Wing AV8Wing_R
+ObjectTemplate.setNetworkableInfo AV8_wing_info
+ObjectTemplate.setMinRotation 0/-15/0
+ObjectTemplate.setMaxRotation 0/15/0
+ObjectTemplate.setMaxSpeed 0/30/0
+ObjectTemplate.setAcceleration 0/-60/0
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setPitchOffset -0.5
+ObjectTemplate.setFlapLift 2
+ObjectTemplate.setWingLift 2
+
+
+rem *** AV8PitchWing_L ***
+ObjectTemplate.create Wing AV8PitchWing_L
+ObjectTemplate.setNetworkableInfo AV8_wing_info
+ObjectTemplate.setMinRotation 0/-15/0
+ObjectTemplate.setMaxRotation 0/15/0
+ObjectTemplate.setMaxSpeed 0/30/0
+ObjectTemplate.setAcceleration 0/-60/0
+ObjectTemplate.setInputToPitch c_PIPitch
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setPitchOffset -0.5
+ObjectTemplate.setFlapLift 2.2
+ObjectTemplate.setWingLift 2
+
+rem *** AV8PitchWing_R ***
+ObjectTemplate.create Wing AV8PitchWing_R
+ObjectTemplate.setNetworkableInfo AV8_wing_info
+ObjectTemplate.setMinRotation 0/-15/0
+ObjectTemplate.setMaxRotation 0/15/0
+ObjectTemplate.setMaxSpeed 0/30/0
+ObjectTemplate.setAcceleration 0/-60/0
+ObjectTemplate.setInputToPitch c_PIPitch
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setPitchOffset -0.5
+ObjectTemplate.setFlapLift 2.2
+ObjectTemplate.setWingLift 2
+
+rem *** AV8Rudder ***
+ObjectTemplate.create Wing AV8Rudder
+ObjectTemplate.setNetworkableInfo AV8_wing_info
+ObjectTemplate.geometry AV8_Rudder
+ObjectTemplate.setMinRotation 0/-20/0
+ObjectTemplate.setMaxRotation 0/20/0
+ObjectTemplate.setMaxSpeed 0/30/0
+ObjectTemplate.setAcceleration 0/60/0
+ObjectTemplate.setInputToPitch c_PIYaw
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setPositionOffset 0/-1.025/0
+ObjectTemplate.setWingLift 2
+ObjectTemplate.setFlapLift 2
+ObjectTemplate.setAutomaticReset 1
+
+rem *** AV8FrontWhe ***
+ObjectTemplate.create Spring AV8FrontWhe
+ObjectTemplate.geometry AV8_FrontWhe
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFRollGripWhenOccupied
+rem -------------------------------------
+ObjectTemplate.addTemplate e_wdustPlane
+ObjectTemplate.addTemplate e_wdustPlaneL
+rem -------------------------------------
+ObjectTemplate.setStrength 22
+ObjectTemplate.setDamping 12
+
+rem *** AV8RearWhe_L ***
+ObjectTemplate.create Spring AV8RearWhe_L
+ObjectTemplate.geometry AV8_RearWhe
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFRollGripWhenOccupied
+rem -------------------------------------
+ObjectTemplate.addTemplate e_wdustPlane
+ObjectTemplate.addTemplate e_wdustPlaneL
+rem -------------------------------------
+ObjectTemplate.setStrength 12
+ObjectTemplate.setDamping 6
+
+rem *** AV8RearWhe_R ***
+ObjectTemplate.create Spring AV8RearWhe_R
+ObjectTemplate.geometry AV8_RearWhe
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFRollGripWhenOccupied
+rem -------------------------------------
+ObjectTemplate.addTemplate e_wdustPlane
+ObjectTemplate.addTemplate e_wdustPlaneL
+rem -------------------------------------
+ObjectTemplate.setStrength 12
+ObjectTemplate.setDamping 6
+
+rem *** AV8WingWhe_L ***
+ObjectTemplate.create Spring AV8WingWhe_L
+ObjectTemplate.geometry AV8_WingWhe
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFRollGripWhenOccupied
+rem -------------------------------------
+ObjectTemplate.addTemplate e_wdustPlane
+ObjectTemplate.addTemplate e_wdustPlaneL
+rem -------------------------------------
+ObjectTemplate.setStrength 12
+ObjectTemplate.setDamping 6
+
+rem *** AV8WingWhe_R ***
+ObjectTemplate.create Spring AV8WingWhe_R
+ObjectTemplate.geometry AV8_WingWhe
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFRollGripWhenOccupied
+rem -------------------------------------
+ObjectTemplate.addTemplate e_wdustPlane
+ObjectTemplate.addTemplate e_wdustPlaneL
+rem -------------------------------------
+ObjectTemplate.setStrength 12
+ObjectTemplate.setDamping 6
+
+rem *** AV8BodyWingVertical ***
+ObjectTemplate.create Wing AV8BodyWingVertical
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setPositionOffset 0/0/0
+ObjectTemplate.setWingLift 2
+ObjectTemplate.setFlapLift 2

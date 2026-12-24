@@ -1,0 +1,50 @@
+rem *** CBU87DummyPrj ***
+ObjectTemplate.create Projectile CBU87DummyPrj
+ObjectTemplate.createNotInGrid 1
+ObjectTemplate.loadSoundScript ../common/Sounds/Bomb.ssc
+ObjectTemplate.geometry CBU87_m1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.timeToLive CRD_NONE/1.0/0/0
+ObjectTemplate.damageType 1
+ObjectTemplate.material 230
+ObjectTemplate.material2 230
+ObjectTemplate.radius 5
+ObjectTemplate.stopAtEndEffect 0
+ObjectTemplate.hasOnTimeEffect 1
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.mass 280
+ObjectTemplate.drag 0.08
+ObjectTemplate.setHasPointPhysics 0
+ObjectTemplate.endEffectTemplate e_CBU87Emission
+ObjectTemplate.addTemplate e_CBU87Emission2
+rem -------------------------------------------------
+ObjectTemplate.addTemplate CBU87DummyPrj_wing
+ObjectTemplate.setPosition 0/0/-1.0
+ObjectTemplate.addTemplate CBU87DummyPrj_wing
+ObjectTemplate.setPosition 0/0/-1.0
+ObjectTemplate.setRotation 0/0/-90
+
+
+rem *** CBU87Prj ***
+ObjectTemplate.create Projectile CBU87Prj
+ObjectTemplate.createNotInGrid 1
+ObjectTemplate.geometry projectile_m1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.timeToLive CRD_NONE/10/0/0
+ObjectTemplate.damageType 1
+ObjectTemplate.material 853
+ObjectTemplate.material2 853
+ObjectTemplate.radius 18
+ObjectTemplate.ForceOnExplosion 50
+ObjectTemplate.invisible 1
+ObjectTemplate.stopAtEndEffect 1
+ObjectTemplate.dieAfterColl 1
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.mass 25
+ObjectTemplate.drag 1.6
+ObjectTemplate.endEffectTemplate e_ExplGranade
+ObjectTemplate.AmmoType	8

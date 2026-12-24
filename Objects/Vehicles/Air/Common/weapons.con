@@ -1,0 +1,235 @@
+rem *** 30mm_Projectile ***
+ObjectTemplate.create Projectile 30mm_Projectile
+ObjectTemplate.createNotInGrid 1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.timeToLive CRD_NONE/5/0/0
+ObjectTemplate.gravityModifier 0
+ObjectTemplate.material 501
+ObjectTemplate.material2 500
+ObjectTemplate.damageType 1
+ObjectTemplate.radius 3
+ObjectTemplate.ForceOnExplosion 4
+ObjectTemplate.stopAtEndEffect 1
+ObjectTemplate.hasCollisionEffect 1
+
+
+rem *** AvengerProjectile ***
+ObjectTemplate.create Projectile AvengerProjectile
+ObjectTemplate.createNotInGrid 1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.timeToLive CRD_NONE/5/0/0
+ObjectTemplate.gravityModifier 0
+ObjectTemplate.material 503
+ObjectTemplate.material2 504
+ObjectTemplate.damageType 1
+ObjectTemplate.radius 5.4
+ObjectTemplate.ForceOnExplosion 8
+ObjectTemplate.stopAtEndEffect 1
+ObjectTemplate.hasCollisionEffect 1
+
+
+
+rem *** SU Projectile ***
+ObjectTemplate.create Projectile SU_Projectile
+ObjectTemplate.createNotInGrid 1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.timeToLive CRD_NONE/5/0/0
+ObjectTemplate.gravityModifier 0
+ObjectTemplate.material 503
+ObjectTemplate.material2 504
+ObjectTemplate.damageType 1
+ObjectTemplate.radius 5.3
+ObjectTemplate.ForceOnExplosion 8
+ObjectTemplate.stopAtEndEffect 1
+ObjectTemplate.hasCollisionEffect 1
+
+
+
+rem *** AH64M230_Projectile ***
+ObjectTemplate.create Projectile M230_Projectile
+ObjectTemplate.geometry tracklight_M1
+ObjectTemplate.createNotInGrid 1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.timeToLive CRD_NONE/5/0/0
+ObjectTemplate.gravityModifier 0
+ObjectTemplate.material 574
+ObjectTemplate.material2 505
+ObjectTemplate.damageType 1
+ObjectTemplate.radius 6.5
+ObjectTemplate.ForceOnExplosion 6
+ObjectTemplate.stopAtEndEffect 1
+ObjectTemplate.hasCollisionEffect 1
+
+
+
+rem *** 30mmHE_Projectile ***
+rem *** uses 30mm direct for lower armor damage ***
+ObjectTemplate.create Projectile 30mmHE_Projectile
+ObjectTemplate.geometry tracklight_M1
+ObjectTemplate.timeToLive CRD_NONE/3/0/0
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.gravityModifier 0.0
+ObjectTemplate.hasStartEffect 0
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.hasOnTimeEffect 0
+ObjectTemplate.invisibleAtEndEffect 1
+ObjectTemplate.dieAfterColl 1
+ObjectTemplate.stopAtEndEffect 1
+ObjectTemplate.invisible 1
+ObjectTemplate.material 501
+ObjectTemplate.material2 505
+ObjectTemplate.damageType 1
+ObjectTemplate.radius 5.5
+ObjectTemplate.ForceOnExplosion 5
+ObjectTemplate.AmmoType	8
+
+
+
+rem *** 30mmAP_Projectile ***
+rem *** very high damage to armor with high rof weapons!! ***
+ObjectTemplate.create Projectile 30mmAP_Projectile
+ObjectTemplate.geometry tracklight_M1
+ObjectTemplate.timeToLive CRD_NONE/3/0/0
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.gravityModifier 0.0
+ObjectTemplate.hasStartEffect 0
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.hasOnTimeEffect 0
+ObjectTemplate.invisibleAtEndEffect 1
+ObjectTemplate.dieAfterColl 1
+ObjectTemplate.stopAtEndEffect 1
+ObjectTemplate.invisible 1
+ObjectTemplate.material 584
+ObjectTemplate.material2 573
+ObjectTemplate.damageType 1
+ObjectTemplate.radius 5
+ObjectTemplate.ForceOnExplosion 5
+ObjectTemplate.AmmoType	8
+
+
+rem *** 50 cal GP_Projectile ***
+rem *** .50 direct splash HEDP ***
+ObjectTemplate.create Projectile 50GP_Projectile
+ObjectTemplate.geometry tracklight_M1
+ObjectTemplate.timeToLive CRD_NONE/3/0/0
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.gravityModifier 0.0
+ObjectTemplate.hasStartEffect 0
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.hasOnTimeEffect 0
+ObjectTemplate.invisibleAtEndEffect 1
+ObjectTemplate.dieAfterColl 1
+ObjectTemplate.stopAtEndEffect 1
+ObjectTemplate.invisible 1
+ObjectTemplate.material 570
+ObjectTemplate.material2 573
+ObjectTemplate.damageType 1
+ObjectTemplate.radius 4.4
+ObjectTemplate.ForceOnExplosion 5
+ObjectTemplate.AmmoType	8
+
+
+rem *** 30mmGP_Projectile ***
+rem *** 30mm AP HEDP splash ***
+ObjectTemplate.create Projectile 30mmGP_Projectile
+ObjectTemplate.geometry tracklight_M1
+ObjectTemplate.timeToLive CRD_NONE/3/0/0
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.gravityModifier 0.0
+ObjectTemplate.hasStartEffect 0
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.hasOnTimeEffect 0
+ObjectTemplate.invisibleAtEndEffect 1
+ObjectTemplate.dieAfterColl 1
+ObjectTemplate.stopAtEndEffect 1
+ObjectTemplate.invisible 1
+ObjectTemplate.material 584
+ObjectTemplate.material2 573
+ObjectTemplate.damageType 1
+ObjectTemplate.radius 4.4
+ObjectTemplate.ForceOnExplosion 5
+ObjectTemplate.AmmoType	8
+
+ObjectTemplate.create Projectile Hind_20mmProjectile
+ObjectTemplate.geometry tracklight_M1
+ObjectTemplate.timeToLive CRD_NONE/3/0/0
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.gravityModifier 0.0
+ObjectTemplate.hasStartEffect 0
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.hasOnTimeEffect 0
+ObjectTemplate.invisibleAtEndEffect 1
+ObjectTemplate.dieAfterColl 1
+ObjectTemplate.stopAtEndEffect 1
+ObjectTemplate.invisible 1
+ObjectTemplate.material 584
+ObjectTemplate.material2 573
+ObjectTemplate.damageType 1
+ObjectTemplate.radius 6.4
+ObjectTemplate.ForceOnExplosion 5
+
+
+rem *** AH6_MinigunProjectile ***
+ObjectTemplate.create Projectile AH6_MinigunProjectile
+ObjectTemplate.geometry tracklight_M1
+ObjectTemplate.timeToLive CRD_NONE/3/0/0
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.gravityModifier 0.0
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.hasOnTimeEffect 1
+ObjectTemplate.invisibleAtEndEffect 1
+ObjectTemplate.dieAfterColl 1
+ObjectTemplate.stopAtEndEffect 1
+ObjectTemplate.invisible 0
+ObjectTemplate.material 506
+ObjectTemplate.material2 505
+ObjectTemplate.damageType 1
+ObjectTemplate.radius 3.4
+ObjectTemplate.ForceOnExplosion 1
+ObjectTemplate.AmmoType	8
+
+
+
+rem *** fake rocket ***
+
+rem *** Blank Projectile ***
+ObjectTemplate.create Projectile ATBlank_Projectile
+ObjectTemplate.createNotInGrid 1
+ObjectTemplate.projectilePosition 0/0/5
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 0
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.timeToLive CRD_NONE/20/0/0
+ObjectTemplate.gravityModifier 0.0
+ObjectTemplate.damageType 1
+ObjectTemplate.material 0
+ObjectTemplate.material2 0
+ObjectTemplate.radius 1
+ObjectTemplate.hasCollisionEffect 0
+
+rem >>>>> Avenger 30mmHEI tracer <<<<<<< 
+rem *** sdc fixed fx to limit avenger impact to armor only
+rem *** removed sounds for now
+ObjectTemplate.create Projectile Avenger_Tracer
+ObjectTemplate.geometry TLight_m1
+ObjectTemplate.timeToLive CRD_NONE/2/0/0
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.gravityModifier 1
+ObjectTemplate.hasStartEffect 0
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.hasOnTimeEffect 0
+ObjectTemplate.invisibleAtEndEffect 1
+ObjectTemplate.dieAfterColl 1
+ObjectTemplate.stopAtEndEffect 1
+ObjectTemplate.tracerScaler 110
+ObjectTemplate.invisible 0
+ObjectTemplate.material 502
+rem ObjectTemplate.loadSoundScript ..\..\common\Sounds\projectile.ssc

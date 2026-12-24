@@ -1,0 +1,16 @@
+NetworkableInfo.createNewInfo AH64_engine_info
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo AH64_body_info
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo AH64_wing_info
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo AH64_M230_Info
+NetworkableInfo.setPredictionMode PMLinear
+
+
+
+
+

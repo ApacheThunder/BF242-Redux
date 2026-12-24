@@ -1,0 +1,11 @@
+#templateLevel HIGH
+
+	#include Hellfire_rkt_High.ssc
+	
+#templateLevel MEDIUM
+
+	#include Hellfire_rkt_Medium.ssc
+	
+#templateLevel LOW
+
+	#include Hellfire_rkt_Medium.ssc

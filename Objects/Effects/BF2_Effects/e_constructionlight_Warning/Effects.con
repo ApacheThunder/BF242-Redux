@@ -1,0 +1,27 @@
+ObjectTemplate.create EffectBundle e_constructionlight_Warning
+ObjectTemplate.saveInSeparateFile 1
+rem -------------------------------------
+ObjectTemplate.addTemplate em_constructionlight_Warning
+rem -------------------------------------
+ObjectTemplate.timeToLive CRD_NONE/-1/0/0
+
+ObjectTemplate.create Emitter Em_constructionlight_Warning
+ObjectTemplate.template Fx_constructionlight_Warning
+ObjectTemplate.lodDistance 256
+ObjectTemplate.timeToLive CRD_NONE/2/0/0
+ObjectTemplate.intensity CRD_NONE/1/0/0
+ObjectTemplate.relativePositionInUp CRD_NONE/0/0/0
+ObjectTemplate.startRotation CRD_NONE/0/0/0
+ObjectTemplate.looping 1
+ObjectTemplate.startAtCreation 1
+
+ObjectTemplate.create SpriteParticle Fx_constructionlight_Warning
+ObjectTemplate.texture flash_bf2
+ObjectTemplate.timeToLive CRD_NONE/0.2/0/0
+ObjectTemplate.size CRD_NONE/0.2/0/0
+ObjectTemplate.gravityModifier CRD_NONE/0/0/0
+ObjectTemplate.sizeOverTime 0/0|25/1|75/1|100/0
+ObjectTemplate.colorRGBAOverTime 0/255/128/64/0|25/255/128/64/255|75/255/128/64/255|100/255/128/64/0
+ObjectTemplate.rotationSpeed CRD_NONE/0/0/0
+ObjectTemplate.destBlendMode BMOne
+ObjectTemplate.cullRadiusScale 5

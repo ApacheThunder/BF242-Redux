@@ -1,0 +1,148 @@
+rem *** if you adjust rate of fire or reload to this weapon
+rem *** make sure you also adjust M777dummy weapon the same!!!!
+
+ObjectTemplate.create FireArms USCVArtilleryCannon
+ObjectTemplate.aiTemplate USCVArtWeapon
+ObjectTemplate.setNetworkableInfo TankFireArmInfo
+rem -------------------------------------
+rem -------------------------------------
+ObjectTemplate.projectileTemplate USCVHowitzerProjectile
+ObjectTemplate.projectilePosition 0/0/3
+ObjectTemplate.magSize 8
+ObjectTemplate.numOfMag -1
+ObjectTemplate.magType 0
+ObjectTemplate.autoReload 1
+ObjectTemplate.reloadtime 5.4
+ObjectTemplate.roundOfFire .7
+ObjectTemplate.velocity 160
+ObjectTemplate.AmmoType	0
+ObjectTemplate.setMinDev 2.8
+
+ObjectTemplate.addFireArmsPosition 1.15/0/0 0.65/0/0
+ObjectTemplate.addFireArmsPosition -1.3/0/0 -0.4/0/0
+
+rem *** 105mmHE material ***
+ObjectTemplate.create Projectile USCVHowitzerprojectile
+rem ObjectTemplate.loadSoundScript ../../Common/Sounds/Projectile.ssc
+ObjectTemplate.loadSoundScript ../../Common/Sounds/Projectile_CmdArtillery.ssc
+ObjectTemplate.createNotInGrid 1
+ObjectTemplate.geometry projectile_m1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.timeToLive CRD_NONE/8/0/0
+ObjectTemplate.damageType 1
+ObjectTemplate.material 713
+ObjectTemplate.material2 712
+ObjectTemplate.radius 18
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.ForceOnExplosion 24
+ObjectTemplate.addTemplate e_PanzShootTrail
+ObjectTemplate.AmmoType	8
+
+rem *** US_UAVLauncher ***
+ObjectTemplate.create FireArms USCV_UAVLaunch
+ObjectTemplate.setNetworkableInfo TankFireArmInfo
+ObjectTemplate.aiTemplate UAVLaunchAI
+rem -------------------------------------
+rem -------------------------------------
+ObjectTemplate.projectileTemplate US_UAV
+ObjectTemplate.projectilePosition 0/100/5
+ObjectTemplate.firedelay .17
+ObjectTemplate.setHasMag 1
+ObjectTemplate.magSize 1
+ObjectTemplate.numOfMag -1
+ObjectTemplate.magType 0
+ObjectTemplate.velocity 200
+ObjectTemplate.autoReload 1
+ObjectTemplate.reloadtime 30
+ObjectTemplate.roundOfFire 1
+ObjectTemplate.disableWhenFired 1
+
+
+rem *** US_UAVLauncher ***
+ObjectTemplate.create FireArms USCV_SupplyUAVLaunch
+ObjectTemplate.setNetworkableInfo TankFireArmInfo
+ObjectTemplate.aiTemplate UAVSupplyLaunchAI
+ObjectTemplate.projectileTemplate US_RemoteCamera
+ObjectTemplate.projectilePosition 0/100/5
+ObjectTemplate.firedelay .25
+ObjectTemplate.setHasMag 1
+ObjectTemplate.magSize 1
+ObjectTemplate.numOfMag -1
+ObjectTemplate.magType 0
+ObjectTemplate.velocity 200
+ObjectTemplate.autoReload 1
+ObjectTemplate.reloadtime 45
+ObjectTemplate.roundOfFire 1
+ObjectTemplate.disableWhenFired 1
+ObjectTemplate.setInputFire c_PIAltFire
+
+ObjectTemplate.create FireArms USCV_MK82_Dropper
+ObjectTemplate.setNetworkableInfo TankFireArmInfo
+ObjectTemplate.geometry M82_Case
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.setAsynchronyFire 1
+ObjectTemplate.projectileTemplate Deploy_MK82_Projectile
+ObjectTemplate.projectilePosition -0.064/0.446/0.013
+ObjectTemplate.autoReload 1
+ObjectTemplate.magSize 1
+ObjectTemplate.numOfMag -1
+ObjectTemplate.velocity 0.1
+ObjectTemplate.roundOfFire 1
+ObjectTemplate.reloadtime 30
+ObjectTemplate.AmmoType 4
+
+ObjectTemplate.create FireArms USCV_SA80_Dropper
+ObjectTemplate.setNetworkableInfo TankFireArmInfo
+ObjectTemplate.geometry Mp5_Case
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.setAsynchronyFire 1
+ObjectTemplate.projectileTemplate Deploy_SA80_Projectile
+ObjectTemplate.projectilePosition -0.25/0.501/0
+ObjectTemplate.autoReload 1
+ObjectTemplate.magSize 1
+ObjectTemplate.numOfMag -1
+ObjectTemplate.velocity 0.1
+ObjectTemplate.roundOfFire 1
+ObjectTemplate.reloadtime 30
+ObjectTemplate.setInputFire c_PIAltFire
+ObjectTemplate.AmmoType 4
+
+rem ----------------------------------------------------------------
+ObjectTemplate.create Projectile Deploy_MK82_Projectile
+ObjectTemplate.createNotInGrid 1 
+ObjectTemplate.geometry M82_Case
+ObjectTemplate.saveInSeparateFile 1 
+ObjectTemplate.timeToLive CRD_NONE/0.2/0/0 
+ObjectTemplate.gravityModifier 0 
+ObjectTemplate.hasDynamicShadow 0
+ObjectTemplate.setHasMobilePhysics 0
+ObjectTemplate.setHasCollisionPhysics 0
+ObjectTemplate.setHasResponsePhysics 0
+ObjectTemplate.setHasPointPhysics 0
+ObjectTemplate.hasCollisionEffect 0
+ObjectTemplate.material 70
+ObjectTemplate.invisible 1
+ObjectTemplate.DetonateOnWaterCollision 0
+ObjectTemplate.dieAfterColl 1
+ObjectTemplate.addTemplate US_M82_Spawner
+
+ObjectTemplate.create Projectile Deploy_SA80_Projectile
+ObjectTemplate.createNotInGrid 1 
+ObjectTemplate.geometry Mp5_Case
+ObjectTemplate.saveInSeparateFile 1 
+ObjectTemplate.timeToLive CRD_NONE/0.2/0/0 
+ObjectTemplate.gravityModifier 0 
+ObjectTemplate.hasDynamicShadow 0
+ObjectTemplate.setHasMobilePhysics 0
+ObjectTemplate.setHasCollisionPhysics 0
+ObjectTemplate.setHasResponsePhysics 0
+ObjectTemplate.setHasPointPhysics 0
+ObjectTemplate.hasCollisionEffect 0
+ObjectTemplate.material 70
+ObjectTemplate.invisible 1
+ObjectTemplate.DetonateOnWaterCollision 0
+ObjectTemplate.dieAfterColl 1
+ObjectTemplate.addTemplate US_SA80_Spawner
+rem -----------------------------------------------

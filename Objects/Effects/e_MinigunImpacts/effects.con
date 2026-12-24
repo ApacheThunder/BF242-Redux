@@ -1,0 +1,121 @@
+
+rem *** e_minigun_impact ***
+ObjectTemplate.create EffectBundle e_minigun_impact
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.loadSoundScript Sounds/richometal.ssc
+ObjectTemplate.lodDistance 900
+rem -------------------------------------
+ObjectTemplate.addTemplate Em_Minigun_flash
+ObjectTemplate.addTemplate Em_Minigun_Smoke
+ObjectTemplate.timeToLive CRD_NONE/1.8/0/0
+ObjectTemplate.addTemplate Em_Minigun_sparks_armor
+ObjectTemplate.timeToLive CRD_NONE/2/0/0
+ObjectTemplate.addTemplate Em_Minigun_sparks
+rem -------------------------------------
+
+
+rem *** Em_Minigun_flash ***
+ObjectTemplate.create Emitter Em_Minigun_flash
+ObjectTemplate.template Fx_Minigun_flash
+ObjectTemplate.lodDistance 900
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_NONE/2/0/0
+ObjectTemplate.relativePositionInUp CRD_UNIFORM/0/1/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+
+rem *** Fx_MinigunGranade_flash ***
+ObjectTemplate.create SpriteParticle Fx_Minigun_flash
+ObjectTemplate.timeToLive CRD_NONE/1.8/1.8/0
+ObjectTemplate.size CRD_NONE/0.6/0/0
+ObjectTemplate.gravityModifier CRD_NONE/0/0/0
+ObjectTemplate.sizeOverTime 0/1.4008|2/2|3/0
+ObjectTemplate.texture e_fire4
+ObjectTemplate.initRotation CRD_NONE/1/0/0
+ObjectTemplate.destBlendMode BMOne
+ObjectTemplate.colorRGBAOverTime 0/255/224/159/255|49/255/255/192/200|100/255/255/128/0
+				
+rem *** Em_MinigunGranade_Smoke ***
+
+ObjectTemplate.create Emitter Em_Minigun_Smoke
+ObjectTemplate.template Fx_Minigun_Smoke
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 900
+ObjectTemplate.delay CRD_NONE/0.2/0/0
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_NONE/5/20/0
+ObjectTemplate.relativePositionInDof CRD_NONE/-1.2/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/2/0/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/2/0/0
+ObjectTemplate.rotationalSpeedInDof CRD_NONE/0/0/0
+ObjectTemplate.rotationalSpeedInUp CRD_NONE/0/0/0
+ObjectTemplate.rotationalSpeedInRight CRD_NONE/0/0/0
+ObjectTemplate.startRotation CRD_UNIFORM/100/0/0
+
+rem *** Fx_Minigun_Smoke ***
+ObjectTemplate.create SpriteParticle Fx_Minigun_Smoke
+ObjectTemplate.timeToLive CRD_NONE/2.5/0/0
+ObjectTemplate.size CRD_UNIFORM/2/3/0
+ObjectTemplate.gravityModifier CRD_NONE/-0.3/0/0
+ObjectTemplate.sizeOverTime 0/0.39976|10/.5|30/1
+ObjectTemplate.gravityModifierOverTime 0/0.199988|100/0.199988
+ObjectTemplate.texture e_muzs3_I
+ObjectTemplate.initRotation CRD_UNIFORM/1/180/0
+ObjectTemplate.XYSizeRatio CRD_NONE/1.1/0/0
+ObjectTemplate.destBlendMode BMInvSourceAlpha
+ObjectTemplate.rotationSpeed CRD_NONE/0/0/0
+ObjectTemplate.rotationSpeedOverTime 0/2.04004|26/3.36|64/3.84002|100/6
+ObjectTemplate.colorRGBAOverTime 0/214/185/141/102|15/255/255/255/45|30/0/0/0/0
+				
+
+rem *** Em_Minigun_sparks ***
+ObjectTemplate.create Emitter Em_Minigun_sparks
+ObjectTemplate.template Fx_Minigun_sparks
+ObjectTemplate.lodDistance 900
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_NONE/20/0/0
+ObjectTemplate.relativePositionInDof CRD_NONE/-0.2/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/0/2/1
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/5/2/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/0/2/1
+ObjectTemplate.startRotation CRD_UNIFORM/1/180/0
+
+rem *** Fx_Minigun_sparks ***
+ObjectTemplate.create SpriteParticle Fx_Minigun_sparks
+ObjectTemplate.timeToLive CRD_NONE/0.4/0.4/0
+ObjectTemplate.size CRD_UNIFORM/1/1/0
+ObjectTemplate.gravityModifier CRD_NONE/4/0/0
+ObjectTemplate.sizeOverTime 0/0.840175|100/4
+ObjectTemplate.texture e_DirtAni03
+ObjectTemplate.initRotation CRD_UNIFORM/1/180/1
+ObjectTemplate.destBlendMode BMOne
+ObjectTemplate.rotationSpeed CRD_UNIFORM/1/30/1
+ObjectTemplate.colorRGBAOverTime 0/255/255/255/255|67/255/255/128/84|100/255/128/64/0
+				
+rem *** Em_Minigun_sparks_armor ***
+ObjectTemplate.create Emitter Em_Minigun_sparks_armor
+ObjectTemplate.template Fx_Minigun_sparks_armor
+ObjectTemplate.lodDistance 900
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_NONE/20/0/0
+ObjectTemplate.relativePositionInDof CRD_NONE/-0.2/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/0/2/1
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/5/2/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/1/3/0
+ObjectTemplate.startRotation CRD_UNIFORM/1/180/0
+
+rem *** Fx_Minigun_sparks_armor ***
+ObjectTemplate.create SpriteParticle Fx_Minigun_sparks_armor
+ObjectTemplate.timeToLive CRD_NONE/0.6/0.7/0
+ObjectTemplate.size CRD_UNIFORM/.8/1/0
+ObjectTemplate.gravityModifier CRD_NONE/1/0/0
+ObjectTemplate.sizeOverTime 0/0.840175|100/3
+ObjectTemplate.texture e_DirtAni03
+ObjectTemplate.initRotation CRD_UNIFORM/1/180/1
+ObjectTemplate.destBlendMode BMOne
+ObjectTemplate.rotationSpeed CRD_UNIFORM/1/30/1
+ObjectTemplate.colorRGBAOverTime 0/255/255/255/255|67/255/255/255/84|100/255/255/255/0
+				
+
+
+

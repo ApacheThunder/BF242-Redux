@@ -1,0 +1,4 @@
+GeometryTemplate.create StandardMesh Rocket_hydra
+GeometryTemplate.file Weapon/FFARs/hydra_m1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10

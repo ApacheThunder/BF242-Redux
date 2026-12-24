@@ -1,0 +1,299 @@
+rem *** added turret control to driver ctrl plugin
+rem *** changed to armed tank equipment type
+
+
+rem *** Plugins ***
+aiTemplatePlugIn.create Mobile BTR80Mobile
+aiTemplatePlugIn.vehicleNumber 0
+aiTemplatePlugIn.maxSpeed 25.0
+aiTemplatePlugIn.turnRadius 25.0
+aiTemplatePlugIn.coverSearchRadius 50.0
+aiTemplatePlugIn.lodHeight 1.3
+
+
+aiTemplatePlugIn.create Armament BTR80Turret
+aiTemplatePlugIn.setIsAntiAircraft 1
+
+rem *** Plugins ***
+aiTemplatePlugIn.create Unit BTR80Unit
+aiTemplatePlugIn.setStrategicStrength 0 5
+aiTemplatePlugIn.setStrategicStrength 1 3
+aiTemplatePlugIn.equipmentType 0
+aiTemplatePlugIn.setSelectKey PIMenuSelect1
+
+aiTemplatePlugIn.create Physical BTR80Physical
+aiTemplatePlugIn.setStrType LightArmour
+
+aiTemplatePlugIn.create ControlInfo BTR80Ctrl
+aiTemplatePlugIn.driveTurnControl           PIYaw
+aiTemplatePlugIn.driveThrottleControl       PIThrottle
+aiTemplatePlugIn.aimHorizontalControl       PIMouseLookX
+aiTemplatePlugIn.aimVerticalControl         PIMouseLookY
+aiTemplatePlugIn.lookHorizontalControl      PIMouseLookX
+aiTemplatePlugIn.lookVerticalControl        PIMouseLookY
+aiTemplatePlugIn.throttleSensitivity       -1.0
+aiTemplatePlugIn.pitchSensitivity           0.21817
+aiTemplatePlugIn.rollSensitivity           -0.21817
+aiTemplatePlugIn.yawSensitivity            -2.5
+aiTemplatePlugIn.lookVerticalSensitivity    0.21817
+aiTemplatePlugIn.lookHorizontalSensitivity -0.21817
+aiTemplatePlugIn.throttleLookAhead          5.0
+aiTemplatePlugIn.pitchLookAhead             1.0
+aiTemplatePlugIn.rollLookAhead              1.0
+aiTemplatePlugIn.yawLookAhead               1.0
+aiTemplatePlugIn.lookVerticalLookAhead      1.0
+aiTemplatePlugIn.lookHorizontalLookAhead    1.0
+aiTemplatePlugIn.throttleScale              1.0
+rem *** Angle in radians ***
+aiTemplatePlugIn.pitchScale                 5.0
+aiTemplatePlugIn.rollScale                  5.0
+aiTemplatePlugIn.yawScale                   0.0020
+aiTemplatePlugIn.lookVerticalScale          5.0
+aiTemplatePlugIn.lookHorizontalScale        5.0
+aiTemplatePlugIn.setCameraRelativeMinRotationDeg -360/-40/0
+aiTemplatePlugIn.setCameraRelativeMaxRotationDeg 360/5/0
+
+
+
+rem *** AITemplate ***
+aiTemplate.create BTR80Driver
+aiTemplate.addType ITMobile
+aiTemplate.addType ITGround
+aiTemplate.addType ITObstructedView
+aiTemplate.addType ITNaval
+aiTemplate.addType ITTransportation
+aiTemplate.degeneration 15
+aiTemplate.allowedTimeDiff 2
+aiTemplate.basicTemp 15
+aiTemplate.commonKnowledge 0
+aiTemplate.addPlugIn BTR80Unit
+aiTemplate.addPlugIn BTR80Mobile
+aiTemplate.addPlugIn BTR80Ctrl
+aiTemplate.addPlugIn BTR80Physical
+aiTemplate.addPlugIn BTR80Turret
+
+
+
+rem  *** The turret mounted MG
+rem **********************************************************************
+rem **********************************************************************
+
+rem --------- no longer used ----------------
+
+
+rem *** Plugins ***
+aiTemplatePlugIn.create Armament BTR80TopMgArms
+aiTemplatePlugIn.setIsAntiAircraft 1
+
+aiTemplatePlugIn.create Unit BTR80TopMgUnit
+aiTemplatePlugIn.equipmentType 4
+aiTemplatePlugIn.setStrategicStrength 0 7
+aiTemplatePlugIn.setStrategicStrength 1 4
+aiTemplatePlugIn.SelectKey PIMenuSelect2
+
+aiTemplatePlugIn.create ControlInfo BTR80TopMgCtrl
+aiTemplatePlugIn.driveTurnControl           PIYaw
+aiTemplatePlugIn.driveThrottleControl       PIThrottle
+aiTemplatePlugIn.aimHorizontalControl       PIMouseLookX
+aiTemplatePlugIn.aimVerticalControl         PIMouseLookY
+aiTemplatePlugIn.lookHorizontalControl      PIMouseLookX
+aiTemplatePlugIn.lookVerticalControl        PIMouseLookY
+aiTemplatePlugIn.throttleSensitivity       -1.0
+aiTemplatePlugIn.pitchSensitivity           0.21817
+aiTemplatePlugIn.rollSensitivity           -0.21817
+aiTemplatePlugIn.yawSensitivity            -2.5
+aiTemplatePlugIn.lookVerticalSensitivity    0.21817
+aiTemplatePlugIn.lookHorizontalSensitivity -0.21817
+aiTemplatePlugIn.throttleLookAhead          1.0
+aiTemplatePlugIn.pitchLookAhead             1.5
+aiTemplatePlugIn.rollLookAhead              1.5
+aiTemplatePlugIn.yawLookAhead               1.5
+aiTemplatePlugIn.lookVerticalLookAhead      1.5
+aiTemplatePlugIn.lookHorizontalLookAhead    1.5
+aiTemplatePlugIn.throttleScale              1.5
+rem *** Angle in radians ***
+aiTemplatePlugIn.pitchScale                 6.0
+aiTemplatePlugIn.rollScale                  5.0
+aiTemplatePlugIn.yawScale                   2.0
+aiTemplatePlugIn.lookVerticalScale          1.5
+aiTemplatePlugIn.lookHorizontalScale        1.5
+aiTemplatePlugIn.setCameraRelativeMinRotationDeg -360/-40/0
+aiTemplatePlugIn.setCameraRelativeMaxRotationDeg 360/5/0
+
+rem *** AITemplate ***
+aiTemplate.create BTR80TopMG
+aiTemplate.addType ITUnit
+aiTemplate.addType ITBiological
+aiTemplate.addType ITGround
+aiTemplate.addType ITNaval
+aiTemplate.degeneration 15
+aiTemplate.allowedTimeDiff 2
+aiTemplate.basicTemp 18
+aiTemplate.commonKnowledge 0
+aiTemplate.secondary 1
+aiTemplate.addPlugIn BTR80TopMgArms
+aiTemplate.addPlugIn BTR80TopMgUnit
+aiTemplate.addPlugIn BTR80TopMgCtrl
+
+rem **********************************************************************
+rem **********************************************************************
+
+aiTemplatePlugIn.create Armament BTR80MgArms
+aiTemplatePlugIn.setIsAntiAircraft 1
+
+
+aiTemplatePlugIn.create ControlInfo BTR80LMGCtrl
+aiTemplatePlugIn.driveTurnControl           PIYaw
+aiTemplatePlugIn.driveThrottleControl       PIThrottle
+aiTemplatePlugIn.aimHorizontalControl       PIMouseLookX
+aiTemplatePlugIn.aimVerticalControl         PIMouseLookY
+aiTemplatePlugIn.lookHorizontalControl      PIMouseLookX
+aiTemplatePlugIn.lookVerticalControl        PIMouseLookY
+aiTemplatePlugIn.throttleSensitivity       -1.0
+aiTemplatePlugIn.pitchSensitivity           0.21817
+aiTemplatePlugIn.rollSensitivity           -0.21817
+aiTemplatePlugIn.yawSensitivity            -2.5
+aiTemplatePlugIn.lookVerticalSensitivity    0.21817
+aiTemplatePlugIn.lookHorizontalSensitivity -0.21817
+aiTemplatePlugIn.throttleLookAhead          1.0
+aiTemplatePlugIn.pitchLookAhead             1.5
+aiTemplatePlugIn.rollLookAhead              1.5
+aiTemplatePlugIn.yawLookAhead               1.5
+aiTemplatePlugIn.lookVerticalLookAhead      1.5
+aiTemplatePlugIn.lookHorizontalLookAhead    1.5
+aiTemplatePlugIn.throttleScale              1.5
+rem *** Angle in radians ***
+aiTemplatePlugIn.pitchScale                 6.0
+aiTemplatePlugIn.rollScale                  5.0
+aiTemplatePlugIn.yawScale                   1.020
+aiTemplatePlugIn.lookVerticalScale          1.5
+aiTemplatePlugIn.lookHorizontalScale        1.5
+aiTemplatePlugIn.setCameraRelativeMinRotationDeg -45/-20/0
+aiTemplatePlugIn.setCameraRelativeMaxRotationDeg 20/10/0
+
+
+aiTemplatePlugIn.create ControlInfo BTR80RMGCtrl
+aiTemplatePlugIn.driveTurnControl           PIYaw
+aiTemplatePlugIn.driveThrottleControl       PIThrottle
+aiTemplatePlugIn.aimHorizontalControl       PIMouseLookX
+aiTemplatePlugIn.aimVerticalControl         PIMouseLookY
+aiTemplatePlugIn.lookHorizontalControl      PIMouseLookX
+aiTemplatePlugIn.lookVerticalControl        PIMouseLookY
+aiTemplatePlugIn.throttleSensitivity       -1.0
+aiTemplatePlugIn.pitchSensitivity           0.21817
+aiTemplatePlugIn.rollSensitivity           -0.21817
+aiTemplatePlugIn.yawSensitivity            -2.5
+aiTemplatePlugIn.lookVerticalSensitivity    0.21817
+aiTemplatePlugIn.lookHorizontalSensitivity -0.21817
+aiTemplatePlugIn.throttleLookAhead          1.0
+aiTemplatePlugIn.pitchLookAhead             1.5
+aiTemplatePlugIn.rollLookAhead              1.5
+aiTemplatePlugIn.yawLookAhead               1.5
+aiTemplatePlugIn.lookVerticalLookAhead      1.5
+aiTemplatePlugIn.lookHorizontalLookAhead    1.5
+aiTemplatePlugIn.throttleScale              1.5
+rem *** Angle in radians ***
+aiTemplatePlugIn.pitchScale                 6.0
+aiTemplatePlugIn.rollScale                  5.0
+aiTemplatePlugIn.yawScale                   1.020
+aiTemplatePlugIn.lookVerticalScale          1.5
+aiTemplatePlugIn.lookHorizontalScale        1.5
+aiTemplatePlugIn.setCameraRelativeMinRotationDeg -20/-20/0
+aiTemplatePlugIn.setCameraRelativeMaxRotationDeg 45/10/0
+
+rem *** The Side Mounted MG 1 right
+rem ******************************************************************
+rem ******************************************************************
+
+aiTemplatePlugIn.create Unit BTR80MgUnit1
+aiTemplatePlugIn.equipmentType 4
+aiTemplatePlugIn.setStrategicStrength 0 5
+aiTemplatePlugIn.setStrategicStrength 1 3
+aiTemplatePlugIn.SelectKey PIMenuSelect3
+
+rem *** AITemplate ***
+aiTemplate.create BTR80MG1
+aiTemplate.addType ITUnit
+aiTemplate.addType ITBiological
+aiTemplate.addType ITGround
+aiTemplate.degeneration 15
+aiTemplate.allowedTimeDiff 2
+aiTemplate.basicTemp 15
+aiTemplate.commonKnowledge 0
+aiTemplate.secondary 1
+aiTemplate.addPlugIn BTR80MgArms
+aiTemplate.addPlugIn BTR80MgUnit1
+aiTemplate.addPlugIn BTR80RMGCtrl
+
+
+rem *** The Side Mounted MG 2 Left
+rem ******************************************************************
+rem ******************************************************************
+
+aiTemplatePlugIn.create Unit BTR80MgUnit2
+aiTemplatePlugIn.equipmentType 4
+aiTemplatePlugIn.setStrategicStrength 0 5
+aiTemplatePlugIn.setStrategicStrength 1 3
+aiTemplatePlugIn.SelectKey PIMenuSelect4
+
+rem *** AITemplate ***
+aiTemplate.create BTR80MG2
+aiTemplate.addType ITUnit
+aiTemplate.addType ITBiological
+aiTemplate.addType ITGround
+aiTemplate.degeneration 15
+aiTemplate.allowedTimeDiff 2
+aiTemplate.basicTemp 15
+aiTemplate.commonKnowledge 0
+aiTemplate.secondary 1
+aiTemplate.addPlugIn BTR80MgArms
+aiTemplate.addPlugIn BTR80MgUnit2
+aiTemplate.addPlugIn BTR80LMGCtrl
+
+rem *** The Side Mounted MG 3 Right
+rem ******************************************************************
+rem ******************************************************************
+
+aiTemplatePlugIn.create Unit BTR80MgUnit3
+aiTemplatePlugIn.equipmentType 4
+aiTemplatePlugIn.setStrategicStrength 0 5
+aiTemplatePlugIn.setStrategicStrength 1 3
+aiTemplatePlugIn.SelectKey PIMenuSelect5
+
+rem *** AITemplate ***
+aiTemplate.create BTR80MG3
+aiTemplate.addType ITUnit
+aiTemplate.addType ITBiological
+aiTemplate.addType ITGround
+aiTemplate.degeneration 15
+aiTemplate.allowedTimeDiff 2
+aiTemplate.basicTemp 15
+aiTemplate.commonKnowledge 0
+aiTemplate.secondary 1
+aiTemplate.addPlugIn BTR80MgArms
+aiTemplate.addPlugIn BTR80MgUnit3
+aiTemplate.addPlugIn BTR80RMGCtrl
+
+rem *** The Side Mounted MG 4 left
+rem ******************************************************************
+rem ******************************************************************
+
+aiTemplatePlugIn.create Unit BTR80MgUnit4
+aiTemplatePlugIn.equipmentType 4
+aiTemplatePlugIn.setStrategicStrength 0 5
+aiTemplatePlugIn.setStrategicStrength 1 3
+aiTemplatePlugIn.SelectKey PIMenuSelect6
+
+rem *** AITemplate ***
+aiTemplate.create BTR80MG4
+aiTemplate.addType ITUnit
+aiTemplate.addType ITBiological
+aiTemplate.addType ITGround
+aiTemplate.degeneration 15
+aiTemplate.allowedTimeDiff 2
+aiTemplate.basicTemp 15
+aiTemplate.commonKnowledge 0
+aiTemplate.secondary 1
+aiTemplate.addPlugIn BTR80MgArms
+aiTemplate.addPlugIn BTR80MgUnit4
+aiTemplate.addPlugIn BTR80LMGCtrl

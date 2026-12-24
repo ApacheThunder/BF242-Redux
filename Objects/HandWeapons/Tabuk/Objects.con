@@ -1,0 +1,203 @@
+rem ----------------------------------------------------------
+rem Firearm: Tabuk
+rem ----------------------------------------------------------
+ObjectTemplate.create HandFireArms Tabuk
+ObjectTemplate.networkableInfo HandFireArmsInfo
+ObjectTemplate.itemIndex 3
+ObjectTemplate.projectileTemplate 762Sniper_Projectile
+ObjectTemplate.projectilePosition 0/0/0
+ObjectTemplate.magSize 20
+ObjectTemplate.numOfMag 7
+ObjectTemplate.magType 0
+ObjectTemplate.reloadtime 3.5
+ObjectTemplate.roundOfFire 4
+ObjectTemplate.fireOnce 1
+objectTemplate.aiTemplate TabukAI
+ObjectTemplate.zoomFov 0.4
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.altFireOnce 1
+ObjectTemplate.soldierZoomFov 0.6 
+ObjectTemplate.soldierZoomPosition -0.07/0/0
+ObjectTemplate.soldierCameraPosition 0.025/0.0/0.06
+ObjectTemplate.addRootSpeed 0
+ObjectTemplate.AmmoType	1
+ObjectTemplate.autoReload 1
+ObjectTemplate.timeToNotAllowChange 0.25
+
+objectTemplate.GUIIndex 11
+ObjectTemplate.setHudAmmoType ATAmmoBar
+rem ** BF242 Ammo HUD
+ObjectTemplate.setAmmoBar "Ingame/Bars/empty.tga"
+ObjectTemplate.setAmmoBarFill "Ingame/Bars/shortHealthSprintBar.tga"
+ObjectTemplate.setAmmoBarSize 78
+ObjectTemplate.setAmmoBarPosX 24
+ObjectTemplate.setAmmoBarPosY 9
+ObjectTemplate.setAmmoBarTextPosX 110
+ObjectTemplate.setAmmoBarTextPosY -8
+rem **
+ObjectTemplate.setCrossHairType CHTCrossHair
+Rem *** Deviation Begin *****
+
+ObjectTemplate.velocity 1200
+ObjectTemplate.setRecoilForceUp CRD_UNIFORM/0.7/0.8/0
+ObjectTemplate.setRecoilForceLeftRight CRD_UNIFORM/-0.2/-0.3/0
+ObjectTemplate.setHasRecoilForce 1
+ObjectTemplate.setGoBackOnRecoil 1
+
+ObjectTemplate.setFireDev 2 0.8 0.1
+ObjectTemplate.setDevMod 1.7 0.75 0.5
+ObjectTemplate.setTurnDev 2.5 0.125 0.12 0.15
+ObjectTemplate.setSpeedDev 3 0.2 0.2 0.15
+ObjectTemplate.setMiscDev 3 3 0.15
+ObjectTemplate.setMinDev 0.15
+
+Rem *** Deviation  End *****
+
+ObjectTemplate.fireInCameraDof 1
+ObjectTemplate.loadSoundScript Sounds/Tabuk.ssc
+
+ObjectTemplate.createSkeleton animations/Tabuk.ske
+ObjectTemplate.useSkeletonPartAsMain Tabuk
+ObjectTemplate.addTemplate TabukLod
+
+ObjectTemplate.addTemplate e_MuzzGun
+ObjectTemplate.setInputId -1
+ObjectTemplate.startoneffects 0
+ObjectTemplate.setPosition .0015/0.0243/0.8964
+ObjectTemplate.setRotation 0/0/0
+
+ObjectTemplate.addTemplate e_shell792D
+ObjectTemplate.setInputId -1
+ObjectTemplate.startoneffects 1
+ObjectTemplate.setPosition 0/0.05/0.41
+ObjectTemplate.setRotation 0/0/0
+
+rem ----------------------------------------------------------
+rem Firearm: TabukSniper
+rem ----------------------------------------------------------
+ObjectTemplate.create HandFireArms TabukSniper
+ObjectTemplate.networkableInfo HandFireArmsInfo
+ObjectTemplate.itemIndex 3
+ObjectTemplate.zoomFov 0.15
+ObjectTemplate.unZoomBetweenFireTime 0
+ObjectTemplate.useScope 1
+ObjectTemplate.projectileTemplate 762x54_Projectile
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.projectilePosition 0/0/0
+ObjectTemplate.magSize 20
+ObjectTemplate.numOfMag 9
+ObjectTemplate.magType 0
+ObjectTemplate.reloadtime 3.3
+ObjectTemplate.roundOfFire 4
+ObjectTemplate.fireOnce 1
+ObjectTemplate.altFireOnce 1
+objectTemplate.GUIIndex 112
+ObjectTemplate.setHudAmmoType ATAmmoBar
+ObjectTemplate.setAmmoBar "Ingame/Magbar_Rifle_empty_32x64.tga"
+ObjectTemplate.setAmmoBarFill "Ingame/Magbar_Rifle_full_32x64.tga"
+ObjectTemplate.setAmmoBarSize 20
+ObjectTemplate.setAmmoBarPosX 6
+ObjectTemplate.setAmmoBarPosY -17
+ObjectTemplate.setAmmoBarTextPosX 5
+ObjectTemplate.setAmmoBarTextPosY 10
+ObjectTemplate.setScopeIcon "Crosshairs/tabuk_scope.tga"
+ObjectTemplate.setSightIcon "scope_blank.tga"
+ObjectTemplate.setSniperSight 0
+ObjectTemplate.setCrossHairType CHTCrossHair
+
+objectTemplate.aiTemplate SniperTabukAI
+rem ObjectTemplate.positionalSpeedInDof CRD_NONE/800/0/0
+ObjectTemplate.soldierZoomFov 0.6 
+ObjectTemplate.soldierZoomPosition -0.1/0/0
+ObjectTemplate.soldierCameraPosition 0.025/0.0/0.06
+ObjectTemplate.addRootSpeed 0
+ObjectTemplate.AmmoType	1
+ObjectTemplate.autoReload 1
+ObjectTemplate.timeToNotAllowChange 0.25
+
+Rem *** Deviation Begin *****
+
+ObjectTemplate.velocity 1200
+ObjectTemplate.setRecoilForceUp CRD_UNIFORM/0.85/0.95/0
+ObjectTemplate.setRecoilForceLeftRight CRD_UNIFORM/-0.35/0.2/0
+
+ObjectTemplate.setHasRecoilForce 1
+ObjectTemplate.setGoBackOnRecoil 0
+
+ObjectTemplate.setFireDev 2 0.7 0.08
+ObjectTemplate.setDevMod 1.6 0.75 0.5
+ObjectTemplate.setTurnDev 1.7 0.125 0.12 0.15
+ObjectTemplate.setSpeedDev 1.8 0.2 0.2 0.15
+ObjectTemplate.setMiscDev 3 3 0.15
+ObjectTemplate.setMinDev 0.2
+
+Rem *** Deviation  End *****
+
+ObjectTemplate.fireInCameraDof 1
+ObjectTemplate.loadSoundScript Sounds/Tabuk.ssc
+
+rem ObjectTemplate.createSkeleton animations/Tabuk.ske
+ObjectTemplate.createSkeleton animations/Saiga12k.ske
+ObjectTemplate.useSkeletonPartAsMain Tabuk
+ObjectTemplate.addTemplate TabukSniperLod
+
+ObjectTemplate.addTemplate e_MuzzGun
+ObjectTemplate.setInputId -1
+ObjectTemplate.startoneffects 0
+ObjectTemplate.setPosition 0/0.05/0.84
+ObjectTemplate.setRotation 0/0/0
+
+ObjectTemplate.addTemplate e_Shell792D
+ObjectTemplate.setInputId -1
+ObjectTemplate.startoneffects 1
+ObjectTemplate.setPosition 0/0.05/0.41
+ObjectTemplate.setRotation 0/0/0
+
+
+rem *** Objects ***
+ObjectTemplate.create SimpleObject TabukTrigger
+ObjectTemplate.geometry TabukTrigger
+
+ObjectTemplate.create SimpleObject TabukLoad
+ObjectTemplate.geometry TabukLoad
+
+rem ObjectTemplate.create SimpleObject TabukScope
+rem ObjectTemplate.geometry TabukScope
+
+ObjectTemplate.create SimpleObject TabukClip
+ObjectTemplate.geometry Tabuk_Mag
+
+ObjectTemplate.create SimpleObject TabukSimple
+ObjectTemplate.geometry Tabuk_s
+
+ObjectTemplate.create AnimatedBundle TabukComplex
+ObjectTemplate.geometry Tabuk
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.createSkeleton animations/Tabuk.ske
+ObjectTemplate.addTemplate TabukTrigger
+ObjectTemplate.bindToSkeletonPart Trigger
+ObjectTemplate.addTemplate TabukLoad
+ObjectTemplate.bindToSkeletonPart Load
+ObjectTemplate.addTemplate TabukClip
+ObjectTemplate.bindToSkeletonPart clip
+
+ObjectTemplate.create LodObject TabukLod
+ObjectTemplate.lodselector HandWeaponLodSelector
+ObjectTemplate.addTemplate TabukComplex
+ObjectTemplate.addTemplate TabukSimple
+
+ObjectTemplate.create SimpleObject TabukSniperSimple
+ObjectTemplate.geometry Tabuk_s
+
+ObjectTemplate.create AnimatedBundle TabukSniperComplex
+ObjectTemplate.geometry Tabuk
+ObjectTemplate.createSkeleton animations/Saiga12k.ske
+ObjectTemplate.addTemplate TabukClip
+ObjectTemplate.bindToSkeletonPart magasin
+
+
+ObjectTemplate.create LodObject TabukSniperLod
+ObjectTemplate.lodselector HandWeaponLodSelector
+ObjectTemplate.addTemplate TabukSniperComplex
+ObjectTemplate.addTemplate TabukSniperSimple
+

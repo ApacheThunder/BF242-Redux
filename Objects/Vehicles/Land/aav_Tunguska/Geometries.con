@@ -1,0 +1,247 @@
+renderer.beginGlobalCluster Tunguska
+
+GeometryTemplate.create StandardMesh Tunguska_Hull_m1
+GeometryTemplate.file BF2/Vehicles/Tunguska/Tunguska_Hull_m1
+GeometryTemplate.hasDynamicShadow 1
+
+GeometryTemplate.create StandardMesh Tunguska_Turret_NoRadar_m1
+GeometryTemplate.file BF2/Vehicles/Tunguska/Tunguska_Turret_noradar
+GeometryTemplate.hasDynamicShadow 1
+
+GeometryTemplate.create StandardMesh Tunguska_GunBase_m1
+GeometryTemplate.file BF2/Vehicles/Tunguska/Tunguska_GunBase_m1
+GeometryTemplate.hasDynamicShadow 1
+
+GeometryTemplate.create StandardMesh Tunguska_Guns_m1
+GeometryTemplate.file BF2/Vehicles/Tunguska/Tunguska_Guns_m1
+GeometryTemplate.hasDynamicShadow 1
+
+GeometryTemplate.create StandardMesh Tunguska_Antenna_m1
+GeometryTemplate.file BF2/Vehicles/Tunguska/Tunguska_Antenna_m1
+GeometryTemplate.hasDynamicShadow 1
+
+GeometryTemplate.create StandardMesh Tunguska_Front_RadarBun_m1
+GeometryTemplate.file BF2/Vehicles/Tunguska/Tunguska_front_radardish
+GeometryTemplate.hasDynamicShadow 1
+
+GeometryTemplate.create StandardMesh Tunguska_Whl1_L
+GeometryTemplate.file BF2/Vehicles/Tunguska/Tunguska_DriveWheL
+geometryTemplate.cullFactor 0.025
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh Tunguska_Whl2_L
+GeometryTemplate.file BF2/Vehicles/Tunguska/Tunguska_Whl2_L
+geometryTemplate.cullFactor 0.025
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh Tunguska_Whl3_L
+GeometryTemplate.file BF2/Vehicles/Tunguska/Tunguska_DriveWheL
+geometryTemplate.cullFactor 0.025
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+
+GeometryTemplate.create StandardMesh Tunguska_Whl1_R
+GeometryTemplate.file BF2/Vehicles/Tunguska/Tunguska_DriveWheR
+GeometryTemplate.cullFactor 0.025
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh Tunguska_Whl2_R
+GeometryTemplate.file BF2/Vehicles/Tunguska/Tunguska_Whl2_R
+geometryTemplate.cullFactor 0.025
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh Tunguska_Whl3_R
+GeometryTemplate.file BF2/Vehicles/Tunguska/Tunguska_DriveWheR
+geometryTemplate.cullFactor 0.025
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create AnimatedMesh Tunguska_Track_L
+GeometryTemplate.file BF2/Vehicles/Tunguska/Tunguska_Track_L
+GeometryTemplate.setSkin Animations/Tunguska_Track_L.skn
+
+GeometryTemplate.create AnimatedMesh Tunguska_Track_R
+GeometryTemplate.file BF2/Vehicles/Tunguska/Tunguska_Track_R
+GeometryTemplate.setSkin Animations/Tunguska_Track_R.skn
+
+renderer.endGlobalCluster
+rem ****************
+rem *** WRECKAGE ***
+rem ****************
+
+GeometryTemplate.create StandardMesh Tung_W_Hull_m1
+GeometryTemplate.file BF2/Vehicles/Tunguska/Tung_W_Hull_m1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 150
+GeometryTemplate.setLodDistance 2 200
+GeometryTemplate.setLodDistance 3 250
+GeometryTemplate.setLodDistance 4 300
+GeometryTemplate.setLodDistance 5 500
+
+
+GeometryTemplate.create StandardMesh Tung_W_Gun1_m1
+GeometryTemplate.file BF2/Vehicles/Tunguska/Tung_W_Gun1_m1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 150
+GeometryTemplate.setLodDistance 2 200
+GeometryTemplate.setLodDistance 3 250
+GeometryTemplate.setLodDistance 4 300
+GeometryTemplate.setLodDistance 5 500
+
+
+GeometryTemplate.create StandardMesh Tung_W_Gun2_m1
+GeometryTemplate.file BF2/Vehicles/Tunguska/Tung_W_Gun2_m1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 150
+GeometryTemplate.setLodDistance 2 200
+GeometryTemplate.setLodDistance 3 250
+GeometryTemplate.setLodDistance 4 300
+GeometryTemplate.setLodDistance 5 500
+
+
+GeometryTemplate.create StandardMesh Tung_W_Object1_m1
+GeometryTemplate.file Vehicle/Tunguska/Tung_W_Object1_m1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 150
+GeometryTemplate.setLodDistance 2 200
+GeometryTemplate.setLodDistance 3 250
+GeometryTemplate.setLodDistance 4 300
+GeometryTemplate.setLodDistance 5 500
+
+
+GeometryTemplate.create StandardMesh Tung_W_Object2_m1
+GeometryTemplate.file Vehicle/Tunguska/Tung_W_Object2_m1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 150
+GeometryTemplate.setLodDistance 2 200
+GeometryTemplate.setLodDistance 3 250
+GeometryTemplate.setLodDistance 4 300
+GeometryTemplate.setLodDistance 5 500
+
+
+GeometryTemplate.create StandardMesh Tung_W_Object3_m1
+GeometryTemplate.file Vehicle/Tunguska/Tung_W_Object3_m1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 150
+GeometryTemplate.setLodDistance 2 200
+GeometryTemplate.setLodDistance 3 250
+GeometryTemplate.setLodDistance 4 300
+GeometryTemplate.setLodDistance 5 500
+
+
+GeometryTemplate.create StandardMesh Tung_W_Object4_m1
+GeometryTemplate.file Vehicle/Tunguska/Tung_W_Object4_m1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 150
+GeometryTemplate.setLodDistance 2 200
+GeometryTemplate.setLodDistance 3 250
+GeometryTemplate.setLodDistance 4 300
+GeometryTemplate.setLodDistance 5 500
+
+
+GeometryTemplate.create StandardMesh Tung_W_Object5_m1
+GeometryTemplate.file Vehicle/Tunguska/Tung_W_Object5_m1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 150
+GeometryTemplate.setLodDistance 2 200
+GeometryTemplate.setLodDistance 3 250
+GeometryTemplate.setLodDistance 4 300
+GeometryTemplate.setLodDistance 5 500
+
+
+GeometryTemplate.create StandardMesh Tung_W_Object6_m1
+GeometryTemplate.file Vehicle/Tunguska/Tung_W_Object6_m1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 150
+GeometryTemplate.setLodDistance 2 200
+GeometryTemplate.setLodDistance 3 250
+GeometryTemplate.setLodDistance 4 300
+GeometryTemplate.setLodDistance 5 500
+
+GeometryTemplate.create StandardMesh Tung_W_Radar1_m1
+GeometryTemplate.file BF2/Vehicles/Tunguska/Tung_W_Radar1_m1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 150
+GeometryTemplate.setLodDistance 2 200
+GeometryTemplate.setLodDistance 3 250
+GeometryTemplate.setLodDistance 4 300
+GeometryTemplate.setLodDistance 5 500
+
+GeometryTemplate.create StandardMesh Tung_W_Radar2_m1
+GeometryTemplate.file BF2/Vehicles/Tunguska/Tung_W_Radar2_m1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 150
+GeometryTemplate.setLodDistance 2 200
+GeometryTemplate.setLodDistance 3 250
+GeometryTemplate.setLodDistance 4 300
+GeometryTemplate.setLodDistance 5 500
+
+beginrem
+GeometryTemplate.create StandardMesh Tunguska_Sight
+GeometryTemplate.file BF2/Vehicles/Tunguska/Tunguska_Sight
+GeometryTemplate.scale 0.3
+endrem
+
+GeometryTemplate.create StandardMesh Tunguska_Sight
+GeometryTemplate.file BF2/Vehicles/Tunguska/1p_Tunguska_Crosshairs_m1
+GeometryTemplate.scale 0.085
+
+GeometryTemplate.create StandardMesh Tunguska_RcktTubes_Empty_m1
+GeometryTemplate.file Vehicle/Tunguska/Tunguska_RcktTubes_empty
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10
+GeometryTemplate.setLodDistance 2 15
+GeometryTemplate.setLodDistance 3 30
+GeometryTemplate.setLodDistance 4 50
+GeometryTemplate.setLodDistance 5 100
+
+GeometryTemplate.create StandardMesh Tunguska_Rocket_Dummy_m1
+GeometryTemplate.file BF2/Vehicles/Tunguska/Tunguska_Dummy_Rckt
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10
+GeometryTemplate.setLodDistance 2 15
+GeometryTemplate.setLodDistance 3 30
+GeometryTemplate.setLodDistance 4 50
+GeometryTemplate.setLodDistance 5 100
+
+GeometryTemplate.create StandardMesh Tunguska_Rckt_Projectile_m1
+GeometryTemplate.file BF2/Vehicles/Tunguska/Tunguska_Rckt_Projectile
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10
+GeometryTemplate.setLodDistance 2 15
+GeometryTemplate.setLodDistance 3 30
+GeometryTemplate.setLodDistance 4 50
+GeometryTemplate.setLodDistance 5 100
+
+GeometryTemplate.create StandardMesh Tunguska_Hull_L1
+GeometryTemplate.file BF2/Vehicles/Tunguska/Tunguska_Hull_L1
+GeometryTemplate.hasDynamicShadow 1
+
+TextureManager.mipmaps 0
+
+GeometryTemplate.create StandardMesh Tunguska_Hud_m1
+GeometryTemplate.file BF2/Vehicles/Tunguska/Tunguska_hud_m1
+GeometryTemplate.scale 2
+
+GeometryTemplate.create StandardMesh Tunguska_Crosshair_m1
+GeometryTemplate.file BF2/Vehicles/Tunguska/Tunguska_crosshair_m1
+GeometryTemplate.scale 0.4
+
+TextureManager.mipmaps 1

@@ -1,0 +1,23 @@
+rem *** M82 heavy sniper projectile ***
+rem ------------------------------------------------
+ 
+rem >>>>> .50 cal sniper bullet <<<<<<< 
+rem this should push away a person who is struck, and causes damage when if flies very near the target
+ObjectTemplate.create Projectile 50calSniper_Projectile 
+ObjectTemplate.geometry bullet_m1
+ObjectTemplate.timeToLive CRD_NONE/3/0/0
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.gravityModifier 0.0
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.hasOnTimeEffect 1
+ObjectTemplate.invisibleAtEndEffect 1
+ObjectTemplate.dieAfterColl 1
+ObjectTemplate.stopAtEndEffect 1
+ObjectTemplate.invisible 0
+ObjectTemplate.damageType 4
+ObjectTemplate.explodeNearEnemyDistance 0.1
+ObjectTemplate.radius 0.8
+ObjectTemplate.ForceOnExplosion 5
+ObjectTemplate.material 572
+ObjectTemplate.material2 571
+ObjectTemplate.loadSoundScript ..\..\common\Sounds\projectile.ssc

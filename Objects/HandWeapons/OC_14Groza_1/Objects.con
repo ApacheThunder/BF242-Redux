@@ -1,0 +1,109 @@
+rem ***********************************
+rem BF242 China Type95 - From WDW Mod (OC-14 Groza)
+rem 
+rem ***********************************
+
+ObjectTemplate.create HandFireArms OC-14Groza-1
+ObjectTemplate.networkableInfo HandFireArmsInfo
+ObjectTemplate.itemIndex 3
+ObjectTemplate.projectileTemplate 762x39_Projectile
+ObjectTemplate.setTracerTemplate GreenTracer CRD_NONE/2/0/0
+ObjectTemplate.projectilePosition 0/0/0
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.magSize 30
+ObjectTemplate.numOfMag 5
+ObjectTemplate.magType 0
+ObjectTemplate.reloadtime 4.8
+ObjectTemplate.roundOfFire 9
+ObjectTemplate.GUIIndex 7
+ObjectTemplate.setHudAmmoType ATAmmoBar
+rem ** BF242 Ammo HUD
+ObjectTemplate.setAmmoBar "Ingame/Bars/empty.tga"
+ObjectTemplate.setAmmoBarFill "Ingame/Bars/shortHealthSprintBar.tga"
+ObjectTemplate.setAmmoBarSize 78
+ObjectTemplate.setAmmoBarPosX 24
+ObjectTemplate.setAmmoBarPosY 9
+ObjectTemplate.setAmmoBarTextPosX 110
+ObjectTemplate.setAmmoBarTextPosY -8
+rem **
+objectTemplate.aiTemplate OC14Groza1AI
+ObjectTemplate.zoomFov 0.5
+ObjectTemplate.altFireOnce 1
+ObjectTemplate.soldierZoomFov 0.9 
+ObjectTemplate.soldierZoomPosition -0.02/-0.0/-0.08
+ObjectTemplate.soldierCameraPosition 0.01/-0.04/0.09
+
+rem *** BF242 Sights ***
+ObjectTemplate.useScope 1
+ObjectTemplate.setScopeIcon "Crosshairs/blurscope_08.dds"
+rem ObjectTemplate.setSightIcon "sight_mp5.dds"
+ObjectTemplate.setSightIcon "scope_blank.tga"
+ObjectTemplate.setSniperSight 0
+ObjectTemplate.setCrossHairType CHTCrossHair
+
+ObjectTemplate.addRootSpeed 0
+ObjectTemplate.AmmoType	1
+ObjectTemplate.autoReload 1
+
+Rem *** Deviation Begin *****
+
+ObjectTemplate.velocity 1000
+ObjectTemplate.setRecoilForceUp CRD_UNIFORM/0.21/0.25/0
+ObjectTemplate.setRecoilForceLeftRight CRD_UNIFORM/-0.1/0.1/0
+ObjectTemplate.setHasRecoilForce 1
+ObjectTemplate.setGoBackOnRecoil 1
+
+ObjectTemplate.setFireDev 2.2 0.45 0.06
+ObjectTemplate.setDevMod 1.2 1.05 0.9
+ObjectTemplate.setMinDev 0.4
+ObjectTemplate.setTurnDev 0 0 0 0
+ObjectTemplate.setSpeedDev 0.8 0.2 0.2 0.1
+ObjectTemplate.setMiscDev 2.5 2.5 0.1
+
+Rem *** Deviation  End *****
+
+ObjectTemplate.fireInCameraDof 1
+ObjectTemplate.loadSoundScript Sounds/OC14.ssc
+
+ObjectTemplate.createSkeleton animations/OC-14Groza-1.ske
+ObjectTemplate.useSkeletonPartAsMain OC-14Groza-1
+ObjectTemplate.addTemplate OC-14Groza-1Lod
+
+
+ObjectTemplate.addTemplate e_MuzzSG44
+ObjectTemplate.setInputId -1
+ObjectTemplate.startoneffects 0
+ObjectTemplate.setPosition -0.004/0.07/0.4
+ObjectTemplate.setRotation 0/0/0
+
+
+ObjectTemplate.addTemplate e_shell792mm
+ObjectTemplate.setInputId -1
+ObjectTemplate.startoneffects 0
+ObjectTemplate.setPosition 0/0.08/0.25
+ObjectTemplate.setRotation 0/0/0
+
+
+ObjectTemplate.create SimpleObject OC-14Groza-1Plupp
+ObjectTemplate.geometry OC-14Groza-1Plupp
+
+ObjectTemplate.create SimpleObject OC-14Groza-1Mag
+
+ObjectTemplate.create SimpleObject OC-14Groza-1Simple
+ObjectTemplate.geometry Shad_OC-14Groza-1
+
+ObjectTemplate.create AnimatedBundle OC-14Groza-1Complex
+ObjectTemplate.geometry OC-14Groza-1
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.createSkeleton animations/OC-14Groza-1.ske
+ObjectTemplate.addTemplate OC-14Groza-1Plupp
+ObjectTemplate.bindToSkeletonPart flerp
+ObjectTemplate.addTemplate OC-14Groza-1Mag
+ObjectTemplate.bindToSkeletonPart magasin
+
+ObjectTemplate.create LodObject OC-14Groza-1Lod
+ObjectTemplate.lodselector HandWeaponLodSelector
+ObjectTemplate.addTemplate OC-14Groza-1Complex
+ObjectTemplate.addTemplate OC-14Groza-1Simple
+
+

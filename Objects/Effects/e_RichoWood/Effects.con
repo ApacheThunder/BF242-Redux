@@ -1,0 +1,73 @@
+
+
+rem *** e_richoWood ***
+ObjectTemplate.create EffectBundle e_richoWood
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.loadSoundScript Sounds/richowood.ssc
+rem -------------------------------------
+ObjectTemplate.addTemplate Em_richoWBasic
+ObjectTemplate.addTemplate Em_richoWood2
+ObjectTemplate.addTemplate Em_richowood_smoke1
+ObjectTemplate.addTemplate Em_richoWoodBase
+ObjectTemplate.addTemplate Em_RichoBase
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+rem -------------------------------------
+
+rem *** Em_richowood_smoke1 ***
+ObjectTemplate.create Emitter Em_richowood_smoke1
+ObjectTemplate.template Fx_richowood_smoke1
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 0.1
+ObjectTemplate.lodDistance 350
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_NONE/10/0/0
+ObjectTemplate.relativePositionInUp CRD_NONE/0/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/0/0.3/1
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/0.7/1.9/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/0/0.02/1
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+
+
+rem *** Fx_richowood_smoke1 ***
+ObjectTemplate.create SpriteParticle Fx_richowood_smoke1
+ObjectTemplate.timeToLive CRD_UNIFORM/1/1/0
+ObjectTemplate.size CRD_UNIFORM/0.9/1.4/0
+ObjectTemplate.gravityModifier CRD_UNIFORM/0.2/0/0
+ObjectTemplate.drag CRD_NONE/1/0/0
+ObjectTemplate.sizeOverTime 0/0.34|100/0.709998
+ObjectTemplate.texture e_muz1_I
+ObjectTemplate.initRotation CRD_UNIFORM/0/180/1
+ObjectTemplate.destBlendMode BMInvSourceAlpha
+ObjectTemplate.rotationSpeed CRD_UNIFORM/20/50/1
+ObjectTemplate.colorRGBAOverTime 0/152/122/82/185|100/130/104/64/50
+
+
+rem *** Em_richoWood2 ***
+ObjectTemplate.create Emitter Em_richoWood2
+ObjectTemplate.template Fx_richoWood2
+ObjectTemplate.lodDistance 50
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_NONE/20/30/0
+rem ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/0/1/1
+rem ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/2/3/0
+rem ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/1/3/0
+
+ObjectTemplate.relativePositionInUp CRD_NONE/0.2/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/0/1/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/2/4/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/0/1/0
+
+ObjectTemplate.rotationalSpeedInDof CRD_UNIFORM/1/300/1
+ObjectTemplate.rotationalSpeedInUp CRD_UNIFORM/1/260/1
+ObjectTemplate.rotationalSpeedInRight CRD_UNIFORM/0/160/1
+ObjectTemplate.startRotation CRD_UNIFORM/1/182/0
+rem *** Fx_richoWood2 ***
+ObjectTemplate.create Particle Fx_richoWood2
+ObjectTemplate.geometry Richo_meshDbrown_m1
+ObjectTemplate.drag CRD_NONE/20/0/0
+ObjectTemplate.timeToLive CRD_UNIFORM/1.5/4/0
+rem ObjectTemplate.gravityModifier CRD_NONE/0.6/-0.3/0
+rem ObjectTemplate.gravityModifier CRD_UNIFORM/0.01/0/0
+ObjectTemplate.initRotation CRD_UNIFORM/1/360/0
+ObjectTemplate.sizeOverTime 0/1|100/2.5
+ObjectTemplate.rotationSpeed CRD_UNIFORM/1/180/0

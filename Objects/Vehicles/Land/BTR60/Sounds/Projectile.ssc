@@ -1,0 +1,12 @@
+#templateLevel HIGH
+
+	#include High/Projectile.ssc
+
+#templateLevel MEDIUM
+
+	#include Mid/Projectile.ssc
+
+#templateLevel LOW
+
+	#include Mid/Projectile.ssc
+

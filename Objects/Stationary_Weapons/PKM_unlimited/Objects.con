@@ -1,0 +1,52 @@
+rem 2/5/04 Highway changed muzzle flash, adjusted shell positions
+rem made it not so unlimited, has normal 200 round PKM mag
+
+ObjectTemplate.create FireArms PKM_unlimited
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.geometry PKM_stationary
+ObjectTemplate.aiTemplate PKMUnlimited 
+ObjectTemplate.projectileTemplate 762mmHV_Projectile
+ObjectTemplate.setTracerTemplate 762x54_Tracer_Projectile_iraqi CRD_NONE/4/0/0
+ObjectTemplate.projectilePosition 0/0/1
+ObjectTemplate.magSize -1
+ObjectTemplate.numOfMag 1
+ObjectTemplate.magType 0
+ObjectTemplate.reloadtime 0.1
+ObjectTemplate.recoilSpeed 50.0
+ObjectTemplate.roundOfFire 8.3
+ObjectTemplate.autoReload 1
+ObjectTemplate.addDevFire 0
+ObjectTemplate.setFireCameraShakeAnimationState FireMachineGunShake
+
+Rem *** Deviation Begin *****
+
+ObjectTemplate.velocity 1000
+ObjectTemplate.setFireDev 0.5 0.55 0.08
+ObjectTemplate.setMinDev 0.45
+
+Rem *** Deviation  End *****
+
+ObjectTemplate.fireInCameraDof 1
+
+objectTemplate.heatAddWhenFire 0.0238
+objectTemplate.coolDownPerSec 0.27
+objectTemplate.timeDelayOnOverHeat 1
+
+rem ObjectTemplate.addSkeletonIK Bip01_R_Hand 0.05/-0.01/-0.08 0/80/90
+ObjectTemplate.addSkeletonIK Bip01_R_Hand 0.03/-0.01/-0.08 0/80/90
+rem ObjectTemplate.addSkeletonIK Bip01_L_Hand -0.06/0.12/-0.22 0/-160/-20
+ObjectTemplate.addSkeletonIK Bip01_L_Hand -0.04/0.12/-0.22 0/-160/-20
+
+ObjectTemplate.addTemplate e_MuzzBrowning
+ObjectTemplate.startoneffects 1
+ObjectTemplate.setPosition 0/0.1/0.8
+ObjectTemplate.setRotation 0/0/0
+
+ObjectTemplate.addTemplate e_Shell1250mm
+ObjectTemplate.startoneffects 1
+ObjectTemplate.setPosition 0/0.05/0.16
+ObjectTemplate.setRotation 0/0/0
+
+rem *** Sound Browning ***
+ObjectTemplate.loadSoundScript ../PKM/Sounds/PKM.ssc
+

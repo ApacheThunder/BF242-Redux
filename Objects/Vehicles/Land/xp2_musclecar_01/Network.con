@@ -1,0 +1,8 @@
+NetworkableInfo.createNewInfo MuscleCarEngineInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo MuscleCarSteeringInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo MuscleCarBodyInfo
+NetworkableInfo.setPredictionMode PMLinear

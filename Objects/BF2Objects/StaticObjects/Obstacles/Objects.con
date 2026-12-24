@@ -1,0 +1,20 @@
+ObjectTemplate.create Obstacle coolingtower_01_deathbox_bf2
+ObjectTemplate.geometry coolingtower_01_deathbox_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.damage 100
+ObjectTemplate.addToCollisionGroup c_CGProjectiles
+
+ObjectTemplate.create Obstacle house_high_04_deathbox_bf2
+ObjectTemplate.geometry house_high_04_collision_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.damage 100
+ObjectTemplate.addToCollisionGroup c_CGProjectiles
+
+ObjectTemplate.create Obstacle xp2_highwayfence_01_bf2
+ObjectTemplate.geometry xp2_highwayfence_01_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+rem --------------------------------
+ObjectTemplate.addTemplate e_Barbwire

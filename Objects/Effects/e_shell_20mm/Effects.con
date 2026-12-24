@@ -1,0 +1,66 @@
+rem *** e_shell_20mm_down ***
+ObjectTemplate.create EffectBundle e_shell_20mm_down
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.loadSoundScript ..\common\Sounds/shells.ssc
+rem -------------------------------------
+ObjectTemplate.addTemplate Em_shell_20mm_down
+ObjectTemplate.setPosition 0/0/0
+ObjectTemplate.setRotation 0/0/0
+ObjectTemplate.timeToLive CRD_NONE/-1/0/0
+rem -------------------------------------
+
+rem *** e_shell_20mm_right ***
+ObjectTemplate.create EffectBundle e_shell_20mm_right
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.loadSoundScript ..\common\Sounds/shells.ssc
+rem -------------------------------------
+ObjectTemplate.addTemplate Em_shell_20mm_right
+ObjectTemplate.setPosition 0/0/0
+ObjectTemplate.setRotation 0/0/0
+ObjectTemplate.timeToLive CRD_NONE/-1/0/0
+rem -------------------------------------
+
+
+rem *** Em_shell_20mm_down ***
+ObjectTemplate.create Emitter Em_shell_20mm_down
+ObjectTemplate.template Fx_shell_20mmHi
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 45
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_NONE/10/0/0
+ObjectTemplate.relativePositionInUp CRD_UNIFORM/0/0.01/1
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/0/0.05/1
+ObjectTemplate.positionalSpeedInUp CRD_NONE/-0.25/0/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/0/0.1/1
+ObjectTemplate.rotationalSpeedInDof CRD_NONE/-2/0/1
+ObjectTemplate.rotationalSpeedInUp CRD_NONE/0/0/0
+ObjectTemplate.rotationalSpeedInRight CRD_NONE/0/0/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+rem *** Fx_shell_20mmHi ***
+ObjectTemplate.create Particle Fx_shell_20mmHi
+ObjectTemplate.geometry shell_20mmHiVis_m1
+ObjectTemplate.timeToLive CRD_NONE/2/0/0
+ObjectTemplate.gravityModifier CRD_NONE/0.75/0/0
+
+
+rem *** Em_shell_20mm_right ***
+ObjectTemplate.create Emitter Em_shell_20mm_right
+ObjectTemplate.template Fx_shell_20mmLo
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 45
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_NONE/10/0/0
+ObjectTemplate.relativePositionInUp CRD_UNIFORM/0/0.01/1
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/0/0.05/1
+ObjectTemplate.positionalSpeedInUp CRD_NONE/0.05/0/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/1/0.75/0
+ObjectTemplate.rotationalSpeedInDof CRD_NONE/-2/0/1
+ObjectTemplate.rotationalSpeedInUp CRD_NONE/0/0/0
+ObjectTemplate.rotationalSpeedInRight CRD_NONE/0/0/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+rem *** Fx_shell_20mmLo ***
+ObjectTemplate.create Particle Fx_shell_20mmLo
+ObjectTemplate.geometry shell_20mmLoVis_m1
+ObjectTemplate.timeToLive CRD_NONE/1/0/0

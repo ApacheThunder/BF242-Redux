@@ -1,0 +1,37 @@
+ObjectTemplate.create Kit SEAL_SpecOps
+ObjectTemplate.setType Engineer
+ObjectTemplate.setKitTeam 2
+
+ObjectTemplate.geometry BF2_US_Kit2
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.setHasCollisionPhysics 1
+ObjectTemplate.networkableInfo KitInfo
+ObjectTemplate.addTemplate Seal_Helmet
+ObjectTemplate.addTemplate US_Hip_Pack
+ObjectTemplate.addTemplate US_Assault_Backpack
+
+ObjectTemplate.setHealthBarIcon "Ingame/Bars/empty.tga"
+ObjectTemplate.setHealthBarFullIcon "Ingame/Bars/longHealthSprintBar.tga"
+
+ObjectTemplate.addWeaponIcon "Weapon/KNI_KNIFE.tga"
+ObjectTemplate.addWeaponIcon "Weapon/USPIS_92FS_Silenser.tga"
+ObjectTemplate.addWeaponIcon "Weapon/USRIF_M4.tga"
+ObjectTemplate.addWeaponIcon "Weapon/C4_Explosives.tga"
+ObjectTemplate.addWeaponIcon "Weapon/USHG_M67.tga"
+ObjectTemplate.addWeaponIcon "Empty.tga"
+ObjectTemplate.addWeaponIcon "Weapon/SupplyDrop.tga"
+
+ObjectTemplate.setKitIcon 6 "kits/icon_US_SpecOps_selected.tga"
+ObjectTemplate.setKitName 6 "RESPAWN_SPECOPS"
+rem ObjectTemplate.setKitActiveName 6 "RESPAWN_ACTIVE_SPECOPS"
+
+ObjectTemplate.addTemplate M4
+ObjectTemplate.addTemplate MK23
+ObjectTemplate.addTemplate M67_Grenade
+ObjectTemplate.addTemplate KnifeAllies
+ObjectTemplate.addTemplate Detonator
+ObjectTemplate.addTemplate ExpPack
+ObjectTemplate.addTemplate RequestSupplyDrop
+
+
+ObjectTemplate.aitemplate Assault

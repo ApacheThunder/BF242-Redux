@@ -1,0 +1,8 @@
+NetworkableInfo.createNewInfo StatStinger_BodyInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo StatStinger_TurretInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo Vehicle_Stinger_Info
+NetworkableInfo.setPredictionMode PMLinear

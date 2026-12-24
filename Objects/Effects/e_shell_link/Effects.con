@@ -1,0 +1,88 @@
+rem *** e_link_50cal ***
+ObjectTemplate.create EffectBundle e_link_50cal
+ObjectTemplate.saveInSeparateFile 1
+rem -------------------------------------
+ObjectTemplate.addTemplate Em_link_50cal
+ObjectTemplate.setPosition 0/-0.01/-0.265
+ObjectTemplate.setRotation -9.994/0/20
+ObjectTemplate.timeToLive CRD_NONE/-1/0/0
+rem -------------------------------------
+
+rem *** e_link_762 ***
+ObjectTemplate.create EffectBundle e_link_762
+ObjectTemplate.saveInSeparateFile 1
+rem -------------------------------------
+ObjectTemplate.addTemplate Em_link_762
+ObjectTemplate.setPosition 0/-0.01/-0.265
+ObjectTemplate.setRotation -9.994/0/10
+ObjectTemplate.timeToLive CRD_NONE/-1/0/0
+rem -------------------------------------
+
+rem *** e_link_PKM ***
+ObjectTemplate.create EffectBundle e_link_PKM
+ObjectTemplate.saveInSeparateFile 1
+rem -------------------------------------
+ObjectTemplate.addTemplate Em_link_PKM
+ObjectTemplate.setPosition 0/-0.01/-0.265
+ObjectTemplate.setRotation -9.994/0/-20
+ObjectTemplate.timeToLive CRD_NONE/-1/0/0
+rem -------------------------------------
+
+rem *** Em_link_50cal ***
+ObjectTemplate.create Emitter Em_link_50cal
+ObjectTemplate.template Fx_link_50cal
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 25
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_NONE/10/0/0
+ObjectTemplate.relativePositionInUp CRD_UNIFORM/0/0.01/1
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/0/0.05/1
+ObjectTemplate.positionalSpeedInUp CRD_NONE/0/0/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/1/0.5/0
+ObjectTemplate.rotationalSpeedInDof CRD_EXPONENTIAL/-20/0/1
+ObjectTemplate.rotationalSpeedInUp CRD_UNIFORM/10/0/1
+ObjectTemplate.rotationalSpeedInRight CRD_UNIFORM/4/0/1
+ObjectTemplate.startRotation CRD_UNIFORM/-30/30/0
+rem *** Fx_link_50cal ***
+ObjectTemplate.create Particle Fx_link_50cal
+ObjectTemplate.geometry link_50cal_m1
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+
+rem *** Em_link_762 ***
+ObjectTemplate.create Emitter Em_link_762
+ObjectTemplate.template Fx_link_762
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 25
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_NONE/10/0/0
+ObjectTemplate.relativePositionInUp CRD_UNIFORM/0/0.01/1
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/0/0.05/1
+ObjectTemplate.positionalSpeedInUp CRD_NONE/0/0/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/1/0.5/0
+ObjectTemplate.rotationalSpeedInDof CRD_EXPONENTIAL/-20/0/1
+ObjectTemplate.rotationalSpeedInUp CRD_UNIFORM/10/0/1
+ObjectTemplate.rotationalSpeedInRight CRD_UNIFORM/4/0/1
+ObjectTemplate.startRotation CRD_UNIFORM/-30/30/0
+rem *** Fx_link_762 ***
+ObjectTemplate.create Particle Fx_link_762
+ObjectTemplate.geometry link_762_m1
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+
+rem *** Em_link_PKM ***
+ObjectTemplate.create Emitter Em_link_PKM
+ObjectTemplate.template Fx_link_762
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 25
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_NONE/10/0/0
+ObjectTemplate.relativePositionInUp CRD_UNIFORM/0/0.01/1
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/0/0.05/1
+ObjectTemplate.positionalSpeedInUp CRD_NONE/0/0/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/-1/-0.5/0
+ObjectTemplate.rotationalSpeedInDof CRD_EXPONENTIAL/-20/0/1
+ObjectTemplate.rotationalSpeedInUp CRD_UNIFORM/10/0/1
+ObjectTemplate.rotationalSpeedInRight CRD_UNIFORM/4/0/1
+ObjectTemplate.startRotation CRD_UNIFORM/-30/30/0

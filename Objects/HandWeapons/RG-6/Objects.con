@@ -1,0 +1,114 @@
+rem - BF242
+rem - 
+rem - RG-6 mix from DCR and WDW
+
+ObjectTemplate.create HandFireArms RG-6
+ObjectTemplate.itemIndex 4
+ObjectTemplate.networkableInfo HandFireArmsInfo
+ObjectTemplate.projectileTemplate M203Projectile
+rem ObjectTemplate.setTracerTemplate Tracer_Projectile CRD_UNIFORM/2/4/0
+ObjectTemplate.projectilePosition 0/0/0
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.magSize 6
+ObjectTemplate.numOfMag 4
+ObjectTemplate.magType 0
+ObjectTemplate.reloadtime 4.3
+ObjectTemplate.roundOfFire 2
+ObjectTemplate.FireOnce 1
+objectTemplate.aiTemplate RG-6AI
+ObjectTemplate.altFireOnce 1
+ObjectTemplate.soldierZoomFov 0.9 
+ObjectTemplate.soldierZoomPosition -0.02/-0.0/-0.08
+ObjectTemplate.soldierCameraPosition 0.01/-0.04/0.09
+ObjectTemplate.addRootSpeed 0
+ObjectTemplate.AmmoType	1
+
+ObjectTemplate.GUIIndex 7
+ObjectTemplate.autoReload 1
+ObjectTemplate.changeWeaponWhenNoAmmo 1
+ObjectTemplate.cantSelectWhenNoAmmo 1
+ObjectTemplate.setHudAmmoType ATAmmoBar
+rem ** BF242 Ammo HUD
+ObjectTemplate.setAmmoBar "Ingame/Bars/empty.tga"
+ObjectTemplate.setAmmoBarFill "Ingame/Bars/oneShotAmmoBar.tga"
+ObjectTemplate.setAmmoBarSize 78
+ObjectTemplate.setAmmoBarPosX 24
+ObjectTemplate.setAmmoBarPosY 9
+ObjectTemplate.setAmmoBarTextPosX 110
+ObjectTemplate.setAmmoBarTextPosY -8
+rem **
+ObjectTemplate.setCrossHairType CHTIcon
+
+rem *** added Gp30 ironsight ***
+ObjectTemplate.useScope 1
+ObjectTemplate.setScopeIcon "crosshairs/gp6_sight_a.tga"
+ObjectTemplate.setSightIcon "scope_blank.tga"
+ObjectTemplate.setSniperSight 0
+rem ObjectTemplate.zoomFov 0.6
+ObjectTemplate.zoomFov 0.75
+ObjectTemplate.soldierZoomPosition -0.04/-0.01/0
+ObjectTemplate.soldierCameraPosition -0.02/-0.04/0.03
+
+rem ObjectTemplate.autoReload 1
+Rem *** Deviation Begin *****
+
+ObjectTemplate.velocity 60
+ObjectTemplate.setRecoilForceUp CRD_UNIFORM/0.21/0.25/0
+ObjectTemplate.setRecoilForceLeftRight CRD_UNIFORM/-0.1/0.1/0
+ObjectTemplate.setHasRecoilForce 1
+ObjectTemplate.setGoBackOnRecoil 1
+
+ObjectTemplate.setFireDev 2.0 0.35 0.06
+ObjectTemplate.setDevMod 1.2 1.05 0.9
+ObjectTemplate.setMinDev 0.4
+ObjectTemplate.setTurnDev 0 0 0 0
+ObjectTemplate.setSpeedDev 0.8 0.2 0.2 0.1
+ObjectTemplate.setMiscDev 2.5 2.5 0.1
+
+Rem *** Deviation  End *****
+
+ObjectTemplate.fireInCameraDof 1
+ObjectTemplate.loadSoundScript ../AK74MGP30/Sounds/GP30_Looping.ssc
+
+ObjectTemplate.createSkeleton animations/RG-6.ske
+ObjectTemplate.useSkeletonPartAsMain RG-6
+ObjectTemplate.addTemplate RG-6Lod
+
+ObjectTemplate.addTemplate e_Muzz_silenced
+ObjectTemplate.setInputId -1
+ObjectTemplate.startoneffects 0
+ObjectTemplate.setPosition 0/0.0742/0.4
+ObjectTemplate.setRotation 0/0/0
+
+ObjectTemplate.addTemplate e_shellslug
+ObjectTemplate.setInputId -1
+ObjectTemplate.startoneffects 0
+ObjectTemplate.setPosition 0/0.02/0.43
+ObjectTemplate.setRotation 0/0/0
+
+
+rem ** Objects
+ObjectTemplate.create SimpleObject RG-6Trigger
+ObjectTemplate.create SimpleObject RG-6Plupp
+ObjectTemplate.create SimpleObject RG-6Mag
+
+ObjectTemplate.create SimpleObject RG-6Simple
+ObjectTemplate.geometry Shad_RG-6
+
+ObjectTemplate.create AnimatedBundle RG-6Complex
+ObjectTemplate.geometry RG-6
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.createSkeleton animations/RG-6.ske
+ObjectTemplate.addTemplate NULL
+ObjectTemplate.bindToSkeletonPart Trigger
+ObjectTemplate.addTemplate NULL
+ObjectTemplate.bindToSkeletonPart plupp
+ObjectTemplate.addTemplate NULL
+ObjectTemplate.bindToSkeletonPart Mag
+
+ObjectTemplate.create LodObject RG-6Lod
+ObjectTemplate.lodselector HandWeaponLodSelector
+ObjectTemplate.addTemplate RG-6Complex
+ObjectTemplate.addTemplate RG-6Simple
+
+

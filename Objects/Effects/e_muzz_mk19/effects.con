@@ -1,0 +1,15 @@
+rem *** e_Muzz_mk19 ***
+ObjectTemplate.create EffectBundle e_Muzz_mk19
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.timeToLive CRD_NONE/-1/0/0
+rem -------------------------------------
+ObjectTemplate.addTemplate em_MuzzHeavy
+ObjectTemplate.setPosition 0.02/-0.02/0
+ObjectTemplate.addTemplate em_1P_MuzzHeavy
+ObjectTemplate.setPosition 0.02/-0.02/0
+ObjectTemplate.addTemplate em_MuzzHeavy_glow
+ObjectTemplate.setPosition 0.02/-0.02/0
+ObjectTemplate.timeToLive CRD_NONE/-1/0/0
+ObjectTemplate.addTemplate Em_MuzzB17_smoke
+ObjectTemplate.setPosition 0.02/-0.02/0
+rem -------------------------------------

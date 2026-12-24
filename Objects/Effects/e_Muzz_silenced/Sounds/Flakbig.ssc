@@ -1,0 +1,36 @@
+newPatch
+######################
+### Close Distance ###
+######################
+
+
+newPatch
+load @ROOT/Sound/@RTD/Handweapon/Car-15/Car15s_m.wav
+minDistance 6
+dopplerOff
+priority 8
+stop FinishSample
+randomStartPitch 0.05 / 0.0
+
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 2
+	param 2
+	param 0
+	param 1
+endEffect
+
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 18
+	param 60
+	param 1
+	param -1
+endEffect
+

@@ -1,0 +1,11 @@
+#templateLevel HIGH
+
+	#include ../../../../Stationary_weapons/TOW/sounds/Tow_rkt_High.ssc
+
+#templateLevel MEDIUM
+
+	#include ../../../../Stationary_weapons/TOW/sounds/Tow_rkt_Medium.ssc
+
+#templateLevel LOW
+
+	#include ../../../../Stationary_weapons/TOW/sounds/Tow_rkt_Low.ssc

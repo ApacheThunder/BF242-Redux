@@ -1,0 +1,55 @@
+rem ******************************************
+rem - BF242
+rem ******************************************
+rem *** Mark 19 ***
+rem *** coded by diehardDanny
+
+
+ObjectTemplate.create FireArms Mk19
+ObjectTemplate.setNetworkableInfo Vehicle_Mk19_Info
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.geometry Mk19_Gun
+ObjectTemplate.aiTemplate Mk19 
+ObjectTemplate.projectileTemplate 40mm_Grenade
+ObjectTemplate.projectilePosition 0/-.2/1
+ObjectTemplate.magSize 45
+ObjectTemplate.numOfMag 5
+ObjectTemplate.magType 0
+ObjectTemplate.reloadtime 3.4
+ObjectTemplate.recoilSpeed 0.0
+ObjectTemplate.roundOfFire 5
+ObjectTemplate.autoReload 1
+ObjectTemplate.addDevFire 0
+
+Rem *** Deviation Begin *****
+ObjectTemplate.velocity 180
+ObjectTemplate.setFireDev 0.7 0.4 0.048
+ObjectTemplate.setMinDev 0.5
+Rem *** Deviation  End *****
+
+ObjectTemplate.fireInCameraDof 1
+objectTemplate.heatAddWhenFire 0.023
+objectTemplate.coolDownPerSec 0.35
+objectTemplate.timeDelayOnOverHeat 1
+
+ObjectTemplate.addSkeletonIK Bip01_R_Hand 0.12/0.08/-0.58 -30/80/90
+ObjectTemplate.addSkeletonIK Bip01_L_Hand -0.12/0.08/-0.58 30/-100/-90
+
+rem ObjectTemplate.addFireArmsPosition 0/0/.82 0/0/0
+
+ObjectTemplate.addTemplate e_MuzzAAGun
+ObjectTemplate.startoneffects 1
+ObjectTemplate.setPosition 0/0.1/1.8
+ObjectTemplate.setRotation 0/0/0
+
+ObjectTemplate.addTemplate e_Shell40mm
+ObjectTemplate.startoneffects 1
+ObjectTemplate.setPosition 0/0.12/0.16
+ObjectTemplate.setRotation 0/0/0
+
+rem *** Sound Mk19 ***
+ObjectTemplate.loadSoundScript Sounds/Mk19.ssc
+
+
+
+

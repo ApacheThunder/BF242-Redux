@@ -1,0 +1,190 @@
+
+
+rem *** e_scrapmetal_Tunguska ***
+ObjectTemplate.create EffectBundle e_scrapmetal_Tunguska
+ObjectTemplate.saveInSeparateFile 1
+rem -------------------------------------
+
+ObjectTemplate.addTemplate Em_ScrapMetal_Tung_W_Gun1
+ObjectTemplate.setPosition -2.22/.2/-1.18
+
+ObjectTemplate.addTemplate Em_ScrapMetal_Tung_W_Gun2
+ObjectTemplate.setPosition .775/.2/.954
+
+ObjectTemplate.addTemplate Em_ScrapMetal_Tung_W_Object1
+ObjectTemplate.setPosition -.6/.7/-3.9
+
+ObjectTemplate.addTemplate Em_ScrapMetal_Tung_W_Object2
+ObjectTemplate.setPosition -1/1.3/-2.5
+
+ObjectTemplate.addTemplate Em_ScrapMetal_Tung_W_Object3
+ObjectTemplate.setPosition 1.6/.9/-1.9
+
+ObjectTemplate.addTemplate Em_ScrapMetal_Tung_W_Object4
+ObjectTemplate.setPosition 1.25/2.5/1.18
+
+ObjectTemplate.addTemplate Em_ScrapMetal_Tung_W_Object5
+ObjectTemplate.setPosition -1.3/.9/3.75
+
+ObjectTemplate.addTemplate Em_ScrapMetal_Tung_W_Object6
+ObjectTemplate.setPosition -.56/.1/2.9
+
+ObjectTemplate.addTemplate Em_ScrapMetal_Tung_W_Radar1
+ObjectTemplate.setPosition .03/2.2/1.9
+
+ObjectTemplate.addTemplate Em_ScrapMetal_Tung_W_Radar2
+ObjectTemplate.setPosition -.5/3/-1.4
+ObjectTemplate.timeToLive CRD_NONE/2/0/0
+rem -------------------------------------
+
+
+rem *** Em_ScrapMetal_Tung_W_Gun1 ***
+ObjectTemplate.create Emitter Em_ScrapMetal_Tung_W_Gun1
+ObjectTemplate.template Tung_W_Gun1_m1
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 750
+ObjectTemplate.delay CRD_UNIFORM/0/0.3/0
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_NONE/10/0/0
+ObjectTemplate.relativePositionInDof CRD_NONE/0.1/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/2/-3/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/10/-5/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/5/-10/0
+ObjectTemplate.startRotation CRD_NONE/0/0/0
+
+rem *** Em_ScrapMetal_Tung_W_Gun2 ***
+ObjectTemplate.create Emitter Em_ScrapMetal_Tung_W_Gun2
+ObjectTemplate.template Tung_W_Gun2_m1
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 750
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_NONE/10/0/0
+ObjectTemplate.relativePositionInDof CRD_NONE/0.1/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/2/-5/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/5/7/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/10/12/0
+ObjectTemplate.startRotation CRD_NONE/0/0/0
+
+
+rem *** Em_ScrapMetal_Tung_W_Object1 ***
+ObjectTemplate.create Emitter Em_ScrapMetal_Tung_W_Object1
+ObjectTemplate.template Tung_W_Object1_m1
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 750
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_NONE/10/0/0
+ObjectTemplate.relativePositionInDof CRD_NONE/0.1/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/8/10/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/30/12/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/2/-10/0
+ObjectTemplate.startRotation CRD_NONE/0/0/0
+
+
+rem *** Em_ScrapMetal_Tung_W_Object2 ***
+ObjectTemplate.create Emitter Em_ScrapMetal_Tung_W_Object2
+ObjectTemplate.template Tung_W_Object2_m1
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 750
+ObjectTemplate.delay CRD_UNIFORM/0/0.3/0
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_NONE/10/0/0
+ObjectTemplate.relativePositionInDof CRD_NONE/0.1/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/9/-3/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/15/-6/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/6/-3/0
+ObjectTemplate.startRotation CRD_NONE/0/0/0
+
+rem *** Em_ScrapMetal_Tung_W_Object3 ***
+ObjectTemplate.create Emitter Em_ScrapMetal_Tung_W_Object3
+ObjectTemplate.template Tung_W_Object3_m1
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 750
+ObjectTemplate.delay CRD_UNIFORM/0.5/0.1/0
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_NONE/10/0/0
+ObjectTemplate.relativePositionInDof CRD_NONE/0.1/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/4/-3/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/5/5/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/15/12/0
+ObjectTemplate.startRotation CRD_NONE/0/0/0
+
+rem *** Em_ScrapMetal_Tung_W_Object4 ***
+ObjectTemplate.create Emitter Em_ScrapMetal_Tung_W_Object4
+ObjectTemplate.template Tung_W_Object4_m1
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 750
+ObjectTemplate.delay CRD_UNIFORM/0/0.5/0
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_NONE/10/0/0
+ObjectTemplate.relativePositionInDof CRD_NONE/0.1/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/9/-3/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/12/4/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/8/-3/0
+ObjectTemplate.startRotation CRD_NONE/0/0/0
+
+rem *** Em_ScrapMetal_Tung_W_Object5 ***
+ObjectTemplate.create Emitter Em_ScrapMetal_Tung_W_Object5
+ObjectTemplate.template Tung_W_Object5_m1
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 750
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_NONE/10/0/0
+ObjectTemplate.relativePositionInDof CRD_NONE/0.1/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/9/-8/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/12/10/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/5/15/0
+ObjectTemplate.startRotation CRD_NONE/0/0/0
+
+rem *** Em_ScrapMetal_Tung_W_Object6 ***
+ObjectTemplate.create Emitter Em_ScrapMetal_Tung_W_Object6
+ObjectTemplate.template Tung_W_Object6_m1
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 750
+ObjectTemplate.delay CRD_UNIFORM/0.2/0.2/0
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_NONE/10/0/0
+ObjectTemplate.relativePositionInDof CRD_NONE/0.1/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/5/-9/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/10/1/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/8/-4/0
+ObjectTemplate.startRotation CRD_NONE/0/0/0
+
+
+rem *** Em_ScrapMetal_Tung_W_Radar1 ***
+ObjectTemplate.create Emitter Em_ScrapMetal_Tung_W_Radar1
+ObjectTemplate.template Tung_W_Radar1_m1
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 750
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_NONE/10/0/0
+ObjectTemplate.relativePositionInDof CRD_NONE/0.1/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/8/-9/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/15/4/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/12/-1/0
+ObjectTemplate.startRotation CRD_NONE/0/0/0
+
+
+
+rem *** Em_ScrapMetal_Tung_W_Radar2 ***
+ObjectTemplate.create Emitter Em_ScrapMetal_Tung_W_Radar2
+ObjectTemplate.template Tung_W_Radar2_m1
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 750
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_NONE/10/0/0
+ObjectTemplate.relativePositionInDof CRD_NONE/0.1/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/2/-5/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/18/3/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/9/-3/0
+ObjectTemplate.startRotation CRD_NONE/0/0/0
+

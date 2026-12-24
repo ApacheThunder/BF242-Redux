@@ -1,0 +1,63 @@
+rem *** Plugins ***
+aiTemplatePlugIn.create Unit F35BUnit
+aiTemplatePlugIn.equipmentType 1
+aiTemplatePlugIn.setStrategicStrength 0 3
+aiTemplatePlugIn.setStrategicStrength 1 3
+
+aiTemplatePlugIn.create Cover F35BCover
+aiTemplatePlugIn.coverValue 2.0
+
+aiTemplatePlugIn.create Physical F35BPhysical
+aiTemplatePlugIn.setStrType Air
+
+aiTemplatePlugIn.create ControlInfo3d F35BCtrl
+aiTemplatePlugIn.driveTurnControl     PIYaw
+aiTemplatePlugIn.driveThrottleControl PIThrottle
+aiTemplatePlugIn.aimHorizontalControl PIYaw
+aiTemplatePlugIn.aimVerticalControl   PIPitch
+aiTemplatePlugIn.driveRollControl     PIRoll
+aiTemplatePlugIn.drivePitchControl    PIPitch
+aiTemplatePlugIn.aimRollControl       PIRoll
+aiTemplatePlugIn.aimThrottleControl   PIThrottle
+aiTemplatePlugIn.throttleSensitivity -3.0
+rem aiTemplatePlugIn.pitchSensitivity -0.5
+aiTemplatePlugIn.pitchSensitivity    -1.0
+aiTemplatePlugIn.rollSensitivity     -1.3
+aiTemplatePlugIn.yawSensitivity       0.3
+aiTemplatePlugIn.throttleLookAhead    1.0
+aiTemplatePlugIn.pitchLookAhead       1.2
+aiTemplatePlugIn.rollLookAhead        1.5
+aiTemplatePlugIn.yawLookAhead         0.3
+aiTemplatePlugIn.throttleScale        1.0
+rem *** Angle in radians ***
+aiTemplatePlugIn.pitchScale           0.0010
+aiTemplatePlugIn.rollScale            0.0750
+aiTemplatePlugIn.yawScale             0.0750
+aiTemplatePlugIn.maxRollAngle         0.9000
+aiTemplatePlugIn.maxClimbAngle        0.2
+
+aiTemplatePlugIn.create Mobile F35BMobile
+aiTemplatePlugIn.vehicleNumber 1
+aiTemplatePlugIn.maxSpeed 60.0
+aiTemplatePlugIn.turnRadius 35.0
+
+aiTemplatePlugIn.create Armament F35BArms
+aiTemplatePlugIn.setIsAntiAircraft 1
+
+
+rem *** AITemplate ***
+aiTemplate.create F35B
+aiTemplate.addType ITUnit
+aiTemplate.addType ITMobile
+aiTemplate.addType ITAir
+rem aiTemplate.addType ITCover
+aiTemplate.degeneration 5
+aiTemplate.allowedTimeDiff 0.5
+aiTemplate.basicTemp 15
+aiTemplate.commonKnowledge 0
+aiTemplate.addPlugIn F35BUnit
+aiTemplate.addPlugIn F35BCover
+aiTemplate.addPlugIn F35BPhysical
+aiTemplate.addPlugIn F35BCtrl
+aiTemplate.addPlugIn F35BMobile
+aiTemplate.addPlugIn F35BArms

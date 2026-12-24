@@ -1,0 +1,98 @@
+ObjectTemplate.create HandFireArms M9_beretta
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.networkableInfo HandFireArmsInfo
+ObjectTemplate.itemIndex 2
+ObjectTemplate.projectileTemplate 9mm_Projectile
+ObjectTemplate.projectilePosition 0/0/0
+ObjectTemplate.magSize 15
+ObjectTemplate.numOfMag 5
+ObjectTemplate.magType 0
+ObjectTemplate.reloadtime 4
+ObjectTemplate.roundOfFire 6
+ObjectTemplate.fireOnce 1
+objectTemplate.aiTemplate M9_berettaAI
+ObjectTemplate.zoomFov 0.7
+ObjectTemplate.altFireOnce 1
+ObjectTemplate.soldierZoomFov 0.5 
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.soldierZoomPosition -0.05/-0.01/0.1
+ObjectTemplate.soldierCameraPosition 0.025/0.0/0.06
+ObjectTemplate.addRootSpeed 0
+ObjectTemplate.AmmoType	1
+ObjectTemplate.autoReload 1
+ObjectTemplate.GUIIndex 16
+ObjectTemplate.setHudAmmoType ATAmmoBar
+rem ** BF242 Ammo HUD
+ObjectTemplate.setAmmoBar "Ingame/Bars/empty.tga"
+ObjectTemplate.setAmmoBarFill "Ingame/Bars/shortHealthSprintBar.tga"
+ObjectTemplate.setAmmoBarSize 78
+ObjectTemplate.setAmmoBarPosX 24
+ObjectTemplate.setAmmoBarPosY 9
+ObjectTemplate.setAmmoBarTextPosX 110
+ObjectTemplate.setAmmoBarTextPosY -8
+rem **
+ObjectTemplate.setCrossHairType CHTCrossHair
+
+Rem *** Deviation Begin *****
+
+ObjectTemplate.velocity 500
+ObjectTemplate.setRecoilForceUp CRD_UNIFORM/0.14/0.16/0
+ObjectTemplate.setRecoilForceLeftRight CRD_UNIFORM/-0.12/-0.12/0
+ObjectTemplate.setHasRecoilForce 1
+ObjectTemplate.setGoBackOnRecoil 1
+
+ObjectTemplate.setFireDev 1.0 0.9 0.1
+ObjectTemplate.setDevMod 1 0.85 0.75
+ObjectTemplate.setTurnDev 0 0 0 0
+ObjectTemplate.setSpeedDev 1.2 0.2 0.2 0.12
+ObjectTemplate.setMiscDev 2 1.5 0.1
+ObjectTemplate.setMinDev 0.45
+
+Rem *** Deviation  End *****
+
+
+ObjectTemplate.fireInCameraDof 1
+
+ObjectTemplate.loadSoundScript Sounds/colt.ssc
+
+ObjectTemplate.createSkeleton animations/M9_beretta.ske
+ObjectTemplate.useSkeletonPartAsMain M9_beretta
+ObjectTemplate.addTemplate M9_berettaLod
+
+ObjectTemplate.addTemplate e_MuzzGun
+ObjectTemplate.setInputId -1
+ObjectTemplate.startoneffects 0
+ObjectTemplate.setPosition 0/0.001/0.14
+ObjectTemplate.setRotation 0/0/0
+
+ObjectTemplate.addTemplate e_Shell9mm
+ObjectTemplate.setInputId -1
+ObjectTemplate.startoneffects 0
+ObjectTemplate.setPosition 0/0.01/0.29
+ObjectTemplate.setRotation 0/0/0
+
+ObjectTemplate.create AnimatedBundle M9_berettaComplex
+ObjectTemplate.createSkeleton animations/M9_beretta.ske
+ObjectTemplate.geometry m9pistol
+
+ObjectTemplate.addTemplate Gunmag
+ObjectTemplate.bindToSkeletonPart mag
+
+ObjectTemplate.create SimpleObject M9_berettaSimple
+ObjectTemplate.geometry Shad_M9_beretta
+
+ObjectTemplate.create SimpleObject M9_berettaMantel
+ObjectTemplate.geometry M9_berettaMantel
+
+ObjectTemplate.create SimpleObject M9_berettaHane
+ObjectTemplate.geometry M9_berettaHane
+
+ObjectTemplate.create LodObject M9_berettaLod
+ObjectTemplate.lodselector HandWeaponLodSelector
+ObjectTemplate.addTemplate M9_berettaComplex
+ObjectTemplate.addTemplate M9_berettaSimple
+
+
+
+
+

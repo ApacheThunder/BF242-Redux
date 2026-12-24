@@ -1,0 +1,32 @@
+newPatch
+load @ROOT/Sound/@RTD/AuthPers_sign_destruction_01.wav
+minDistance 8
+dopplerOff
+priority 10
+
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 5
+	param 25
+	param 1
+	param -1
+endEffect
+
+load @ROOT/Sound/@RTD/AuthPers_sign_destruction_02.wav
+minDistance 8
+dopplerOff
+priority 10
+
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 5
+	param 25
+	param 1
+	param -1
+endEffect
+
+randomPlay 1

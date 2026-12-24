@@ -1,0 +1,1090 @@
+rem ******************************************
+rem - BF242
+rem - AH-6 OH-6 MH-6 MD-500 MH-500
+rem ******************************************
+rem Created - BH 16 Nov 03
+rem - Updated with sdc physics(several changes)
+rem - adjusted postion of damage emitters
+rem - updated with sdc AI
+
+
+rem --------------------------------------------------------
+rem AH-6
+rem --------------------------------------------------------
+rem *** AH-6 ***
+ObjectTemplate.create PlayerControlObject AH-6
+ObjectTemplate.setNetworkableInfo H6_body_info
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.drag 2.45
+ObjectTemplate.mass 2000
+rem ObjectTemplate.inertiaModifier .8/.65/.8
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.explosionRadius 8
+ObjectTemplate.explosionDamage 5
+ObjectTemplate.hasArmor 1
+ObjectTemplate.angleMod 1
+ObjectTemplate.speedMod 1
+ObjectTemplate.hitpoints 300
+ObjectTemplate.maxhitpoints 300
+ObjectTemplate.material 63
+ObjectTemplate.criticalDamage 20
+ObjectTemplate.hpLostWhileCriticalDamage 1.5
+ObjectTemplate.explosionForceMod 15
+ObjectTemplate.hpLostWhileUpSideDown 100
+ObjectTemplate.hpLostWhileDamageFromWater 10
+ObjectTemplate.addArmorEffect 100 em_StukaDamage 0/0.85/1.4
+ObjectTemplate.addArmorEffect 100 em_PlaneDamage 0/0.85/1.4
+ObjectTemplate.addArmorEffect 40 e_StukaFire 0/0.9/1.4
+ObjectTemplate.addArmorEffect 50 e_warning_heli 0/-0.35/4.406
+ObjectTemplate.addArmorEffect 0 e_ExplGas_air 0/0/0
+ObjectTemplate.addArmorEffect 0 e_ScrapHeliBlades 0/3/0
+ObjectTemplate.addArmorEffect -1 WaterWaterExplosion 0/0/0
+ObjectTemplate.damageFromWater 1
+ObjectTemplate.aiTemplate AH6
+rem -------------------------------------
+ObjectTemplate.addTemplate lodAH6
+ObjectTemplate.addTemplate H6DummyEngineShadow
+ObjectTemplate.setPosition 0/0.723/-0.008
+ObjectTemplate.setRotation 0/270/0
+rem -------------------------------------
+ObjectTemplate.setSoldierExitLocation -2.5/0/-3 0/0/0
+ObjectTemplate.GUIIndex 108
+ObjectTemplate.setVehicleIcon "Vehicle/she_littlebird.tga"
+ObjectTemplate.setVehicleIconPos 55/23
+ObjectTemplate.setNumberOfWeaponIcons 2
+ObjectTemplate.setPrimaryAmmoIcon "Ammo/Icon_bullet.dds"
+ObjectTemplate.setPrimaryAmmoBar ABAmmoBar
+ObjectTemplate.setSecondaryAmmoIcon "Ammo/Icon_m260.dds"
+ObjectTemplate.setSecondaryAmmoBar ABAmmoBarReloadBar
+ObjectTemplate.setCrossHairType CHTIcon
+ObjectTemplate.setVehicleCategory VCAir
+ObjectTemplate.setVehicleType  VTDiveBomber
+ObjectTemplate.setToolTipType  TTDiveBomber
+ObjectTemplate.setMinimapIcon "Minimap/minimap_icon_heli1_16x16.dds"
+
+rem *** lodAH6 ***
+ObjectTemplate.create LodObject lodAH6
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.hasDynamicShadow 1
+rem -------------------------------------
+ObjectTemplate.addTemplate AH6Complex
+ObjectTemplate.addTemplate AH6Simple
+ObjectTemplate.addTemplate AH6Wreck
+rem -------------------------------------
+ObjectTemplate.lodSelector H6LodSelector
+
+rem *** AH6Complex ***
+ObjectTemplate.create Bundle AH6Complex
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.hasDynamicShadow 1
+rem -------------------------------------
+ObjectTemplate.addTemplate H6Common
+ObjectTemplate.addTemplate AH6Parts
+
+
+rem *** AH6Parts ***
+ObjectTemplate.create Bundle AH6Parts
+ObjectTemplate.setGeometry AH6_Parts
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate lodH6Cockpit
+ObjectTemplate.addTemplate H6GlassSection
+ObjectTemplate.addTemplate AH6MinigunBarrel
+ObjectTemplate.setPosition -1.075/-0.932/0.292
+ObjectTemplate.addTemplate AH6MinigunBarrel
+ObjectTemplate.setPosition  1.075/-0.932/0.292
+ObjectTemplate.addTemplate H6RearElevators
+ObjectTemplate.setPosition 0.111/1.773/-5.843
+ObjectTemplate.addTemplate AH6MinigunFirearms
+ObjectTemplate.setRotation 0/2.5/0
+ObjectTemplate.addTemplate AH6RocketFirearms
+ObjectTemplate.setRotation 0/2.5/0
+
+rem *** AH6MinigunBarrel ***
+ObjectTemplate.create RotationalBundle AH6MinigunBarrel
+ObjectTemplate.setNetworkableInfo H6_body_info
+ObjectTemplate.setAttachToListener 1
+ObjectTemplate.loadSoundScript ../../../Stationary_weapons/minigun/Sounds/Minigun_Barrel.ssc
+ObjectTemplate.geometry AH6_MinigunBarrel
+ObjectTemplate.setMaxSpeed 0/0/5000
+ObjectTemplate.setAcceleration 0/0/5000
+ObjectTemplate.setInputToRoll c_PIFire
+
+
+rem ---------------------------------------------------------------------
+rem OH-6
+rem ---------------------------------------------------------------------
+rem *** OH-6 ***
+ObjectTemplate.create PlayerControlObject OH-6
+ObjectTemplate.setNetworkableInfo H6_body_info
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.drag 2.45
+ObjectTemplate.mass 2000
+rem ObjectTemplate.inertiaModifier .8/.65/.8
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.explosionRadius 8
+ObjectTemplate.explosionDamage 5
+ObjectTemplate.hasArmor 1
+ObjectTemplate.angleMod 1
+ObjectTemplate.speedMod 1
+ObjectTemplate.hitpoints 250
+ObjectTemplate.maxhitpoints 250
+ObjectTemplate.material 63
+ObjectTemplate.criticalDamage 20
+ObjectTemplate.hpLostWhileCriticalDamage 1.5
+ObjectTemplate.explosionForceMod 15
+ObjectTemplate.hpLostWhileUpSideDown 100
+ObjectTemplate.hpLostWhileDamageFromWater 10
+ObjectTemplate.addArmorEffect 100 em_StukaDamage 0/0.85/1.4
+ObjectTemplate.addArmorEffect 100 em_PlaneDamage 0/0.85/1.4
+ObjectTemplate.addArmorEffect 40 e_StukaFire 0/0.9/1.4
+ObjectTemplate.addArmorEffect 50 e_warning_heli 0/-0.35/4.406
+ObjectTemplate.addArmorEffect 0 e_ExplGas_air 0/0/0
+ObjectTemplate.addArmorEffect 0 e_ScrapHeliBlades 0/3/0
+ObjectTemplate.addArmorEffect -1 WaterWaterExplosion 0/0/0
+ObjectTemplate.damageFromWater 1
+ObjectTemplate.aiTemplate OH6
+rem -------------------------------------
+ObjectTemplate.addTemplate lodOH6
+ObjectTemplate.addTemplate H6DummyEngineShadow
+ObjectTemplate.setPosition 0/0.723/-0.008
+ObjectTemplate.setRotation 0/270/0
+rem -------------------------------------
+ObjectTemplate.setSoldierExitLocation -2.5/0/-3 0/0/0
+ObjectTemplate.GUIIndex 108
+ObjectTemplate.setVehicleIcon "Vehicle/she_littlebird.tga"
+ObjectTemplate.setVehicleIconPos 55/23
+ObjectTemplate.setNumberOfWeaponIcons 2
+ObjectTemplate.setPrimaryAmmoIcon "Ammo/Icon_bullet.dds"
+ObjectTemplate.setPrimaryAmmoBar ABAmmoBar
+ObjectTemplate.setSecondaryAmmoIcon "Weapon/Icon_binoculars.tga"
+ObjectTemplate.setSecondaryAmmoBar ABNone
+ObjectTemplate.setCrossHairType CHTIcon
+ObjectTemplate.setVehicleCategory VCAir
+ObjectTemplate.setVehicleType  VTDiveBomber
+ObjectTemplate.setToolTipType  TTDiveBomber
+ObjectTemplate.setMinimapIcon "Minimap/minimap_icon_ah6_16x16.tga"
+
+rem *** lodOH6 ***
+ObjectTemplate.create LodObject lodOH6
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.hasDynamicShadow 1
+rem -------------------------------------
+ObjectTemplate.addTemplate OH6Complex
+ObjectTemplate.addTemplate OH6Simple
+ObjectTemplate.addTemplate OH6Wreck
+rem -------------------------------------
+ObjectTemplate.lodSelector H6LodSelector
+
+rem *** OH6Complex ***
+ObjectTemplate.create Bundle OH6Complex
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.hasDynamicShadow 1
+rem -------------------------------------
+ObjectTemplate.addTemplate H6Common
+ObjectTemplate.addTemplate OH6Parts
+rem -------------------------------------
+
+rem *** OH6Parts ***
+ObjectTemplate.create Bundle OH6Parts
+ObjectTemplate.setGeometry OH6_Parts
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate lodH6Cockpit
+ObjectTemplate.addTemplate H6GlassSection
+ObjectTemplate.addTemplate AH6MinigunBarrel
+ObjectTemplate.setPosition -1.075/-0.932/0.292
+ObjectTemplate.addTemplate AH6MinigunBarrel
+ObjectTemplate.setPosition  1.075/-0.932/0.292
+ObjectTemplate.addTemplate H6RearElevators
+ObjectTemplate.setPosition 0.111/1.773/-5.843
+ObjectTemplate.addTemplate AH6MinigunFirearms
+ObjectTemplate.setRotation 0/2.5/0
+ObjectTemplate.AddTemplate AltCallArtillary
+rem -------------------------------------
+
+
+rem ---------------------------------------------------------------------
+rem MH-6
+rem ---------------------------------------------------------------------
+rem *** MH-6 ***
+ObjectTemplate.create PlayerControlObject MH-6
+ObjectTemplate.setNetworkableInfo H6_body_info
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.drag 2.45
+ObjectTemplate.mass 2000
+rem ObjectTemplate.inertiaModifier .8/.65/.8
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.explosionRadius 8
+ObjectTemplate.explosionDamage 5
+ObjectTemplate.hasArmor 1
+ObjectTemplate.angleMod 1
+ObjectTemplate.speedMod 1
+ObjectTemplate.hitpoints 300
+ObjectTemplate.maxhitpoints 300
+ObjectTemplate.material 63
+ObjectTemplate.criticalDamage 20
+ObjectTemplate.hpLostWhileCriticalDamage 1.5
+ObjectTemplate.explosionForceMod 15
+ObjectTemplate.hpLostWhileUpSideDown 100
+ObjectTemplate.hpLostWhileDamageFromWater 10
+ObjectTemplate.addArmorEffect 100 em_StukaDamage 0/0.85/1.4
+ObjectTemplate.addArmorEffect 100 em_PlaneDamage 0/0.85/1.4
+ObjectTemplate.addArmorEffect 40 e_StukaFire 0/0.9/1.4
+ObjectTemplate.addArmorEffect 50 e_warning_heli 0/-0.35/4.406
+ObjectTemplate.addArmorEffect 0 e_ExplGas_air 0/0/0
+ObjectTemplate.addArmorEffect 0 e_ScrapHeliBlades 0/3/0
+ObjectTemplate.addArmorEffect -1 WaterWaterExplosion 0/0/0
+ObjectTemplate.damageFromWater 1
+ObjectTemplate.aiTemplate MH6
+rem -------------------------------------
+ObjectTemplate.addTemplate lodMH6
+ObjectTemplate.addTemplate H6DummyEngineShadow
+ObjectTemplate.setPosition 0/0.723/-0.008
+ObjectTemplate.setRotation 0/270/0
+rem -------------------------------------
+ObjectTemplate.setSoldierExitLocation -2.5/0/-3 0/0/0
+ObjectTemplate.GUIIndex 108
+ObjectTemplate.setVehicleIcon "Vehicle/she_littlebird.tga"
+ObjectTemplate.setVehicleIconPos 55/23
+ObjectTemplate.setNumberOfWeaponIcons 1
+ObjectTemplate.setPrimaryAmmoIcon "ammo/icon_artilleryspot.dds"
+ObjectTemplate.setCrossHairType CHTIcon
+ObjectTemplate.setVehicleCategory VCAir
+ObjectTemplate.setVehicleType  VTDiveBomber
+ObjectTemplate.setToolTipType  TTDiveBomber
+ObjectTemplate.setMinimapIcon "Minimap/minimap_icon_mh6_16x16.tga"
+
+rem *** lodMH6 ***
+ObjectTemplate.create LodObject lodMH6
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.hasDynamicShadow 1
+rem -------------------------------------
+ObjectTemplate.addTemplate MH6Complex
+ObjectTemplate.addTemplate MH6Simple
+ObjectTemplate.addTemplate MH6Wreck
+rem -------------------------------------
+ObjectTemplate.lodSelector H6LodSelector
+
+rem *** MH6Complex ***
+ObjectTemplate.create Bundle MH6Complex
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.hasDynamicShadow 1
+rem -------------------------------------
+ObjectTemplate.addTemplate H6Common
+ObjectTemplate.addTemplate MH6Parts
+rem -------------------------------------
+
+rem *** MH6Parts ***
+ObjectTemplate.create Bundle MH6Parts
+ObjectTemplate.setGeometry MH6_Parts
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate lodH6Cockpit
+ObjectTemplate.addTemplate H6GlassSection
+ObjectTemplate.addTemplate H6RearElevators
+ObjectTemplate.setPosition 0.111/1.773/-5.843
+ObjectTemplate.addTemplate MH6Passenger_PCO3
+ObjectTemplate.addTemplate MH6Passenger_PCO4
+ObjectTemplate.addTemplate MH6Passenger_PCO5
+ObjectTemplate.addTemplate MH6Passenger_PCO6
+ObjectTemplate.AddTemplate AltCallArtillary
+rem -------------------------------------
+
+rem *** MH6SupplyDepot ***
+ObjectTemplate.create SupplyDepot MH6SupplyDepot
+ObjectTemplate.radius .5
+ObjectTemplate.team 0
+ObjectTemplate.setHealth -1 5.5 0
+ObjectTemplate.addAmmoType 0 -1 20 0
+ObjectTemplate.addAmmoType 1 -1 15 0
+ObjectTemplate.addAmmoType 2 -1 1.2 0
+ObjectTemplate.addAmmoType 3 -1 1.2 0
+ObjectTemplate.workOnVehicles 0
+ObjectTemplate.workOnSoldiers 1
+ObjectTemplate.loadSoundScript ../../../Common/Sounds/SupplyDepot.ssc
+
+rem ---------------------------------------------------------------------
+rem MD-500
+rem ---------------------------------------------------------------------
+rem *** MD-500 ***
+ObjectTemplate.create PlayerControlObject MD-500
+ObjectTemplate.setNetworkableInfo H6_body_info
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.drag 2.45
+ObjectTemplate.mass 2000
+rem ObjectTemplate.inertiaModifier .8/.65/.8
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.explosionRadius 8
+ObjectTemplate.explosionDamage 5
+ObjectTemplate.hasArmor 1
+ObjectTemplate.angleMod 1
+ObjectTemplate.speedMod 1
+ObjectTemplate.hitpoints 300
+ObjectTemplate.maxhitpoints 300
+ObjectTemplate.material 63
+ObjectTemplate.criticalDamage 20
+ObjectTemplate.hpLostWhileCriticalDamage 1.5
+ObjectTemplate.explosionForceMod 15
+ObjectTemplate.hpLostWhileUpSideDown 100
+ObjectTemplate.hpLostWhileDamageFromWater 10
+ObjectTemplate.addArmorEffect 100 em_StukaDamage 0/0.85/1.4
+ObjectTemplate.addArmorEffect 100 em_PlaneDamage 0/0.85/1.4
+ObjectTemplate.addArmorEffect 40 e_StukaFire 0/0.9/1.4
+ObjectTemplate.addArmorEffect 50 e_warning_heli 0/-0.35/4.406
+ObjectTemplate.addArmorEffect 0 e_ExplGas_air 0/0/0
+ObjectTemplate.addArmorEffect 0 e_ScrapHeliBlades 0/3/0
+ObjectTemplate.addArmorEffect -1 WaterWaterExplosion 0/0/0
+ObjectTemplate.damageFromWater 1
+ObjectTemplate.aiTemplate MD500
+rem -------------------------------------
+ObjectTemplate.addTemplate lodMD500
+ObjectTemplate.addTemplate H6DummyEngineShadow
+ObjectTemplate.setPosition 0/0.723/-0.008
+ObjectTemplate.setRotation 0/270/0
+rem -------------------------------------
+ObjectTemplate.setSoldierExitLocation -2.5/0/-3 0/0/0
+ObjectTemplate.GUIIndex 108
+ObjectTemplate.setVehicleIcon "Vehicle/she_littlebird.tga"
+ObjectTemplate.setVehicleIconPos 55/23
+ObjectTemplate.setNumberOfWeaponIcons 2
+ObjectTemplate.setPrimaryAmmoIcon "Ammo/Icon_at2.dds"
+ObjectTemplate.setPrimaryAmmoBar ABAmmoBarReloadBar
+rem ObjectTemplate.setPrimaryAmmoBar ABAmmoBar
+ObjectTemplate.setSecondaryAmmoIcon "ammo/icon_artilleryspot.dds"
+ObjectTemplate.setSecondaryAmmoBar ABNone
+ObjectTemplate.setCrossHairType CHTIcon
+ObjectTemplate.setVehicleCategory VCAir
+ObjectTemplate.setVehicleType  VTDiveBomber
+ObjectTemplate.setToolTipType  TTDiveBomber
+ObjectTemplate.setMinimapIcon "Minimap/minimap_icon_mh500_16x16.tga"
+
+rem *** lodMD500 ***
+ObjectTemplate.create LodObject lodMD500
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.hasDynamicShadow 1
+rem -------------------------------------
+ObjectTemplate.addTemplate MD500Complex
+ObjectTemplate.addTemplate MD500Simple
+ObjectTemplate.addTemplate MD500Wreck
+rem -------------------------------------
+ObjectTemplate.lodSelector H6LodSelector
+
+rem *** MD500Complex ***
+ObjectTemplate.create Bundle MD500Complex
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.hasDynamicShadow 1
+rem -------------------------------------
+ObjectTemplate.addTemplate H6Common
+ObjectTemplate.addTemplate MD500Parts
+
+
+rem *** MD500Parts ***
+ObjectTemplate.create Bundle MD500Parts
+ObjectTemplate.setGeometry MD500_Parts
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate lodMD500Cockpit
+ObjectTemplate.addTemplate MD500Doors
+ObjectTemplate.addTemplate MD500RearElevators
+ObjectTemplate.setPosition 0.111/1.773/-5.843
+ObjectTemplate.addTemplate MD500RocketFirearms
+ObjectTemplate.setRotation 0/2.5/0
+ObjectTemplate.AddTemplate AltCallArtillary
+rem -------------------------------------
+
+rem *** MD500Doors ***
+ObjectTemplate.create SimpleObject MD500Doors
+ObjectTemplate.geometry MD500_Doors
+ObjectTemplate.hasCollisionPhysics 1
+
+rem ---------------------------------------------------------------------
+rem MH-500
+rem ---------------------------------------------------------------------
+rem *** MH-500 ***
+ObjectTemplate.create PlayerControlObject MH-500
+ObjectTemplate.setNetworkableInfo H6_body_info
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.drag 2.45
+ObjectTemplate.mass 2000
+rem ObjectTemplate.inertiaModifier .8/.65/.8
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.explosionRadius 8
+ObjectTemplate.explosionDamage 5
+ObjectTemplate.hasArmor 1
+ObjectTemplate.angleMod 1
+ObjectTemplate.speedMod 1
+ObjectTemplate.hitpoints 300
+ObjectTemplate.maxhitpoints 300
+ObjectTemplate.material 63
+ObjectTemplate.criticalDamage 20
+ObjectTemplate.hpLostWhileCriticalDamage 1.5
+ObjectTemplate.explosionForceMod 15
+ObjectTemplate.hpLostWhileUpSideDown 100
+ObjectTemplate.hpLostWhileDamageFromWater 10
+ObjectTemplate.addArmorEffect 100 em_StukaDamage 0/0.85/1.4
+ObjectTemplate.addArmorEffect 100 em_PlaneDamage 0/0.85/1.4
+ObjectTemplate.addArmorEffect 40 e_StukaFire 0/0.9/1.4
+ObjectTemplate.addArmorEffect 50 e_warning_heli 0/-0.35/4.406
+ObjectTemplate.addArmorEffect 0 e_ExplGas_air 0/0/0
+ObjectTemplate.addArmorEffect 0 e_ScrapHeliBlades 0/3/0
+ObjectTemplate.addArmorEffect -1 WaterWaterExplosion 0/0/0
+ObjectTemplate.damageFromWater 1
+ObjectTemplate.aiTemplate MH500
+rem -------------------------------------
+ObjectTemplate.addTemplate lodMH500
+ObjectTemplate.addTemplate H6DummyEngineShadow
+ObjectTemplate.setPosition 0/0.723/-0.008
+ObjectTemplate.setRotation 0/270/0
+rem -------------------------------------
+ObjectTemplate.setSoldierExitLocation -2.5/0/-3 0/0/0
+ObjectTemplate.GUIIndex 108
+ObjectTemplate.setVehicleIcon "Vehicle/she_littlebird.tga"
+ObjectTemplate.setVehicleIconPos 55/23
+ObjectTemplate.setNumberOfWeaponIcons 2
+ObjectTemplate.setPrimaryAmmoIcon "Ammo/Icon_Bullet.dds"
+ObjectTemplate.setPrimaryAmmoBar ABAmmoBar
+ObjectTemplate.setSecondaryAmmoIcon "ammo/icon_artilleryspot.dds"
+ObjectTemplate.setSecondaryAmmoBar ABNone
+ObjectTemplate.setCrossHairType CHTIcon
+ObjectTemplate.setVehicleCategory VCAir
+ObjectTemplate.setVehicleType  VTDiveBomber
+ObjectTemplate.setToolTipType  TTDiveBomber
+ObjectTemplate.setMinimapIcon "Minimap/minimap_icon_mh500_16x16.tga"
+
+rem *** lodMH500 ***
+ObjectTemplate.create LodObject lodMH500
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.hasDynamicShadow 1
+rem -------------------------------------
+ObjectTemplate.addTemplate MH500Complex
+ObjectTemplate.addTemplate MH500Simple
+ObjectTemplate.addTemplate MH500Wreck
+rem -------------------------------------
+ObjectTemplate.lodSelector H6LodSelector
+
+rem *** MH500Complex ***
+ObjectTemplate.create Bundle MH500Complex
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.hasDynamicShadow 1
+rem -------------------------------------
+ObjectTemplate.addTemplate H6Common
+ObjectTemplate.addTemplate MH500Parts
+
+
+rem *** MH500Parts ***
+ObjectTemplate.create Bundle MH500Parts
+ObjectTemplate.setGeometry MH500_Parts
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate lodMD500Cockpit
+ObjectTemplate.addTemplate MD500Doors
+ObjectTemplate.addTemplate MD500RearElevators
+ObjectTemplate.setPosition 0.111/1.773/-5.843
+ObjectTemplate.addTemplate MH500GunPodFirearms
+ObjectTemplate.setRotation 0/2.5/0
+ObjectTemplate.AddTemplate AltCallArtillary
+rem -------------------------------------
+
+
+rem ---------------------------------------------------------------------
+rem COMMON BUNDLE
+rem ---------------------------------------------------------------------
+rem *** H6Common ***
+ObjectTemplate.create Bundle H6Common
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.hasDynamicShadow 1
+rem -------------------------------------
+ObjectTemplate.addTemplate H6PilotCamera
+ObjectTemplate.setPosition 0.369/0.35/1.0
+ObjectTemplate.setRotation 0/2.5/0
+ObjectTemplate.addTemplate H6PilotEntry
+ObjectTemplate.setPosition 0/0/0
+ObjectTemplate.addTemplate H6PilotSeat
+ObjectTemplate.setPosition 0.369/0.0/1.075
+ObjectTemplate.addTemplate H6ControlStickDummy
+ObjectTemplate.setPosition 0.369/-0.952/1.389
+rem -------------------------------------
+rem Disabled Funky flight physics. :P
+beginRem
+ObjectTemplate.addTemplate LB_DiveFlap
+ObjectTemplate.setPosition 0/0/-4.4
+ObjectTemplate.setRotation 0/-9/0
+rem -------------------------------------
+ObjectTemplate.addTemplate LB_Wing_Right
+ObjectTemplate.setPosition 3/0/0
+ObjectTemplate.addTemplate LB_Wing_Left
+ObjectTemplate.setPosition -3/0/0
+rem -------------------------------------
+ObjectTemplate.addTemplate LB_Wing_Front
+ObjectTemplate.setPosition 0/0/4
+ObjectTemplate.setRotation 0/0/-90
+ObjectTemplate.addTemplate LB_Wing_Rear
+ObjectTemplate.setPosition 0/0.2/-5
+ObjectTemplate.setRotation 0/0/-90
+endRem
+ObjectTemplate.addTemplate H6DummyEngineRack
+ObjectTemplate.setPosition 0/0.723/-0.008
+ObjectTemplate.addTemplate H6DummyRearEngineRack
+ObjectTemplate.setPosition 0/0.256/-5.510
+ObjectTemplate.addTemplate H6EngineRack1
+ObjectTemplate.setPosition 0/2/2.7
+ObjectTemplate.addTemplate H6EngineRack2
+ObjectTemplate.setPosition 0/2/-2.7
+ObjectTemplate.addTemplate H6EngineRack3
+ObjectTemplate.setPosition 0/2/0
+ObjectTemplate.addTemplate HelicopterDropEngine
+ObjectTemplate.setPosition 0/0/0
+ObjectTemplate.setRotation 0/90/0
+rem -------------------------------------
+ObjectTemplate.addTemplate H6Skid
+ObjectTemplate.setPosition -1.5/-1.95/2.5
+ObjectTemplate.addTemplate H6Skid
+ObjectTemplate.setPosition -1.15/-1.95/-1.5
+ObjectTemplate.addTemplate H6Skid
+ObjectTemplate.setPosition 1.5/-1.95/2.5
+ObjectTemplate.addTemplate H6Skid
+ObjectTemplate.setPosition 1.15/-1.95/-1.5
+rem -------------------------------------
+ObjectTemplate.addTemplate H6CoPilot
+
+
+rem *** H6GlassSection ***
+ObjectTemplate.create SimpleObject H6GlassSection
+ObjectTemplate.geometry H6_GlassSection
+ObjectTemplate.hasCollisionPhysics 1
+
+rem *** H6ControlStickDummy ***
+ObjectTemplate.create AnimatedBundle H6ControlStickDummy
+rem -------------------------------------
+ObjectTemplate.addTemplate H6ControlStick
+rem -------------------------------------
+ObjectTemplate.addSkeletonIK Bip01_R_Hand 0.075/0.639/-0.060 -80/60/50
+
+rem *** H6ControlStick ***
+ObjectTemplate.create RotationalBundle H6ControlStick
+rem ObjectTemplate.setNetworkableInfo H6_stick_info
+rem -------------------------------------
+ObjectTemplate.addTemplate lodH6ControlStick
+rem -------------------------------------
+ObjectTemplate.setMinRotation -5/8/-8
+ObjectTemplate.setMaxRotation 5/8/8
+ObjectTemplate.setMaxSpeed 25/25/25
+ObjectTemplate.setAcceleration 100/100/100
+ObjectTemplate.setInputToRoll c_PIRoll
+ObjectTemplate.setInputToPitch c_PIPitch
+ObjectTemplate.setInputToYaw c_PIYaw
+ObjectTemplate.setAutomaticReset 1
+
+rem *** lodH6ControlStick ***
+ObjectTemplate.create LodObject lodH6ControlStick
+rem -------------------------------------
+ObjectTemplate.addTemplate H6ControlStick_High
+ObjectTemplate.addTemplate H6ControlStick_Low
+rem -------------------------------------
+ObjectTemplate.lodSelector H6ControlStickSelector
+
+rem *** H6ControlStick_High ***
+ObjectTemplate.create SimpleObject H6ControlStick_High
+ObjectTemplate.geometry H6_ControlStick
+
+rem *** H6ControlStick_Low ***
+ObjectTemplate.create SimpleObject H6ControlStick_Low
+ObjectTemplate.geometry H6_ControlStick
+
+rem *** H6ControlStickSelector ***
+LodSelectorTemplate.create DistanceSelector H6ControlStickSelector
+LodSelectorTemplate.addLodDistance 10
+
+rem ---------------------------------------------------------------------
+rem REAR ELEVATORS
+rem ---------------------------------------------------------------------
+
+rem *** H6RearElevators ***
+ObjectTemplate.create RotationalBundle H6RearElevators
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.geometry H6_RearElevators
+rem -------------------------------------
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/-20/0
+ObjectTemplate.setMaxRotation 0/20/0
+ObjectTemplate.setMaxSpeed 0/40/0
+ObjectTemplate.setAcceleration 0/80/0
+ObjectTemplate.setInputToPitch c_PIPitch
+ObjectTemplate.setAutomaticReset 1
+
+rem *** MD500RearElevators ***
+ObjectTemplate.create RotationalBundle MD500RearElevators
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.geometry MD500_RearElevators
+rem -------------------------------------
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/-20/0
+ObjectTemplate.setMaxRotation 0/20/0
+ObjectTemplate.setMaxSpeed 0/40/0
+ObjectTemplate.setAcceleration 0/80/0
+ObjectTemplate.setInputToPitch c_PIPitch
+ObjectTemplate.setAutomaticReset 1
+
+rem ---------------------------------------------------------------------
+rem ENGINE RACKS
+rem ---------------------------------------------------------------------
+ObjectTemplate.create RotationalBundle H6DummyEngineShadow
+ObjectTemplate.geometry H6_MainRotor_Shadow
+ObjectTemplate.hasDynamicShadow 1
+rem -------------------------------------
+ObjectTemplate.setMaxSpeed 0/0/1000
+ObjectTemplate.setAcceleration 0/0/1000
+objectTemplate.setContinousRotationSpeed 500
+ObjectTemplate.setInputToRoll c_PIThrottle
+ObjectTemplate.createInvisible 1
+
+
+
+
+rem *** H6DummyEngineRack ***
+ObjectTemplate.create RotationalBundle H6DummyEngineRack
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate H6DummyEngine
+ObjectTemplate.setPosition 0/0/0
+ObjectTemplate.setRotation 0/270/0
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/-2/-2
+ObjectTemplate.setMaxRotation 0/2/2
+ObjectTemplate.setMaxSpeed 0/150/-150
+ObjectTemplate.setAcceleration 0/150/-150
+ObjectTemplate.setInputToRoll c_PIRoll
+ObjectTemplate.setInputToPitch c_PIPitch
+ObjectTemplate.setAutomaticReset 1
+
+rem *** H6DummyRearEngineRack ***
+ObjectTemplate.create Bundle H6DummyRearEngineRack
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate H6DummyRearEngine
+ObjectTemplate.setPosition 0/0/0
+ObjectTemplate.setRotation 0/270/0
+
+
+rem *** H6EngineRack1 ***
+ObjectTemplate.create RotationalBundle H6EngineRack1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate H6HoverEngine1
+ObjectTemplate.setPosition 0/0/0
+ObjectTemplate.setRotation 0/270/0
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/-20/-20
+ObjectTemplate.setMaxRotation 0/20/20
+ObjectTemplate.setMaxSpeed 0/150/-150
+ObjectTemplate.setAcceleration 0/150/-150
+ObjectTemplate.setInputToRoll c_PIYaw
+ObjectTemplate.setInputToPitch c_PIPitch
+ObjectTemplate.setAutomaticReset 1
+
+rem *** H6EngineRack2 ***
+ObjectTemplate.create RotationalBundle H6EngineRack2
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate H6HoverEngine2
+ObjectTemplate.setPosition 0/0/0
+ObjectTemplate.setRotation 0/270/0
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/-20/-20
+ObjectTemplate.setMaxRotation 0/20/20
+ObjectTemplate.setMaxSpeed 0/150/150
+ObjectTemplate.setAcceleration 0/150/150
+ObjectTemplate.setInputToRoll c_PIYaw
+ObjectTemplate.setInputToPitch c_PIPitch
+ObjectTemplate.setAutomaticReset 1
+
+rem *** H6EngineRack3 ***
+ObjectTemplate.create RotationalBundle H6EngineRack3
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate H6HoverEngine3
+ObjectTemplate.setPosition 0/0/0
+ObjectTemplate.setRotation 0/270/0
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/-30/-20
+ObjectTemplate.setMaxRotation 0/30/20
+ObjectTemplate.setMaxSpeed 0/500/-250
+ObjectTemplate.setAcceleration 0/500/-250
+ObjectTemplate.setInputToRoll c_PIRoll
+ObjectTemplate.setInputToPitch c_PIPitch
+ObjectTemplate.setAutomaticReset 1
+
+rem ---------------------------------------------------------------------
+rem COCKPITS
+rem ---------------------------------------------------------------------
+rem *** lodH6Cockpit ***
+ObjectTemplate.create LodObject lodH6Cockpit
+rem -------------------------------------
+ObjectTemplate.addTemplate H6CockpitExternal
+ObjectTemplate.addTemplate H6CockpitInternal
+rem -------------------------------------
+ObjectTemplate.lodSelector H6CockpitSelector
+
+rem *** lodMD500Cockpit ***
+ObjectTemplate.create LodObject lodMD500Cockpit
+rem -------------------------------------
+ObjectTemplate.addTemplate MD500CockpitExternal
+ObjectTemplate.addTemplate MD500CockpitInternal
+rem -------------------------------------
+ObjectTemplate.lodSelector H6CockpitSelector
+
+rem *** H6CockpitExternal ***
+ObjectTemplate.create Bundle H6CockpitExternal
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.geometry H6_Fus_M1
+
+rem *** H6CockpitInternal ***
+ObjectTemplate.create SimpleObject H6CockpitInternal
+ObjectTemplate.geometry H6_Cockpit
+
+rem *** MD500CockpitExternal ***
+ObjectTemplate.create Bundle MD500CockpitExternal
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.geometry MD500_Fus_M1
+
+rem *** MD500CockpitInternal ***
+ObjectTemplate.create SimpleObject MD500CockpitInternal
+ObjectTemplate.geometry MD500_Cockpit
+
+rem *** H6CockpitSelector ***
+LodSelectorTemplate.create DistCompareSelector H6CockpitSelector
+LodSelectorTemplate.addLodDistance 10
+LodSelectorTemplate.addLodComparison 0.5
+
+rem ---------------------------------------------------------------------
+rem PROPELLORS
+rem ---------------------------------------------------------------------
+rem *** lodH6MainRotor ***
+ObjectTemplate.create LodObject lodH6MainRotor
+rem -------------------------------------
+ObjectTemplate.addTemplate H6MainRotorStatic
+ObjectTemplate.addTemplate H6MainRotorBlurred
+rem -------------------------------------
+ObjectTemplate.lodSelector H6PropSelector
+
+rem *** H6MainRotorStatic ***
+ObjectTemplate.create Bundle H6MainRotorStatic
+ObjectTemplate.geometry H6_MainRotor
+
+rem *** H6MainRotorBlurred ***
+ObjectTemplate.create Bundle H6MainRotorBlurred
+ObjectTemplate.geometry H6_MainRotor_Blur
+ObjectTemplate.hasCollisionPhysics 1
+
+rem *** lodH6RearRotor ***
+ObjectTemplate.create LodObject lodH6RearRotor
+rem -------------------------------------
+ObjectTemplate.addTemplate H6RearRotorStatic
+ObjectTemplate.addTemplate H6RearRotorBlurred
+rem -------------------------------------
+ObjectTemplate.lodSelector H6PropSelector
+
+rem *** H6RearRotorStatic ***
+ObjectTemplate.create SimpleObject H6RearRotorStatic
+ObjectTemplate.geometry H6_RearRotor
+
+rem *** H6RearRotorBlurred ***
+ObjectTemplate.create SimpleObject H6RearRotorBlurred
+ObjectTemplate.geometry H6_RearRotor_Blur
+
+rem *** H6PropSelector ***
+LodSelectorTemplate.create CompareSelector H6PropSelector
+LodSelectorTemplate.addLodComparison 0.08
+
+rem ---------------------------------------------------------------------
+rem AUXILLARY PCOS
+rem ---------------------------------------------------------------------
+rem *** H6CoPilot ***
+ObjectTemplate.create PlayerControlObject H6CoPilot
+ObjectTemplate.setNetworkableInfo H6_body_info
+ObjectTemplate.aiTemplate H6CoPilot
+rem ---------------------------------
+ObjectTemplate.addTemplate H6CoPilotEntry
+ObjectTemplate.setPosition 0/0/1.5
+ObjectTemplate.addTemplate H6PilotSeat
+ObjectTemplate.setPosition -0.369/-0.05/1.075
+ObjectTemplate.addTemplate H6CoPilotCamera
+ObjectTemplate.setPosition -0.369/0.35/1.0
+ObjectTemplate.addTemplate lodH6ControlStick
+ObjectTemplate.setPosition -0.369/-0.952/1.389
+rem ---------------------------------
+ObjectTemplate.setSoldierExitLocation -3/0.05/1 0/0/0
+ObjectTemplate.GUIIndex 108
+ObjectTemplate.setVehicleIcon "Vehicle/she_littlebird.tga"
+ObjectTemplate.setVehicleIconPos 55/13
+ObjectTemplate.setNumberOfWeaponIcons 0
+ObjectTemplate.setCrossHairType CHTIcon
+ObjectTemplate.setVehicleCategory VCAir
+ObjectTemplate.setVehicleType  VTDiveBomber
+ObjectTemplate.setToolTipType  TTDiveBomber
+
+rem *** MH6Passenger_PCO3 ***
+ObjectTemplate.create PlayerControlObject MH6Passenger_PCO3
+ObjectTemplate.setNetworkableInfo H6_passenger_info
+ObjectTemplate.aiTemplate MH6_Passenger3
+ObjectTemplate.NameTagOffset -1.120/0/0.619
+rem -------------------------------------
+ObjectTemplate.addTemplate MH6PassengerEntry
+ObjectTemplate.addTemplate MH6PassengerCommon
+ObjectTemplate.setPosition -1.120/-0.1/0.619
+ObjectTemplate.setRotation -90/0/0
+rem -------------------------------------
+ObjectTemplate.setSoldierExitLocation -2.5/0/0.619 0/0/0
+ObjectTemplate.GUIIndex 108
+ObjectTemplate.setVehicleIcon "Vehicle/she_littlebird.tga"
+ObjectTemplate.setVehicleIconPos 47/13
+ObjectTemplate.setPrimaryAmmoBar ABNone
+ObjectTemplate.setCrossHairType CHTNone
+ObjectTemplate.setVehicleCategory VCAir
+ObjectTemplate.setVehicleType  VTDiveBomber
+ObjectTemplate.setToolTipType  TTDiveBomber
+
+rem *** MH6Passenger_PCO4 ***
+ObjectTemplate.create PlayerControlObject MH6Passenger_PCO4
+ObjectTemplate.setNetworkableInfo H6_passenger_info
+ObjectTemplate.aiTemplate MH6_Passenger4
+ObjectTemplate.NameTagOffset -1.120/0/-0.182
+rem -------------------------------------
+ObjectTemplate.addTemplate MH6PassengerEntry
+ObjectTemplate.addTemplate MH6PassengerCommon
+ObjectTemplate.setPosition -1.120/-0.1/-0.182
+ObjectTemplate.setRotation -90/0/0
+rem -------------------------------------
+ObjectTemplate.setSoldierExitLocation -2.5/0/-0.182 0/0/0
+ObjectTemplate.GUIIndex 108
+ObjectTemplate.setVehicleIcon "Vehicle/she_littlebird.tga"
+ObjectTemplate.setVehicleIconPos 41/13
+ObjectTemplate.setPrimaryAmmoBar ABNone
+ObjectTemplate.setCrossHairType CHTNone
+ObjectTemplate.setVehicleCategory VCAir
+ObjectTemplate.setVehicleType  VTDiveBomber
+ObjectTemplate.setToolTipType  TTDiveBomber
+
+rem *** MH6Passenger_PCO5 ***
+ObjectTemplate.create PlayerControlObject MH6Passenger_PCO5
+ObjectTemplate.setNetworkableInfo H6_passenger_info
+ObjectTemplate.aiTemplate MH6_Passenger5
+ObjectTemplate.NameTagOffset 1.120/0/0.619
+rem -------------------------------------
+ObjectTemplate.addTemplate MH6PassengerEntry
+ObjectTemplate.addTemplate MH6PassengerCommon
+ObjectTemplate.setPosition 1.120/-0.1/0.619
+ObjectTemplate.setRotation 90/0/0
+rem -------------------------------------
+ObjectTemplate.setSoldierExitLocation 2.5/0/0.619 0/0/0
+ObjectTemplate.GUIIndex 108
+ObjectTemplate.setVehicleIcon "Vehicle/she_littlebird.tga"
+ObjectTemplate.setVehicleIconPos 41/27
+ObjectTemplate.setPrimaryAmmoBar ABNone
+ObjectTemplate.setCrossHairType CHTNone
+ObjectTemplate.setVehicleCategory VCAir
+ObjectTemplate.setVehicleType  VTDiveBomber
+ObjectTemplate.setToolTipType  TTDiveBomber
+
+rem *** MH6Passenger_PCO6 ***
+ObjectTemplate.create PlayerControlObject MH6Passenger_PCO6
+ObjectTemplate.setNetworkableInfo H6_passenger_info
+ObjectTemplate.aiTemplate MH6_Passenger6
+ObjectTemplate.NameTagOffset 1.120/0/-0.182
+rem -------------------------------------
+ObjectTemplate.addTemplate MH6PassengerEntry
+ObjectTemplate.addTemplate MH6PassengerCommon
+ObjectTemplate.setPosition 1.120/-0.1/-0.182
+ObjectTemplate.setRotation 90/0/0
+rem -------------------------------------
+ObjectTemplate.setSoldierExitLocation 2.5/0/-0.182 0/0/0
+ObjectTemplate.GUIIndex 108
+ObjectTemplate.setVehicleIcon "Vehicle/she_littlebird.tga"
+ObjectTemplate.setVehicleIconPos 47/27
+ObjectTemplate.setPrimaryAmmoBar ABNone
+ObjectTemplate.setCrossHairType CHTNone
+ObjectTemplate.setVehicleCategory VCAir
+ObjectTemplate.setVehicleType  VTDiveBomber
+ObjectTemplate.setToolTipType  TTDiveBomber
+
+rem *** MH6PassengerCommon ***
+ObjectTemplate.create Bundle MH6PassengerCommon
+rem -------------------------------------
+ObjectTemplate.addTemplate MH6SupplyDepot
+ObjectTemplate.addTemplate MH6PassengerSeat
+ObjectTemplate.addTemplate MH6PassengerCamera
+rem ObjectTemplate.setPosition 0/0.5/0
+rem -------------------------------------
+
+rem ---------------------------------------------------------------------
+rem SEATS
+rem ---------------------------------------------------------------------
+rem *** H6PilotSeat ***
+ObjectTemplate.create SeatObject H6PilotSeat
+ObjectTemplate.seatFlags c_SeatShowFullBodySoldier
+ObjectTemplate.seatAnimationUpperBody Ub_PassengerInWilly
+ObjectTemplate.seatAnimationLowerBody Lb_PassengerInM3A1
+
+rem *** MH6PassengerSeat ***
+ObjectTemplate.create SeatObject MH6PassengerSeat
+ObjectTemplate.seatFlags c_SeatShowFullBodySoldier
+ObjectTemplate.seatFlags c_SeatIsOutside
+ObjectTemplate.seatAnimationUpperBody Ub_PassengerInM3A1
+ObjectTemplate.seatAnimationLowerBody Lb_PassengerInM3A1
+
+rem ---------------------------------------------------------------------
+rem ENTRIES
+rem ---------------------------------------------------------------------
+rem *** H6PilotEntry ***
+ObjectTemplate.create EntryPoint H6PilotEntry
+ObjectTemplate.setEntryRadius 5
+
+rem *** H6CoPilotEntry ***
+ObjectTemplate.create EntryPoint H6CoPilotEntry
+ObjectTemplate.setEntryRadius 3
+
+rem *** MH6PassengerEntry ***
+ObjectTemplate.create EntryPoint MH6PassengerEntry
+ObjectTemplate.setEntryRadius 2
+
+rem ---------------------------------------------------------------------
+rem CAMERAS
+rem ---------------------------------------------------------------------
+rem *** H6PilotCamera ***
+ObjectTemplate.create Camera H6PilotCamera
+ObjectTemplate.setMinRotation -70/-60/0
+ObjectTemplate.setMaxRotation 70/45/0
+ObjectTemplate.setMaxSpeed 90/90/0
+ObjectTemplate.setAcceleration 5000/-5000/0
+ObjectTemplate.setInputToYaw c_PIMouseLookX
+ObjectTemplate.setInputToPitch c_PIMouseLookY
+ObjectTemplate.toggleMouseLook 1
+ObjectTemplate.OutsideHudOffset -0.369/0/2.0
+
+rem *** H6CoPilotCamera ***
+ObjectTemplate.create Camera H6CoPilotCamera
+ObjectTemplate.setMinRotation -70/-60/0
+ObjectTemplate.setMaxRotation 70/45/0
+ObjectTemplate.setMaxSpeed 90/90/0
+ObjectTemplate.setAcceleration 5000/-5000/0
+ObjectTemplate.setInputToYaw c_PIMouseLookX
+ObjectTemplate.setInputToPitch c_PIMouseLookY
+ObjectTemplate.toggleMouseLook 1
+ObjectTemplate.OutsideHudOffset 0.369/0/2.0
+
+rem *** MH6PassengerCamera ***
+ObjectTemplate.create Camera MH6PassengerCamera
+ObjectTemplate.setMinRotation -70/-60/0
+ObjectTemplate.setMaxRotation 70/45/0
+ObjectTemplate.setMaxSpeed 90/90/0
+ObjectTemplate.setAcceleration 5000/-5000/0
+ObjectTemplate.setInputToYaw c_PIMouseLookX
+ObjectTemplate.setInputToPitch c_PIMouseLookY
+ObjectTemplate.toggleMouseLook 1
+ObjectTemplate.OutsideHudOffset 0/0/0
+
+rem ---------------------------------------------------------------------
+rem SIMPLE/WRECK BUNDLES
+rem ---------------------------------------------------------------------
+rem *** AH6Simple ***
+ObjectTemplate.create SimpleObject AH6Simple
+ObjectTemplate.geometry AH6_Fus_L1
+
+rem *** OH6Simple ***
+ObjectTemplate.create SimpleObject OH6Simple
+ObjectTemplate.geometry OH6_Fus_L1
+
+rem *** MH6Simple ***
+ObjectTemplate.create SimpleObject MH6Simple
+ObjectTemplate.geometry MH6_Fus_L1
+
+rem *** MD500Simple ***
+ObjectTemplate.create SimpleObject MD500Simple
+ObjectTemplate.geometry MD500_Fus_L1
+
+rem *** MH500Simple ***
+ObjectTemplate.create SimpleObject MH500Simple
+ObjectTemplate.geometry MH500_Fus_L1
+
+rem *** AH6Wreck ***
+ObjectTemplate.create SimpleObject AH6Wreck
+ObjectTemplate.geometry AH6_Wreck
+
+rem *** OH6Wreck ***
+ObjectTemplate.create SimpleObject OH6Wreck
+ObjectTemplate.geometry OH6_Wreck
+
+rem *** MH6Wreck ***
+ObjectTemplate.create SimpleObject MH6Wreck
+ObjectTemplate.geometry MH6_Wreck
+
+rem *** MD500Wreck ***
+ObjectTemplate.create SimpleObject MD500Wreck
+ObjectTemplate.geometry MD500_Wreck
+
+rem *** MH500Wreck ***
+ObjectTemplate.create SimpleObject MH500Wreck
+ObjectTemplate.geometry MH500_Wreck
+
+rem *** H6LodSelector ***
+LodSelectorTemplate.create DistCompareSelector2 H6LodSelector
+LodSelectorTemplate.hasDestroyedLod 1
+LodSelectorTemplate.addLodDistance 200

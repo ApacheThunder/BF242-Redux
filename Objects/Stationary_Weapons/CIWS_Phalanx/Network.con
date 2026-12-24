@@ -1,0 +1,8 @@
+NetworkableInfo.createNewInfo CIWS_Phalanx_BodyInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo CIWS_Phalanx_TurretInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo CIWS_Phalanx_GunInfo
+NetworkableInfo.setPredictionMode PMLinear

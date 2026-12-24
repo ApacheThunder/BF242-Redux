@@ -1,0 +1,47 @@
+GeometryTemplate.create StandardMesh SMAW
+GeometryTemplate.file Handweapon\SMAW\SMAW_Main
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 3
+GeometryTemplate.setLodDistance 2 10
+GeometryTemplate.setLodDistance 3 20
+GeometryTemplate.setLodDistance 4 30
+GeometryTemplate.setLodDistance 5 100
+
+GeometryTemplate.create StandardMesh SMAW_Mag
+GeometryTemplate.file Handweapon\SMAW\SMAW_MAG
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 3
+GeometryTemplate.setLodDistance 2 10
+GeometryTemplate.setLodDistance 3 20
+GeometryTemplate.setLodDistance 4 30
+GeometryTemplate.setLodDistance 5 100
+
+GeometryTemplate.create StandardMesh Shad_SMAW
+GeometryTemplate.file Handweapon\SMAW\SMAW_Low
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 300
+
+GeometryTemplate.create StandardMesh SMAWTrigger
+GeometryTemplate.file BazookaTrigger
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 3
+GeometryTemplate.setLodDistance 2 30
+
+GeometryTemplate.create StandardMesh SMAWRocket
+GeometryTemplate.file Handweapon\SMAW\SMAW_Mag
+GeometryTemplate.setLodDistance 0 1000
+
+
+GeometryTemplate.create StandardMesh projectile_SMAW
+GeometryTemplate.file Handweapon\SMAW\projectile_SMAW_m1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+GeometryTemplate.setLodDistance 4 200
+GeometryTemplate.setLodDistance 5 500
+
+

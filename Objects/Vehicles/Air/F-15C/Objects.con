@@ -1,0 +1,475 @@
+rem ******************************************
+rem - BF242
+rem - F-15 from Desert Combat
+rem ******************************************
+
+rem *** F15C ***
+ObjectTemplate.create PlayerControlObject F-15C
+ObjectTemplate.setNetworkableInfo F15C_body_info
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.drag 0.099
+ObjectTemplate.mass 4000
+ObjectTemplate.inertiaModifier 1.125/1.086/1.12
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.explosionRadius 8
+ObjectTemplate.explosionDamage 5
+ObjectTemplate.hasArmor 1
+ObjectTemplate.angleMod 1
+ObjectTemplate.speedMod 1
+ObjectTemplate.hitpoints 300
+ObjectTemplate.maxhitpoints 300
+ObjectTemplate.material 60
+ObjectTemplate.criticalDamage 15
+ObjectTemplate.hpLostWhileCriticalDamage 1.5
+ObjectTemplate.explosionForceMod 15
+ObjectTemplate.hpLostWhileUpSideDown 10
+ObjectTemplate.hpLostWhileDamageFromWater 10
+ObjectTemplate.addArmorEffect 65 em_yak9Damage 0/-0.198/0
+ObjectTemplate.addArmorEffect 65 em_PlaneDamage 0/-0.423/0
+ObjectTemplate.addArmorEffect 40 em_yak9Damage 0/-0.198/0
+ObjectTemplate.addArmorEffect 40 em_PlaneDamage 0/-0.423/0
+ObjectTemplate.addArmorEffect 40 e_warning_jet 0/1.2/3
+ObjectTemplate.addArmorEffect 20 e_yak9Fire 0/0.6/0
+ObjectTemplate.addArmorEffect 20 e_warning_jet 0/1.2/3
+ObjectTemplate.addArmorEffect 0 e_ExplGas_air 0/0/0
+ObjectTemplate.addArmorEffect 0 e_scrapmetal_Plane 0/0/0
+ObjectTemplate.addArmorEffect 0 e_ExFumeFact 0/0/0
+ObjectTemplate.addArmorEffect -1 WaterWaterExplosion 0/0/0
+
+ObjectTemplate.damageFromWater 1
+ObjectTemplate.aiTemplate F15C
+rem -------------------------------------
+ObjectTemplate.addTemplate lodF15C
+rem -------------------------------------
+rem --  Radar System Active -- 
+ObjectTemplate.setPcoId 0
+ObjectTemplate.addPcoPosId 1
+ObjectTemplate.sonarPos 1
+ObjectTemplate.setSoldierExitLocation -3/0.1/5.431 0/0/0
+ObjectTemplate.GUIIndex 101
+ObjectTemplate.setVehicleIcon "Vehicle/f15.tga"
+ObjectTemplate.setVehicleIconPos 58/13
+ObjectTemplate.setNumberOfWeaponIcons 2
+ObjectTemplate.setPrimaryAmmoIcon "Ammo/Icon_bullet.tga"
+ObjectTemplate.setPrimaryAmmoBar ABAmmoBar
+ObjectTemplate.setSecondaryAmmoIcon "Ammo/Icon_aim9.dds"
+ObjectTemplate.setSecondaryAmmoBar ABAmmoBarReloadBar
+ObjectTemplate.setCrossHairType CHTIcon
+ObjectTemplate.setVehicleCategory VCAir
+ObjectTemplate.setVehicleType  VTFighter
+ObjectTemplate.setToolTipType  TTFighter
+ObjectTemplate.setMinimapIcon "Minimap/minimap_icon_plane3_16x16.tga"
+
+
+rem *** lodF15C ***
+ObjectTemplate.create LodObject lodF15C
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate F15CComplex
+ObjectTemplate.addTemplate F15CSimple
+ObjectTemplate.addTemplate F15CWreck
+rem -------------------------------------
+ObjectTemplate.lodSelector F15CLodSelector
+
+
+rem *** F15CComplex ***
+ObjectTemplate.create Bundle F15CComplex
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate DestroyerSonar
+ObjectTemplate.addTemplate lodF15CCockpit
+ObjectTemplate.addTemplate F15CCamera
+ObjectTemplate.setPosition .011/1.2/2
+ObjectTemplate.addTemplate F15CEntry
+ObjectTemplate.setPosition 0/0/5.431
+ObjectTemplate.addTemplate F15CSeat
+ObjectTemplate.setPosition 0/0.720/5.420
+
+rem *** Engines ***
+ObjectTemplate.addTemplate F15CEngine_L
+ObjectTemplate.setPosition -1/1/-3
+ObjectTemplate.addTemplate F15CEngine_R
+ObjectTemplate.setPosition 1/1/-3
+
+rem *** Visible Wings ***
+ObjectTemplate.addTemplate F15CAileronRack_L
+ObjectTemplate.setPosition -4.302/0.169/-3.817
+ObjectTemplate.setRotation -21.4/0/0
+ObjectTemplate.addTemplate F15CAileronRack_R
+ObjectTemplate.setPosition  4.302/0.169/-3.817
+ObjectTemplate.setRotation  21.4/0/0
+ObjectTemplate.addTemplate F15CFlap_L
+ObjectTemplate.setPosition -2.322/0.280/-3.817
+ObjectTemplate.addTemplate F15CFlap_R
+ObjectTemplate.setPosition  2.322/0.280/-3.817
+ObjectTemplate.addTemplate F15CTail_L
+ObjectTemplate.setPosition -1.973/-0.221/-7.087
+ObjectTemplate.addTemplate F15CTail_R
+ObjectTemplate.setPosition  1.973/-0.221/-7.087
+ObjectTemplate.addTemplate F15CRudder_L
+ObjectTemplate.setPosition -1.763/1.883/-7.008
+ObjectTemplate.setRotation 0/0/-90
+ObjectTemplate.addTemplate F15CRudder_R
+ObjectTemplate.setPosition  1.763/1.883/-7.008
+ObjectTemplate.setRotation 0/0/-90
+
+rem *** Physics Wings ***
+ObjectTemplate.addTemplate F15CWing_L
+ObjectTemplate.setPosition -2.736/-0.216/-0.699
+ObjectTemplate.setRotation 13/0/-9.498
+ObjectTemplate.addTemplate F15CRollWing_L
+ObjectTemplate.setPosition -5.357/0/0.048
+ObjectTemplate.setRotation 18.4/0/-8.999
+ObjectTemplate.addTemplate F15CWing_R
+ObjectTemplate.setPosition 2.741/-0.216/-0.699
+ObjectTemplate.setRotation -12.998/0/9
+ObjectTemplate.addTemplate F15CRollWing_R
+ObjectTemplate.setPosition 5.362/0/0.048
+ObjectTemplate.setRotation -18.399/0/9.5
+ObjectTemplate.addTemplate F15CPitchWing_L
+ObjectTemplate.setPosition -1.263/0.8/-5.877
+ObjectTemplate.setRotation 0/-1.7/0
+ObjectTemplate.addTemplate F15CPitchWing_R
+ObjectTemplate.setPosition 1.266/0.8/-5.877
+ObjectTemplate.setRotation 0/-1.7/0
+ObjectTemplate.addTemplate F15CYawWing
+ObjectTemplate.setPosition 0/1.088/-6.067
+ObjectTemplate.setRotation 0/0/-89.998
+ObjectTemplate.addTemplate F15CBodyWingVertical
+ObjectTemplate.setRotation 0/0/-89.999
+
+rem *** Weapons ***
+ObjectTemplate.addTemplate F15CGuns
+ObjectTemplate.addTemplate F15CAim9Rack
+rem -------------------------------------
+
+rem *** F15CAileronRack_L ***
+ObjectTemplate.create RotationalBundle F15CAileronRack_L
+rem -------------------------------------
+ObjectTemplate.addTemplate F15CAileron_L
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/-20/0
+ObjectTemplate.setMaxRotation 0/0/0
+ObjectTemplate.setMaxSpeed 0/40/0
+ObjectTemplate.setAcceleration 0/10000/0
+ObjectTemplate.setInputToPitch c_PIThrottle
+
+rem *** F15CAileronRack_R ***
+ObjectTemplate.create RotationalBundle F15CAileronRack_R
+rem -------------------------------------
+ObjectTemplate.addTemplate F15CAileron_R
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/-20/0
+ObjectTemplate.setMaxRotation 0/0/0
+ObjectTemplate.setMaxSpeed 0/40/0
+ObjectTemplate.setAcceleration 0/10000/0
+ObjectTemplate.setInputToPitch c_PIThrottle
+
+rem *** F15CAileron_L ***
+ObjectTemplate.create RotationalBundle F15CAileron_L
+ObjectTemplate.geometry F15C_Aileron_L
+ObjectTemplate.setMinRotation 0/-10/0
+ObjectTemplate.setMaxRotation 0/10/0
+ObjectTemplate.setMaxSpeed 0/20/0
+ObjectTemplate.setAcceleration 0/-40/0
+ObjectTemplate.setInputToPitch c_PIRoll
+ObjectTemplate.setAutomaticReset 1
+
+rem *** F15CAileron_R ***
+ObjectTemplate.create RotationalBundle F15CAileron_R
+ObjectTemplate.geometry F15C_Aileron_R
+ObjectTemplate.setMinRotation 0/-10/0
+ObjectTemplate.setMaxRotation 0/10/0
+ObjectTemplate.setMaxSpeed 0/20/0
+ObjectTemplate.setAcceleration 0/40/0
+ObjectTemplate.setInputToPitch c_PIRoll
+ObjectTemplate.setAutomaticReset 1
+
+rem *** F15CFlap_L ***
+ObjectTemplate.create RotationalBundle F15CFlap_L
+ObjectTemplate.geometry F15C_Flap_L
+ObjectTemplate.setMinRotation 0/-20/0
+ObjectTemplate.setMaxRotation 0/0/0
+ObjectTemplate.setMaxSpeed 0/40/0
+ObjectTemplate.setAcceleration 0/10000/0
+ObjectTemplate.setInputToPitch c_PIThrottle
+
+rem *** F15CFlap_R ***
+ObjectTemplate.create RotationalBundle F15CFlap_R
+ObjectTemplate.geometry F15C_Flap_R
+ObjectTemplate.setMinRotation 0/-20/0
+ObjectTemplate.setMaxRotation 0/0/0
+ObjectTemplate.setMaxSpeed 0/40/0
+ObjectTemplate.setAcceleration 0/10000/0
+ObjectTemplate.setInputToPitch c_PIThrottle
+
+rem *** F15CTail_L ***
+ObjectTemplate.create RotationalBundle F15CTail_L
+ObjectTemplate.geometry F15C_Tail_L
+ObjectTemplate.setMinRotation 0/-25/0
+ObjectTemplate.setMaxRotation 0/25/0
+ObjectTemplate.setMaxSpeed 0/24/0
+ObjectTemplate.setAcceleration 0/-48/0
+ObjectTemplate.setInputToPitch c_PIPitch
+ObjectTemplate.setAutomaticReset 1
+
+rem *** F15CTail_R ***
+ObjectTemplate.create RotationalBundle F15CTail_R
+ObjectTemplate.geometry F15C_Tail_R
+ObjectTemplate.setMinRotation 0/-25/0
+ObjectTemplate.setMaxRotation 0/25/0
+ObjectTemplate.setMaxSpeed 0/24/0
+ObjectTemplate.setAcceleration 0/-48/0
+ObjectTemplate.setInputToPitch c_PIPitch
+ObjectTemplate.setAutomaticReset 1
+
+rem *** F15CRudder_L
+ObjectTemplate.create RotationalBundle F15CRudder_L
+ObjectTemplate.geometry F15C_Rudder_L
+ObjectTemplate.setMinRotation 0/-15/0
+ObjectTemplate.setMaxRotation 0/15/0
+ObjectTemplate.setMaxSpeed 0/60/0
+ObjectTemplate.setAcceleration 0/60/0
+ObjectTemplate.setInputToPitch c_PIYaw
+ObjectTemplate.setAutomaticReset 1
+
+rem *** F15CRudder_R
+ObjectTemplate.create RotationalBundle F15CRudder_R
+ObjectTemplate.geometry F15C_Rudder_R
+ObjectTemplate.setMinRotation 0/-15/0
+ObjectTemplate.setMaxRotation 0/15/0
+ObjectTemplate.setMaxSpeed 0/60/0
+ObjectTemplate.setAcceleration 0/60/0
+ObjectTemplate.setInputToPitch c_PIYaw
+ObjectTemplate.setAutomaticReset 1
+
+rem **** F15CFrontGearArm ***
+ObjectTemplate.create LandingGear F15CFrontGearArm
+ObjectTemplate.loadSoundScript ../Common/Sounds/LandingGear.ssc
+ObjectTemplate.geometry F15C_FrontGearArm
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 0
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.setMinRotation 0/0/0
+ObjectTemplate.setMaxRotation 0/45/0
+ObjectTemplate.setMaxSpeed 0/16/0
+ObjectTemplate.setAcceleration 0/40/0
+ObjectTemplate.setGearDownHeight 25
+ObjectTemplate.setGearDownEngineInput 0.5
+
+rem **** F15CFrontGear ***
+ObjectTemplate.create LandingGear F15CFrontGear
+ObjectTemplate.loadSoundScript ../Common/Sounds/LandingGear.ssc
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 0
+ObjectTemplate.hasResponsePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate F15CFrontGearRotation
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/0/0
+ObjectTemplate.setMaxRotation 0/90/0
+ObjectTemplate.setMaxSpeed 0/32/0
+ObjectTemplate.setAcceleration 0/80/0
+ObjectTemplate.setGearDownHeight 25
+ObjectTemplate.setGearDownEngineInput 0.5
+
+rem *** F15CFrontGearRotation ***
+ObjectTemplate.create RotationalBundle F15CFrontGearRotation
+ObjectTemplate.geometry F15C_FrontGear
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 0
+ObjectTemplate.hasResponsePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate F15CFrontWhe
+ObjectTemplate.setPosition 0/-1.775/-0.085
+rem -------------------------------------
+ObjectTemplate.setMinRotation -25/0/0
+ObjectTemplate.setMaxRotation 25/0/0
+ObjectTemplate.setMaxSpeed 150/0/0
+ObjectTemplate.setAcceleration 150/0/0
+ObjectTemplate.setInputToYaw c_PIYaw
+ObjectTemplate.setAutomaticReset 1
+
+rem **** F15CFrontDoor ***
+ObjectTemplate.create LandingGear F15CFrontDoor
+ObjectTemplate.loadSoundScript ../Common/Sounds/LandingGear.ssc
+ObjectTemplate.geometry F15C_FrontDoor
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 0
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.setMinRotation 0/0/0
+ObjectTemplate.setMaxRotation 0/0/90
+ObjectTemplate.setMaxSpeed 0/0/32
+ObjectTemplate.setAcceleration 0/0/-80
+ObjectTemplate.setGearDownHeight 25
+ObjectTemplate.setGearDownEngineInput 0.5
+
+rem **** F15CRearDoor_L ***
+ObjectTemplate.create LandingGear F15CRearDoor_L
+ObjectTemplate.loadSoundScript ../Common/Sounds/LandingGear.ssc
+ObjectTemplate.geometry F15C_RearDoor_L
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 0
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.setMinRotation 0/0/-90
+ObjectTemplate.setMaxRotation 0/0/0
+ObjectTemplate.setMaxSpeed 0/0/32
+ObjectTemplate.setAcceleration 0/0/80
+ObjectTemplate.setGearDownHeight 25
+ObjectTemplate.setGearDownEngineInput 0.5
+
+rem **** F15CRearDoor_R ***
+ObjectTemplate.create LandingGear F15CRearDoor_R
+ObjectTemplate.loadSoundScript ../Common/Sounds/LandingGear.ssc
+ObjectTemplate.geometry F15C_RearDoor_R
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 0
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.setMinRotation 0/0/0
+ObjectTemplate.setMaxRotation 0/0/90
+ObjectTemplate.setMaxSpeed 0/0/32
+ObjectTemplate.setAcceleration 0/0/-80
+ObjectTemplate.setGearDownHeight 25
+ObjectTemplate.setGearDownEngineInput 0.5
+
+rem **** F15CRearGear_L
+ObjectTemplate.create LandingGear F15CRearGear_L 
+ObjectTemplate.loadSoundScript ../Common/Sounds/LandingGear.ssc
+ObjectTemplate.geometry F15C_RearGear_L
+rem -------------------------------------
+ObjectTemplate.addTemplate F15CRearWhe_L
+ObjectTemplate.setPosition -0.571/-1.120/0.024
+rem -------------------------------------
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 0
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.setMinRotation 0/0/0
+ObjectTemplate.setMaxRotation 0/100/0
+ObjectTemplate.setMaxSpeed 0/32/0
+ObjectTemplate.setAcceleration 0/80/0
+ObjectTemplate.setGearDownHeight 25
+ObjectTemplate.setGearDownEngineInput 0.5
+
+rem **** F15CRearGear_R
+ObjectTemplate.create LandingGear F15CRearGear_R
+ObjectTemplate.loadSoundScript ../Common/Sounds/LandingGear.ssc
+ObjectTemplate.geometry F15C_RearGear_R
+rem -------------------------------------
+ObjectTemplate.addTemplate F15CRearWhe_R
+ObjectTemplate.setPosition  0.571/-1.120/0.024
+rem -------------------------------------
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 0
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.setMinRotation 0/0/0
+ObjectTemplate.setMaxRotation 0/100/0
+ObjectTemplate.setMaxSpeed 0/32/0
+ObjectTemplate.setAcceleration 0/80/0
+ObjectTemplate.setGearDownHeight 25
+ObjectTemplate.setGearDownEngineInput 0.5
+
+rem *** lodF15CCockpit ***
+ObjectTemplate.create LodObject lodF15CCockpit
+rem -------------------------------------
+ObjectTemplate.addTemplate F15CCockpitExternal
+ObjectTemplate.addTemplate F15CCockpitInternal
+ObjectTemplate.setPosition 0/.12/2.1
+rem -------------------------------------
+ObjectTemplate.lodSelector F15CCockpitSelector
+
+rem *** F15CCockpitExternal ***
+rem ObjectTemplate.create SimpleObject F15CCockpitExternal
+rem ObjectTemplate.hasDynamicShadow 1
+rem ObjectTemplate.geometry F15C_Fus_M1
+
+ObjectTemplate.Create Bundle F15CCockpitExternal
+ObjectTemplate.geometry F15C_Fus_M1
+ObjectTemplate.hasDynamicShadow 1
+rem --------------------------------
+ObjectTemplate.addTemplate F15_piece2
+ObjectTemplate.addTemplate F15_piece3
+
+rem *** piece 2 ***
+ObjectTemplate.create SimpleObject F15_piece2
+ObjectTemplate.hasDynamicShadow 0
+ObjectTemplate.geometry F15C_extra_M1
+
+rem *** piece 3 ***
+ObjectTemplate.create SimpleObject F15_piece3
+ObjectTemplate.hasDynamicShadow 0
+ObjectTemplate.geometry F15C_glass_M1
+
+rem *** F15CCockpitInternal ***
+ObjectTemplate.create SimpleObject F15CCockpitInternal
+ObjectTemplate.geometry F15C_Cockpit
+
+rem *** F15CCockpitSelector ***
+LodSelectorTemplate.create DistCompareSelector F15CCockpitSelector
+LodSelectorTemplate.addLodDistance 200
+LodSelectorTemplate.addLodComparison 0.5
+
+rem *** F15CCamera ***
+ObjectTemplate.create Camera F15CCamera
+ObjectTemplate.setMinRotation -60/-40/0
+ObjectTemplate.setMaxRotation 60/10/0
+ObjectTemplate.setMaxSpeed 90/90/0
+ObjectTemplate.setAcceleration 5000/-5000/0
+ObjectTemplate.setInputToYaw c_PIMouseLookX
+ObjectTemplate.setInputToPitch c_PIMouseLookY
+ObjectTemplate.toggleMouseLook 1
+ObjectTemplate.OutsideHudOffset 0/-0.7/3.7
+
+rem *** F15CEntry ***
+ObjectTemplate.create EntryPoint F15CEntry
+ObjectTemplate.setEntryRadius 6.6
+
+rem *** F15CSeat ***
+ObjectTemplate.create SeatObject F15CSeat
+ObjectTemplate.seatFlags c_SeatShowFullBodySoldier
+
+rem *** lodF15CAfterburner_L ***
+ObjectTemplate.create LodObject lodF15CAfterburner_L
+rem -------------------------------------
+ObjectTemplate.addTemplate F15CAfterburnerStatic
+ObjectTemplate.addTemplate F15CAfterburnerBlurred
+rem -------------------------------------
+ObjectTemplate.lodSelector F15CABSelector
+
+rem *** lodF15CAfterburner_R ***
+ObjectTemplate.create LodObject lodF15CAfterburner_R
+rem -------------------------------------
+ObjectTemplate.addTemplate F15CAfterburnerStatic
+ObjectTemplate.addTemplate F15CAfterburnerBlurred
+rem -------------------------------------
+ObjectTemplate.lodSelector F15CABSelector
+
+rem *** F15CAfterburnerStatic ***
+ObjectTemplate.create SimpleObject F15CAfterburnerStatic
+
+rem *** F15CAfterburnerBlurred ***
+ObjectTemplate.create bundle F15CAfterburnerBlurred
+ObjectTemplate.addTemplate e_Afterburner
+
+rem *** F15CABSelector ***
+LodSelectorTemplate.create CompareSelector F15CABSelector
+LodSelectorTemplate.addLodComparison 0.07
+
+rem *** F15CSimple ***
+ObjectTemplate.create SimpleObject F15CSimple
+ObjectTemplate.geometry F15C_Fus_L1
+
+rem *** F15CWreck ***
+ObjectTemplate.create SimpleObject F15CWreck
+ObjectTemplate.geometry F15C_Wreck
+
+rem *** F15CLodSelector ***
+LodSelectorTemplate.create DistCompareSelector2 F15CLodSelector
+LodSelectorTemplate.hasDestroyedLod 1
+LodSelectorTemplate.addLodDistance 300

@@ -1,0 +1,57 @@
+rem *** Tan converted to new tracer system - 25 Oct 2003***
+
+rem *** Mig29BombDummy
+
+
+rem *** Mig29MissileRack ***
+ObjectTemplate.create FireArms Mig29MissileRack
+ObjectTemplate.setNetworkableInfo PlaneFireArmInfo
+ObjectTemplate.aiTemplate Mig29Bombs
+ObjectTemplate.setAsynchronyFire 1
+ObjectTemplate.projectileTemplate AA-10
+ObjectTemplate.projectilePosition 0/0/10
+ObjectTemplate.visibleDummyProjectileTemplate AA10Dummy
+ObjectTemplate.autoReload 1
+ObjectTemplate.magSize 6
+ObjectTemplate.numOfMag 6
+ObjectTemplate.velocity 400
+ObjectTemplate.roundOfFire 3
+ObjectTemplate.reloadtime 5
+ObjectTemplate.setInputFire c_PIAltFire
+ObjectTemplate.AmmoType	7
+
+Rem ** First Set
+ObjectTemplate.addFireArmsPosition -3.740/-0.271/-1.654 0.255/0/0
+ObjectTemplate.addFireArmsPosition  3.740/-0.271/-1.654 -0.255/0/0
+ObjectTemplate.addFireArmsPosition -3.121/-0.271/-1.279 0.255/0/0
+ObjectTemplate.addFireArmsPosition  3.121/-0.271/-1.279 -0.255/0/0
+ObjectTemplate.addFireArmsPosition -2.461/-0.231/-0.964 0.25/0/0
+ObjectTemplate.addFireArmsPosition  2.461/-0.231/-0.964 -0.25/0/0
+
+rem *** Mig29GunBarrel ***
+ObjectTemplate.create FireArms Mig29Guns
+ObjectTemplate.setAsynchronyFire 0
+ObjectTemplate.setNetworkableInfo PlaneFireArmInfo
+ObjectTemplate.loadSoundScript Sounds/Mig29fire.ssc
+ObjectTemplate.aiTemplate Mig29MachineGun
+rem -------------------------------------
+ObjectTemplate.visibleBarrelTemplate e_MuzzHeavy
+rem -------------------------------------
+ObjectTemplate.projectileTemplate 30mm_Projectile
+ObjectTemplate.projectilePosition 0/0/2
+ObjectTemplate.setTracerTemplate 20mm_Tracer_Projectile_iraqi CRD_NONE/4/0/0
+ObjectTemplate.magSize 1800
+ObjectTemplate.numOfMag 1
+ObjectTemplate.velocity 1000
+ObjectTemplate.roundOfFire 18
+ObjectTemplate.reloadtime .01
+ObjectTemplate.autoReload 1
+ObjectTemplate.addFireArmsPosition -0.565/0.267/5.133 0/0/0
+ObjectTemplate.addFireArmsPosition 0.565/0.267/5.133 0/0/0
+ObjectTemplate.AmmoType	8
+ObjectTemplate.setInputFire c_PIFire
+
+
+
+
+

@@ -1,0 +1,310 @@
+ObjectTemplate.create SimpleObject ladder_4m_office_bf2
+ObjectTemplate.geometry ladder_4m_office_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.addToCollisionGroup c_CGLadders
+ObjectTemplate.addToCollisionGroup c_CGProjectiles
+
+
+ObjectTemplate.create SimpleObject ladder_8m_noholders_bf2
+ObjectTemplate.geometry ladder_8m_noholders_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.addToCollisionGroup c_CGLadders
+ObjectTemplate.addToCollisionGroup c_CGProjectiles
+
+rem *** Shorter version of ladder_8m_noholders to avoid BF1942 ladder bug on ones used on the shorter buildings ***
+
+ObjectTemplate.create Bundle ladder_rr_noholders_bf2
+ObjectTemplate.geometry ladder_rr_noholders_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+rem ------------------------------------------------
+ObjectTemplate.addTemplate ladder_rr_noholders_collision
+ObjectTemplate.setPosition 0/2.48/0
+
+rem *** Invisible version of vanilla ladder. It happens to tbe the right length for this one. ***
+ObjectTemplate.create SimpleObject ladder_rr_noholders_collision
+ObjectTemplate.geometry ladder_5m_m1
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.createInvisible 1
+ObjectTemplate.addToCollisionGroup c_CGLadders
+ObjectTemplate.addToCollisionGroup c_CGProjectiles
+
+
+rem *** Ladder_20m_platform Modified for use on Road Rage, do not use on anything requiring a ladder longer then 10m. ***
+rem *** Invisible collision ladder added (to preserve platform section as non ladder) and ladder shortened due to BF42 ladder bug)
+ObjectTemplate.create Bundle ladder_rr_platform_bf2
+ObjectTemplate.geometry ladder_rr_platform_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+rem ------------------------------------------
+ObjectTemplate.addtemplate ladder_rr_platform_collision
+ObjectTemplate.setPosition 0/4.85/0
+
+rem *** Vanilla 10 meter ladder happens to be the right size for the two instances of this object on RR ***
+ObjectTemplate.create SimpleObject ladder_rr_platform_collision
+ObjectTemplate.geometry ladder_10m_m1
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.createInvisible 1
+ObjectTemplate.addToCollisionGroup c_CGLadders
+ObjectTemplate.addToCollisionGroup c_CGProjectiles
+
+
+ObjectTemplate.create SimpleObject xp2_ladder_40m_bf2
+ObjectTemplate.geometry xp2_ladder_40m_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.createInvisible 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.addToCollisionGroup c_CGLadders
+ObjectTemplate.addToCollisionGroup c_CGProjectiles
+
+ObjectTemplate.create SimpleObject xp2_oiltruck_01_ladder_bf2
+ObjectTemplate.geometry xp2_oiltruck_01_ladder_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.addToCollisionGroup c_CGLadders
+ObjectTemplate.addToCollisionGroup c_CGProjectiles
+
+
+rem
+rem  *** Additional ladders for Midnight Sun ***
+rem
+
+ObjectTemplate.create SimpleObject ladder_2m_bf2
+ObjectTemplate.geometry ladder_2m_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.addToCollisionGroup c_CGLadders
+ObjectTemplate.addToCollisionGroup c_CGProjectiles
+
+ObjectTemplate.create SimpleObject ladder_7m_bf2
+ObjectTemplate.geometry ladder_7m_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.addToCollisionGroup c_CGLadders
+ObjectTemplate.addToCollisionGroup c_CGProjectiles
+
+ObjectTemplate.create SimpleObject ladder_10m_noholders_bf2
+ObjectTemplate.geometry ladder_10m_noholders_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.addToCollisionGroup c_CGLadders
+ObjectTemplate.addToCollisionGroup c_CGProjectiles
+
+ObjectTemplate.create SimpleObject ladder_20m_noholders_bf2
+ObjectTemplate.geometry ladder_20m_noholders_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.addToCollisionGroup c_CGLadders
+ObjectTemplate.addToCollisionGroup c_CGProjectiles
+
+ObjectTemplate.create Bundle ladder_20m_platform_bf2
+ObjectTemplate.geometry ladder_20m_platform_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+rem -------------------------------------------------
+ObjectTemplate.addTemplate ladder_20m_Invisible
+ObjectTemplate.setPosition 0/-0.463/0
+
+
+ObjectTemplate.create SimpleObject ladder_20m_Invisible
+ObjectTemplate.geometry ladder_20m_Invisible_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.createInvisible 1
+ObjectTemplate.addToCollisionGroup c_CGLadders
+ObjectTemplate.addToCollisionGroup c_CGProjectiles
+
+ObjectTemplate.create SimpleObject ladder_chimney_long_bf2
+ObjectTemplate.geometry ladder_chimney_long_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.addToCollisionGroup c_CGLadders
+ObjectTemplate.addToCollisionGroup c_CGProjectiles
+
+ObjectTemplate.create SimpleObject ladder_chimney_short_bf2
+ObjectTemplate.geometry ladder_chimney_short_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.addToCollisionGroup c_CGLadders
+ObjectTemplate.addToCollisionGroup c_CGProjectiles
+
+ObjectTemplate.create SimpleObject ladder_chimney_top_bf2
+ObjectTemplate.geometry ladder_chimney_top_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.addToCollisionGroup c_CGLadders
+ObjectTemplate.addToCollisionGroup c_CGProjectiles
+
+ObjectTemplate.create SimpleObject ladder_20m_bf2
+ObjectTemplate.geometry ladder_20m_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+rem --------------------------------
+ObjectTemplate.addToCollisionGroup c_CGProjectiles
+ObjectTemplate.addToCollisionGroup c_CGLadders
+
+ObjectTemplate.create SimpleObject ladder_5m_bf2
+ObjectTemplate.geometry ladder_5m_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+rem --------------------------------
+ObjectTemplate.addToCollisionGroup c_CGProjectiles
+ObjectTemplate.addToCollisionGroup c_CGLadders
+
+ObjectTemplate.create SimpleObject ladder_3m_bf2
+ObjectTemplate.geometry ladder_3m_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+rem --------------------------------
+ObjectTemplate.addToCollisionGroup c_CGProjectiles
+ObjectTemplate.addToCollisionGroup c_CGLadders
+
+ObjectTemplate.create SimpleObject train_cargowag_02_ladder_bf2
+ObjectTemplate.geometry train_cargowag_02_ladder_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.addToCollisionGroup c_CGLadders
+ObjectTemplate.addToCollisionGroup c_CGProjectiles
+
+ObjectTemplate.create SimpleObject crane_ladder_bf2
+ObjectTemplate.geometry crane_ladder_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.addToCollisionGroup c_CGLadders
+ObjectTemplate.addToCollisionGroup c_CGProjectiles
+
+ObjectTemplate.create SimpleObject const_crane_ladder_9m_bf2
+ObjectTemplate.geometry const_crane_ladder_9m_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.addToCollisionGroup c_CGLadders
+ObjectTemplate.addToCollisionGroup c_CGProjectiles
+
+ObjectTemplate.create SimpleObject const_crane_ladder_21m_bf2
+ObjectTemplate.geometry const_crane_ladder_21m_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.addToCollisionGroup c_CGLadders
+ObjectTemplate.addToCollisionGroup c_CGProjectiles
+
+ObjectTemplate.create SimpleObject const_crane_ladder_short_bf2
+ObjectTemplate.geometry const_crane_ladder_short_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.addToCollisionGroup c_CGLadders
+ObjectTemplate.addToCollisionGroup c_CGProjectiles
+
+ObjectTemplate.create SimpleObject const_crane_ladder_short_02_bf2
+ObjectTemplate.geometry const_crane_ladder_short_02_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.addToCollisionGroup c_CGLadders
+ObjectTemplate.addToCollisionGroup c_CGProjectiles
+
+ObjectTemplate.create SimpleObject const_crane_ladder_short_03_bf2
+ObjectTemplate.geometry const_crane_ladder_short_03_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.addToCollisionGroup c_CGLadders
+ObjectTemplate.addToCollisionGroup c_CGProjectiles
+
+ObjectTemplate.create SimpleObject dam_bridge_base_ladder_bf2
+ObjectTemplate.geometry dam_bridge_base_ladder_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.addToCollisionGroup c_CGLadders
+ObjectTemplate.addToCollisionGroup c_CGProjectiles
+
+ObjectTemplate.create SimpleObject mi_guard_tower_mech_ladder_bf2
+ObjectTemplate.geometry mi_guard_tower_mech_ladder_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.addToCollisionGroup c_CGLadders
+ObjectTemplate.addToCollisionGroup c_CGProjectiles
+
+ObjectTemplate.create SimpleObject ladder_construct_bf2
+ObjectTemplate.geometry ladder_construct_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.addToCollisionGroup c_CGLadders
+ObjectTemplate.addToCollisionGroup c_CGProjectiles
+
+rem
+rem  *** Ladders for Strike at Karkand ***
+rem
+
+ObjectTemplate.create Bundle chimney_02_ladder_bf2
+ObjectTemplate.geometry chimney_02_ladder_col_bf2
+ObjectTemplate.createInvisible 1
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+rem ---------------------------------------------
+ObjectTemplate.addTemplate chimney_02_ladder_collision
+
+ObjectTemplate.create SimpleObject chimney_02_ladder_collision
+ObjectTemplate.geometry chimney_02_ladder_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.createInvisible 0
+ObjectTemplate.addToCollisionGroup c_CGLadders
+ObjectTemplate.addToCollisionGroup c_CGProjectiles
+
+ObjectTemplate.create SimpleObject gasstation_cistern_ladder_bf2
+ObjectTemplate.geometry gasstation_cistern_ladder_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.addToCollisionGroup c_CGLadders
+ObjectTemplate.addToCollisionGroup c_CGProjectiles
+
+ObjectTemplate.create SimpleObject ladder_4m_bf2
+ObjectTemplate.geometry ladder_4m_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.addToCollisionGroup c_CGLadders
+ObjectTemplate.addToCollisionGroup c_CGProjectiles
+
+ObjectTemplate.create SimpleObject ladder_5_5m_bf2
+ObjectTemplate.geometry ladder_5_5m_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.addToCollisionGroup c_CGLadders
+ObjectTemplate.addToCollisionGroup c_CGProjectiles
+
+ObjectTemplate.create SimpleObject ladder_6_3m_bf2
+ObjectTemplate.geometry ladder_6_3m_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.addToCollisionGroup c_CGLadders
+ObjectTemplate.addToCollisionGroup c_CGProjectiles
+
+ObjectTemplate.create SimpleObject ladder_7m_rak_bf2
+ObjectTemplate.geometry ladder_7m_rak_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.addToCollisionGroup c_CGLadders
+ObjectTemplate.addToCollisionGroup c_CGProjectiles
+
+ObjectTemplate.create SimpleObject pool_ladder_bf2
+ObjectTemplate.geometry pool_ladder_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.addToCollisionGroup c_CGLadders
+ObjectTemplate.addToCollisionGroup c_CGProjectiles
+
+ObjectTemplate.create SimpleObject train_cargowag_01_ladder_bf2
+ObjectTemplate.geometry train_cargowag_01_ladder_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.addToCollisionGroup c_CGLadders
+ObjectTemplate.addToCollisionGroup c_CGProjectiles
+
+ObjectTemplate.create SimpleObject train_cargowag_03_ladder_bf2
+ObjectTemplate.geometry train_cargowag_03_ladder_bf2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.addToCollisionGroup c_CGLadders
+ObjectTemplate.addToCollisionGroup c_CGProjectiles

@@ -1,0 +1,33 @@
+ObjectTemplate.create Kit China_Support
+ObjectTemplate.setType Assault
+ObjectTemplate.setKitTeam 1
+objectTemplate.geometry BF2_CH_Kit5
+ObjectTemplate.setHasCollisionPhysics 1
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.networkableInfo KitInfo
+ObjectTemplate.addTemplate Jap_Hip_Pack
+ObjectTemplate.addTemplate China_Helmet
+ObjectTemplate.addTemplate BacpacBig_jap
+
+ObjectTemplate.setHealthBarIcon "Ingame/Bars/empty.tga"
+ObjectTemplate.setHealthBarFullIcon "Ingame/Bars/longHealthSprintBar.tga"
+ObjectTemplate.addWeaponIcon "Weapon/KNI_KNIFE.tga"
+ObjectTemplate.addWeaponIcon "Weapon/RUPIS_Baghira.tga"
+ObjectTemplate.addWeaponIcon "Weapon/RULMG_RPK74.tga"
+ObjectTemplate.addWeaponIcon "Weapon/USHG_M67.tga"
+ObjectTemplate.addWeaponIcon "Weapon/Ammokit.tga"
+ObjectTemplate.addWeaponIcon "Empty.tga"
+ObjectTemplate.addWeaponIcon "Weapon/SupplyDrop.tga"
+
+ObjectTemplate.setKitIcon 1 "kits/Icon_CH_Support_selected.tga"
+ObjectTemplate.setKitName 1 "RESPAWN_SUPPORT"
+ObjectTemplate.setKitActiveName 1 "RESPAWN_ACTIVE_SUPPORT"
+
+ObjectTemplate.addTemplate RPK
+ObjectTemplate.addTemplate Browninghipo
+ObjectTemplate.addTemplate KnifeAxis
+ObjectTemplate.addTemplate GrenadeAllies
+ObjectTemplate.addTemplate AmmokitAxis
+ObjectTemplate.addTemplate RequestSupplyDrop_Axis
+
+ObjectTemplate.aiTemplate Engineer

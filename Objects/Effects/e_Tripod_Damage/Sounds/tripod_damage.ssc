@@ -1,0 +1,53 @@
+newPatch
+load @ROOT/Sound/@RTD/collmtl7.wav
+minDistance 3
+randomStartPitch 0.1 / 0.1
+dopplerOff
+priority -2
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 20
+	param 1
+	param -1	
+endEffect
+
+
+load @ROOT/Sound/@RTD/collmtl9.wav
+minDistance 3
+randomStartPitch 0.1 / 0.1
+dopplerOff
+priority -2
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 20
+	param 1
+	param -1	
+endEffect
+
+
+load @ROOT/Sound/@RTD/collmtl6.wav
+minDistance 3
+randomStartPitch 0.1 / 0.1
+dopplerOff
+priority -2
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 20
+	param 1
+	param -1	
+endEffect
+
+
+randomPlay 1

@@ -1,0 +1,11 @@
+ObjectTemplate.create Engine HelicopterDropEngine
+ObjectTemplate.setNetworkableInfo DropEngineInfo
+ObjectTemplate.setMinRotation 0/0/0
+ObjectTemplate.setMaxRotation 0/0/2500
+ObjectTemplate.setMaxSpeed 0/0/15000
+ObjectTemplate.setAcceleration 0/0/-15000
+ObjectTemplate.setInputToRoll c_PIThrottle
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setEngineType c_ETPlane
+ObjectTemplate.setTorque 19.6
+ObjectTemplate.setDifferential 12

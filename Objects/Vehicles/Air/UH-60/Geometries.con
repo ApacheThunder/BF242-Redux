@@ -1,0 +1,92 @@
+renderer.beginGlobalCluster UH-60
+
+GeometryTemplate.create StandardMesh UH-60_Fus_M1
+GeometryTemplate.file Vehicle/UH-60/UH-60_Hull
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10
+GeometryTemplate.setLodDistance 2 15
+GeometryTemplate.setLodDistance 3 30
+GeometryTemplate.setLodDistance 4 50
+GeometryTemplate.setLodDistance 5 100
+
+GeometryTemplate.create StandardMesh UH-60_Interior
+GeometryTemplate.file Vehicle/UH-60/UH-60_Interior
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 100
+GeometryTemplate.setLodDistance 2 200
+GeometryTemplate.setLodDistance 3 300
+
+GeometryTemplate.create StandardMesh UH-60_Mini_Mount
+GeometryTemplate.file Weapon/Minigun/UH-60_Mini_Mount_Base
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh UH-60_Windows
+GeometryTemplate.file Vehicle/UH-60/UH-60_Windows
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 100
+GeometryTemplate.setLodDistance 2 200
+GeometryTemplate.setLodDistance 3 300
+
+GeometryTemplate.create StandardMesh UH-60_Flap
+GeometryTemplate.file Vehicle/UH-60/UH-60_Flap
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh UH-60_Prop
+GeometryTemplate.file Vehicle/UH-60/UH-60_Prop
+
+GeometryTemplate.create StandardMesh UH-60_Prop_Blur
+GeometryTemplate.file Vehicle/UH-60/UH-60_Prop_Blur
+GeometryTemplate.alphaLodDistance 750
+
+GeometryTemplate.create StandardMesh UH-60_RearProp
+GeometryTemplate.file Vehicle/UH-60/UH-60_RearProp
+
+GeometryTemplate.create StandardMesh UH-60_RearProp_Blur
+GeometryTemplate.file Vehicle/UH-60/UH-60_RearProp_Blur
+GeometryTemplate.alphaLodDistance 750
+
+GeometryTemplate.create StandardMesh UH-60_whe_left
+GeometryTemplate.file Vehicle/AV8/AV8_RearWhe
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+
+GeometryTemplate.create StandardMesh UH-60_whe_right
+GeometryTemplate.file Vehicle/AV8/AV8_RearWhe
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+
+GeometryTemplate.create StandardMesh UH-60_whe_rear
+GeometryTemplate.file Vehicle/AH64/AH64_whe_rear
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10
+
+GeometryTemplate.create StandardMesh UH-60_1p
+GeometryTemplate.file Vehicle/AH64/AH64_1p
+
+renderer.endGlobalCluster
+
+GeometryTemplate.create StandardMesh UH-60_Fus_L1
+GeometryTemplate.file Vehicle/UH-60/UH-60_Hull_L1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh UH-60_Wreck
+GeometryTemplate.file Vehicle/UH-60/UH-60_Wreck
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 5
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+GeometryTemplate.setLodDistance 4 200
+GeometryTemplate.setLodDistance 5 300

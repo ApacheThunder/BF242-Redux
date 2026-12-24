@@ -1,0 +1,158 @@
+rem ******************************************
+rem - BF242  Z-10
+rem ******************************************
+
+rem ------------------------------------------------
+rem *** z10_M230Cannon ***
+ObjectTemplate.create FireArms z10_M230Cannon
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.setNetworkableInfo PlaneFireArmInfo
+ObjectTemplate.loadSoundScript ../AH1/Sounds/AH1CannonFire.ssc
+ObjectTemplate.geometry z10_chain_gun
+ObjectTemplate.aiTemplate Z10CannonAI
+ObjectTemplate.projectileTemplate M230_Projectile
+ObjectTemplate.setTracerTemplate 20mmHEDP_Tracer_Projectile CRD_NONE/4/0/0
+ObjectTemplate.projectilePosition 0/0/4
+ObjectTemplate.magSize 3000
+ObjectTemplate.numOfMag 1
+ObjectTemplate.magType 0
+ObjectTemplate.reloadtime 0.1
+ObjectTemplate.recoilSpeed 50.0
+ObjectTemplate.roundOfFire 13.5
+ObjectTemplate.autoReload 1
+ObjectTemplate.AmmoType	8
+ObjectTemplate.fireInCameraDof 1
+ObjectTemplate.setInputFire c_PIFire
+
+Rem *** Deviation Begin *****
+ObjectTemplate.velocity 990
+ObjectTemplate.setFireDev 0.2 0.25 0.05
+ObjectTemplate.setMinDev 0.2
+objectTemplate.heatAddWhenFire 0.021
+objectTemplate.coolDownPerSec 0.29
+objectTemplate.timeDelayOnOverHeat 1
+
+Rem *** Deviation  End *****
+ObjectTemplate.addTemplate e_MuzzAutocannon
+ObjectTemplate.startoneffects 1
+ObjectTemplate.setPosition 0/0/1.7
+ObjectTemplate.setRotation 0/0/0
+
+ObjectTemplate.addTemplate e_shell1250mm
+ObjectTemplate.startoneffects 1
+ObjectTemplate.setPosition 0.01/0.07/0.7
+ObjectTemplate.setRotation 0/0/0
+
+rem ================ HYDRAS ==========================
+
+rem *** Mi24D_S8Arms
+ObjectTemplate.create FireArms z10_S8Arms
+ObjectTemplate.setNetworkableInfo PlaneFireArmInfo
+ObjectTemplate.setAsynchronyFire 1
+ObjectTemplate.aiTemplate Z10HydraAI
+ObjectTemplate.projectileTemplate FFAR_70mm
+ObjectTemplate.projectilePosition 0/0/2
+ObjectTemplate.magSize 40
+ObjectTemplate.numOfMag 5
+ObjectTemplate.velocity 230
+ObjectTemplate.autoReload 1
+ObjectTemplate.reloadtime 10
+ObjectTemplate.roundOfFire 6
+ObjectTemplate.setInputFire c_PIFire
+ObjectTemplate.addRootSpeed 0
+ObjectTemplate.visibleBarrelTemplate e_Hydrafire
+
+rem *** Added Convergance ***
+ObjectTemplate.addFireArmsPosition -2.119/-0.140/1 0.5/0/0
+ObjectTemplate.addFireArmsPosition  2.119/-0.140/1 -0.5/0/0
+
+ObjectTemplate.AmmoType	8
+
+
+rem ============= HELLFIRE RACK ===================
+
+rem **** real hellfires *****
+
+rem *** HellfireRack ***
+ObjectTemplate.create FireArms z10HellfireRack
+ObjectTemplate.setNetworkableInfo PlaneFireArmInfo
+ObjectTemplate.setAsynchronyFire 1
+ObjectTemplate.aiTemplate Z10HellfireAI
+ObjectTemplate.projectileTemplate HeliHellfireMissile
+ObjectTemplate.projectilePosition 0/0/4.0
+ObjectTemplate.magSize 8
+ObjectTemplate.numOfMag 4
+ObjectTemplate.velocity 300
+ObjectTemplate.autoReload 1
+ObjectTemplate.reloadtime 7
+ObjectTemplate.roundOfFire 1.8
+ObjectTemplate.fireingForce 0
+ObjectTemplate.setInputFire c_PIAltFire
+ObjectTemplate.AmmoType	8
+ObjectTemplate.addRootSpeed 0
+
+ObjectTemplate.addFireArmsPosition -1.25/-0.35/0.494 0.65/0/0
+ObjectTemplate.addFireArmsPosition  1.25/-0.35/0.494 -0.65/0/0
+
+rem *** fake rack for fx *** ------------------------------------------
+
+ObjectTemplate.create FireArms z10DummyHellfireRack
+ObjectTemplate.setNetworkableInfo PlaneFireArmInfo
+ObjectTemplate.loadSoundScript ../common/Sounds/hellfire.ssc
+ObjectTemplate.setAsynchronyFire 1
+ObjectTemplate.projectileTemplate ATBlank_Projectile
+ObjectTemplate.projectilePosition 0/0/2
+ObjectTemplate.visibleDummyProjectileTemplate AH64HellfireDummy
+ObjectTemplate.magSize 8
+ObjectTemplate.numOfMag 4
+ObjectTemplate.velocity 30
+ObjectTemplate.autoReload 1
+ObjectTemplate.reloadtime 7
+ObjectTemplate.roundOfFire 1.8
+ObjectTemplate.fireingForce 0
+ObjectTemplate.setInputFire c_PIAltFire
+ObjectTemplate.AmmoType	8
+
+ObjectTemplate.addFireArmsPosition -1.75/-1.1/0   0.5/0/0
+ObjectTemplate.addFireArmsPosition  1.75/-1.1/0  -0.5/0/0
+ObjectTemplate.addFireArmsPosition -1.75/-0.85/0  0.5/0/0
+ObjectTemplate.addFireArmsPosition  1.75/-0.85/0 -0.5/0/0
+ 
+ObjectTemplate.addFireArmsPosition -1.50/-1.1/0   0.25/0/0
+ObjectTemplate.addFireArmsPosition  1.50/-1.1/0  -0.25/0/0
+ObjectTemplate.addFireArmsPosition -1.50/-0.85/0  0.25/0/0
+ObjectTemplate.addFireArmsPosition  1.50/-0.85/0 -0.25/0/0
+
+
+
+
+
+
+rem *** HellfireRack ***
+ObjectTemplate.create FireArms z10TestFireRack
+ObjectTemplate.setNetworkableInfo PlaneFireArmInfo
+ObjectTemplate.setAsynchronyFire 1
+ObjectTemplate.aiTemplate Z10HellfireAI
+ObjectTemplate.projectileTemplate M230_Projectile
+ObjectTemplate.projectilePosition 0/0/4.0
+ObjectTemplate.magSize 800
+ObjectTemplate.numOfMag 9
+ObjectTemplate.velocity 300
+ObjectTemplate.autoReload 1
+ObjectTemplate.reloadtime 7
+ObjectTemplate.roundOfFire 15.8
+ObjectTemplate.fireingForce 0
+ObjectTemplate.setInputFire c_PIMouseLook
+ObjectTemplate.AmmoType	8
+ObjectTemplate.addRootSpeed 0
+
+ObjectTemplate.addFireArmsPosition -1.25/-0.35/0.494 0.65/0/0
+ObjectTemplate.addFireArmsPosition  1.25/-0.35/0.494 -0.65/0/0
+
+
+
+
+
+
+
+

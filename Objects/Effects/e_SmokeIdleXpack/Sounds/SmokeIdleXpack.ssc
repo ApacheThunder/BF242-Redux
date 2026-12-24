@@ -1,0 +1,49 @@
+#templateLevel HIGH
+
+newPatch
+
+######################
+### Smoke and fire ###
+######################
+load @ROOT/Sound/@RTD/Fire_2.wav
+loop
+volume .6
+minDistance 4
+randomStartPitch .1 / .1
+priority -9
+
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 4
+	param 8
+	param 1
+	param -1	
+endEffect
+
+#templateLevel MEDIUM
+
+newPatch
+
+######################
+### Smoke and fire ###
+######################
+load @ROOT/Sound/@RTD/Fire_2.wav
+loop
+volume .6
+minDistance 3
+randomStartPitch .1 / .1
+priority -9
+
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 4
+	param 8
+	param 1
+	param -1	
+endEffect

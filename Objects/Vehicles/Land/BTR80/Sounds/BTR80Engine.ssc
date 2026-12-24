@@ -1,0 +1,11 @@
+#templateLevel HIGH
+
+	#include High/BTR80Engine.ssc
+	
+#templateLevel MEDIUM
+
+	#include Mid/BTR80Engine.ssc
+	
+#templateLevel LOW
+
+	#include Low/BTR80Engine.ssc

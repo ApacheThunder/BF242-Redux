@@ -1,0 +1,31 @@
+newPatch
+
+load @ROOT/Sound/@RTD/VEFTRTYAW.wav
+loop
+minDistance 10
+volume 0.7
+dopplerOff
+priority 10
+
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 20
+	param 30
+	param 1
+	param -1
+endEffect
+
+*** Engine stop ***
+beginEffect
+	controlDestination Volume
+	controlSource TimeRelease
+	envelope Ramp
+	param 0
+	param 0.05
+	param 1
+	param -1	
+endEffect
+

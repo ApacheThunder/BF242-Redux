@@ -1,0 +1,103 @@
+rem ******************************************
+rem - BF242
+rem ******************************************
+rem Added more deviation per SW request - FD 7/25/2003
+
+ObjectTemplate.create HandFireArms SMAW
+ObjectTemplate.networkableInfo HandFireArmsInfo
+ObjectTemplate.aiTemplate SMAWai
+ObjectTemplate.itemIndex 3
+ObjectTemplate.zoomFov 0.3
+ObjectTemplate.unZoomBetweenFireTime 2.0
+
+rem *** added optic ***
+ObjectTemplate.UseScope 1
+ObjectTemplate.setScopeIcon "Crosshairs/SMAW_sight.tga"
+ObjectTemplate.setSightIcon "scope_blank.tga"
+ObjectTemplate.setSniperSight 0
+
+ObjectTemplate.projectileTemplate SMAWProjectile 
+ObjectTemplate.projectilePosition 0/0/0
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.ForceOnExplosion 2
+ObjectTemplate.magSize 1
+ObjectTemplate.numOfMag 6
+ObjectTemplate.magType 0
+ObjectTemplate.autoReload 1
+ObjectTemplate.reloadtime 3.8
+ObjectTemplate.roundOfFire 1
+ObjectTemplate.fireOnce 1
+ObjectTemplate.soldierZoomFov .3 
+ObjectTemplate.soldierZoomPosition -0.05/-0.02/0
+ObjectTemplate.cantSelectWhenNoAmmo 1
+ObjectTemplate.changeWeaponWhenNoAmmo 1
+ObjectTemplate.AmmoType	3
+
+ObjectTemplate.loadSoundScript Sounds/SMAW.ssc
+
+Rem ** Scope Properties
+ObjectTemplate.altFireOnce 1
+ObjectTemplate.fireInCameraDof 1
+
+ObjectTemplate.GUIIndex 17
+ObjectTemplate.setHudAmmoType ATAmmoBar
+rem ** BF242 Ammo HUD
+ObjectTemplate.setAmmoBar "Ingame/Bars/empty.tga"
+ObjectTemplate.setAmmoBarFill "Ingame/Bars/oneShotAmmoBar.tga"
+ObjectTemplate.setAmmoBarSize 78
+ObjectTemplate.setAmmoBarPosX 24
+ObjectTemplate.setAmmoBarPosY 9
+ObjectTemplate.setAmmoBarTextPosX 110
+ObjectTemplate.setAmmoBarTextPosY -8
+rem **
+ObjectTemplate.setCrossHairType CHTCrossHair
+
+Rem *** Deviation Begin *****
+
+ObjectTemplate.velocity 185
+ObjectTemplate.setRecoilForceUp CRD_UNIFORM/0.3/0.35/0
+ObjectTemplate.setRecoilForceLeftRight CRD_UNIFORM/-0.15/0.15/0
+ObjectTemplate.setHasRecoilForce 1
+ObjectTemplate.setGoBackOnRecoil 0
+
+ObjectTemplate.setFireDev 1.6 0 0.09
+ObjectTemplate.setDevMod 1.75 1.5 0.8
+ObjectTemplate.setMinDev .5
+ObjectTemplate.setTurnDev 1.7 0.125 0.125 0.12
+ObjectTemplate.setSpeedDev 1.8 0.25 0.25 0.15
+ObjectTemplate.setMiscDev 3.5 2.5 0.15
+
+Rem *** Deviation End *****
+
+ObjectTemplate.createSkeleton animations/SMAW.ske
+ObjectTemplate.useSkeletonPartAsMain SMAW
+ObjectTemplate.addTemplate SMAWLod
+
+ObjectTemplate.addTemplate e_rocketFumeBack
+ObjectTemplate.setInputId -1
+ObjectTemplate.startoneffects 0
+ObjectTemplate.setPosition 0/0/0
+ObjectTemplate.setRotation 0/0/0
+
+rem ** Objects
+ObjectTemplate.create SimpleObject SMAWTrigger
+ObjectTemplate.geometry SMAWTrigger
+
+ObjectTemplate.create SimpleObject SMAWRocket
+ObjectTemplate.geometry SMAWRocket
+
+ObjectTemplate.create SimpleObject SMAWSimple
+ObjectTemplate.geometry Shad_SMAW
+
+ObjectTemplate.create AnimatedBundle SMAWComplex
+ObjectTemplate.geometry SMAW
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.createSkeleton animations/SMAW.ske
+ObjectTemplate.addTemplate SMAWRocket
+ObjectTemplate.bindToSkeletonPart rocket
+
+ObjectTemplate.create LodObject SMAWLod
+ObjectTemplate.lodselector HandWeaponLodSelector
+ObjectTemplate.addTemplate SMAWComplex
+ObjectTemplate.addTemplate SMAWSimple
+	

@@ -1,0 +1,11 @@
+#templateLevel HIGH
+
+	#include ALL/MEC_SupplyDrop_ALL.ssc
+	
+#templateLevel MEDIUM
+
+	#include ALL/MEC_SupplyDrop_ALL.ssc
+	
+#templateLevel LOW
+
+	#include ALL/MEC_SupplyDrop_ALL.ssc

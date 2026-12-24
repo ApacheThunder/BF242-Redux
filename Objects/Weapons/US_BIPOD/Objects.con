@@ -1,0 +1,38 @@
+rem
+rem  *** Browning with BF2 gun fire sounds ***
+rem
+
+ObjectTemplate.create PlayerControlObject US_BIPOD
+ObjectTemplate.networkableInfo Stationary_mg_BodyInfo
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.geometry tripod_stick_m1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.setPcoId 0
+ObjectTemplate.hasArmor 1
+ObjectTemplate.hitPoints 45
+ObjectTemplate.maxHitPoints 45
+ObjectTemplate.material 45
+Objecttemplate.guiIndex 80
+ObjectTemplate.setVehicleIcon "Vehicle/Icon_Browning.tga"
+ObjectTemplate.setNumberOfWeaponIcons 1
+ObjectTemplate.setPrimaryAmmoIcon "Ammo/Icon_bullet.tga"
+ObjectTemplate.setPrimaryAmmoBar ABHeatBarOnly
+ObjectTemplate.setCrossHairType CHTCrossHair
+ObjectTemplate.setVehicleCategory VCLand
+ObjectTemplate.setVehicleType VTStationaryMG
+ObjectTemplate.setToolTipType TTStationaryMG
+ObjectTemplate.timeToLiveAfterDeath 4
+ObjectTemplate.fadeAtTimeToLiveAfterDeath 0
+ObjectTemplate.setMinimapIcon "Minimap/minimap_icon_stationary_16x16.tga"
+ObjectTemplate.addArmorEffect 15 e_Browning_Damage 0/0.1/0.8
+ObjectTemplate.addArmorEffect 0 e_Browning_Destroy 0/0.1/0.8
+ObjectTemplate.setSoldierExitLocation -0.5/0/-0.8 0/0/0
+ObjectTemplate.aiTemplate Stationary_Browning
+rem -------------------------------------
+ObjectTemplate.addTemplate StationaryBrowningPoint
+ObjectTemplate.setPosition 0/0.1/0
+ObjectTemplate.addTemplate StationaryBrowningSeat
+ObjectTemplate.setPosition 0/0.0/-0.65
+ObjectTemplate.addTemplate StationaryBrowningEntry
+ObjectTemplate.setPosition 0/-0.1/-1

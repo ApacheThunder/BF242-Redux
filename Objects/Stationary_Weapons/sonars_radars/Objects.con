@@ -1,0 +1,55 @@
+ObjectTemplate.create SonarObject RadarTowerAirDef
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.detectionRadius 900.0
+ObjectTemplate.enableRadarMode 1
+ObjectTemplate.loadSoundScript Sounds/RadarPing.ssc
+
+ObjectTemplate.create SonarObject RadarTowerRadarFacility
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.detectionRadius 1500.0
+ObjectTemplate.enableRadarMode 1
+ObjectTemplate.loadSoundScript Sounds/RadarPing.ssc
+
+ObjectTemplate.create Bundle JetAirRadar
+rem This uses sonar, which may be relocated, and allows for one third of the radar to work below the plane 
+rem *** major problems when offset sonar, adjusted bounding box, reverted to radar ***
+ObjectTemplate.addTemplate JetAirRadar_pre
+ObjectTemplate.create SonarObject JetAirRadar_pre
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.detectionRadius 1000.0
+ObjectTemplate.enableRadarMode 1
+ObjectTemplate.scanForEnemySonars c_True
+ObjectTemplate.loadSoundScript Sounds/JetRadarPing.ssc
+
+ObjectTemplate.create Bundle JetSurfaceRadar
+rem This uses sonar, which may be relocated, and allows for one fifth of the radar to work above the plane
+ObjectTemplate.addTemplate JetSurfaceRadar_pre
+ObjectTemplate.setPosition 0/50/50
+ObjectTemplate.create SonarObject JetSurfaceRadar_pre
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.detectionRadius 700.0
+ObjectTemplate.scanForEnemySonars c_True
+ObjectTemplate.loadSoundScript Sounds/JetSurfaceRadarPing.ssc
+
+ObjectTemplate.create SonarObject PTBoatSurfaceRadar
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.detectionRadius 700.0
+ObjectTemplate.loadSoundScript Sounds/SurfaceRadarPing.ssc
+ObjectTemplate.scanForEnemySonars c_True
+
+ObjectTemplate.create SonarObject ShipSurfaceRadar
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.detectionRadius 1500.0
+ObjectTemplate.loadSoundScript Sounds/SurfaceRadarPing.ssc
+
+ObjectTemplate.create SonarObject HeloSurfaceRadar
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.detectionRadius 700.0
+ObjectTemplate.scanForEnemySonars c_True
+ObjectTemplate.loadSoundScript Sounds/HeloRadarPing.ssc
+
+ObjectTemplate.create SonarObject JetASWRadar
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.detectionRadius 1000.0
+ObjectTemplate.scanForEnemySonars c_True
+

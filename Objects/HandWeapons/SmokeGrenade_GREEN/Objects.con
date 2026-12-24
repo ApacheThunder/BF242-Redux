@@ -1,0 +1,113 @@
+ObjectTemplate.create HandFireArms SmokeGrenade_GREEN
+ObjectTemplate.itemIndex 5
+ObjectTemplate.networkableInfo HandFireArmsInfo
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.projectileTemplate SmokeGrenade_GREENProjectile
+ObjectTemplate.projectilePosition 0/0/0
+ObjectTemplate.ForceOnExplosion 10
+ObjectTemplate.magSize 3
+ObjectTemplate.numOfMag 1
+ObjectTemplate.magType 0
+ObjectTemplate.reloadtime 2
+ObjectTemplate.roundOfFire 1
+ObjectTemplate.fireOnce 1
+rem ObjectTemplate.altFireOnce 1
+ObjectTemplate.hasArmor 1
+ObjectTemplate.material 70
+ObjectTemplate.hitpoints 10000
+ObjectTemplate.maxhitpoints 10000
+ObjectTemplate.AmmoType	2
+
+ObjectTemplate.autoReload 1
+ObjectTemplate.GUIIndex 13
+ObjectTemplate.setHudAmmoType ATIconAndStrengthBar
+ObjectTemplate.setAmmoIcon "Ammo/grenade.tga"
+rem ** BF242 Ammo HUD
+ObjectTemplate.setAmmoBar "Ingame/Bars/empty.tga"
+ObjectTemplate.setAmmoBarFill "Ingame/Bars/oneShotAmmoBar.tga"
+ObjectTemplate.setAmmoBarSize 78
+ObjectTemplate.setAmmoBarPosX 24
+ObjectTemplate.setAmmoBarPosY 9
+ObjectTemplate.setAmmoBarTextPosX 110
+ObjectTemplate.setAmmoBarTextPosY -8
+rem **
+ObjectTemplate.setCrossHairType CHTIcon
+ObjectTemplate.setHasMag 0
+
+ObjectTemplate.rotationalSpeed 0/0/0
+rem *** Tan reduced velocity to prevent overthrowing ***
+rem ObjectTemplate.velocity 25
+ObjectTemplate.velocity 20
+
+ObjectTemplate.minDeviation 0
+ObjectTemplate.maxDeviation 0.08
+ObjectTemplate.fireInCameraDof 1
+ObjectTemplate.hideDuringFireTime 0.4
+ObjectTemplate.fireDelay 1
+objectTemplate.aiTemplate SmokeGrenadeAI
+ObjectTemplate.soldierCameraPosition 0/-0.03/0.2
+ObjectTemplate.cantSelectWhenNoAmmo 1
+ObjectTemplate.changeWeaponWhenNoAmmo 1
+
+ObjectTemplate.velocityDependentOnHeat 1
+ObjectTemplate.heatAddWhenFire 0.03
+rem ObjectTemplate.coolDownPerSec 0.05
+ObjectTemplate.changeWeaponWhenNoAmmo 1
+
+ObjectTemplate.createSkeleton animations/SmokeGrenade.ske
+ObjectTemplate.useSkeletonPartAsMain Base
+ObjectTemplate.addTemplate SmokeGrenade_GREENLod
+
+ObjectTemplate.loadSoundScript ../SmokeGrenade/Sounds/SmokeGrenade.ssc
+
+rem
+rem ** SimpleObjects
+rem
+ObjectTemplate.create SimpleObject SmokeGrenade_GREENPigg
+ObjectTemplate.geometry SmokeGrenadePigg
+
+ObjectTemplate.create SimpleObject SmokeGrenade_GREENSprint
+ObjectTemplate.geometry SmokeGrenadeSprint
+
+ObjectTemplate.create SimpleObject SmokeGrenade_GREENSimple
+ObjectTemplate.geometry Shad_SmokeGrenade_GREEN
+
+ObjectTemplate.create AnimatedBundle SmokeGrenade_GREENComplex
+ObjectTemplate.createSkeleton animations/SmokeGrenade.ske
+ObjectTemplate.geometry SmokeGrenade_GREEN
+ObjectTemplate.addTemplate SmokeGrenade_GREENSprint
+ObjectTemplate.bindToSkeletonPart sprint
+ObjectTemplate.addTemplate SmokeGrenade_GREENPigg
+ObjectTemplate.bindToSkeletonPart pigg
+
+ObjectTemplate.create LodObject SmokeGrenade_GREENLod
+ObjectTemplate.lodselector HandWeaponLodSelector
+ObjectTemplate.addTemplate SmokeGrenade_GREENComplex
+ObjectTemplate.addTemplate SmokeGrenade_GREENSimple
+
+ObjectTemplate.create Projectile SmokeGrenade_GREENProjectile
+ObjectTemplate.setnetworkableInfo ProjectileInfo
+ObjectTemplate.geometry SmokeGrenade_GREEN
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.setHasMobilePhysics 1
+ObjectTemplate.setHasCollisionPhysics 1
+ObjectTemplate.setHasResponsePhysics 1
+ObjectTemplate.setHasPointPhysics 0
+ObjectTemplate.hasCollisionEffect 0
+ObjectTemplate.invisibleAtEndEffect 1
+ObjectTemplate.hasArmor 1
+ObjectTemplate.hitPoints 9999
+ObjectTemplate.maxHitPoints 9999
+ObjectTemplate.explosionDamage 0
+ObjectTemplate.timeToLive CRD_NONE/30/0/0
+ObjectTemplate.dieAfterColl 0
+ObjectTemplate.radius 0.0
+ObjectTemplate.hasOnTimeEffect 1
+ObjectTemplate.material 93
+ObjectTemplate.material2 93
+ObjectTemplate.useMMOnEndEffect 1
+ObjectTemplate.damageType 1
+ObjectTemplate.startEffectTemplate e_SmokeGrenade_GREEN
+ObjectTemplate.noFFSound 1
+rem *** tan gave mass to add drag ***
+ObjectTemplate.mass 10

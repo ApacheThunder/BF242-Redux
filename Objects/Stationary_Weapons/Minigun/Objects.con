@@ -1,0 +1,71 @@
+rem *** Minigun_Base***
+ObjectTemplate.create Bundle Minigun_Base
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.geometry Minigun_Base
+rem -------------------------------------
+ObjectTemplate.addTemplate Minigun_Barrel
+ObjectTemplate.setposition 0/0/.12
+
+
+rem *** Minigun_Barrel ***
+ObjectTemplate.create RotationalBundle Minigun_Barrel
+ObjectTemplate.setNetworkableInfo Vehicle_Minigun_Info
+ObjectTemplate.setAttachToListener 1
+ObjectTemplate.loadSoundScript Sounds/Minigun_Barrel.ssc
+ObjectTemplate.geometry Minigun_Barrel
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.setMaxSpeed 0/0/5000
+ObjectTemplate.setAcceleration 0/0/5000
+ObjectTemplate.setInputToRoll c_PIFire
+
+ObjectTemplate.create FireArms Minigun
+ObjectTemplate.setNetworkableInfo Vehicle_Minigun_Info
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.aiTemplate Minigun
+ObjectTemplate.addTemplate Minigun_Base
+ObjectTemplate.projectileTemplate Minigun_Projectile
+ObjectTemplate.setTracerTemplate Minigun_Tracer CRD_NONE/3/0/0
+ObjectTemplate.projectilePosition 0/0/1
+ObjectTemplate.magSize 800
+ObjectTemplate.numOfMag 99
+ObjectTemplate.magType 0
+ObjectTemplate.reloadtime 3.5
+ObjectTemplate.recoilSpeed 50.0
+ObjectTemplate.roundOfFire 20
+ObjectTemplate.autoReload 1
+ObjectTemplate.addDevFire 1
+ObjectTemplate.AmmoType	8
+
+Rem *** Deviation Begin *****
+
+ObjectTemplate.velocity 980
+ObjectTemplate.setFireDev 0.2 0.0 0.08
+ObjectTemplate.setMinDev 0.15
+
+
+Rem *** Deviation  End *****
+ObjectTemplate.fireInCameraDof 1
+objectTemplate.heatAddWhenFire 0.0185
+objectTemplate.coolDownPerSec 0.35
+objectTemplate.timeDelayOnOverHeat 1
+
+ObjectTemplate.addSkeletonIK Bip01_R_Hand 0.12/0.08/0 -30/80/90
+ObjectTemplate.addSkeletonIK Bip01_L_Hand -0.12/0.08/0 30/-100/-90
+
+ObjectTemplate.addTemplate e_MuzzMinigun
+ObjectTemplate.startoneffects 1
+ObjectTemplate.setPosition 0/0/0.8
+ObjectTemplate.setRotation 0/0/0
+
+ObjectTemplate.addTemplate e_Shell1250mm
+ObjectTemplate.startoneffects 1
+ObjectTemplate.setPosition 0.1/0.02/0.16
+ObjectTemplate.setRotation 0/0/-30
+
+rem *** Sound Browning ***
+ObjectTemplate.loadSoundScript Sounds/Minigun_Cannon.ssc
+
+
+

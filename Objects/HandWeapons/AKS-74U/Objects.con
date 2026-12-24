@@ -1,0 +1,108 @@
+ObjectTemplate.create HandFireArms AKS-74U
+ObjectTemplate.itemIndex 3
+ObjectTemplate.networkableInfo HandFireArmsInfo
+ObjectTemplate.projectileTemplate 556_carbine_Projectile
+ObjectTemplate.projectilePosition 0/0/0
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.magSize 30
+ObjectTemplate.numOfMag 7
+ObjectTemplate.magType 0
+ObjectTemplate.reloadtime 4.8
+ObjectTemplate.roundOfFire 10
+objectTemplate.aiTemplate AKS-74USMG
+ObjectTemplate.zoomFov 0.5
+ObjectTemplate.altFireOnce 1
+ObjectTemplate.soldierZoomFov 0.6
+ObjectTemplate.soldierZoomPosition -0.05/-0.01/0.0
+ObjectTemplate.soldierCameraPosition 0.025/0.0/0.06
+ObjectTemplate.addRootSpeed 0
+ObjectTemplate.AmmoType	1
+ObjectTemplate.autoReload 1
+
+rem *** BF242 Sights ***  
+ObjectTemplate.useScope 1
+rem ObjectTemplate.setScopeIcon "Crosshairs/AK74u_scope.dds"
+ObjectTemplate.setScopeIcon "Crosshairs/ak74u_blurscope_c.dds"
+ObjectTemplate.setSightIcon "Crosshairs/AimPoint2.dds"
+ObjectTemplate.setSniperSight 0
+ObjectTemplate.setCrossHairType CHTCrossHair
+
+objectTemplate.GUIIndex 3
+ObjectTemplate.setHudAmmoType ATAmmoBar
+rem ** BF242 Ammo HUD
+ObjectTemplate.setAmmoBar "Ingame/Bars/empty.tga"
+ObjectTemplate.setAmmoBarFill "Ingame/Bars/shortHealthSprintBar.tga"
+ObjectTemplate.setAmmoBarSize 78
+ObjectTemplate.setAmmoBarPosX 24
+ObjectTemplate.setAmmoBarPosY 9
+ObjectTemplate.setAmmoBarTextPosX 110
+ObjectTemplate.setAmmoBarTextPosY -8
+
+
+Rem *** Deviation Begin *****
+
+ObjectTemplate.velocity 780
+ObjectTemplate.setRecoilForceUp CRD_UNIFORM/0.4/0.52/0
+ObjectTemplate.setRecoilForceLeftRight CRD_UNIFORM/-0.3/0.25/0
+ObjectTemplate.setHasRecoilForce 1
+ObjectTemplate.setGoBackOnRecoil 0
+
+ObjectTemplate.setFireDev 2.4 0.5 0.08
+ObjectTemplate.setDevMod 1.7 1.1 0.65
+ObjectTemplate.setTurnDev 1.5 0.125 0.125 0.12
+ObjectTemplate.setSpeedDev 1.6 0.25 0.22 0.12
+ObjectTemplate.setMiscDev 3 2.5 0.15
+ObjectTemplate.setMinDev 0.5
+
+Rem *** Deviation  End *****
+
+ObjectTemplate.fireInCameraDof 1
+ObjectTemplate.loadSoundScript Sounds/AKS-74U.ssc
+
+ObjectTemplate.createSkeleton animations/AKS-74U.ske
+ObjectTemplate.useSkeletonPartAsMain AKS-74U
+ObjectTemplate.addTemplate AKS-74ULod
+
+ObjectTemplate.addTemplate e_MuzzThomp
+ObjectTemplate.setInputId -1
+ObjectTemplate.startoneffects 0
+rem *** Tan raised muzzle flash to line up with muzzle ***
+rem ObjectTemplate.setPosition 0.001/0.0577/0.4152
+ObjectTemplate.setPosition 0.001/0.1/0.4152
+ObjectTemplate.setRotation 0/0/0
+
+ObjectTemplate.addTemplate e_Shell792mm
+ObjectTemplate.setInputId -1
+ObjectTemplate.startoneffects 0
+ObjectTemplate.setPosition 0/0.08/0.35
+ObjectTemplate.setRotation 0/0/0
+
+rem ** Objects
+
+ObjectTemplate.create SimpleObject AKS-74UMagasin
+ObjectTemplate.geometry AKS-74UMagasin
+
+ObjectTemplate.create SimpleObject AKS-74UFlerp
+ObjectTemplate.geometry AKS-74UFlerp
+
+ObjectTemplate.create SimpleObject AKS-74USimple
+ObjectTemplate.geometry Shad_AKS-74U
+
+ObjectTemplate.create SimpleObject AKS-74UScope
+ObjectTemplate.geometry AKS-74UScope
+
+ObjectTemplate.create AnimatedBundle AKS-74UComplex
+ObjectTemplate.geometry AKS-74Ubase
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.createSkeleton animations/AKS-74U.ske
+ObjectTemplate.addTemplate AKS-74UMagasin
+ObjectTemplate.bindToSkeletonPart magasin
+ObjectTemplate.addTemplate AKS-74UScope
+
+ObjectTemplate.create LodObject AKS-74ULod
+ObjectTemplate.lodselector HandWeaponLodSelector
+ObjectTemplate.addTemplate AKS-74UComplex
+ObjectTemplate.addTemplate AKS-74USimple
+
+
+

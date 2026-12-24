@@ -1,0 +1,144 @@
+##############
+### Stereo ###
+##############
+newPatch
+load @ROOT/Sound/@RTD/BF2/DCON/missile_fire.wav
+stereo
+priority 10
+
+*** Time Delay ***
+beginEffect
+	controlDestination Volume
+	controlSource Time
+	envelope Ramp
+	param .25
+	param 1
+	param 1
+	param -1
+endEffect
+
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 4
+	param 4
+	param 1
+	param -1
+endEffect
+
+############
+### Near ###
+############
+load @ROOT/Sound/@RTD/BF2/DCON/missile_fire.wav
+minDistance 6
+dopplerOff
+priority 8
+relativePosition 0/1/0
+
+*** Time Delay ***
+beginEffect
+	controlDestination Volume
+	controlSource Time
+	envelope Ramp
+	param .25
+	param 1
+	param 1
+	param -1
+endEffect
+
+*** distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 4
+	param 4
+	param 0
+	param 1
+endEffect
+
+*** distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 200
+	param 300
+	param 1
+	param -1
+endEffect
+
+
+*** distant spectators hear this ***
+load @ROOT/Sound/@RTD/BF2/DCON/missile_fire.wav
+minDistance 100
+dopplerOff
+priority 7
+relativePosition 0/1/0
+
+*** Time Delay ***
+beginEffect
+	controlDestination Volume
+	controlSource Time
+	envelope Ramp
+	param 1
+	param 2
+	param 1
+	param -1
+endEffect
+
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 200
+	param 250
+	param 0
+	param 1
+endEffect
+
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 250
+	param 400
+	param 1
+	param -1
+endEffect
+
+
+##############
+### Reload ###
+##############
+newPatch
+load @ROOT/Sound/@RTD/BF2/DCON/m2a3_reload.wav
+dopplerOff
+minDistance 2
+priority 10
+volume 1
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 2
+	param 2
+	param 2
+	param -1
+endEffect
+*** Time Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Time
+	envelope Ramp
+	param 3
+	param 3
+	param 0
+	param 1	
+endEffect
+trigger Volume

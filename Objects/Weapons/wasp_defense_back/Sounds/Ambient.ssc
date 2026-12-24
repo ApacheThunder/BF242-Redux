@@ -1,0 +1,16 @@
+newPatch
+load @ROOT/Sound/@RTD/wasp_defense_amb.wav
+minDistance 0.5
+loop
+stereo
+volume 0.4
+priority -9
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 0.5
+	param 1
+	param 1
+	param -1	
+endEffect

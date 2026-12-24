@@ -1,0 +1,35 @@
+ObjectTemplate.create Kit  US_Medic
+ObjectTemplate.setType Medic
+ObjectTemplate.setKitTeam 2
+ObjectTemplate.geometry BF2_US_Kit3
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.setHasCollisionPhysics 1
+ObjectTemplate.networkableInfo KitInfo
+ObjectTemplate.addTemplate Medic_helm_us
+ObjectTemplate.addTemplate US_Medic_hippack
+rem ObjectTemplate.addTemplate US_Britt_Bacpac
+
+ObjectTemplate.setHealthBarIcon "Ingame/Bars/empty.tga"
+ObjectTemplate.setHealthBarFullIcon "Ingame/Bars/longHealthSprintBar.tga"
+
+ObjectTemplate.addWeaponIcon "Weapon/KNI_KNIFE.tga"
+ObjectTemplate.addWeaponIcon "Weapon/USPIS_92FS.tga"
+ObjectTemplate.addWeaponIcon "Weapon/USRIF_M16a2.tga"
+ObjectTemplate.addWeaponIcon "Weapon/USHG_M67.tga"
+ObjectTemplate.addWeaponIcon "Weapon/Medkit.tga"
+ObjectTemplate.addWeaponIcon "Empty.tga"
+ObjectTemplate.addWeaponIcon "Weapon/Medkit.tga"
+
+ObjectTemplate.setKitIcon 3 "Kits/Icon_US_Medic_selected.tga"
+ObjectTemplate.setKitName 3 "RESPAWN_MEDIC"
+rem ObjectTemplate.setKitActiveName 3 "RESPAWN_ACTIVE_MEDIC"
+
+ObjectTemplate.addTemplate M16A2
+ObjectTemplate.addTemplate M9_beretta
+ObjectTemplate.addTemplate MedPack
+ObjectTemplate.addTemplate Medikit
+ObjectTemplate.addTemplate KnifeAllies
+ObjectTemplate.addTemplate GrenadeAllies
+
+ObjectTemplate.aitemplate Medic
+

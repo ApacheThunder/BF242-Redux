@@ -1,0 +1,103 @@
+ObjectTemplate.create HandFireArms CAR-15
+ObjectTemplate.itemIndex 3
+ObjectTemplate.networkableInfo HandFireArmsInfo
+ObjectTemplate.projectileTemplate 556_carbine_Projectile
+ObjectTemplate.projectilePosition 0/0/0
+ObjectTemplate.magSize 30
+ObjectTemplate.unZoomBetweenFireTime 0
+ObjectTemplate.useScope 1
+ObjectTemplate.numOfMag 7
+ObjectTemplate.magType 0
+ObjectTemplate.reloadtime 3.4
+ObjectTemplate.roundOfFire 8
+objectTemplate.aiTemplate CAR-15AI
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.zoomFov 0.5
+ObjectTemplate.altFireOnce 1
+ObjectTemplate.soldierZoomFov 0.4
+ObjectTemplate.soldierZoomPosition -0.04/-0.01/0
+ObjectTemplate.soldierCameraPosition 0.025/0.0/0.06
+ObjectTemplate.addRootSpeed 0
+ObjectTemplate.ammoType 1
+ObjectTemplate.autoReload 1
+
+ObjectTemplate.setScopeIcon "Crosshairs/car15_sight.tga"
+ObjectTemplate.setSightIcon "Crosshairs/AimPoint2.dds"
+ObjectTemplate.setSniperSight 0
+ObjectTemplate.setCrossHairType CHTCrossHair
+
+ObjectTemplate.GUIIndex 3
+ObjectTemplate.setHudAmmoType ATAmmoBar
+rem ** BF242 Ammo HUD
+ObjectTemplate.setAmmoBar "Ingame/Bars/empty.tga"
+ObjectTemplate.setAmmoBarFill "Ingame/Bars/shortHealthSprintBar.tga"
+ObjectTemplate.setAmmoBarSize 78
+ObjectTemplate.setAmmoBarPosX 24
+ObjectTemplate.setAmmoBarPosY 9
+ObjectTemplate.setAmmoBarTextPosX 110
+ObjectTemplate.setAmmoBarTextPosY -8
+rem **
+
+
+Rem *** Deviation Begin *****
+
+ObjectTemplate.velocity 880
+ObjectTemplate.setRecoilForceUp CRD_UNIFORM/0.38/0.45/0
+ObjectTemplate.setRecoilForceLeftRight CRD_UNIFORM/-0.3/0.2/0
+ObjectTemplate.setHasRecoilForce 1
+ObjectTemplate.setGoBackOnRecoil 0
+
+ObjectTemplate.setFireDev 2.2 0.5 0.09
+ObjectTemplate.setDevMod 1.45 0.7 0.6
+ObjectTemplate.setTurnDev 1.4 0.12 0.12 0.15
+ObjectTemplate.setSpeedDev 1.5 0.21 0.2 0.15
+ObjectTemplate.setMiscDev 3 2.5 0.2
+ObjectTemplate.setMinDev 0.35
+
+Rem *** Deviation  End *****
+
+ObjectTemplate.fireInCameraDof 1
+ObjectTemplate.loadSoundScript Sounds/CAR-15.ssc
+
+ObjectTemplate.createSkeleton animations/CAR-15.ske
+ObjectTemplate.useSkeletonPartAsMain Base
+
+rem *** LodObject must be located as first child to work on handweapons.
+ObjectTemplate.addTemplate CAR-15Lod
+
+ObjectTemplate.addTemplate e_Muzz_silenced
+rem ObjectTemplate.addTemplate e_MuzzMachineGun
+ObjectTemplate.setInputId -1
+ObjectTemplate.startoneffects 0
+ObjectTemplate.setPosition 0/.0685/.4045
+ObjectTemplate.setRotation 0/0/0
+
+ObjectTemplate.addTemplate e_shell792mm
+ObjectTemplate.setInputId -1
+ObjectTemplate.startoneffects 1
+ObjectTemplate.setPosition 0/0.04/0.15
+ObjectTemplate.setRotation 0/0/0
+
+ObjectTemplate.create SimpleObject CAR-15Simple
+ObjectTemplate.geometry CAR-15Simple
+
+ObjectTemplate.create SimpleObject CAR-15Magasin
+ObjectTemplate.geometry CAR-15Magasin
+
+ObjectTemplate.create SimpleObject CAR-15trigger
+ObjectTemplate.geometry CAR-15trigger
+
+ObjectTemplate.create AnimatedBundle CAR-15Complex
+ObjectTemplate.createSkeleton animations/CAR-15.ske
+ObjectTemplate.geometry CAR-15
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.addTemplate CAR-15trigger
+ObjectTemplate.bindToSkeletonPart Trigger
+ObjectTemplate.addTemplate CAR-15Magasin
+ObjectTemplate.bindToSkeletonPart mag
+
+ObjectTemplate.create LodObject CAR-15Lod
+ObjectTemplate.lodselector HandWeaponLodSelector
+ObjectTemplate.addTemplate CAR-15Complex
+ObjectTemplate.addTemplate CAR-15Simple
+

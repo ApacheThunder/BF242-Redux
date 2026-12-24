@@ -1,0 +1,11 @@
+NetworkableInfo.createNewInfo Mi28_engine_info
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo Mi28_Body_Info
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo Mi28_FireArm_Info
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo Mi28_Wing_info
+NetworkableInfo.setPredictionMode PMLinear

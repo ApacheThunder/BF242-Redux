@@ -1,0 +1,15 @@
+NetworkableInfo.createNewInfo USCVBodyInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo UAVTrailerShadowInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo USCVTurretInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+NetworkableInfo.createNewInfo USCVGunInfo
+NetworkableInfo.setPredictionMode PMLinear
+
+
+
+

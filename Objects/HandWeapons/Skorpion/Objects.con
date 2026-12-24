@@ -1,0 +1,102 @@
+ObjectTemplate.create HandFireArms Skorpion
+ObjectTemplate.networkableInfo HandFireArmsInfo
+ObjectTemplate.itemIndex 3
+ObjectTemplate.projectileTemplate 9mm_Projectile
+ObjectTemplate.projectilePosition 0/0/0
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.magSize 20
+
+rem *** Tan increased magcount ***
+rem ObjectTemplate.numOfMag 5
+ObjectTemplate.numOfMag 6
+
+ObjectTemplate.magType 0
+ObjectTemplate.reloadtime 4.3
+
+rem *** Tan changed ROF ***
+rem ObjectTemplate.roundOfFire 15
+ObjectTemplate.roundOfFire 11
+
+ObjectTemplate.GUIIndex 7
+ObjectTemplate.setHudAmmoType ATAmmoBar
+rem ** BF242 Ammo HUD
+ObjectTemplate.setAmmoBar "Ingame/Bars/empty.tga"
+ObjectTemplate.setAmmoBarFill "Ingame/Bars/shortHealthSprintBar.tga"
+ObjectTemplate.setAmmoBarSize 78
+ObjectTemplate.setAmmoBarPosX 24
+ObjectTemplate.setAmmoBarPosY 9
+ObjectTemplate.setAmmoBarTextPosX 110
+ObjectTemplate.setAmmoBarTextPosY -8
+rem **
+ObjectTemplate.setCrossHairType CHTCrossHair
+objectTemplate.aiTemplate SkorpionAI
+ObjectTemplate.zoomFov 0.85
+
+ObjectTemplate.altFireOnce 1
+ObjectTemplate.soldierZoomFov 0.9 
+ObjectTemplate.soldierZoomPosition -0.02/-0.0/-0.08
+ObjectTemplate.soldierCameraPosition 0.025/0.0/0.06
+ObjectTemplate.addRootSpeed 0
+ObjectTemplate.AmmoType	1
+ObjectTemplate.autoReload 1
+
+Rem *** Deviation Begin *****
+ObjectTemplate.velocity 400
+ObjectTemplate.setRecoilForceUp CRD_UNIFORM/0.25/0.35/0
+ObjectTemplate.setRecoilForceLeftRight CRD_UNIFORM/-0.35/0.31/0
+ObjectTemplate.setHasRecoilForce 1
+ObjectTemplate.setGoBackOnRecoil 0
+
+ObjectTemplate.setFireDev 2.7 0.5 0.08
+ObjectTemplate.setDevMod 2 1.4 0.8
+ObjectTemplate.setTurnDev 1.6 0.125 0.125 0.12
+ObjectTemplate.setSpeedDev 1.6 0.25 0.2 0.12
+ObjectTemplate.setMiscDev 3 2.5 0.1
+ObjectTemplate.setMinDev 0.45
+Rem *** Deviation  End *****
+
+ObjectTemplate.fireInCameraDof 1
+ObjectTemplate.loadSoundScript Sounds/Skorpion.ssc
+
+ObjectTemplate.createSkeleton animations/Skorpion.ske
+ObjectTemplate.useSkeletonPartAsMain Skorpion
+ObjectTemplate.addTemplate SkorpionLod
+
+ObjectTemplate.addTemplate e_MuzzThomp
+ObjectTemplate.setInputId -1
+ObjectTemplate.startoneffects 0
+ObjectTemplate.setPosition 0/0.023/0.23
+ObjectTemplate.setRotation 0/0/0
+
+ObjectTemplate.addTemplate e_Shell9mm
+ObjectTemplate.setInputId -1
+ObjectTemplate.startoneffects 0
+ObjectTemplate.setPosition 0/0.02/0.43
+ObjectTemplate.setRotation 0/0/0
+
+
+rem ** Objects
+ObjectTemplate.create SimpleObject SkorpionTrigger
+ObjectTemplate.geometry SkorpionTrigger
+
+ObjectTemplate.create SimpleObject SkorpionPlupp
+ObjectTemplate.geometry SkorpionPlupp
+
+ObjectTemplate.create SimpleObject SkorpionMag
+ObjectTemplate.geometry SkorpionMag
+
+ObjectTemplate.create SimpleObject SkorpionSimple
+ObjectTemplate.geometry Shad_Skorpion
+
+ObjectTemplate.create AnimatedBundle SkorpionComplex
+ObjectTemplate.geometry Skorpion
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.createSkeleton animations/Skorpion.ske
+ObjectTemplate.addTemplate SkorpionMag 
+ObjectTemplate.bindToSkeletonPart Mag
+
+
+ObjectTemplate.create LodObject SkorpionLod
+ObjectTemplate.lodselector HandWeaponLodSelector
+ObjectTemplate.addTemplate SkorpionComplex
+ObjectTemplate.addTemplate SkorpionSimple

@@ -1,0 +1,20 @@
+GeometryTemplate.create StandardMesh Dragunov_m1
+GeometryTemplate.file Handweapon\svd\dragunov
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+
+GeometryTemplate.create StandardMesh Dragunov_mag
+GeometryTemplate.file Handweapon\svd\dragunov_mag
+GeometryTemplate.hasDynamicShadow 0
+GeometryTemplate.setLodDistance 0 0
+
+GeometryTemplate.create StandardMesh Dragunov_l1
+GeometryTemplate.file Handweapon\svd\dragunov_s
+GeometryTemplate.hasDynamicShadow 0
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 300
+
+
+
+
+

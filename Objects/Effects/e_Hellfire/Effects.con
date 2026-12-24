@@ -1,0 +1,114 @@
+rem
+rem *** e_Hellfire ***
+rem
+ObjectTemplate.create EffectBundle e_Hellfire
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.timeToLive CRD_NONE/7/0/0
+rem -------------------------------------
+ObjectTemplate.addTemplate Em_Hellfire_Smoke
+ObjectTemplate.setPosition 0/0/-2
+ObjectTemplate.addTemplate Em_Hellfire_Fire
+ObjectTemplate.setPosition 0/0/-2
+ObjectTemplate.addTemplate em_launch
+ObjectTemplate.setPosition 0/0/-12
+rem -------------------------------------
+
+rem *** Em_Hellfire_Smoke ***
+ObjectTemplate.create Emitter Em_Hellfire_Smoke
+ObjectTemplate.template Fx_Hellfire_Smoke
+ObjectTemplate.looping 1
+ObjectTemplate.startAtCreation 1
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.startProbability 1
+ObjectTemplate.lodDistance 800
+ObjectTemplate.timeToLive CRD_NONE/7/0/0
+ObjectTemplate.intensity CRD_NONE/100/0/0
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/0/0.5/1
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/0/0.5/1
+
+
+rem *** Fx_Hellfire_Smoke ***
+ObjectTemplate.create SpriteParticle Fx_Hellfire_Smoke
+ObjectTemplate.timeToLive CRD_NORMAL/1.5/1.53/0
+ObjectTemplate.size CRD_NONE/1.2/0/0
+ObjectTemplate.gravityModifier CRD_NONE/0/0/0
+ObjectTemplate.drag CRD_NONE/20/0/0
+ObjectTemplate.sizeOverTime 0/0.400006|16/0.5|100/0.75
+ObjectTemplate.texture e_muzs1_I
+ObjectTemplate.useMipMaps 1
+ObjectTemplate.initRotation CRD_UNIFORM/0/180/1
+ObjectTemplate.XYSizeRatio CRD_NONE/1/0/0
+ObjectTemplate.srcBlendMode BMSourceAlpha
+ObjectTemplate.destBlendMode BMInvSourceAlpha
+ObjectTemplate.rotationSpeed CRD_UNIFORM/20/50/1
+ObjectTemplate.colorRGBAOverTime 0/212/208/200/255|7/255/255/255/217|54/255/255/255/192|62/200/200/200/165|80/200/200/200/86|100/200/200/200/0/0/0/0
+
+rem *** Em_Hellfire_Fire ***
+ObjectTemplate.create Emitter Em_Hellfire_Fire
+ObjectTemplate.template Fx_Hellfire_Fire
+ObjectTemplate.looping 1
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.startProbability 1
+ObjectTemplate.lodDistance 500
+ObjectTemplate.delay CRD_NONE/0/0/0
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+ObjectTemplate.intensity CRD_NONE/30/0/0
+ObjectTemplate.intensityOverTime 
+ObjectTemplate.relativePositionInDof CRD_NONE/1/0/0
+ObjectTemplate.relativePositionInUp CRD_NONE/0/0/0
+ObjectTemplate.relativePositionInRight CRD_NONE/0/0/0
+ObjectTemplate.positionalSpeedInDof CRD_NONE/-7/0/0
+ObjectTemplate.positionalSpeedInUp CRD_NONE/0/0/0
+ObjectTemplate.positionalSpeedInRight CRD_NONE/0/0/0
+ObjectTemplate.rotationalSpeedInDof CRD_NONE/1/0/0
+ObjectTemplate.rotationalSpeedInUp CRD_NONE/1/0/0
+ObjectTemplate.rotationalSpeedInRight CRD_NONE/1/0/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+
+rem *** Fx_Hellfire_Fire ***
+ObjectTemplate.create SpriteParticle Fx_Hellfire_Fire
+ObjectTemplate.timeToLive CRD_NONE/0.2/0.2/0
+ObjectTemplate.size CRD_NONE/0.8/0/0
+ObjectTemplate.gravityModifier CRD_NONE/0/0/0
+ObjectTemplate.sizeOverTime 0/0.400006|21/0.789987|100/0.460005
+ObjectTemplate.texture e_fire4
+ObjectTemplate.useMipMaps 1
+ObjectTemplate.initRotation CRD_UNIFORM/1/180/1
+ObjectTemplate.XYSizeRatio CRD_NONE/1/0/0
+ObjectTemplate.srcBlendMode BMSourceAlpha
+ObjectTemplate.destBlendMode BMOne
+ObjectTemplate.rotationSpeed CRD_UNIFORM/200/300/1
+ObjectTemplate.colorRGBAOverTime 0/255/255/255/0|4/255/255/221/56|15/255/255/128/212|55/255/195/67/208|100/255/128/0/204
+
+
+rem *** Em_launch ***
+ObjectTemplate.create Emitter Em_launch
+ObjectTemplate.template Fx_launch
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 800
+ObjectTemplate.timeToLive CRD_NONE/0.2/0/0
+ObjectTemplate.intensity CRD_NONE/200/0/0
+ObjectTemplate.relativePositionInDof CRD_UNIFORM/-4/-2/0
+ObjectTemplate.positionalSpeedInDof CRD_NONE/-60/0/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+
+
+rem *** Fx_launch ***
+ObjectTemplate.create SpriteParticle Fx_launch
+ObjectTemplate.timeToLive CRD_NONE/0.1/0.1/0
+ObjectTemplate.size CRD_NONE/2/0/0
+ObjectTemplate.gravityModifier CRD_NONE/0/0/0
+ObjectTemplate.drag CRD_NONE/45/0/0
+ObjectTemplate.sizeOverTime 0/0.420148|50/0.760048|100/2
+rem ObjectTemplate.sizeOverTime 0/2|21/0.760048|100/0.420148
+ObjectTemplate.texture e_muz1_I
+ObjectTemplate.initRotation CRD_UNIFORM/1/180/1
+ObjectTemplate.destBlendMode BMOne
+ObjectTemplate.rotationSpeed CRD_UNIFORM/1/180/1
+ObjectTemplate.XYSizeRatioOverTime 0/1|100/1
+ObjectTemplate.colorRGBAOverTime 0/255/255/255/51|18/255/255/128/114|36/255/187/60/177|52/255/128/0/51|100/0/0/0/0
+
+

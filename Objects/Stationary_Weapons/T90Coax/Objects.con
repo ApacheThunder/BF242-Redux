@@ -1,0 +1,40 @@
+rem *** sdc- changed to use heavy MG projectile- added unique ai
+
+
+ObjectTemplate.create FireArms T90Coax
+ObjectTemplate.fireInCameraDof 1
+ObjectTemplate.setNetworkableInfo T90CoaxInfo
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.projectileTemplate 762mmHV_Projectile
+ObjectTemplate.setTracerTemplate 762x54_Tracer_Projectile CRD_NONE/4/0/0
+ObjectTemplate.projectilePosition 0/0/0.2
+ObjectTemplate.magSize 500
+ObjectTemplate.numOfMag 5
+ObjectTemplate.magType 0
+ObjectTemplate.reloadtime 3.5
+ObjectTemplate.recoilSpeed 1.0
+ObjectTemplate.roundOfFire 12
+ObjectTemplate.autoReload 1
+objectTemplate.aiTemplate T90_coaxialMGAI
+
+Rem *** Deviation Begin *****
+
+ObjectTemplate.velocity 1000
+ObjectTemplate.setFireDev 0.4 0.15 0.15
+ObjectTemplate.setMinDev 0.4
+
+Rem *** Deviation  End *****
+
+objectTemplate.heatAddWhenFire 0.015
+objectTemplate.coolDownPerSec 0.1
+objectTemplate.timeDelayOnOverHeat 2
+ObjectTemplate.setInputFire c_PIAltFire
+
+ObjectTemplate.addTemplate e_MuzzB17
+ObjectTemplate.startoneffects 1
+ObjectTemplate.setPosition 0/0.1/1
+ObjectTemplate.setRotation 0/0/0
+
+rem *** Sound ***
+rem ObjectTemplate.loadSoundScript Sounds/T90_CoaxialMG.ssc
+ObjectTemplate.loadSoundScript ../T72Coax/Sounds/t72MG.ssc

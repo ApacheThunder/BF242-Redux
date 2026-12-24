@@ -1,0 +1,153 @@
+rem *** t90Engine ***
+rem *** TopSpeed: 52 km/h
+ObjectTemplate.create Engine DCX_t90Engine
+ObjectTemplate.setNetworkableInfo DCX_T90EngineInfo
+ObjectTemplate.setAttachToListener 1
+ObjectTemplate.loadSoundScript Sounds/T90Engine.ssc
+ObjectTemplate.hasMobilePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate DCX_t90TrackL
+ObjectTemplate.setPosition -1.3/-0.05/0
+ObjectTemplate.addTemplate DCX_t90TrackR
+ObjectTemplate.setPosition 1.3/-0.05/0
+rem -------------------------------------
+ObjectTemplate.setMinRotation -1/0/-1
+ObjectTemplate.setMaxRotation 1/0/1
+ObjectTemplate.setMaxSpeed 4/0/20
+ObjectTemplate.setAcceleration 4/0/20
+ObjectTemplate.setInputToYaw c_PIYaw
+ObjectTemplate.setInputToRoll c_PIThrottle
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setEngineType c_ETTank
+ObjectTemplate.setTorque 8
+ObjectTemplate.setDifferential 5
+ObjectTemplate.setNumberOfGears 5
+ObjectTemplate.setGearUp 0.95
+ObjectTemplate.setGearDown 0.45
+ObjectTemplate.setGearChangeTime 0.05
+
+rem *** T72WheelL1Dummy ***
+ObjectTemplate.create Spring DCX_T90WheelL1Dummy
+ObjectTemplate.geometry DCX_T90_IDLER_WHEEL
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFEngineDummyGrip
+ObjectTemplate.setStrength 0
+ObjectTemplate.setDamping 0
+
+rem *** T72WheelL2Dummy ***
+ObjectTemplate.create Spring DCX_T90WheelL2Dummy
+ObjectTemplate.geometry DCX_T90_DRIVE_WHEELL
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFEngineDummyGrip
+ObjectTemplate.setStrength 0
+ObjectTemplate.setDamping 0
+
+rem *** T72WheelL3Dummy ***
+ObjectTemplate.create Spring DCX_T90WheelL3Dummy
+ObjectTemplate.geometry DCX_T90_ROAD_WHEELL
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFEngineDummyGrip
+ObjectTemplate.setStrength 0
+ObjectTemplate.setDamping 0
+
+rem *** T72WheelL3 ***
+ObjectTemplate.create Spring DCX_T90WheelL3
+ObjectTemplate.setNetworkableInfo SpringInfo
+ObjectTemplate.geometry DCX_T90_ROAD_WHEELL
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFEngineGrip
+ObjectTemplate.setStrength 17
+ObjectTemplate.setDamping 7
+
+rem *** T72WheelL3DummySmoke ***
+ObjectTemplate.create Spring DCX_T90WheelL3DummySmoke
+ObjectTemplate.geometry DCX_T90_ROAD_WHEELL
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFEngineDummyGrip
+rem -------------------------------------
+ObjectTemplate.addTemplate e_wdustPanzL
+ObjectTemplate.addTemplate e_wdustPanz
+ObjectTemplate.addTemplate e_treadDryDirt_PoE
+ObjectTemplate.addTemplate e_treadsand_PoE
+ObjectTemplate.addTemplate e_treadgrass_PoE
+ObjectTemplate.addTemplate e_treadmud_PoE
+ObjectTemplate.addTemplate e_treadStone_PoE
+ObjectTemplate.addTemplate e_treadwetsand_PoE
+ObjectTemplate.addTemplate e_treadwetgrass_PoE
+ObjectTemplate.addTemplate e_treadwetdirt_PoE
+rem -------------------------------------
+ObjectTemplate.setStrength 0
+ObjectTemplate.setDamping 0
+
+rem *** T72WheelR1Dummy ***
+ObjectTemplate.create Spring DCX_T90WheelR1Dummy
+ObjectTemplate.geometry DCX_T90_IDLER_WHEEL
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFEngineDummyGrip
+ObjectTemplate.setStrength 0
+ObjectTemplate.setDamping 0
+
+rem *** T72WheelR2Dummy ***
+ObjectTemplate.create Spring DCX_T90WheelR2Dummy
+ObjectTemplate.geometry DCX_T90_DRIVE_WHEELR
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFEngineDummyGrip
+ObjectTemplate.setStrength 0
+ObjectTemplate.setDamping 0
+
+rem *** T72WheelR3Dummy ***
+ObjectTemplate.create Spring DCX_T90WheelR3Dummy
+ObjectTemplate.geometry DCX_T90_ROAD_WHEELR
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFEngineDummyGrip
+ObjectTemplate.setStrength 0
+ObjectTemplate.setDamping 0
+
+rem *** T72WheelR3 ***
+ObjectTemplate.create Spring DCX_T90WheelR3
+ObjectTemplate.setNetworkableInfo SpringInfo
+ObjectTemplate.geometry DCX_T90_ROAD_WHEELR
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFEngineGrip
+ObjectTemplate.setStrength 17
+ObjectTemplate.setDamping 7
+
+rem *** T72WheelR3DummySmoke ***
+ObjectTemplate.create Spring DCX_T90WheelR3DummySmoke
+ObjectTemplate.geometry DCX_T90_ROAD_WHEELR
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFEngineDummyGrip
+rem -------------------------------------
+ObjectTemplate.addTemplate e_wdustPanzL
+ObjectTemplate.addTemplate e_wdustPanz
+ObjectTemplate.addTemplate e_treadDryDirt_PoE
+ObjectTemplate.addTemplate e_treadsand_PoE
+ObjectTemplate.addTemplate e_treadgrass_PoE
+ObjectTemplate.addTemplate e_treadmud_PoE
+ObjectTemplate.addTemplate e_treadStone_PoE
+ObjectTemplate.addTemplate e_treadwetsand_PoE
+ObjectTemplate.addTemplate e_treadwetgrass_PoE
+ObjectTemplate.addTemplate e_treadwetdirt_PoE
+rem -------------------------------------
+ObjectTemplate.setStrength 0
+ObjectTemplate.setDamping 0

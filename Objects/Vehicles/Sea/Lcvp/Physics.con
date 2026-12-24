@@ -1,0 +1,84 @@
+
+
+rem *** Lcvp_Engine ***
+ObjectTemplate.create Engine RHIB_Engine
+ObjectTemplate.setNetworkableInfo RHIBEngineInfo
+ObjectTemplate.loadSoundScript Sounds/Lcvp_Engine_Water.ssc
+ObjectTemplate.setMinRotation 0/0/-4000
+ObjectTemplate.setMaxRotation 0/0/5000
+ObjectTemplate.setMaxSpeed 0/0/5000
+ObjectTemplate.setAcceleration 0/0/5000
+ObjectTemplate.setInputToRoll c_PIThrottle
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setEngineType c_ETShip
+ObjectTemplate.setTorque 5.5
+ObjectTemplate.setDifferential 2.2
+ObjectTemplate.setNoPropellerEffectAtSpeed 140
+
+
+rem *** Lcvp_Rudder_Stern ***
+ObjectTemplate.create Wing RHIB_Rudder_Stern
+ObjectTemplate.setMinRotation 0/-9/0
+ObjectTemplate.setMaxRotation 0/9/0
+ObjectTemplate.setMaxSpeed 0/18/0
+ObjectTemplate.setAcceleration 0/-36/0
+ObjectTemplate.setInputToPitch c_PIYaw
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setPositionOffset 0/0/0
+ObjectTemplate.setWingLift 0
+ObjectTemplate.setFlapLift 2
+
+
+rem *** Lcvp_Rudder_Aft ***
+ObjectTemplate.create Wing RHIB_Rudder_Aft
+ObjectTemplate.setMinRotation 0/-9/0
+ObjectTemplate.setMaxRotation 0/9/0
+ObjectTemplate.setMaxSpeed 0/18/0
+ObjectTemplate.setAcceleration 0/36/0
+ObjectTemplate.setInputToPitch c_PIYaw
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setPositionOffset 0/0/0
+ObjectTemplate.setWingLift 0
+ObjectTemplate.setFlapLift 2
+
+
+rem *** RHIB_Floater ***
+ObjectTemplate.create FloatingBundle RHIB_Floater
+ObjectTemplate.setHullHeight 3.87
+ObjectTemplate.setFloatMaxLift 6
+ObjectTemplate.setFloatMinLift 6
+ObjectTemplate.setSinkingSpeedMod 1
+
+rem *** RHIB_Floater2 ***
+ObjectTemplate.create FloatingBundle RHIB_Floater2
+ObjectTemplate.setHullHeight 3.87
+ObjectTemplate.setFloatMaxLift 6
+ObjectTemplate.setFloatMinLift 6
+ObjectTemplate.setSinkingSpeedMod 7
+
+
+rem *** Lcvp_LeftWing ***
+ObjectTemplate.create Wing RHIB_LeftWing
+rem ObjectTemplate.setNetworkableInfo RHIBWingInfo
+ObjectTemplate.setMinRotation 0/-30/0
+ObjectTemplate.setMaxRotation 0/30/0
+ObjectTemplate.setMaxSpeed 0/120/0
+ObjectTemplate.setAcceleration 0/-120/0
+ObjectTemplate.setInputToPitch c_PIYaw
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setPitchOffset 0.5
+ObjectTemplate.setWingLift 3
+ObjectTemplate.setFlapLift 2.7
+
+rem *** Lcvp_RightWing ***
+ObjectTemplate.create Wing RHIB_RightWing
+rem ObjectTemplate.setNetworkableInfo RHIBWingInfo
+ObjectTemplate.setMinRotation 0/-30/0
+ObjectTemplate.setMaxRotation 0/30/0
+ObjectTemplate.setMaxSpeed 0/120/0
+ObjectTemplate.setAcceleration 0/120/0
+ObjectTemplate.setInputToPitch c_PIYaw
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setPitchOffset 0.5
+ObjectTemplate.setWingLift 3
+ObjectTemplate.setFlapLift 2.7

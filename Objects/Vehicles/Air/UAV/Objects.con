@@ -1,0 +1,479 @@
+Rem - All Teams UAVS are here
+rem - Don't use common bundle for physics parts
+
+Rem *****************************************************
+rem ***                 US_UAV                 **********
+Rem *****************************************************
+
+ObjectTemplate.create PlayerControlObject US_UAV
+ObjectTemplate.setNetworkableInfo UAV_body_info
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.drag 0.06
+ObjectTemplate.mass 400
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.setHasPointPhysics 0
+ObjectTemplate.explosionRadius 0
+ObjectTemplate.explosionDamage 0
+ObjectTemplate.hasArmor 1
+ObjectTemplate.angleMod 1
+ObjectTemplate.speedMod 2
+ObjectTemplate.hitpoints 50
+ObjectTemplate.maxhitpoints 50
+ObjectTemplate.material 60
+ObjectTemplate.criticalDamage 15
+ObjectTemplate.hpLostWhileCriticalDamage 1.5
+ObjectTemplate.explosionForceMod 0
+ObjectTemplate.hpLostWhileUpSideDown 15
+ObjectTemplate.hpLostWhileDamageFromWater 50
+rem --------------just explode on exit---------------
+ObjectTemplate.addArmorEffect 0 e_ExplGas_air 0/0/0
+ObjectTemplate.addArmorEffect -1 WaterWaterExplosion 0/0/0
+ObjectTemplate.setForwardMod 50
+rem -------------------------------------------------
+ObjectTemplate.timetoliveafterdeath 180
+ObjectTemplate.DetonateOnWaterCollision 1
+ObjectTemplate.destroyOnExit 1
+ObjectTemplate.CameraDelayTime 5.0
+ObjectTemplate.CameraDelayDistance 90.0
+objectTemplate.noCollisionAsDestroyed c_True
+ObjectTemplate.damageFromWater 1
+ObjectTemplate.aiTemplate UAVAI
+ObjectTemplate.sonarPos 1
+rem -------------------------------------
+ObjectTemplate.addTemplate lodUS_UAV
+rem -------------------------------------
+ObjectTemplate.loadSoundScript Sounds/UAVOnline.ssc
+rem -------------------------------------
+ObjectTemplate.setSoldierExitLocation 0/0/0 0/0/0
+ObjectTemplate.GUIIndex 108
+ObjectTemplate.setVehicleIcon "empty.dds"
+ObjectTemplate.setNumberOfWeaponIcons 1
+ObjectTemplate.setPrimaryAmmoIcon "Ammo/icon_Arty.dds"
+ObjectTemplate.setPrimaryAmmoBar ABNone
+ObjectTemplate.setCrossHairType CHTIcon
+ObjectTemplate.setCrossHairIcon "HUD/DroneSight.tga"
+ObjectTemplate.setVehicleCategory VCAir
+ObjectTemplate.setVehicleType VTDiveBomber
+ObjectTemplate.setToolTipType TTFighter
+ObjectTemplate.setMinimapIcon "Minimap/minimap_icon_UAV.tga"
+
+rem ObjectTemplate.active UAV
+rem ObjectTemplate.cullRadiusScale 0
+
+
+rem *** lodUAV ***
+ObjectTemplate.create LodObject lodUS_UAV
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate US_UAVComplex
+ObjectTemplate.addTemplate UAVSimple
+ObjectTemplate.addTemplate UAVWreck
+rem -------------------------------------
+ObjectTemplate.lodSelector UAVLodSelector
+
+
+rem *** US_UAVComplex Parts ***
+ObjectTemplate.create Bundle US_UAVComplex
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.geometry UAV_Fus_M1
+rem -------------------------------------
+ObjectTemplate.addTemplate HeloSurfaceRadar
+ObjectTemplate.setPosition 0/0.1/4.196
+rem -------------------------------------
+ObjectTemplate.addTemplate UAVEngine
+ObjectTemplate.setPosition 0/0.1/0
+ObjectTemplate.addTemplate UAVAirbreakLeft
+ObjectTemplate.setPosition -1.538/0.05/-0.882
+ObjectTemplate.setRotation 6.973/-0.612/-5.036
+ObjectTemplate.addTemplate UAVAirbreakRight
+ObjectTemplate.setPosition 1.539/0.05/-0.882
+ObjectTemplate.setRotation -6.972/-0.612/5.037
+ObjectTemplate.addTemplate UAVRudderBackVertical
+ObjectTemplate.setPosition 0/1.244/-5.452	
+ObjectTemplate.setRotation 0/0/-89.999
+ObjectTemplate.addTemplate UAVBodyWingVertical
+ObjectTemplate.setPosition 0/0/0.3
+ObjectTemplate.setRotation 0/0/-89.999
+ObjectTemplate.addTemplate UAVRudderBackLeft
+ObjectTemplate.setPosition -0.889/0.89/-5.306
+ObjectTemplate.addTemplate UAVRudderBackRight
+ObjectTemplate.setPosition 0.89/0.89/-5.306
+ObjectTemplate.addTemplate UAVRudderFrontLeft
+ObjectTemplate.setPosition -3.814/0.275/-0.371
+ObjectTemplate.setRotation 9/-0.862/-5.499
+ObjectTemplate.addTemplate UAVRudderFrontRight
+ObjectTemplate.setPosition 3.815/0.275/-0.371
+ObjectTemplate.setRotation -8.999/-0.862/5.5
+ObjectTemplate.addTemplate US_UAVCameraRot
+rem ObjectTemplate.setPosition 0.0/0/1.75
+ObjectTemplate.setPosition 0/0/4
+rem -------------------------------------
+
+rem *** camera rotation ***
+ObjectTemplate.create RotationalBundle US_UAVCameraRot
+ObjectTemplate.setAttachToListener 1
+ObjectTemplate.geometry UAV_camhub
+rem -------------------------------------
+ObjectTemplate.addTemplate UAVSpotterWeapon
+ObjectTemplate.addTemplate BF2UAV_Camera
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/0/0
+ObjectTemplate.setMaxRotation 0/40/0
+ObjectTemplate.setMaxSpeed 0/90/0
+ObjectTemplate.setAcceleration 0/200/0
+ObjectTemplate.setInputToPitch c_PIFire
+ObjectTemplate.setAutomaticReset 1
+
+rem *** UAVEntry ***
+ObjectTemplate.create EntryPoint UAVEntry
+ObjectTemplate.setEntryRadius 3.5
+
+Rem **********************************************
+Rem *****             MEC UAV              *******
+Rem **********************************************
+
+rem *** UAV ***
+ObjectTemplate.create PlayerControlObject MEC_UAV
+ObjectTemplate.setNetworkableInfo UAV_body_info
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.drag 0.06
+ObjectTemplate.mass 400
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.setHasPointPhysics 0
+ObjectTemplate.explosionRadius 0
+ObjectTemplate.explosionDamage 0
+ObjectTemplate.hasArmor 1
+ObjectTemplate.angleMod 1
+ObjectTemplate.speedMod 2
+ObjectTemplate.hitpoints 50
+ObjectTemplate.maxhitpoints 50
+ObjectTemplate.material 60
+ObjectTemplate.criticalDamage 15
+ObjectTemplate.hpLostWhileCriticalDamage 1.5
+ObjectTemplate.explosionForceMod 0
+ObjectTemplate.hpLostWhileUpSideDown 15
+ObjectTemplate.hpLostWhileDamageFromWater 50
+rem --------------just explode on exit---------------
+ObjectTemplate.addArmorEffect 0 e_ExplGas_air 0/0/0
+ObjectTemplate.addArmorEffect -1 WaterWaterExplosion 0/0/0
+ObjectTemplate.setForwardMod 50
+rem -------------------------------------------------
+ObjectTemplate.timetoliveafterdeath 180
+ObjectTemplate.DetonateOnWaterCollision 1
+ObjectTemplate.destroyOnExit 1
+ObjectTemplate.CameraDelayTime 5.0
+ObjectTemplate.CameraDelayDistance 90.0
+ObjectTemplate.damageFromWater 1
+ObjectTemplate.aiTemplate UAVAI
+ObjectTemplate.sonarPos 1
+rem -------------------------------------
+ObjectTemplate.addTemplate lodMEC_UAV
+rem -------------------------------------
+ObjectTemplate.loadSoundScript Sounds/MEC_UAVOnline.ssc
+rem -------------------------------------
+ObjectTemplate.setSoldierExitLocation -2.5/0/-3 0/0/0
+ObjectTemplate.GUIIndex 108
+ObjectTemplate.setVehicleIcon "empty.dds"
+ObjectTemplate.setNumberOfWeaponIcons 1
+ObjectTemplate.setPrimaryAmmoIcon "Ammo/icon_Arty.dds"
+ObjectTemplate.setPrimaryAmmoBar ABNone
+ObjectTemplate.setCrossHairType CHTIcon
+ObjectTemplate.setCrossHairIcon "HUD/DroneSight.tga"
+ObjectTemplate.setVehicleCategory VCAir
+ObjectTemplate.setVehicleType  VTDiveBomber
+ObjectTemplate.setToolTipType  TTFighter
+ObjectTemplate.setMinimapIcon "Minimap/minimap_icon_UAV.tga"
+
+rem *** lodUAV ***
+ObjectTemplate.create LodObject lodMEC_UAV
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate MEC_UAVComplex
+ObjectTemplate.addTemplate UAVSimple
+ObjectTemplate.addTemplate UAVWreck
+rem -------------------------------------
+ObjectTemplate.lodSelector UAVLodSelector
+
+rem *** MEC_UAVComplex Parts ***
+ObjectTemplate.create Bundle MEC_UAVComplex
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.geometry UAV_Fus_M1
+rem -------------------------------------
+ObjectTemplate.addTemplate HeloSurfaceRadar
+ObjectTemplate.setPosition 0/0.1/4.196
+rem -------------------------------------
+ObjectTemplate.addTemplate MEC_UAVCameraRot
+ObjectTemplate.setPosition 0/0/4
+rem -------------------------------------
+ObjectTemplate.addTemplate UAVEngine
+ObjectTemplate.setPosition 0/0.1/0
+ObjectTemplate.addTemplate UAVAirbreakLeft
+ObjectTemplate.setPosition -1.538/0.05/-0.882
+ObjectTemplate.setRotation 6.973/-0.612/-5.036
+ObjectTemplate.addTemplate UAVAirbreakRight
+ObjectTemplate.setPosition 1.539/0.05/-0.882
+ObjectTemplate.setRotation -6.972/-0.612/5.037
+ObjectTemplate.addTemplate UAVRudderBackVertical
+ObjectTemplate.setPosition 0/1.244/-5.452	
+ObjectTemplate.setRotation 0/0/-89.999
+ObjectTemplate.addTemplate UAVBodyWingVertical
+ObjectTemplate.setPosition 0/0/0.3
+ObjectTemplate.setRotation 0/0/-89.999
+ObjectTemplate.addTemplate UAVRudderBackLeft
+ObjectTemplate.setPosition -0.889/0.89/-5.306
+ObjectTemplate.addTemplate UAVRudderBackRight
+ObjectTemplate.setPosition 0.89/0.89/-5.306
+ObjectTemplate.addTemplate UAVRudderFrontLeft
+ObjectTemplate.setPosition -3.814/0.275/-0.371
+ObjectTemplate.setRotation 9/-0.862/-5.499
+ObjectTemplate.addTemplate UAVRudderFrontRight
+ObjectTemplate.setPosition 3.815/0.275/-0.371
+ObjectTemplate.setRotation -8.999/-0.862/5.5
+rem ---------------------------------------
+
+
+rem *** camera rotation ***
+ObjectTemplate.create RotationalBundle MEC_UAVCameraRot
+ObjectTemplate.setAttachToListener 1
+rem ObjectTemplate.geometry UAV_camhub
+rem -------------------------------------
+ObjectTemplate.addTemplate UAVSpotterWeapon
+ObjectTemplate.addTemplate BF2UAV_Camera
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/0/0
+ObjectTemplate.setMaxRotation 0/40/0
+ObjectTemplate.setMaxSpeed 0/90/0
+ObjectTemplate.setAcceleration 0/200/0
+ObjectTemplate.setInputToPitch c_PIFire
+ObjectTemplate.setAutomaticReset 1
+
+Rem **********************************************
+Rem *****             China UAV              *******
+Rem **********************************************
+
+
+rem *** UAV ***
+ObjectTemplate.create PlayerControlObject China_UAV
+ObjectTemplate.setNetworkableInfo UAV_body_info
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.drag 0.06
+ObjectTemplate.mass 400
+ObjectTemplate.gravityModifier 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.setHasPointPhysics 0
+ObjectTemplate.explosionRadius 0
+ObjectTemplate.explosionDamage 0
+ObjectTemplate.hasArmor 1
+ObjectTemplate.angleMod 1
+ObjectTemplate.speedMod 2
+ObjectTemplate.hitpoints 50
+ObjectTemplate.maxhitpoints 50
+ObjectTemplate.material 60
+ObjectTemplate.criticalDamage 15
+ObjectTemplate.hpLostWhileCriticalDamage 1.5
+ObjectTemplate.explosionForceMod 0
+ObjectTemplate.hpLostWhileUpSideDown 15
+ObjectTemplate.hpLostWhileDamageFromWater 50
+rem --------------just explode on exit---------------
+ObjectTemplate.addArmorEffect 0 e_ExplGas_air 0/0/0
+ObjectTemplate.addArmorEffect -1 WaterWaterExplosion 0/0/0
+ObjectTemplate.setForwardMod 50
+rem -------------------------------------------------
+ObjectTemplate.timetoliveafterdeath 180
+ObjectTemplate.DetonateOnWaterCollision 1
+ObjectTemplate.destroyOnExit 1
+ObjectTemplate.CameraDelayTime 5.0
+ObjectTemplate.CameraDelayDistance 90.0
+ObjectTemplate.damageFromWater 1
+ObjectTemplate.aiTemplate UAVAI
+ObjectTemplate.sonarPos 1
+rem -------------------------------------
+ObjectTemplate.addTemplate lodCHINA_UAV
+rem -------------------------------------
+ObjectTemplate.loadSoundScript Sounds/CHN_UAVOnline.ssc
+rem -------------------------------------
+ObjectTemplate.setSoldierExitLocation -2.5/0/-3 0/0/0
+ObjectTemplate.GUIIndex 108
+ObjectTemplate.setVehicleIcon "empty.dds"
+ObjectTemplate.setNumberOfWeaponIcons 1
+ObjectTemplate.setPrimaryAmmoIcon "Ammo/icon_Arty.dds"
+ObjectTemplate.setPrimaryAmmoBar ABNone
+ObjectTemplate.setCrossHairType CHTIcon
+ObjectTemplate.setCrossHairIcon "HUD/DroneSight.tga"
+ObjectTemplate.setVehicleCategory VCAir
+ObjectTemplate.setVehicleType VTDiveBomber
+ObjectTemplate.setToolTipType TTFighter
+ObjectTemplate.setMinimapIcon "Minimap/minimap_icon_UAV.tga"
+
+
+rem *** lodUAV ***
+ObjectTemplate.create LodObject lodCHINA_UAV
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate China_UAVComplex
+ObjectTemplate.addTemplate UAVSimple
+ObjectTemplate.addTemplate UAVWreck
+rem -------------------------------------
+ObjectTemplate.lodSelector UAVLodSelector
+
+rem *** MEC_UAVComplex Parts ***
+ObjectTemplate.create Bundle China_UAVComplex
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.geometry UAV_Fus_M1
+rem -------------------------------------
+ObjectTemplate.addTemplate HeloSurfaceRadar
+ObjectTemplate.setPosition 0/0.1/4.196
+rem -------------------------------------
+ObjectTemplate.addTemplate China_UAVCameraRot
+ObjectTemplate.setPosition 0.0/0/4
+rem -----------------------------------------------
+ObjectTemplate.addTemplate UAVEngine
+ObjectTemplate.setPosition 0/0.1/0
+ObjectTemplate.addTemplate UAVAirbreakLeft
+ObjectTemplate.setPosition -1.538/0.05/-0.882
+ObjectTemplate.setRotation 6.973/-0.612/-5.036
+ObjectTemplate.addTemplate UAVAirbreakRight
+ObjectTemplate.setPosition 1.539/0.05/-0.882
+ObjectTemplate.setRotation -6.972/-0.612/5.037
+ObjectTemplate.addTemplate UAVRudderBackVertical
+ObjectTemplate.setPosition 0/1.244/-5.452	
+ObjectTemplate.setRotation 0/0/-89.999
+ObjectTemplate.addTemplate UAVBodyWingVertical
+ObjectTemplate.setPosition 0/0/0.3
+ObjectTemplate.setRotation 0/0/-89.999
+ObjectTemplate.addTemplate UAVRudderBackLeft
+ObjectTemplate.setPosition -0.889/0.89/-5.306
+ObjectTemplate.addTemplate UAVRudderBackRight
+ObjectTemplate.setPosition 0.89/0.89/-5.306
+ObjectTemplate.addTemplate UAVRudderFrontLeft
+ObjectTemplate.setPosition -3.814/0.275/-0.371
+ObjectTemplate.setRotation 9/-0.862/-5.499
+ObjectTemplate.addTemplate UAVRudderFrontRight
+ObjectTemplate.setPosition 3.815/0.275/-0.371
+ObjectTemplate.setRotation -8.999/-0.862/5.5
+
+
+rem *** camera rotation ***
+ObjectTemplate.create RotationalBundle China_UAVCameraRot
+ObjectTemplate.setAttachToListener 1
+rem ObjectTemplate.geometry UAV_camhub
+rem -------------------------------------
+ObjectTemplate.addTemplate UAVSpotterWeapon
+ObjectTemplate.addTemplate BF2UAV_Camera
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/0/0
+ObjectTemplate.setMaxRotation 0/40/0
+ObjectTemplate.setMaxSpeed 0/90/0
+ObjectTemplate.setAcceleration 0/200/0
+ObjectTemplate.setInputToPitch c_PIFire
+ObjectTemplate.setAutomaticReset 1
+
+beginrem
+Rem *****************************************************
+rem ***                 Common UAV                    ***
+Rem *****************************************************
+
+
+rem *** UAVRollRack ***
+ObjectTemplate.create RotationalBundle UAVRollRack
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate UAVRollEngine
+ObjectTemplate.setPosition 0/0/0
+ObjectTemplate.setRotation 0/270/0
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/-20/-25
+ObjectTemplate.setMaxRotation 0/0/25
+ObjectTemplate.setMaxSpeed 0/250/-550
+ObjectTemplate.setAcceleration 0/250/-550
+ObjectTemplate.setInputToRoll c_PIRoll
+ObjectTemplate.setInputToPitch c_PIPitch
+ObjectTemplate.setAutomaticReset 1
+
+rem *** UAVHoverRack ***
+ObjectTemplate.create Bundle UAVHoverRack
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate UAVHoverEngine
+ObjectTemplate.setPosition 0/0/0
+ObjectTemplate.setRotation 0/270/0
+rem -------------------------------------
+endrem
+
+rem *** lodUAVPropeller ***
+ObjectTemplate.create LodObject lodUAVPropeller
+rem -------------------------------------
+ObjectTemplate.addTemplate UAVPropellerStatic
+ObjectTemplate.addTemplate UAVPropellerBlurred
+rem -------------------------------------
+ObjectTemplate.lodSelector UAVPropSelector
+
+rem *** UAVPropellerStatic ***
+ObjectTemplate.create SimpleObject UAVPropellerStatic
+ObjectTemplate.geometry UAV_Propeller_m1
+
+rem *** UAVPropellerBlurred ***
+ObjectTemplate.create SimpleObject UAVPropellerBlurred
+ObjectTemplate.geometry UAV_Propeller_Blur_m1
+LodSelectorTemplate.create CompareSelector UAVPropSelector
+LodSelectorTemplate.addLodComparison 0.08
+
+rem -----------------------------------------------
+
+rem *** UAVSimple ***
+ObjectTemplate.create SimpleObject UAV_Propcenter
+ObjectTemplate.geometry UAV_propcenter_m1
+
+rem ---- cam ----
+ObjectTemplate.create SimpleObject UAV_camhub
+ObjectTemplate.geometry UAV_camhub
+
+rem *** UAVSimple ***
+ObjectTemplate.create SimpleObject UAVSimple
+ObjectTemplate.geometry UAV_Fus_M1
+
+rem *** UAVWreck ***
+ObjectTemplate.create SimpleObject UAVWreck
+ObjectTemplate.geometry Wreck_UAV_1_m1
+
+rem *** UAVLodSelector ***
+LodSelectorTemplate.create DistCompareSelector2 UAVLodSelector
+LodSelectorTemplate.hasDestroyedLod 1
+LodSelectorTemplate.addLodDistance 250
+
+
+ObjectTemplate.create Camera BF2UAV_Camera
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/0/0
+ObjectTemplate.setMaxRotation 90/40/0
+ObjectTemplate.setMaxSpeed 90/90/0
+ObjectTemplate.setAcceleration 5000/-5000/0
+ObjectTemplate.setInputToYaw c_PIMouseLookX
+ObjectTemplate.setInputToPitch c_PIMouseLookY
+ObjectTemplate.toggleMouseLook 1
+ObjectTemplate.OutsideHudOffset 0/2.0/2.0

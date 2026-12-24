@@ -1,0 +1,38 @@
+rem
+rem  *** MG42 with BF2 gun fire sounds (from RPK74) ***
+rem
+
+ObjectTemplate.create PlayerControlObject CH_BIPOD
+ObjectTemplate.networkableInfo Stationary_mg_BodyInfo
+ObjectTemplate.geometry tripod_stick_mg42_m1
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.setPcoId 0
+ObjectTemplate.HasArmor 1
+ObjectTemplate.HitPoints 45
+ObjectTemplate.MaxHitPoints 45
+ObjectTemplate.Material 45
+ObjectTemplate.GUIIndex 81
+ObjectTemplate.addArmorEffect 15 e_Browning_Damage 0/0.1/0.8
+ObjectTemplate.addArmorEffect 0 e_Browning_Destroy 0/0.1/0.8
+ObjectTemplate.setVehicleIcon "Empty.tga"
+ObjectTemplate.setNumberOfWeaponIcons 1
+ObjectTemplate.setPrimaryAmmoIcon "Ammo/Icon_bullet.tga"
+ObjectTemplate.setPrimaryAmmoBar ABHeatBarOnly
+ObjectTemplate.setCrossHairType CHTCrossHair
+ObjectTemplate.setVehicleCategory VCLand
+ObjectTemplate.setVehicleType VTStationaryMG
+ObjectTemplate.setToolTipType TTStationaryMG
+ObjectTemplate.timeToLiveAfterDeath 4
+ObjectTemplate.fadeAtTimeToLiveAfterDeath 0
+ObjectTemplate.setMinimapIcon "Minimap/minimap_icon_stationary_16x16.tga"
+ObjectTemplate.setSoldierExitLocation -0.5/0/-0.8 0/0/0
+ObjectTemplate.aiTemplate Stationary_mg42
+rem -------------------------------------
+ObjectTemplate.addTemplate StationaryMG42Point
+ObjectTemplate.setPosition 0/0.06/-0.08 
+ObjectTemplate.addTemplate StationaryMG42Seat
+ObjectTemplate.setPosition 0.04/-0.05/-0.40
+ObjectTemplate.addTemplate StationaryMG42Entry
+ObjectTemplate.setPosition 0/-0.15/-0.92

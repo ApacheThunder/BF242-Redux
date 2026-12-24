@@ -1,0 +1,109 @@
+ObjectTemplate.create HandFireArms Saiga12k
+ObjectTemplate.itemIndex 3
+ObjectTemplate.networkableInfo HandFireArmsInfo
+rem *** Tan changed projectile to stop damage to armor ***
+rem ObjectTemplate.projectileTemplate Saiga12kProjectile
+ObjectTemplate.projectileTemplate Shotgun_Projectile
+ObjectTemplate.projectilePosition 0/0/0
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.magSize 8
+ObjectTemplate.numOfMag 7
+ObjectTemplate.magType 0
+ObjectTemplate.reloadtime 4.8
+ObjectTemplate.roundOfFire 1.5
+ObjectTemplate.fireOnce 1
+rem *** Tan reduced zoom ***
+rem ObjectTemplate.zoomFov 0.5
+ObjectTemplate.zoomFov 0.9
+ObjectTemplate.altFireOnce 1
+objectTemplate.aiTemplate Saiga12kai
+objectTemplate.GUIIndex 2
+ObjectTemplate.setHudAmmoType ATAmmoBar
+rem ** BF242 Ammo HUD
+ObjectTemplate.setAmmoBar "Ingame/Bars/empty.tga"
+ObjectTemplate.setAmmoBarFill "Ingame/Bars/shortHealthSprintBar.tga"
+ObjectTemplate.setAmmoBarSize 78
+ObjectTemplate.setAmmoBarPosX 24
+ObjectTemplate.setAmmoBarPosY 9
+ObjectTemplate.setAmmoBarTextPosX 110
+ObjectTemplate.setAmmoBarTextPosY -8
+rem **
+ObjectTemplate.setCrossHairType CHTCrossHair
+ObjectTemplate.soldierZoomFov 0.6
+rem ObjectTemplate.soldierZoomPosition -0.05/-0.01/0.08
+ObjectTemplate.soldierZoomPosition -0.065/0.0/0.08
+ObjectTemplate.soldierCameraPosition 0.025/0.0/0.06
+ObjectTemplate.addRootSpeed 0
+ObjectTemplate.AmmoType	1
+ObjectTemplate.autoReload 1
+
+ObjectTemplate.addFireArmsPosition 0/0/0 1.25/-0.8/0
+ObjectTemplate.addFireArmsPosition 0/0/0 0.5/-0.7/0
+ObjectTemplate.addFireArmsPosition 0/0/0 -0.35/1.25/0
+ObjectTemplate.addFireArmsPosition 0/0/0 0.4/0.26/0
+ObjectTemplate.addFireArmsPosition 0/0/0 -0.22/1/0
+
+
+ObjectTemplate.setBlastAmmoCount 1
+Rem *** Deviation Begin *****
+
+ObjectTemplate.velocity 300
+ObjectTemplate.setRecoilForceUp CRD_UNIFORM/.15/.15/0
+ObjectTemplate.setRecoilForceLeftRight CRD_UNIFORM/-0.4/0.4/0
+ObjectTemplate.setHasRecoilForce 1
+ObjectTemplate.setGoBackOnRecoil 0
+
+ObjectTemplate.setFireDev 2 0.7 0.08
+ObjectTemplate.setDevMod  1.2 1.3 1.3
+ObjectTemplate.setMinDev 0.1
+ObjectTemplate.setTurnDev 1.0 0.125 0.125 0.15
+ObjectTemplate.setSpeedDev 1.0 0.25 0.2 0.15
+ObjectTemplate.setMiscDev 3 2.5 0.15
+
+Rem *** Deviation  End *****
+
+ObjectTemplate.fireInCameraDof 1
+
+ObjectTemplate.loadSoundScript Sounds/Saiga12k.ssc
+
+ObjectTemplate.createSkeleton animations/Saiga12k.ske
+ObjectTemplate.useSkeletonPartAsMain Saiga12k
+ObjectTemplate.addTemplate Saiga12kLod
+
+ObjectTemplate.addTemplate e_MuzzThomp
+ObjectTemplate.setInputId -1
+ObjectTemplate.startoneffects 0
+ObjectTemplate.setPosition -0.004/0.08/0.5
+ObjectTemplate.setRotation 0/0/0
+
+ObjectTemplate.addTemplate e_ShellSlug
+ObjectTemplate.setInputId -1
+ObjectTemplate.startoneffects 0
+ObjectTemplate.setPosition 0/0.08/0.35
+ObjectTemplate.setRotation 0/0/0
+
+rem ** Objects
+
+ObjectTemplate.create SimpleObject Saiga12kMagasin
+ObjectTemplate.geometry Saiga12kMagasin
+
+rem ObjectTemplate.create SimpleObject Saiga12kFlerp
+rem ObjectTemplate.geometry Saiga12kFlerp
+
+ObjectTemplate.create SimpleObject Saiga12kSimple
+ObjectTemplate.geometry Shad_Saiga12k
+
+ObjectTemplate.create AnimatedBundle Saiga12kComplex
+ObjectTemplate.geometry Saiga12kbase
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.createSkeleton animations/Saiga12k.ske
+ObjectTemplate.addTemplate Saiga12kMagasin
+ObjectTemplate.bindToSkeletonPart magasin
+
+ObjectTemplate.create LodObject Saiga12kLod
+ObjectTemplate.lodselector HandWeaponLodSelector
+ObjectTemplate.addTemplate Saiga12kComplex
+ObjectTemplate.addTemplate Saiga12kSimple
+
+
+

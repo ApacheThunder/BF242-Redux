@@ -1,0 +1,11 @@
+#templateLevel HIGH
+
+	#include ALL/BRDM2_Turret_ALL.ssc
+	
+#templateLevel MEDIUM
+
+	#include ALL/BRDM2_Turret_ALL.ssc
+	
+#templateLevel LOW
+
+	#include ALL/BRDM2_Turret_ALL.ssc

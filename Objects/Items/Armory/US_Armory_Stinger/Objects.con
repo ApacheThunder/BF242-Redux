@@ -1,0 +1,38 @@
+rem ******************************************
+rem - DesertCombat
+rem - Version .6D
+rem - December 15th
+rem - Revision 1
+rem ******************************************
+
+rem *** Armory_Stinger ***
+ObjectTemplate.create Bundle US_Armory_Stinger
+ObjectTemplate.setHasCollisionPhysics 1
+ObjectTemplate.setHasDynamicShadow 1
+ObjectTemplate.geometry Stinger_Case
+if v_arg1 == host
+rem ObjectTemplate.addtemplate US_Stinger_Spawner
+rem ObjectTemplate.SetPosition 0.1/0.15/0.131766
+
+ObjectTemplate.addtemplate US_Stinger_Spawner
+ObjectTemplate.SetPosition 0.1/0.15/-0.0626848
+
+rem ObjectTemplate.addtemplate US_Stinger_Spawner
+rem ObjectTemplate.SetPosition 0.1/0.15/-0.253788
+else
+endIf
+ObjectTemplate.create ObjectSpawner US_Stinger_Spawner
+ObjectTemplate.setObjectTemplate 2 US_AA
+ObjectTemplate.setObjectTemplate 1 US_AA
+ObjectTemplate.MinSpawnDelay 5
+ObjectTemplate.MaxSpawnDelay 5
+ObjectTemplate.SpawnDelayAtStart 0
+ObjectTemplate.TimeToLive 45
+ObjectTemplate.Distance 40
+ObjectTemplate.DamageWhenLost 10
+ObjectTemplate.MaxNrOfObjectSpawned 1
+ObjectTemplate.Team 2
+
+
+
+

@@ -1,0 +1,518 @@
+rem >>>>> 30 cal machine guns <<<<<<<
+rem >>>>> 7.62x54mm HighPower <<<<<<< 
+ObjectTemplate.create Projectile 762mmHV_Projectile
+ObjectTemplate.geometry bullet_m1
+ObjectTemplate.timeToLive CRD_NONE/2/0/0
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.gravityModifier 0
+ObjectTemplate.hasStartEffect 0
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.hasOnTimeEffect 0
+ObjectTemplate.invisibleAtEndEffect 1
+ObjectTemplate.dieAfterColl 1
+ObjectTemplate.stopAtEndEffect 1
+ObjectTemplate.invisible 1
+ObjectTemplate.material 561
+ObjectTemplate.minDamage 0.5
+ObjectTemplate.distToStartLoseDamage 300
+ObjectTemplate.distToMinDamage 450
+ObjectTemplate.loadSoundScript ..\..\common\Sounds\projectile.ssc
+
+
+rem >>>>> 762x54HE_Projectile <<<<<<< 
+ObjectTemplate.create Projectile 762x54HE_Projectile
+ObjectTemplate.geometry bullet_m1
+ObjectTemplate.createNotInGrid 1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.timeToLive CRD_NONE/3/0/0
+ObjectTemplate.gravityModifier 0.0
+ObjectTemplate.material 561
+ObjectTemplate.material2 505
+ObjectTemplate.damageType 1
+ObjectTemplate.radius 3
+ObjectTemplate.ForceOnExplosion 2
+ObjectTemplate.stopAtEndEffect 1
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.minDamage 0.8
+ObjectTemplate.distToStartLoseDamage 350
+ObjectTemplate.distToMinDamage 450
+ObjectTemplate.loadSoundScript ..\..\common\Sounds\projectile.ssc
+
+
+rem >>>>> .50 cal bullet <<<<<<< 
+ObjectTemplate.create Projectile 50cal_Projectile 
+ObjectTemplate.geometry bullet_m1
+ObjectTemplate.timeToLive CRD_NONE/2/0/0
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.gravityModifier 0.0
+ObjectTemplate.hasStartEffect 0
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.hasOnTimeEffect 0
+ObjectTemplate.invisibleAtEndEffect 1
+ObjectTemplate.dieAfterColl 1
+ObjectTemplate.stopAtEndEffect 1
+ObjectTemplate.invisible 1
+ObjectTemplate.material 570
+ObjectTemplate.material2 505
+ObjectTemplate.damageType 1
+ObjectTemplate.radius 2.2
+ObjectTemplate.ForceOnExplosion 2
+ObjectTemplate.minDamage 0.6
+ObjectTemplate.distToStartLoseDamage 350
+ObjectTemplate.distToMinDamage 500
+ObjectTemplate.loadSoundScript ..\..\..\Common\Sounds\Projectile_heavy.ssc
+
+
+rem >>>>> 50 Cal HE projectile <<<<<<< 
+ObjectTemplate.create Projectile 50calHE_Projectile
+ObjectTemplate.geometry bullet_m1
+ObjectTemplate.timeToLive CRD_NONE/2/0/0
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.gravityModifier 0.0
+ObjectTemplate.hasStartEffect 0
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.hasOnTimeEffect 0
+ObjectTemplate.invisibleAtEndEffect 1
+ObjectTemplate.dieAfterColl 1
+ObjectTemplate.stopAtEndEffect 1
+ObjectTemplate.invisible 1
+ObjectTemplate.material 570
+ObjectTemplate.material2 505
+ObjectTemplate.damageType 1
+ObjectTemplate.radius 3.7
+ObjectTemplate.ForceOnExplosion 2
+ObjectTemplate.minDamage 0.7
+ObjectTemplate.distToStartLoseDamage 350
+ObjectTemplate.distToMinDamage 500
+ObjectTemplate.loadSoundScript ..\..\..\Common\Sounds\Projectile_heavy.ssc
+
+rem >>>>> 50 Cal AP projectile <<<<<<< 
+ObjectTemplate.create Projectile 50calAP_Projectile
+ObjectTemplate.geometry bullet_m1
+ObjectTemplate.timeToLive CRD_NONE/2/0/0
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.gravityModifier 0.0
+ObjectTemplate.hasStartEffect 0
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.hasOnTimeEffect 0
+ObjectTemplate.invisibleAtEndEffect 1
+ObjectTemplate.dieAfterColl 1
+ObjectTemplate.stopAtEndEffect 1
+ObjectTemplate.invisible 1
+ObjectTemplate.material 584
+ObjectTemplate.material2 573
+ObjectTemplate.damageType 1
+ObjectTemplate.radius 2.8
+ObjectTemplate.ForceOnExplosion 2
+ObjectTemplate.minDamage 0.8
+ObjectTemplate.distToStartLoseDamage 350
+ObjectTemplate.distToMinDamage 500
+ObjectTemplate.loadSoundScript ..\..\..\Common\Sounds\Projectile_heavy.ssc
+
+ObjectTemplate.create Projectile SmokeCoverProjectile
+ObjectTemplate.geometry SmokeGrenade
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.setHasMobilePhysics 1
+ObjectTemplate.setHasCollisionPhysics 1
+ObjectTemplate.setHasResponsePhysics 1
+ObjectTemplate.setHasPointPhysics 0
+ObjectTemplate.hasCollisionEffect 0
+ObjectTemplate.invisibleAtEndEffect 1
+ObjectTemplate.hasArmor 1
+ObjectTemplate.hitPoints 9999
+ObjectTemplate.maxHitPoints 9999
+ObjectTemplate.explosionDamage 0
+ObjectTemplate.timeToLive CRD_NONE/15/0/0
+ObjectTemplate.dieAfterColl 0
+ObjectTemplate.radius 0.0
+ObjectTemplate.hasOnTimeEffect 1
+ObjectTemplate.material 93
+ObjectTemplate.material2 93
+ObjectTemplate.useMMOnEndEffect 1
+ObjectTemplate.damageType 1
+ObjectTemplate.addTemplate e_rocketFume
+ObjectTemplate.setposition 0/0/-1
+ObjectTemplate.startEffectTemplate e_SmokeGrenade
+ObjectTemplate.noFFSound 1
+
+
+rem AA allied guns
+rem *** Cobra_Projectile ***
+ObjectTemplate.create Projectile Cobra_Projectile
+ObjectTemplate.timeToLive CRD_NONE/2/0/0
+ObjectTemplate.createNotInGrid 1
+ObjectTemplate.gravityModifier 0.0
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.stopAtEndEffect 1
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.dieAfterColl 1
+ObjectTemplate.material 594
+ObjectTemplate.material2 505
+ObjectTemplate.damageType 1
+ObjectTemplate.radius 5.8
+ObjectTemplate.ForceOnExplosion 8
+ObjectTemplate.AmmoType	8
+ObjectTemplate.minDamage 0.7
+ObjectTemplate.distToStartLoseDamage 350
+ObjectTemplate.distToMinDamage 600
+
+
+rem *** Minigun_Projectile ***
+ObjectTemplate.create Projectile Minigun_Projectile
+ObjectTemplate.timeToLive CRD_NONE/2/0/0
+ObjectTemplate.createNotInGrid 1
+ObjectTemplate.gravityModifier 0.0
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.stopAtEndEffect 1
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.dieAfterColl 1
+ObjectTemplate.material 506
+ObjectTemplate.material2 505
+ObjectTemplate.damageType 1
+ObjectTemplate.radius 4.4
+ObjectTemplate.ForceOnExplosion 3
+ObjectTemplate.AmmoType	8
+ObjectTemplate.minDamage 0.6
+ObjectTemplate.distToStartLoseDamage 350
+ObjectTemplate.distToMinDamage 500
+
+rem ***  ac130 40MM HEDP High splash vs armor
+
+rem *** 40mm_Projectile***
+ObjectTemplate.create Projectile 40mm_Projectile
+rem ObjectTemplate.geometry projectile_40mm
+ObjectTemplate.timeToLive CRD_NONE/7/0/0
+ObjectTemplate.loadSoundScript ../Vehicles/air/common/Sounds/Bomb.ssc
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.hasOnTimeEffect 1
+ObjectTemplate.invisibleAtEndEffect 1
+ObjectTemplate.dieAfterColl 1
+ObjectTemplate.stopAtEndEffect 1
+ObjectTemplate.invisible 0
+ObjectTemplate.material 761
+ObjectTemplate.material2 722
+ObjectTemplate.damageType 1
+ObjectTemplate.radius 20
+ObjectTemplate.ForceOnExplosion 25
+ObjectTemplate.addTemplate e_SmallShootTrail
+ObjectTemplate.AmmoType	8
+
+rem mk19 HEDP
+
+rem *** 40mm_Grenade_Projectile***
+ObjectTemplate.create Projectile 40mm_Grenade
+rem ObjectTemplate.geometry projectile_40mm
+ObjectTemplate.timeToLive CRD_NONE/7/0/0
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.hasOnTimeEffect 1
+ObjectTemplate.invisibleAtEndEffect 1
+ObjectTemplate.dieAfterColl 1
+ObjectTemplate.stopAtEndEffect 1
+ObjectTemplate.gravityModifier 0.5
+ObjectTemplate.invisible 0
+ObjectTemplate.material 761
+ObjectTemplate.material2 760
+ObjectTemplate.damageType 1
+ObjectTemplate.radius 15
+ObjectTemplate.ForceOnExplosion 20
+ObjectTemplate.addTemplate e_SmallShootTrail
+
+
+rem *** jap destroyer aa and anti ship guns
+ObjectTemplate.create Projectile Oer20mm_Projectile
+ObjectTemplate.geometry tracklight_M1
+ObjectTemplate.createNotInGrid 1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.timeToLive CRD_UNIFORM/1/1.6/0
+ObjectTemplate.gravityModifier 0.0
+ObjectTemplate.material 584
+ObjectTemplate.material2 573
+ObjectTemplate.damageType 4
+ObjectTemplate.radius 3.5
+ObjectTemplate.ForceOnExplosion 8
+ObjectTemplate.explodeNearEnemyDistance 0
+ObjectTemplate.stopAtEndEffect 1
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.minDamage 0.5
+ObjectTemplate.distToStartLoseDamage 350
+ObjectTemplate.distToMinDamage 450
+ObjectTemplate.loadSoundScript ..\..\common\Sounds\projectile.ssc
+
+ObjectTemplate.create Projectile ZPU4_Projectile
+ObjectTemplate.geometry tracklight_M1
+ObjectTemplate.tracerScaler 200
+ObjectTemplate.timeToLive CRD_UNIFORM/1/1.6/0
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.gravityModifier 0.0
+ObjectTemplate.hasStartEffect 0
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.hasOnTimeEffect 0
+ObjectTemplate.invisibleAtEndEffect 1
+ObjectTemplate.dieAfterColl 1
+ObjectTemplate.stopAtEndEffect 1
+ObjectTemplate.invisible 0
+ObjectTemplate.material 594
+ObjectTemplate.material2 505
+ObjectTemplate.damageType 4
+ObjectTemplate.radius 2.2
+ObjectTemplate.ForceOnExplosion 5
+ObjectTemplate.ProximityFusePrimer 0.1
+ObjectTemplate.explodeNearEnemyDistance 0
+
+ObjectTemplate.create Projectile AC-130_Vulcan_Projectile
+ObjectTemplate.timeToLive CRD_NONE/2/0/0
+ObjectTemplate.createNotInGrid 1
+ObjectTemplate.gravityModifier 0.0
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.stopAtEndEffect 1
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.dieAfterColl 1
+ObjectTemplate.material 594
+ObjectTemplate.material2 504
+ObjectTemplate.damageType 1
+ObjectTemplate.radius 8.5
+ObjectTemplate.ForceOnExplosion 5
+ObjectTemplate.ProximityFusePrimer 0.1
+ObjectTemplate.explodeNearEnemyDistance 0.0
+ObjectTemplate.AmmoType	8
+
+rem *** CIWS_Projectile ***
+ObjectTemplate.create Projectile CIWS_Projectile
+ObjectTemplate.timeToLive CRD_NONE/2/0/0
+ObjectTemplate.createNotInGrid 1
+ObjectTemplate.gravityModifier 0.0
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.stopAtEndEffect 1
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.dieAfterColl 1
+ObjectTemplate.material 594
+ObjectTemplate.material2 505
+ObjectTemplate.damageType 4
+ObjectTemplate.radius 5.5
+ObjectTemplate.ForceOnExplosion 8
+ObjectTemplate.ProximityFusePrimer 0.1
+ObjectTemplate.explodeNearEnemyDistance 1.0
+
+rem *** 30mmArmor Piercing ***
+rem GPU high ROF armor killer
+ObjectTemplate.create Projectile GPU30_Projectile
+ObjectTemplate.timeToLive CRD_NONE/2/0/0
+ObjectTemplate.createNotInGrid 1
+ObjectTemplate.gravityModifier 0.0
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.stopAtEndEffect 1
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.dieAfterColl 1
+ObjectTemplate.material 584
+ObjectTemplate.material2 573
+ObjectTemplate.damageType 1
+ObjectTemplate.radius 4.4
+ObjectTemplate.ForceOnExplosion 4
+ObjectTemplate.minDamage 0.8
+ObjectTemplate.distToStartLoseDamage 350
+ObjectTemplate.distToMinDamage 450
+ObjectTemplate.ProximityFusePrimer 0.1
+ObjectTemplate.explodeNearEnemyDistance 0
+ObjectTemplate.AmmoType	8
+
+
+rem *** CUSTOM PROJECTILES START HERE ***
+rem ------------------------------------------------
+ 
+rem >>>>> 7.62x39mm bullet <<<<<<< 
+ObjectTemplate.create Projectile 762x39_Projectile
+ObjectTemplate.geometry bullet_m1
+ObjectTemplate.timeToLive CRD_NONE/2/0/0
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.gravityModifier 0
+ObjectTemplate.hasStartEffect 0
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.hasOnTimeEffect 0
+ObjectTemplate.invisibleAtEndEffect 1
+ObjectTemplate.dieAfterColl 1
+ObjectTemplate.stopAtEndEffect 1
+ObjectTemplate.invisible 1
+ObjectTemplate.material 550
+ObjectTemplate.minDamage 0.44
+ObjectTemplate.distToStartLoseDamage 200
+ObjectTemplate.distToMinDamage 300
+ObjectTemplate.loadSoundScript ..\..\common\Sounds\projectile.ssc
+
+
+rem >>>>> 5.56mm bullet <<<<<<< 
+ObjectTemplate.create Projectile 556_Projectile
+ObjectTemplate.geometry bullet_m1
+ObjectTemplate.timeToLive CRD_NONE/2/0/0
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.gravityModifier 0
+ObjectTemplate.hasStartEffect 0
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.hasOnTimeEffect 0
+ObjectTemplate.invisibleAtEndEffect 1
+ObjectTemplate.dieAfterColl 1
+ObjectTemplate.stopAtEndEffect 1
+ObjectTemplate.invisible 1
+ObjectTemplate.material 552
+ObjectTemplate.minDamage 0.45
+ObjectTemplate.distToStartLoseDamage 220
+ObjectTemplate.distToMinDamage 300
+ObjectTemplate.loadSoundScript ..\..\common\Sounds\projectile.ssc
+
+rem >>>>> 5.56mm carbine bullet <<<<<<< 
+ObjectTemplate.create Projectile 556_carbine_Projectile
+ObjectTemplate.geometry bullet_m1
+ObjectTemplate.timeToLive CRD_NONE/2/0/0
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.gravityModifier 0
+ObjectTemplate.hasStartEffect 0
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.hasOnTimeEffect 0
+ObjectTemplate.invisibleAtEndEffect 1
+ObjectTemplate.dieAfterColl 1
+ObjectTemplate.stopAtEndEffect 1
+ObjectTemplate.invisible 1
+ObjectTemplate.material 552
+ObjectTemplate.minDamage 0.35
+ObjectTemplate.distToStartLoseDamage 150
+ObjectTemplate.distToMinDamage 240
+ObjectTemplate.loadSoundScript ..\..\common\Sounds\projectile.ssc
+
+rem >>>>> small mg bullet <<<<<<<<
+rem >>>>> 7.62x54mm bullet <<<<<<< 
+ObjectTemplate.create Projectile 762x54_Projectile
+ObjectTemplate.geometry bullet_m1
+ObjectTemplate.timeToLive CRD_NONE/2/0/0
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.gravityModifier 0
+ObjectTemplate.hasStartEffect 0
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.hasOnTimeEffect 0
+ObjectTemplate.invisibleAtEndEffect 1
+ObjectTemplate.dieAfterColl 1
+ObjectTemplate.stopAtEndEffect 1
+ObjectTemplate.invisible 1
+ObjectTemplate.material 551
+ObjectTemplate.minDamage 0.5
+ObjectTemplate.distToStartLoseDamage 200
+ObjectTemplate.distToMinDamage 300
+ObjectTemplate.loadSoundScript ..\..\common\Sounds\projectile.ssc
+
+rem >>>>> 7.62Sniper bullet <<<<<<< 
+ObjectTemplate.create Projectile 762Sniper_Projectile
+ObjectTemplate.geometry bullet_m1
+ObjectTemplate.timeToLive CRD_NONE/2/0/0
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.gravityModifier 0
+ObjectTemplate.hasStartEffect 0
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.hasOnTimeEffect 0
+ObjectTemplate.invisibleAtEndEffect 1
+ObjectTemplate.dieAfterColl 1
+ObjectTemplate.stopAtEndEffect 1
+ObjectTemplate.invisible 1
+ObjectTemplate.material 551
+ObjectTemplate.minDamage 0.8
+ObjectTemplate.distToStartLoseDamage 400
+ObjectTemplate.distToMinDamage 500
+ObjectTemplate.loadSoundScript ..\..\common\Sounds\projectile.ssc
+
+
+rem >>>>> M40Sniper_Projectile <<<<<<< 
+ObjectTemplate.create Projectile M40Sniper_Projectile
+ObjectTemplate.geometry bullet_m1
+ObjectTemplate.timeToLive CRD_NONE/3/0/0
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.gravityModifier 0
+ObjectTemplate.hasStartEffect 0
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.hasOnTimeEffect 0
+ObjectTemplate.invisibleAtEndEffect 1
+ObjectTemplate.dieAfterColl 1
+ObjectTemplate.stopAtEndEffect 1
+ObjectTemplate.invisible 1
+ObjectTemplate.material 561
+ObjectTemplate.material2 505
+ObjectTemplate.damageType 1
+ObjectTemplate.radius 3
+ObjectTemplate.ForceOnExplosion 2
+ObjectTemplate.stopAtEndEffect 1
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.minDamage 0.8
+ObjectTemplate.distToStartLoseDamage 400
+ObjectTemplate.distToMinDamage 500
+ObjectTemplate.loadSoundScript ..\..\common\Sounds\projectile.ssc
+
+
+rem >>>>> 9mm bullet <<<<<<< 
+ObjectTemplate.create Projectile 9mm_Projectile
+ObjectTemplate.geometry bullet_m1
+ObjectTemplate.timeToLive CRD_NONE/2/0/0
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.gravityModifier 0
+ObjectTemplate.hasStartEffect 0
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.hasOnTimeEffect 0
+ObjectTemplate.invisibleAtEndEffect 1
+ObjectTemplate.dieAfterColl 1
+ObjectTemplate.stopAtEndEffect 1
+ObjectTemplate.invisible 1
+ObjectTemplate.material 553
+ObjectTemplate.minDamage 0.5
+ObjectTemplate.distToStartLoseDamage 40
+ObjectTemplate.distToMinDamage 70
+ObjectTemplate.loadSoundScript ..\..\common\Sounds\projectile.ssc
+
+rem >>>>> 9mmMP5 bullet <<<<<<< 
+ObjectTemplate.create Projectile 9mm_MPProjectile
+ObjectTemplate.geometry bullet_m1
+ObjectTemplate.timeToLive CRD_NONE/2/0/0
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.gravityModifier 0
+ObjectTemplate.hasStartEffect 0
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.hasOnTimeEffect 0
+ObjectTemplate.invisibleAtEndEffect 1
+ObjectTemplate.dieAfterColl 1
+ObjectTemplate.stopAtEndEffect 1
+ObjectTemplate.invisible 1
+ObjectTemplate.material 553
+ObjectTemplate.minDamage 0.45
+ObjectTemplate.distToStartLoseDamage 70
+ObjectTemplate.distToMinDamage 100
+ObjectTemplate.loadSoundScript ..\..\common\Sounds\projectile.ssc
+
+
+rem >>>>> 9mm bullet <<<<<<< 
+ObjectTemplate.create Projectile Shotgun_Projectile
+ObjectTemplate.geometry bullet_m1
+ObjectTemplate.timeToLive CRD_NONE/2/0/0
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.gravityModifier 0
+ObjectTemplate.hasStartEffect 0
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.hasOnTimeEffect 0
+ObjectTemplate.invisibleAtEndEffect 1
+ObjectTemplate.dieAfterColl 1
+ObjectTemplate.stopAtEndEffect 1
+ObjectTemplate.invisible 1
+ObjectTemplate.material 553
+ObjectTemplate.minDamage 0.15
+ObjectTemplate.distToStartLoseDamage 70
+ObjectTemplate.distToMinDamage 90
+ObjectTemplate.loadSoundScript ..\..\common\Sounds\projectile.ssc

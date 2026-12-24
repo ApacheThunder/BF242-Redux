@@ -1,0 +1,45 @@
+ObjectTemplate.create FireArms Igla_Djigit_Launcher
+ObjectTemplate.setNetworkableInfo IGLA_Weapon_Info
+ObjectTemplate.loadSoundScript ../USAAS_Stinger/Sounds/AAS.ssc
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.aiTemplate Static_AAS 
+ObjectTemplate.projectileTemplate StingerMissile
+ObjectTemplate.projectilePosition 0/0/1
+ObjectTemplate.magSize 2
+ObjectTemplate.numOfMag -1
+ObjectTemplate.setHasMag 0
+ObjectTemplate.velocity 280
+ObjectTemplate.magType 0
+ObjectTemplate.reloadtime 6
+ObjectTemplate.roundOfFire 1
+ObjectTemplate.recoilSpeed 13
+ObjectTemplate.recoilSize 3
+ObjectTemplate.autoReload 1
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.fireOnce 1
+ObjectTemplate.fireInCameraDof 1
+ObjectTemplate.addDevFire 0
+ObjectTemplate.setInputFire c_PIFire
+ObjectTemplate.addRootSpeed 0
+ObjectTemplate.setAsynchronyFire 1
+rem ---------------------------------------------------------------------
+ObjectTemplate.visibleBarrelTemplate e_MuzzIgla
+ObjectTemplate.addFireArmsPosition -0.38/0.169/0.627 0/0/0
+ObjectTemplate.addFireArmsPosition 0.377/0.169/0.627 0/0/0
+rem ---------------------------------------------------------------------
+ObjectTemplate.addSkeletonIK Bip01_L_Hand -0.25/-0.059/0.23 30/-100/-90
+ObjectTemplate.addSkeletonIK Bip01_R_Hand 0.25/-0.059/0.23 -30/80/90
+
+
+ObjectTemplate.create EffectBundle e_MuzzIgla
+ObjectTemplate.saveInSeparateFile 1
+rem -------------------------------------
+ObjectTemplate.addTemplate em_MuzzHeavy
+ObjectTemplate.addTemplate em_1P_MuzzHeavy
+ObjectTemplate.addTemplate em_MuzzHeavy_glow
+rem -------------------------------------
+ObjectTemplate.addTemplate e_MuzzPriest
+ObjectTemplate.setPosition 0/0/-1.642
+ObjectTemplate.setRotation 180/0/0
+rem -------------------------------------
+ObjectTemplate.timeToLive CRD_NONE/-1/0/0

@@ -1,0 +1,33 @@
+rem ******************************************
+rem - DesertCombat
+rem - Version .6D
+rem - December 15th
+rem - Revision 1
+rem ******************************************
+
+rem *** Armory_SMAW ***
+ObjectTemplate.create Bundle US_Armory_M82
+ObjectTemplate.setHasCollisionPhysics 1
+ObjectTemplate.setHasDynamicShadow 1
+ObjectTemplate.geometry M82_Case
+if v_arg1 == host
+ObjectTemplate.addtemplate US_M82_Spawner
+ObjectTemplate.SetPosition -0.0648271/0.446675/0.0136712
+else
+endIf
+
+ObjectTemplate.create ObjectSpawner US_M82_Spawner
+ObjectTemplate.setObjectTemplate 2 US_Squad_Kit1
+rem ObjectTemplate.setObjectTemplate 1 US_Sniper_hvy
+ObjectTemplate.MinSpawnDelay 120
+ObjectTemplate.MaxSpawnDelay 160
+ObjectTemplate.SpawnDelayAtStart 5
+ObjectTemplate.TimeToLive 45
+ObjectTemplate.Distance 40
+ObjectTemplate.DamageWhenLost 10
+ObjectTemplate.MaxNrOfObjectSpawned 1
+ObjectTemplate.Team 2
+
+
+
+

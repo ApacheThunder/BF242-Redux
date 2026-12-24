@@ -1,0 +1,13 @@
+ObjectTemplate.create Obstacle waterplane_128_bf2
+ObjectTemplate.geometry waterplane_128_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.damage 0
+ObjectTemplate.damageMod 0
+ObjectTemplate.addToCollisionGroup c_CGProjectiles
+
+ObjectTemplate.create Obstacle poolwater_big_bf2
+ObjectTemplate.geometry poolwater_big_bf2
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.damage 0
+ObjectTemplate.damageMod 0
+ObjectTemplate.addToCollisionGroup c_CGProjectiles

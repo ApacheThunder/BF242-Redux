@@ -1,0 +1,8 @@
+GeometryTemplate.create StandardMesh AM39_Exocet
+GeometryTemplate.file Weapon/DCX_AM39_Exocet/DCX_AM39_Exocet
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10
+GeometryTemplate.setLodDistance 2 20
+GeometryTemplate.setLodDistance 3 50
+GeometryTemplate.setLodDistance 4 100
+GeometryTemplate.setLodDistance 5 200

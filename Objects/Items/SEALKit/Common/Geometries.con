@@ -1,0 +1,6 @@
+GeometryTemplate.create StandardMesh seal_Helmet
+GeometryTemplate.file soldier/seal_Helmet
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 100
+

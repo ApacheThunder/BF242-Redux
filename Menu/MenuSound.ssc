@@ -1,0 +1,166 @@
+###########################
+### Victory 		###
+###########################
+newPatch
+load @ROOT/Sound/@RTD/VOMOCF.wav
+priority 11
+addGroup Volume Menu
+
+############################
+### toggleItem 		 ###
+############################
+newPatch
+load @ROOT/Sound/@RTD/Menu/weaponOver.wav
+priority 11
+addGroup Volume Menu
+
+##################################
+### selectItem 		       ###
+##################################
+newPatch
+load @ROOT/Sound/@RTD/Menu/menuButton.wav
+priority 11
+addGroup Volume Menu
+
+load @ROOT/Sound/@RTD/SoFa1.wav
+randomStartPitch 0.03 / 0.0
+volume .6
+priority 11
+addGroup Volume Menu
+
+*** Time Delay ***
+beginEffect
+	controlDestination Volume
+	controlSource Time
+	envelope Ramp
+	param 0.20
+	param 0.20
+	param 0
+	param 1
+endEffect
+trigger Volume
+
+load @ROOT/Sound/@RTD/SoFa3.wav
+randomStartPitch 0.03 / 0.0
+volume .3
+priority 11
+addGroup Volume Menu
+
+*** Time Delay ***
+beginEffect
+	controlDestination Volume
+	controlSource Time
+	envelope Ramp
+	param 0.50
+	param 0.50
+	param 0
+	param 1
+endEffect
+trigger Volume
+
+load @ROOT/Sound/@RTD/SoMewa1.wav
+randomStartPitch 0.03 / 0
+priority 11
+addGroup Volume Menu
+
+*** Time Delay ***
+beginEffect
+	controlDestination Volume
+	controlSource Time
+	envelope Ramp
+	param 0.23
+	param 0.23
+	param 0
+	param 1
+endEffect
+trigger Volume
+
+load @ROOT/Sound/@RTD/SoMewa3.wav
+randomStartPitch 0.03 / 0
+priority 11
+addGroup Volume Menu
+
+*** Time Delay ***
+beginEffect
+	controlDestination Volume
+	controlSource Time
+	envelope Ramp
+	param 0.36
+	param 0.37
+	param 0
+	param 1
+endEffect
+trigger Volume
+
+##################################
+### MouseOver 		       ###
+##################################
+newPatch
+load @ROOT/Sound/@RTD/Menu/message.wav
+priority 11
+addGroup Volume Menu
+
+###################################
+### SelectKit			###
+###################################
+newPatch
+load @ROOT/Sound/@RTD/Menu/kitSelect.wav
+priority 11
+addGroup Volume Menu
+
+###################################
+### Ok		  	   	###
+###################################
+newPatch
+load @ROOT/Sound/@RTD/Menu/menuButtonOpen.wav
+priority 11
+addGroup Volume Menu
+
+###################################
+### Cancel			###
+###################################
+newPatch
+load @ROOT/Sound/@RTD/Menu/decline.wav
+priority 11
+addGroup Volume Menu
+
+###################################
+### Check			###
+###################################
+newPatch
+load @ROOT/Sound/@RTD/Menu/checkbox.wav
+priority 11
+addGroup Volume Menu
+
+###################################
+### HighLight			###
+###################################
+newPatch
+load @ROOT/Sound/@RTD/Menu/kitOver.wav
+priority 11
+addGroup Volume Menu
+
+###################################
+### Invalid			###
+###################################
+newPatch
+load @ROOT/Sound/@RTD/Menu/negativ.wav
+priority 11
+addGroup Volume Menu
+
+###################################
+### UnCheck			###
+###################################
+newPatch
+load @ROOT/Sound/@RTD/Menu/checkbox.wav
+priority 11
+addGroup Volume Menu
+
+###################################
+### StartGame			###
+###################################
+newPatch
+load @ROOT/Sound/@RTD/Menu/playNow.wav
+stereo
+priority 11
+addGroup Volume Menu

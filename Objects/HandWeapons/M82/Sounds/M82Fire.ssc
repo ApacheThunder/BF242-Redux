@@ -1,0 +1,11 @@
+#templateLevel HIGH
+
+	#include m82_High.ssc
+	
+#templateLevel MEDIUM
+
+	#include m82_Medium.ssc
+	
+#templateLevel LOW
+
+	#include m82_Low.ssc

@@ -1,0 +1,99 @@
+rem *** AT4 ***
+ObjectTemplate.create HandFireArms AT4
+ObjectTemplate.networkableInfo HandFireArmsInfo
+ObjectTemplate.aiTemplate AT4ai
+ObjectTemplate.itemIndex 4
+ObjectTemplate.projectileTemplate AT4Projectile
+ObjectTemplate.projectilePosition 0/0/0.5
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.ForceOnExplosion 2
+ObjectTemplate.magSize 1
+ObjectTemplate.numOfMag 6
+ObjectTemplate.magType 0
+ObjectTemplate.autoReload 1
+ObjectTemplate.reloadtime 3
+ObjectTemplate.roundOfFire 1
+ObjectTemplate.fireOnce 1
+ObjectTemplate.soldierZoomFov .3
+ObjectTemplate.soldierZoomPosition -0.05/-0.02/0
+ObjectTemplate.cantSelectWhenNoAmmo 1
+ObjectTemplate.changeWeaponWhenNoAmmo 1
+ObjectTemplate.ammoType 3
+ObjectTemplate.loadSoundScript Sounds/AT4.ssc
+ObjectTemplate.altFireOnce 1
+
+ObjectTemplate.zoomFov 0.75
+ObjectTemplate.unZoomBetweenFireTime 2.0
+ObjectTemplate.useScope 1
+rem ObjectTemplate.setScopeIcon "Crosshairs/at4sight.tga"
+ObjectTemplate.setScopeIcon "Crosshairs/Weapon_scope.tga"
+ObjectTemplate.setSightIcon "Crosshairs/AT_Crosshair.tga"
+ObjectTemplate.setSniperSight 0
+
+ObjectTemplate.fireInCameraDof 1
+ObjectTemplate.GUIIndex 17
+ObjectTemplate.setHudAmmoType ATIcon
+ObjectTemplate.setAmmoIcon "Ammo/Icon_bazooka_64x32.tga"
+ObjectTemplate.setCrossHairType CHTCrossHair
+rem ** BF242 Ammo HUD
+ObjectTemplate.setAmmoBar "Ingame/Bars/empty.tga"
+ObjectTemplate.setAmmoBarFill "Ingame/Bars/oneShotAmmoBar.tga"
+ObjectTemplate.setAmmoBarSize 78
+ObjectTemplate.setAmmoBarPosX 24
+ObjectTemplate.setAmmoBarPosY 9
+ObjectTemplate.setAmmoBarTextPosX 110
+ObjectTemplate.setAmmoBarTextPosY -8
+rem **
+
+ObjectTemplate.velocity 190
+ObjectTemplate.setRecoilForceUp CRD_UNIFORM/0.2/0.3/0
+ObjectTemplate.setRecoilForceLeftRight CRD_UNIFORM/-0.15/0.15/0
+ObjectTemplate.setHasRecoilForce 1
+ObjectTemplate.setGoBackOnRecoil 0
+
+ObjectTemplate.setFireDev 3 0 0.09
+ObjectTemplate.setDevMod 1.9 1.2 0.5
+ObjectTemplate.setMinDev .45
+ObjectTemplate.setTurnDev 1.5 0.12 0.125 0.15
+ObjectTemplate.setSpeedDev 1.5 0.2 0.15 0.15
+ObjectTemplate.setMiscDev 3 2.5 0.15
+
+
+ObjectTemplate.createSkeleton animations/Bazooka.ske
+ObjectTemplate.useSkeletonPartAsMain AT4
+ObjectTemplate.addtemplate AT4Lod
+
+
+ObjectTemplate.addtemplate e_rocketFumeBack
+ObjectTemplate.setInputId -1
+ObjectTemplate.startoneffects 0
+ObjectTemplate.SetPosition 0/0/0
+ObjectTemplate.setRotation 0/0/0
+rem ObjectTemplate.addTemplate e_AT4Dispenser
+rem ObjectTemplate.startoneffects 1
+
+
+ObjectTemplate.create SimpleObject AT4Trigger
+ObjectTemplate.geometry BazookaTrigger
+
+rem *** AT4Rocket ***
+ObjectTemplate.create SimpleObject AT4Rocket
+ObjectTemplate.geometry SMAWRocket
+
+rem *** AT4Simple ***
+ObjectTemplate.create SimpleObject AT4Simple
+ObjectTemplate.geometry AT-4_m1
+
+rem *** AT4Lod ***
+ObjectTemplate.create LodObject AT4Lod
+ObjectTemplate.lodselector HandWeaponLodSelector
+ObjectTemplate.addtemplate AT4Complex
+ObjectTemplate.addtemplate AT4Simple
+
+rem *** AT4Complex ***
+ObjectTemplate.create AnimatedBundle AT4Complex
+ObjectTemplate.geometry AT-4_m1
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.createSkeleton animations/SMAW.ske
+ObjectTemplate.addtemplate AT4Rocket
+ObjectTemplate.bindToSkeletonPart rocket

@@ -1,0 +1,5 @@
+GeometryTemplate.create StandardMesh Snakeeye_dummy_m1
+GeometryTemplate.file Weapon/Snakeeye/SnakeEye_Dummy
+
+GeometryTemplate.create StandardMesh Snakeeye_bomb_m1
+GeometryTemplate.file Weapon/Snakeeye/SnakeEye

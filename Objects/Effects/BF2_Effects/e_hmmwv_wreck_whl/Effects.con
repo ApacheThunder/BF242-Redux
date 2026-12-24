@@ -1,0 +1,29 @@
+ObjectTemplate.create EffectBundle e_hmmwv_wreck_whl
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.addTemplate em_hmmwv_wreck_whl
+
+ObjectTemplate.create Emitter em_hmmwv_wreck_whl
+ObjectTemplate.template hmmwv_wreck_wheel
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 400
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+ObjectTemplate.intensity CRD_NONE/1/0/0
+ObjectTemplate.relativePositionInDof CRD_NONE/0/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/10/0/1
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/10/5/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/15/0/1
+ObjectTemplate.startRotation CRD_UNIFORM/1/100/0
+
+ObjectTemplate.create Bundle hmmwv_wreck_wheel
+ObjectTemplate.geometry hmmwv_wreck_wheel_M1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.mass 20
+ObjectTemplate.destroyed 1
+ObjectTemplate.timeToLiveAfterDeath 20
+ObjectTemplate.fadeAtTimeToLiveAfterDeath 0
+
+rem *** Standard Mesh ***
+GeometryTemplate.create StandardMesh hmmwv_wreck_wheel_M1
+GeometryTemplate.file BF2/Vehicles/USJEP_HMMWV/humvee_wheel_w

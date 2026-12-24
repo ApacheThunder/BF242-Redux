@@ -1,0 +1,49 @@
+rem Highway adjusted smoke
+ObjectTemplate.create SimpleObject Wreck_Blades
+ObjectTemplate.geometry Wreck_Blades
+
+rem *** Heli_Blades_Toss ***
+ObjectTemplate.create Bundle Heli_Blades_Toss
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.geometry Wreck_Blades
+ObjectTemplate.setHasCollisionPhysics 1
+ObjectTemplate.setHasResponsePhysics 1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.destroyed 1
+ObjectTemplate.HasArmor 1
+ObjectTemplate.Hitpoints 0
+ObjectTemplate.timeToLiveAfterDeath 60
+ObjectTemplate.fadeAtTimeToLiveAfterDeath 0
+ObjectTemplate.damageFromWater 0
+ObjectTemplate.explosionDamage 0
+ObjectTemplate.hpLostWhileUpSideDown 0
+ObjectTemplate.sinkInToLandAfterDeathSpeed 1
+rem ObjectTemplate.addTemplate e_ScrapMetalSmoke
+ObjectTemplate.addTemplate Em_ScrapMetalSmokeBIG
+ObjectTemplate.startoneffects 1
+ObjectTemplate.setPosition 0/0.7/-1.7
+ObjectTemplate.setRotation 0/0/0
+
+rem *** e_ScrapT72turret ***
+ObjectTemplate.create EffectBundle e_ScrapHeliBlades
+ObjectTemplate.saveInSeparateFile 1
+rem -------------------------------------
+ObjectTemplate.addTemplate Em_ScrapHeliBlades_1
+ObjectTemplate.timeToLive CRD_NONE/1.8/0/0
+rem -------------------------------------
+
+
+rem *** Em_ScrapT72turret_1 ***
+ObjectTemplate.create Emitter Em_ScrapHeliBlades_1
+ObjectTemplate.template Heli_Blades_Toss
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.lodDistance 450
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+ObjectTemplate.intensity CRD_UNIFORM/1/3/0
+ObjectTemplate.relativePositionInDof CRD_NONE/0.1/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/10/0/1
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/20/15/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/-25/25/1
+ObjectTemplate.startRotation CRD_UNIFORM/1/100/0
+

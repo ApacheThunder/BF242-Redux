@@ -1,0 +1,36 @@
+ObjectTemplate.create Kit China_SpecOps
+ObjectTemplate.setType Assault
+ObjectTemplate.setKitTeam 1
+ObjectTemplate.geometry BF2_CH_Kit2
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.setHasCollisionPhysics 1
+ObjectTemplate.networkableInfo KitInfo
+
+ObjectTemplate.addTemplate Jap_Hip_Pack
+rem ObjectTemplate.addTemplate China_Helmet
+ObjectTemplate.addTemplate Ch_beret
+
+ObjectTemplate.setHealthBarIcon "Ingame/Bars/empty.tga"
+ObjectTemplate.setHealthBarFullIcon "Ingame/Bars/longHealthSprintBar.tga"
+ObjectTemplate.addWeaponIcon "Weapon/KNI_KNIFE.tga"
+ObjectTemplate.addWeaponIcon "Weapon/CHPIS_QSZ92_Silenser.tga"
+ObjectTemplate.addWeaponIcon "Weapon/CHRIF_Type95.tga"
+ObjectTemplate.addWeaponIcon "Weapon/C4_Explosives.tga"
+ObjectTemplate.addWeaponIcon "Weapon/USHG_M67.tga"
+ObjectTemplate.addWeaponIcon "Empty.tga"
+ObjectTemplate.addWeaponIcon "Weapon/SupplyDrop.tga"
+
+ObjectTemplate.setKitIcon 6 "kits/icon_axis_SpecOps_selected.tga"
+ObjectTemplate.setKitName 6 "RESPAWN_SPECOPS"
+ObjectTemplate.setKitActiveName 6 "RESPAWN_ACTIVE_SPECOPS"
+
+ObjectTemplate.addTemplate OC-14Groza-1
+ObjectTemplate.addTemplate PSS
+ObjectTemplate.addTemplate KnifeAxis
+ObjectTemplate.addTemplate Detonator
+ObjectTemplate.addTemplate ExpPack
+ObjectTemplate.addTemplate M67_Grenade
+ObjectTemplate.addTemplate RequestSupplyDrop_Axis
+
+
+ObjectTemplate.aitemplate Assault

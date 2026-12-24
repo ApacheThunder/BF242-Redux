@@ -1,0 +1,36 @@
+rem ******************************************
+rem - DesertCombat
+rem - Version .6D
+rem - December 15th
+rem - Revision 1
+rem ******************************************
+
+rem *** Armory_VSS ***
+ObjectTemplate.create Bundle MEC_Armory_VSS
+ObjectTemplate.setHasCollisionPhysics 1
+ObjectTemplate.setHasDynamicShadow 1
+ObjectTemplate.geometry VSS_Crate
+if v_arg1 == host
+ObjectTemplate.addtemplate VSS_Spawner
+ObjectTemplate.SetPosition 0.0416282/0.3428/0.104385
+
+rem ObjectTemplate.addtemplate VSS_Spawner
+rem ObjectTemplate.SetPosition 0.0416282/0.333558/-0.14334
+else
+endIf
+
+ObjectTemplate.create ObjectSpawner VSS_Spawner
+ObjectTemplate.setObjectTemplate 2 MEC_Squad_Kit1
+ObjectTemplate.setObjectTemplate 1 MEC_Squad_Kit1
+ObjectTemplate.MinSpawnDelay 120
+ObjectTemplate.MaxSpawnDelay 160
+ObjectTemplate.SpawnDelayAtStart 5
+ObjectTemplate.TimeToLive 45
+ObjectTemplate.Distance 40
+ObjectTemplate.DamageWhenLost 10
+ObjectTemplate.MaxNrOfObjectSpawned 1
+ObjectTemplate.Team 1
+
+
+
+

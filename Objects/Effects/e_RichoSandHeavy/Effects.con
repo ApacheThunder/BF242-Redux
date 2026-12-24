@@ -1,0 +1,126 @@
+
+
+rem *** e_richoSandHeavy ***
+ObjectTemplate.create EffectBundle e_richoSandHeavy
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.loadSoundScript Sounds/richoSand.ssc
+rem -------------------------------------
+
+
+
+rem ObjectTemplate.addTemplate Em_RichosandBase2
+rem ObjectTemplate.setRotation 0/0/90
+rem ObjectTemplate.addTemplate Em_RichosandImpact
+ObjectTemplate.addTemplate Em_RichosandSprite2
+ObjectTemplate.timeToLive CRD_NONE/1.8/0/0
+
+ObjectTemplate.addTemplate Em_richoSand2
+ObjectTemplate.setStartOnEffects 1
+ObjectTemplate.timeToLive CRD_NONE/0.5/0/0
+
+rem -------------------------------------
+
+
+rem *** Em_richoSand2 ***
+ObjectTemplate.create Emitter Em_richoSand2
+ObjectTemplate.template Fx_richoSand2
+ObjectTemplate.lodDistance 600
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_NONE/18/0/0
+ObjectTemplate.positionalSpeedInDof CRD_UNIFORM/0/0.1/1
+ObjectTemplate.positionalSpeedInUp CRD_UNIFORM/2.7/4.5/0
+ObjectTemplate.positionalSpeedInRight CRD_UNIFORM/0/0.1/1
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+
+
+rem *** Fx_richoSand2 ***
+ObjectTemplate.create SpriteParticle Fx_richoSand2
+ObjectTemplate.timeToLive CRD_NONE/0.65/0.65/0
+ObjectTemplate.size CRD_NONE/0.45/0/0
+ObjectTemplate.gravityModifier CRD_UNIFORM/1/3/0
+ObjectTemplate.sizeOverTime 0/0.210007|100/1
+ObjectTemplate.texture e_pouringsand
+rem ObjectTemplate.texture e_water3
+ObjectTemplate.initRotation CRD_NONE/90/0/0
+rem ObjectTemplate.XYSizeRatio CRD_UNIFORM/8/12/0
+ObjectTemplate.destBlendMode BMInvSourceAlpha
+ObjectTemplate.XYSizeRatioOverTime 0/0.829997|100/0.410016
+ObjectTemplate.colorRGBAOverTime 0/108/95/70/255|70/135/121/84/198|100/138/125/87/0
+
+
+
+
+
+
+
+
+rem *** Em_richosandBase2 ***
+ObjectTemplate.create Emitter Em_richosandBase2
+ObjectTemplate.template Fx_richosandBase2
+ObjectTemplate.lodDistance 375
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_NONE/10/0/0
+ObjectTemplate.rotationalSpeedInDof CRD_NONE/0/0/0
+ObjectTemplate.startRotation CRD_NONE/-90/0/0
+rem *** Fx_richosandBase2 ***
+ObjectTemplate.create Particle Fx_richosandBase2
+ObjectTemplate.geometry Richo_waterbase_m1
+ObjectTemplate.timeToLive CRD_NONE/1.6/0/0
+ObjectTemplate.size CRD_NONE/20/0/0
+ObjectTemplate.sizeModifier 1/1.4/1
+ObjectTemplate.sizeOverTime 0/0.200018|100/4
+ObjectTemplate.alphaOverTime 0/1|50/0.200003|100/1
+
+
+rem *** Em_RichosandImpact ***
+ObjectTemplate.create Emitter Em_RichosandImpact
+ObjectTemplate.template Fx_RichosandImpactMesh
+ObjectTemplate.startAtCreation 1
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_UNIFORM/10/0/0
+ObjectTemplate.relativePositionInUp CRD_NONE/-1/0/0
+ObjectTemplate.startRotation CRD_NONE/1/0/0
+rem *** Fx_RichosandImpactMesh ***
+ObjectTemplate.create Particle Fx_RichosandImpactMesh
+ObjectTemplate.geometry watermesh_ring_m1
+ObjectTemplate.timeToLive CRD_NONE/0.8/0/0
+ObjectTemplate.size CRD_UNIFORM/0.5/0.9/0
+ObjectTemplate.gravityModifier CRD_UNIFORM/0.01/0/0
+ObjectTemplate.sizeModifier 2/2/2
+ObjectTemplate.sizeOverTime 0/0.10004|100/4
+ObjectTemplate.gravityModifierOverTime 0/0.5|86/0.530015|100/1
+ObjectTemplate.alphaOverTime 0/1|100/0
+
+
+rem *** Em_RichosandSprite2 ***
+ObjectTemplate.create Emitter Em_RichosandSprite2
+ObjectTemplate.template Fx_RichosandSprite2
+ObjectTemplate.startAtCreation 1
+ObjectTemplate.lodDistance 320
+ObjectTemplate.addEmitterSpeed 1
+ObjectTemplate.emitterSpeedScale 1
+ObjectTemplate.timeToLive CRD_NONE/0.1/0/0
+ObjectTemplate.intensity CRD_UNIFORM/11/20/0
+ObjectTemplate.positionalSpeedInDof CRD_NONE/1/0/1
+ObjectTemplate.positionalSpeedInUp CRD_NONE/2/0/0
+ObjectTemplate.positionalSpeedInRight CRD_NONE/1/0/1
+
+ObjectTemplate.rotationalSpeedInDof CRD_NONE/1/0/0
+ObjectTemplate.rotationalSpeedInUp CRD_NONE/1/0/0
+ObjectTemplate.rotationalSpeedInRight CRD_NONE/0/0/0
+
+ObjectTemplate.startRotation CRD_UNIFORM/1/180/1
+rem *** Fx_RichosandSprite2 ***
+ObjectTemplate.create SpriteParticle Fx_RichosandSprite2
+ObjectTemplate.timeToLive CRD_NONE/0.8/0.8/0
+ObjectTemplate.size CRD_UNIFORM/2/4/0
+ObjectTemplate.gravityModifier CRD_UNIFORM/1/2/0
+rem ObjectTemplate.drag CRD_NONE/20/0/0
+ObjectTemplate.sizeOverTime 0/0.200003|100/0.499954
+ObjectTemplate.texture water_ono_I
+ObjectTemplate.initRotation CRD_UNIFORM/1/180/1
+ObjectTemplate.destBlendMode BMInvSourceAlpha
+rem ObjectTemplate.colorRGBAOverTime 0/192/192/192/204|28/223/239/255/146|100/90/122/141/0
+ObjectTemplate.colorRGBAOverTime 0/108/95/70/255|82/135/121/84/198|100/138/125/87/0

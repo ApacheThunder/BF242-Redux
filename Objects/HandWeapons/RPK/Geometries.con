@@ -1,0 +1,24 @@
+GeometryTemplate.create StandardMesh RPK_m1
+GeometryTemplate.file Handweapon\RPK\real_RPK_m1
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 3
+GeometryTemplate.setLodDistance 2 10
+GeometryTemplate.setLodDistance 3 20
+GeometryTemplate.setLodDistance 4 30
+GeometryTemplate.setLodDistance 5 100
+
+GeometryTemplate.create StandardMesh RPK_L1
+GeometryTemplate.file Handweapon\RPK\real_RPK_simple
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 3
+GeometryTemplate.setLodDistance 2 10
+GeometryTemplate.setLodDistance 3 20
+GeometryTemplate.setLodDistance 4 30
+GeometryTemplate.setLodDistance 5 100
+
+GeometryTemplate.create StandardMesh RPKMag
+GeometryTemplate.file Handweapon\RPK\ppsh_Mag_m1
+rem GeometryTemplate.scale 1.2
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 50

@@ -1,0 +1,55 @@
+ObjectTemplate.create HandFireArms usmin_claymore
+ObjectTemplate.networkableInfo HandFireArmsInfo
+ObjectTemplate.itemIndex 5
+ObjectTemplate.projectileTemplate NewClaymoreProjectile
+ObjectTemplate.projectilePosition 0/-0.1/1
+ObjectTemplate.projectileVisible 0
+ObjectTemplate.magSize 3
+ObjectTemplate.numOfMag 1
+ObjectTemplate.magType 0
+ObjectTemplate.reloadtime 1
+ObjectTemplate.roundOfFire 1
+ObjectTemplate.fireOnce 1
+ObjectTemplate.autoReload 0
+ObjectTemplate.GUIIndex 10
+ObjectTemplate.setHudAmmoType ATIcon
+ObjectTemplate.setAmmoIcon "Ammo/Icon_Landmine_64x32.tga"
+rem ** BF242 Ammo HUD
+ObjectTemplate.setAmmoBar "Ingame/Bars/empty.tga"
+ObjectTemplate.setAmmoBarFill "Ingame/Bars/oneShotAmmoBar.tga"
+ObjectTemplate.setAmmoBarSize 78
+ObjectTemplate.setAmmoBarPosX 24
+ObjectTemplate.setAmmoBarPosY 9
+ObjectTemplate.setAmmoBarTextPosX 110
+ObjectTemplate.setAmmoBarTextPosY -8
+rem **
+ObjectTemplate.setCrossHairType CHTIcon
+ObjectTemplate.setHasMag 0
+ObjectTemplate.velocity 7
+ObjectTemplate.fireInCameraDof 1
+ObjectTemplate.hideDuringFireTime 0.2
+ObjectTemplate.fireDelay 1.0
+ObjectTemplate.soldierCameraPosition 0/-0.03/0.2
+ObjectTemplate.cantSelectWhenNoAmmo 1
+ObjectTemplate.changeWeaponWhenNoAmmo 1
+ObjectTemplate.AmmoType	2
+ObjectTemplate.loadSoundScript Sounds/claymore.ssc
+ObjectTemplate.createSkeleton animations/claymore.ske
+ObjectTemplate.useSkeletonPartAsMain base
+ObjectTemplate.addTemplate claymoreLod
+ObjectTemplate.hasDynamicShadow 1
+
+ObjectTemplate.create SimpleObject claymoreSimple
+ObjectTemplate.geometry usmin_claymoreShade_m1
+ObjectTemplate.hasDynamicShadow 1
+
+ObjectTemplate.create AnimatedBundle claymoreComplex
+ObjectTemplate.geometry usmin_claymoreShade_m1
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.createSkeleton animations/claymore.ske
+
+ObjectTemplate.create LodObject claymoreLod
+ObjectTemplate.lodselector HandWeaponLodSelector
+ObjectTemplate.addTemplate claymoreComplex
+ObjectTemplate.setPosition 0/-0.05/-0.025
+ObjectTemplate.addTemplate claymoreSimple

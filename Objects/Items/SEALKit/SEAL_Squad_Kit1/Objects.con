@@ -1,0 +1,36 @@
+ObjectTemplate.create Kit SEAL_Squad_Kit1
+ObjectTemplate.setType Scout
+ObjectTemplate.setKitTeam 2
+ObjectTemplate.geometry Kit_Allies_Sniper_Hvy
+ObjectTemplate.setHasCollisionPhysics 1
+ObjectTemplate.networkableInfo KitInfo
+rem ObjectTemplate.addTemplate US_Scout_Helm
+ObjectTemplate.addTemplate Seal_Helmet
+ObjectTemplate.addTemplate US_Squadleader_Backpack
+ObjectTemplate.addTemplate US_Hip_Pack
+
+ObjectTemplate.setHealthBarIcon "Ingame/Bars/empty.tga"
+ObjectTemplate.setHealthBarFullIcon "Ingame/Bars/longHealthSprintBar.tga"
+
+ObjectTemplate.addWeaponIcon "Weapon/KNI_KNIFE.tga"
+ObjectTemplate.addWeaponIcon "Weapon/USPIS_92FS.tga"
+ObjectTemplate.addWeaponIcon "Weapon/USSNI_M82A1.tga"
+ObjectTemplate.addWeaponIcon "Weapon/USHG_M67.tga"
+ObjectTemplate.addWeaponIcon "Weapon/Simrad.tga"
+rem ObjectTemplate.addWeaponIcon "Weapon/US_Paraspawn.tga"
+ObjectTemplate.addWeaponIcon "Empty.tga"
+ObjectTemplate.addWeaponIcon "Weapon/SupplyDrop.tga"
+
+ObjectTemplate.setKitIcon 5 "kits/Icon_US_Sniper_selected.tga"
+ObjectTemplate.setKitName 5 "RESPAWN_SCOUT"
+ObjectTemplate.setKitActiveName 5 "RESPAWN_ACTIVE_SCOUT"
+
+ObjectTemplate.addTemplate M82Sniper
+ObjectTemplate.addTemplate MK23
+ObjectTemplate.addTemplate GrenadeAllies
+ObjectTemplate.addTemplate KnifeAllies
+ObjectTemplate.addTemplate Binoculars
+rem ObjectTemplate.addTemplate US_SpawnDeploy1
+ObjectTemplate.addTemplate RequestSupplyDrop
+
+ObjectTemplate.aitemplate Scout

@@ -1,0 +1,107 @@
+
+rem -----------------------------------------------
+
+
+rem *** CarHorn ***
+ObjectTemplate.create FireArms Carhorn
+ObjectTemplate.setNetworkableInfo PlaneFireArmInfo
+ObjectTemplate.loadSoundScript Sounds/CarHorn.ssc
+ObjectTemplate.projectilePosition 0/0/0
+ObjectTemplate.magSize -1
+ObjectTemplate.numOfMag 1
+ObjectTemplate.magType 0
+ObjectTemplate.fireOnce 1
+ObjectTemplate.reloadtime 1
+ObjectTemplate.roundOfFire 1
+ObjectTemplate.AmmoType	6
+ObjectTemplate.velocity 0
+
+rem *** HummerHorn ***
+ObjectTemplate.create FireArms Hummerhorn
+ObjectTemplate.setNetworkableInfo PlaneFireArmInfo
+ObjectTemplate.loadSoundScript Sounds/HummerHorn.ssc
+ObjectTemplate.projectilePosition 0/0/0
+ObjectTemplate.magSize -1
+ObjectTemplate.numOfMag 1
+ObjectTemplate.magType 0
+ObjectTemplate.fireOnce 1
+ObjectTemplate.reloadtime 1
+ObjectTemplate.roundOfFire 1
+ObjectTemplate.AmmoType	6
+ObjectTemplate.velocity 0
+
+rem *** TruckHorn ***
+ObjectTemplate.create FireArms Truckhorn
+ObjectTemplate.setNetworkableInfo PlaneFireArmInfo
+ObjectTemplate.loadSoundScript Sounds/TruckHorn.ssc
+ObjectTemplate.projectilePosition 0/0/0
+ObjectTemplate.magSize -1
+ObjectTemplate.numOfMag 1
+ObjectTemplate.magType 0
+ObjectTemplate.fireOnce 1
+ObjectTemplate.reloadtime 1
+ObjectTemplate.roundOfFire 1
+ObjectTemplate.AmmoType	6
+ObjectTemplate.velocity 0
+
+rem >>>>> 25mm HEDP chaingun projectile <<<<<<< 
+ObjectTemplate.create Projectile 25mmChaingunProjectile
+ObjectTemplate.createNotInGrid 1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.timeToLive CRD_NONE/4/0/0
+ObjectTemplate.gravityModifier 0.1
+ObjectTemplate.material 574
+ObjectTemplate.material2 573
+ObjectTemplate.damageType 1
+ObjectTemplate.radius 4.4
+ObjectTemplate.ForceOnExplosion 5
+ObjectTemplate.stopAtEndEffect 1
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.loadSoundScript ..\..\..\Common\Sounds\Projectile_heavy.ssc
+
+ObjectTemplate.create Projectile BMP2_20mmProjectile
+ObjectTemplate.createNotInGrid 1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.timeToLive CRD_NONE/4/0/0
+ObjectTemplate.gravityModifier 0.1
+ObjectTemplate.material 584
+ObjectTemplate.material2 573
+ObjectTemplate.damageType 1
+ObjectTemplate.radius 3.8
+ObjectTemplate.ForceOnExplosion 5
+ObjectTemplate.stopAtEndEffect 1
+ObjectTemplate.hasCollisionEffect 1
+ObjectTemplate.loadSoundScript ..\..\..\Common\Sounds\Projectile_heavy.ssc
+
+rem >>>>> Special for m6 chaingun projectile <<<<<<< 
+ObjectTemplate.create Projectile M6CGProjectile
+ObjectTemplate.timeToLive CRD_NONE/5/0/0
+ObjectTemplate.createNotInGrid 1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.timeToLive CRD_NONE/5/0/0
+ObjectTemplate.gravityModifier 0.0
+ObjectTemplate.material 574
+ObjectTemplate.material2 573
+ObjectTemplate.damageType 1
+ObjectTemplate.radius 8
+ObjectTemplate.ForceOnExplosion 8
+ObjectTemplate.stopAtEndEffect 1
+ObjectTemplate.hasCollisionEffect 1
+
+ObjectTemplate.create Projectile InvisibleProjectile
+ObjectTemplate.geometry bullet_m1
+ObjectTemplate.timeToLive CRD_NONE/0/0/0
+ObjectTemplate.gravityModifier 0
+ObjectTemplate.hasCollisionEffect 
+ObjectTemplate.hasOnTimeEffect 0
+ObjectTemplate.invisibleAtEndEffect 1
+ObjectTemplate.dieAfterColl 1
+ObjectTemplate.stopAtEndEffect 1
+ObjectTemplate.invisible 1
+ObjectTemplate.material 0

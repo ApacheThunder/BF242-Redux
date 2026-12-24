@@ -1,0 +1,11 @@
+#templateLevel HIGH
+
+	#include High/Mi28CannonHigh.ssc
+	
+#templateLevel MEDIUM
+
+	#include Mid/Mi28CannonMedium.ssc
+	
+#templateLevel LOW
+
+	#include Mid/Mi28CannonMedium.ssc

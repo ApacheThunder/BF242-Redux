@@ -1,0 +1,50 @@
+ObjectTemplate.create FireArms aas_phalanx
+ObjectTemplate.setNetworkableInfo TankFireArmInfo
+ObjectTemplate.loadSoundScript Sounds/PhalanxCannon.ssc
+ObjectTemplate.aiTemplate CIWSMainGun
+rem -------------------------------------
+ObjectTemplate.addTemplate e_MuzzMinigun
+ObjectTemplate.setPosition 0/0/-0.03
+rem -------------------------------------
+ObjectTemplate.projectileTemplate CIWS_Projectile
+ObjectTemplate.setTracerTemplate 30mmAP_Tracer CRD_NONE/1/0/0
+ObjectTemplate.projectilePosition 0/0/3
+ObjectTemplate.magSize -1
+ObjectTemplate.numOfMag -1
+ObjectTemplate.setHadMag 0
+ObjectTemplate.velocity 500
+ObjectTemplate.autoReload 1
+ObjectTemplate.roundOfFire 15
+ObjectTemplate.fireingForce 0
+ObjectTemplate.recoilSpeed 8
+ObjectTemplate.recoilSize 0.15
+rem ---------------------------------
+ObjectTemplate.setFireDev 0.1 0 0.05
+ObjectTemplate.setMinDev 0.1
+rem ---------------------------------
+ObjectTemplate.heatAddWhenFire 0.015
+ObjectTemplate.coolDownPerSec 0.2
+ObjectTemplate.timeDelayOnOverHeat 1.3
+
+
+ObjectTemplate.create FireArms aas_seasparrow
+ObjectTemplate.setNetworkableInfo TankFireArmInfo
+ObjectTemplate.loadSoundScript Sounds/Stinger.ssc
+ObjectTemplate.aiTemplate AltSeaSparrowMainGun
+ObjectTemplate.visibleBarrelTemplate e_spandrelfire
+ObjectTemplate.projectileTemplate SparrowMissile
+rem ------------------------------------
+ObjectTemplate.addFireArmsPosition 1.12/0/2 0/0/0
+ObjectTemplate.addFireArmsPosition -1.12/0/2 0/0/0
+rem ------------------------------------
+rem ObjectTemplate.fireInCameraDof 1
+ObjectTemplate.addRootSpeed 0
+ObjectTemplate.velocity 255
+ObjectTemplate.magSize 8
+ObjectTemplate.roundOfFire 2
+ObjectTemplate.setAsynchronyFire 1
+ObjectTemplate.numOfMag -1
+ObjectTemplate.setHasMag 0
+ObjectTemplate.autoReload 1
+ObjectTemplate.reloadtime 8
+ObjectTemplate.setInputFire c_PIAltFire

@@ -1,0 +1,102 @@
+rem *** BF2 Flag pole! ***
+ObjectTemplate.create SimpleObject FlagPole_bf2
+ObjectTemplate.geometry FlagPole_m1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create AnimatedBundle AnimatedBF2Flag
+ObjectTemplate.geometry flag_neutral_m1
+ObjectTemplate.createSkeleton animations/CPFlag.ske
+ObjectTemplate.setAnimationState Flag_Idle
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.loadSoundScript Sounds/Flag.ssc
+
+ObjectTemplate.create AnimatedBundle flag_usBF2_m1
+ObjectTemplate.geometry flag_usBF2_m1
+ObjectTemplate.createSkeleton animations/CPFlag.ske
+ObjectTemplate.setAnimationState Flag_Idle
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create AnimatedBundle flag_neutral_m1
+ObjectTemplate.geometry flag_neutral_m1
+ObjectTemplate.createSkeleton animations/CPFlag.ske
+ObjectTemplate.setAnimationState Flag_Idle
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create AnimatedBundle flag_mec_m1
+ObjectTemplate.geometry flag_mec_m1
+ObjectTemplate.createSkeleton animations/CPFlag.ske
+ObjectTemplate.setAnimationState Flag_Idle
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create AnimatedBundle flag_ch_m1
+ObjectTemplate.geometry flag_ch_m1
+ObjectTemplate.createSkeleton animations/CPFlag.ske
+ObjectTemplate.setAnimationState Flag_Idle
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.cullRadiusScale 5
+
+rem
+rem  *** CTF Flags ***
+rem
+
+ObjectTemplate.create Flag MECFlag_CTF
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.team 1
+ObjectTemplate.networkableInfo FlagBodyInfo
+ObjectTemplate.radius 5
+ObjectTemplate.TimeToReSpawn 10
+ObjectTemplate.addTemplate flag_mec_m1
+
+ObjectTemplate.create Flag CHFlag_CTF
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.team 1
+ObjectTemplate.networkableInfo FlagBodyInfo
+ObjectTemplate.radius 5
+ObjectTemplate.TimeToReSpawn 10
+ObjectTemplate.addTemplate flag_ch_m1
+
+
+ObjectTemplate.create Flag USFlag_CTF
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.team 2
+ObjectTemplate.networkableInfo FlagBodyInfo
+ObjectTemplate.radius 5
+ObjectTemplate.TimeToReSpawn 10
+ObjectTemplate.addTemplate flag_usBF2_m1
+
+
+rem *** CTF Flag Poles ***
+ObjectTemplate.create FlagBase USBase_CTF
+ObjectTemplate.loadSoundScript Sounds/Flag.ssc
+ObjectTemplate.geometry flagpole_m1
+ObjectTemplate.team 2
+ObjectTemplate.flagTemplate USFlag_CTF
+ObjectTemplate.radius 5
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.setHasCollisionPhysics 1
+ObjectTemplate.setFlagLocation 0/5.96/0 0/0/0
+
+ObjectTemplate.create FlagBase MECBase_CTF
+ObjectTemplate.loadSoundScript Sounds/Flag.ssc
+ObjectTemplate.geometry flagpole_m1
+ObjectTemplate.team 1
+ObjectTemplate.flagTemplate MECFlag_CTF
+ObjectTemplate.radius 5
+ObjectTemplate.setHasCollisionPhysics 1
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.setFlagLocation 0/5.96/0 0/0/0
+
+ObjectTemplate.create FlagBase CHBase_CTF
+ObjectTemplate.loadSoundScript Sounds/Flag.ssc
+ObjectTemplate.geometry flagpole_m1
+ObjectTemplate.team 1
+ObjectTemplate.flagTemplate CHFlag_CTF
+ObjectTemplate.radius 5
+ObjectTemplate.setHasCollisionPhysics 1
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.setFlagLocation 0/5.96/0 0/0/0

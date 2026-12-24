@@ -1,0 +1,6 @@
+
+GeometryTemplate.create StandardMesh M82_Case
+GeometryTemplate.file Armory\M82_Case
+GeometryTemplate.textureFadeMaxDist 70
+
+

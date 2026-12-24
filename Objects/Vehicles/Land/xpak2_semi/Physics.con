@@ -1,0 +1,179 @@
+rem *** Semi_engine ***
+ObjectTemplate.create Engine Semi_engine
+ObjectTemplate.NetworkableInfo SemiEngineInfo
+ObjectTemplate.AttachToListener 1
+ObjectTemplate.loadSoundScript Sounds/Engine.ssc
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasDynamicShadow 1
+rem -------------------------------------
+ObjectTemplate.addTemplate Semi_wheel_backl
+ObjectTemplate.setPosition -1.0/-0.06/-2.5750
+ObjectTemplate.addTemplate Semi_wheel_backr
+ObjectTemplate.setPosition 1.0/-0.06/-2.5750
+ObjectTemplate.addTemplate Semi_wheel_backl2
+ObjectTemplate.setPosition -1.0/-0.06/-3.7070
+ObjectTemplate.addTemplate Semi_wheel_backr2
+ObjectTemplate.setPosition 1.0/-0.06/-3.7070
+rem -------------------------------------
+ObjectTemplate.addTemplate e_exhaust_small
+ObjectTemplate.setPosition -1.152/3.59/-0.347
+ObjectTemplate.addTemplate e_exhaust_small
+ObjectTemplate.setPosition 1.152/3.48/-0.347
+ObjectTemplate.addTemplate e_exhaust_small_startup
+ObjectTemplate.setPosition -1.152/3.59/-0.347
+ObjectTemplate.addTemplate e_exhaust_small_startup
+ObjectTemplate.setPosition 1.152/3.48/-0.347
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/0/-1
+ObjectTemplate.setMaxRotation 0/0/1
+ObjectTemplate.setMaxSpeed 0/0/10000
+ObjectTemplate.setAcceleration 0/0/10
+ObjectTemplate.setInputToRoll c_PIThrottle
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setEngineType c_ETCar
+ObjectTemplate.setTorque 10
+ObjectTemplate.setDifferential 7
+ObjectTemplate.setNumberOfGears 5
+ObjectTemplate.setGearUp 0.85
+ObjectTemplate.setGearDown 0.4
+ObjectTemplate.setGearChangeTime 1.2
+
+
+rem *** Semi_spring_frontl ***
+ObjectTemplate.create spring Semi_spring_frontl
+ObjectTemplate.NetworkableInfo SpringInfo
+ObjectTemplate.geometry Semi_Whe1L_M1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.Grip c_PGFRollGrip
+ObjectTemplate.hasDynamicShadow 1
+rem -------------------------------------
+rem ObjectTemplate.addTemplate e_wdustWheelFL
+rem ObjectTemplate.addTemplate e_wdustWheelF
+ObjectTemplate.addTemplate e_wheeldust
+ObjectTemplate.addTemplate e_wheelsand
+ObjectTemplate.addTemplate e_wheelgrass
+ObjectTemplate.addTemplate e_wheelmud
+ObjectTemplate.addTemplate e_wheelgravel
+ObjectTemplate.addTemplate e_wheelwetsand
+ObjectTemplate.addTemplate e_wheelwetgrass
+ObjectTemplate.addTemplate e_wheelwetdirt
+rem -------------------------------------
+ObjectTemplate.setStrength 40
+ObjectTemplate.setDamping 5
+
+
+rem *** Semi_spring_frontr ***
+ObjectTemplate.create spring Semi_spring_frontr
+ObjectTemplate.NetworkableInfo SpringInfo
+ObjectTemplate.geometry Semi_Whe1R_M1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.Grip c_PGFRollGrip
+ObjectTemplate.hasDynamicShadow 1
+rem -------------------------------------
+rem ObjectTemplate.addTemplate e_wdustWheelFL
+rem ObjectTemplate.addTemplate e_wdustWheelF
+ObjectTemplate.addTemplate e_wheeldust
+ObjectTemplate.addTemplate e_wheelsand
+ObjectTemplate.addTemplate e_wheelgrass
+ObjectTemplate.addTemplate e_wheelmud
+ObjectTemplate.addTemplate e_wheelgravel
+ObjectTemplate.addTemplate e_wheelwetsand
+ObjectTemplate.addTemplate e_wheelwetgrass
+ObjectTemplate.addTemplate e_wheelwetdirt
+rem -------------------------------------
+ObjectTemplate.setStrength 40
+ObjectTemplate.setDamping 5
+
+rem *** Semi_wheel_backl ***
+ObjectTemplate.create spring Semi_wheel_backl
+ObjectTemplate.NetworkableInfo SpringInfo
+ObjectTemplate.geometry Semi_Whe2L_M1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.Grip c_PGFEngineGrip
+rem -------------------------------------
+rem ObjectTemplate.addTemplate e_wdustWheelFL
+rem ObjectTemplate.addTemplate e_wdustWheelF
+ObjectTemplate.addTemplate e_wheeldust
+ObjectTemplate.addTemplate e_wheelsand
+ObjectTemplate.addTemplate e_wheelgrass
+ObjectTemplate.addTemplate e_wheelmud
+ObjectTemplate.addTemplate e_wheelgravel
+ObjectTemplate.addTemplate e_wheelwetsand
+ObjectTemplate.addTemplate e_wheelwetgrass
+ObjectTemplate.addTemplate e_wheelwetdirt
+rem -------------------------------------
+ObjectTemplate.setStrength 40
+ObjectTemplate.setDamping 5
+
+
+rem *** Semi_wheel_backr ***
+ObjectTemplate.create spring Semi_wheel_backr
+ObjectTemplate.NetworkableInfo SpringInfo
+ObjectTemplate.geometry Semi_Whe2R_M1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.Grip c_PGFEngineGrip
+rem -------------------------------------
+rem ObjectTemplate.addTemplate e_wdustWheelFL
+rem ObjectTemplate.addTemplate e_wdustWheelF
+ObjectTemplate.addTemplate e_wheeldust
+ObjectTemplate.addTemplate e_wheelsand
+ObjectTemplate.addTemplate e_wheelgrass
+ObjectTemplate.addTemplate e_wheelmud
+ObjectTemplate.addTemplate e_wheelgravel
+ObjectTemplate.addTemplate e_wheelwetsand
+ObjectTemplate.addTemplate e_wheelwetgrass
+ObjectTemplate.addTemplate e_wheelwetdirt
+rem -------------------------------------
+ObjectTemplate.setStrength 40
+ObjectTemplate.setDamping 5
+
+
+rem *** Semi_wheel_backl2 ***
+ObjectTemplate.create spring Semi_wheel_backl2
+ObjectTemplate.NetworkableInfo SpringInfo
+ObjectTemplate.geometry Semi_Whe3L_M1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.Grip c_PGFEngineGrip
+rem -------------------------------------
+rem ObjectTemplate.addTemplate e_wdustWheelFL
+rem ObjectTemplate.addTemplate e_wdustWheelF
+ObjectTemplate.addTemplate e_wheeldust
+ObjectTemplate.addTemplate e_wheelsand
+ObjectTemplate.addTemplate e_wheelgrass
+ObjectTemplate.addTemplate e_wheelmud
+ObjectTemplate.addTemplate e_wheelgravel
+ObjectTemplate.addTemplate e_wheelwetsand
+ObjectTemplate.addTemplate e_wheelwetgrass
+ObjectTemplate.addTemplate e_wheelwetdirt
+rem -------------------------------------
+ObjectTemplate.setStrength 40
+ObjectTemplate.setDamping 5
+
+
+rem *** Semi_wheel_backr2 ***
+ObjectTemplate.create spring Semi_wheel_backr2
+ObjectTemplate.NetworkableInfo SpringInfo
+ObjectTemplate.geometry Semi_Whe3R_M1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.Grip c_PGFEngineGrip
+rem -------------------------------------
+rem ObjectTemplate.addTemplate e_wdustWheelFL
+rem ObjectTemplate.addTemplate e_wdustWheelF
+ObjectTemplate.addTemplate e_wheeldust
+ObjectTemplate.addTemplate e_wheelsand
+ObjectTemplate.addTemplate e_wheelgrass
+ObjectTemplate.addTemplate e_wheelmud
+ObjectTemplate.addTemplate e_wheelgravel
+ObjectTemplate.addTemplate e_wheelwetsand
+ObjectTemplate.addTemplate e_wheelwetgrass
+ObjectTemplate.addTemplate e_wheelwetdirt
+rem -------------------------------------
+ObjectTemplate.setStrength 40
+ObjectTemplate.setDamping 5

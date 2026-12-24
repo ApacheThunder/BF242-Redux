@@ -1,0 +1,77 @@
+GeometryTemplate.create StandardMesh UAV_Fus_M1
+GeometryTemplate.file BF2/Vehicles/UAV_Pred/uav_pred
+GeometryTemplate.hasDynamicShadow 1
+
+GeometryTemplate.create StandardMesh UAV_camhub
+GeometryTemplate.file Vehicle/UAV/UAV_cam
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10
+GeometryTemplate.setLodDistance 2 15
+GeometryTemplate.setLodDistance 3 30
+GeometryTemplate.setLodDistance 4 50
+GeometryTemplate.setLodDistance 5 100
+
+GeometryTemplate.create StandardMesh UAV_gear_back_R
+GeometryTemplate.file Vehicle/UAV/UAV_gearback_R
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 80
+GeometryTemplate.setLodDistance 4 90
+GeometryTemplate.setLodDistance 5 100
+
+GeometryTemplate.create StandardMesh UAV_gear_back_L
+GeometryTemplate.file Vehicle/UAV/UAV_gearback_L
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 80
+GeometryTemplate.setLodDistance 4 90
+GeometryTemplate.setLodDistance 5 100
+
+GeometryTemplate.create StandardMesh UAV_gear_front_m1
+GeometryTemplate.file Vehicle/UAV/UAV_gearfront
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 80
+GeometryTemplate.setLodDistance 4 90
+GeometryTemplate.setLodDistance 5 100
+
+GeometryTemplate.create StandardMesh UAV_Propeller_m1
+GeometryTemplate.file Vehicle/UAV/UAV_Prop
+GeometryTemplate.scale 4.0
+
+GeometryTemplate.create StandardMesh UAV_Propeller_Blur_m1
+GeometryTemplate.file Vehicle/UAV/UAV_PropBlur
+GeometryTemplate.alphaLodDistance 750
+GeometryTemplate.scale 4.0
+
+GeometryTemplate.create StandardMesh UAV_propcenter_m1
+GeometryTemplate.file Vehicle/UAV/UAV_propcentre
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 80
+GeometryTemplate.setLodDistance 4 90
+GeometryTemplate.setLodDistance 5 100
+
+GeometryTemplate.create StandardMesh UAV_wheel_Back_m1
+GeometryTemplate.file Vehicle/UAV/UAV_backwheel
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh UAV_wheel_Front_m1
+GeometryTemplate.file Vehicle/UAV/UAV_Frontwheel
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh 1p_UAV_m1
+GeometryTemplate.file 1p_UAV_m1
+
+GeometryTemplate.create StandardMesh Wreck_UAV_1_m1
+GeometryTemplate.file BF2/Vehicles/UAV_Pred/UAV_Pred_w

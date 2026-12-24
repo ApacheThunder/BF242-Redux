@@ -1,0 +1,9 @@
+rem *** e_MuzzMinigun ***
+ObjectTemplate.create EffectBundle e_MuzzMinigun
+ObjectTemplate.saveInSeparateFile 1
+rem -------------------------------------
+ObjectTemplate.addTemplate em_MuzzHeavy
+ObjectTemplate.addTemplate em_1P_MuzzHeavy
+ObjectTemplate.addTemplate Em_MuzzB17_smoke
+ObjectTemplate.timeToLive CRD_NONE/-1/0/0
+rem -------------------------------------

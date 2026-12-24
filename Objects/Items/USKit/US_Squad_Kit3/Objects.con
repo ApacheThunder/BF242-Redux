@@ -1,0 +1,32 @@
+ObjectTemplate.create Kit US_Squad_Kit3
+ObjectTemplate.setType Medic
+ObjectTemplate.setKitTeam 2
+ObjectTemplate.geometry SA80_Kit
+ObjectTemplate.setHasCollisionPhysics 1
+ObjectTemplate.networkableInfo KitInfo
+rem ObjectTemplate.addTemplate US_Scout_Helm
+ObjectTemplate.addTemplate Us_Helmet
+ObjectTemplate.addTemplate US_Squadleader_BackPack2
+ObjectTemplate.addTemplate US_Hip_Pack
+
+ObjectTemplate.setHealthBarIcon "Ingame/Bars/empty.tga"
+ObjectTemplate.setHealthBarFullIcon "Ingame/Bars/longHealthSprintBar.tga"
+
+ObjectTemplate.addWeaponIcon "Weapon/KNI_KNIFE.tga"
+ObjectTemplate.addWeaponIcon "Weapon/USPIS_92FS.tga"
+ObjectTemplate.addWeaponIcon "Weapon/USRIF_SA80.tga"
+ObjectTemplate.addWeaponIcon "Weapon/USHG_M67.tga"
+ObjectTemplate.addWeaponIcon "Weapon/Medkit.tga"
+ObjectTemplate.addWeaponIcon "Weapon/Paraspawn.tga"
+ObjectTemplate.addWeaponIcon "Weapon/Medkit.tga"
+
+ObjectTemplate.addTemplate l85a1
+ObjectTemplate.addTemplate MK23
+ObjectTemplate.addTemplate GrenadeAllies
+ObjectTemplate.addTemplate KnifeAllies
+ObjectTemplate.addTemplate MedPack
+ObjectTemplate.addTemplate Medikit
+ObjectTemplate.addTemplate US_SmokeGrenade_VehicleDrop
+rem ObjectTemplate.addTemplate US_SpawnDeploy1
+
+ObjectTemplate.aitemplate Medic

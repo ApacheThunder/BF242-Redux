@@ -1,0 +1,35 @@
+renderer.beginGlobalCluster Jep_Nanjing
+
+GeometryTemplate.create StandardMesh jep_nanjing_m1
+GeometryTemplate.file BF2/Vehicles/Jep_Nanjing/jep_nanjing_m1
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.alphaLodDistance 150
+
+GeometryTemplate.create StandardMesh jep_nanjing_steeringwhl_m1
+GeometryTemplate.file BF2/Vehicles/Jep_Nanjing/jep_nanjing_steeringwhl_m1
+
+GeometryTemplate.create StandardMesh Jep_Nanjing_Gunmount_m1
+GeometryTemplate.file BF2/Vehicles/Jep_Nanjing/jep_nanjing_gunmount_m1
+
+GeometryTemplate.create StandardMesh Jep_Nanjing_Turret_m1
+GeometryTemplate.file BF2/Vehicles/Jep_Nanjing/jep_nanjing_turret_m1
+
+GeometryTemplate.create StandardMesh Jep_Nanjing_whl_LF_m1
+GeometryTemplate.file BF2/Vehicles/Jep_Nanjing/jep_nanjing_whl_LF_m1
+
+GeometryTemplate.create StandardMesh Jep_Nanjing_whl_RF_m1
+GeometryTemplate.file BF2/Vehicles/Jep_Nanjing/jep_nanjing_whl_RF_m1
+
+GeometryTemplate.create StandardMesh Jep_Nanjing_whl_LR_m1
+GeometryTemplate.file BF2/Vehicles/Jep_Nanjing/jep_nanjing_whl_LR_m1
+
+GeometryTemplate.create StandardMesh Jep_Nanjing_whl_RR_m1
+GeometryTemplate.file BF2/Vehicles/Jep_Nanjing/jep_nanjing_whl_RR_m1
+
+renderer.endGlobalCluster
+
+GeometryTemplate.create StandardMesh Jep_Nanjing_m2
+GeometryTemplate.file BF2/Vehicles/Jep_Nanjing/jep_nanjing_m2
+
+GeometryTemplate.create StandardMesh Jep_Nanjing_Wreck_m1
+GeometryTemplate.file BF2/Vehicles/Jep_Nanjing/jep_nanjing_wreck_m1

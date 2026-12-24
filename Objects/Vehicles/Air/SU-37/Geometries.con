@@ -1,0 +1,276 @@
+renderer.beginGlobalCluster SU-37
+
+GeometryTemplate.create StandardMesh SU37Fuselage
+GeometryTemplate.file Vehicle/SU37/SU37Fuselage
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 40
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 60
+GeometryTemplate.setLodDistance 4 75
+GeometryTemplate.setLodDistance 5 100
+rem ***************************************
+
+
+rem **** moveable canopy ****
+GeometryTemplate.create StandardMesh SU37Canopy
+GeometryTemplate.file Vehicle/SU37/SU37Canopy
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 80
+GeometryTemplate.setLodDistance 4 90
+GeometryTemplate.setLodDistance 5 100
+rem ***************************************
+
+rem ****** brake ***************
+GeometryTemplate.create StandardMesh SU37Brake
+GeometryTemplate.file Vehicle/SU37/SU37Brake
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 80
+GeometryTemplate.setLodDistance 4 90
+GeometryTemplate.setLodDistance 5 100
+rem ***************************************
+
+rem ****** flap ***************
+GeometryTemplate.create StandardMesh SU37Airbrake_L
+GeometryTemplate.file Vehicle/SU37/SU37Airbrake_L
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 80
+GeometryTemplate.setLodDistance 4 90
+GeometryTemplate.setLodDistance 5 100
+
+GeometryTemplate.create StandardMesh SU37Airbrake_R
+GeometryTemplate.file Vehicle/SU37/SU37Airbrake_R
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 80
+GeometryTemplate.setLodDistance 4 90
+GeometryTemplate.setLodDistance 5 100
+rem ***************************************
+
+rem **** canard ***********
+GeometryTemplate.create StandardMesh SU37Canard_L
+GeometryTemplate.file Vehicle/SU37/SU37Canard_L
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 80
+GeometryTemplate.setLodDistance 4 90
+GeometryTemplate.setLodDistance 5 100
+
+GeometryTemplate.create StandardMesh SU37Canard_R
+GeometryTemplate.file Vehicle/SU37/SU37Canard_R
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 80
+GeometryTemplate.setLodDistance 4 90
+GeometryTemplate.setLodDistance 5 100
+rem ***************************************
+
+rem **** left gear component **********
+GeometryTemplate.create StandardMesh SU37Gear_L
+GeometryTemplate.file Vehicle/SU37/SU37Gear_L
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 80
+GeometryTemplate.setLodDistance 4 90
+GeometryTemplate.setLodDistance 5 100
+
+GeometryTemplate.create StandardMesh SU37GearDoor_L
+GeometryTemplate.file Vehicle/SU37/SU37GearDoor_L
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 80
+GeometryTemplate.setLodDistance 4 90
+GeometryTemplate.setLodDistance 5 100
+rem ***************************************
+
+rem **** right gear component **********
+GeometryTemplate.create StandardMesh SU37Gear_R
+GeometryTemplate.file Vehicle/SU37/SU37Gear_R
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 80
+GeometryTemplate.setLodDistance 4 90
+GeometryTemplate.setLodDistance 5 100
+
+GeometryTemplate.create StandardMesh SU37GearDoor_R
+GeometryTemplate.file Vehicle/SU37/SU37GearDoor_R
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 80
+GeometryTemplate.setLodDistance 4 90
+GeometryTemplate.setLodDistance 5 100
+rem ***************************************
+
+rem **** front gear component **********
+GeometryTemplate.create StandardMesh SU37FrontGear
+GeometryTemplate.file Vehicle/SU37/SU37FrontGear
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 80
+GeometryTemplate.setLodDistance 4 90
+GeometryTemplate.setLodDistance 5 100
+
+rem *** Currected file name as there IS a underscore between Su37 and Door. ***
+GeometryTemplate.create StandardMesh SU37FrontDoor_P1
+GeometryTemplate.file Vehicle/SU37/SU37Front_Door_P1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10
+GeometryTemplate.setLodDistance 2 15
+GeometryTemplate.setLodDistance 3 30
+GeometryTemplate.setLodDistance 4 50
+GeometryTemplate.setLodDistance 5 100
+
+rem *** Currected file name as there was no underscore between Su37 and Door. ***
+GeometryTemplate.create StandardMesh SU37FrontDoor_P2
+GeometryTemplate.file Vehicle/SU37/SU37FrontDoor_P2
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+rem ***************************************
+
+rem ***** rudder *******
+GeometryTemplate.create StandardMesh SU37FlapRudder_L
+GeometryTemplate.file Vehicle/SU37/SU37FlapRudder_L
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10
+GeometryTemplate.setLodDistance 2 15
+GeometryTemplate.setLodDistance 3 30
+GeometryTemplate.setLodDistance 4 50
+GeometryTemplate.setLodDistance 5 100
+
+GeometryTemplate.create StandardMesh SU37FlapRudder_R
+GeometryTemplate.file Vehicle/SU37/SU37FlapRudder_R
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10
+GeometryTemplate.setLodDistance 2 15
+GeometryTemplate.setLodDistance 3 30
+GeometryTemplate.setLodDistance 4 50
+GeometryTemplate.setLodDistance 5 100
+rem ***************************************
+
+rem ******stabilizer *********
+GeometryTemplate.create StandardMesh SU37Stabilizer_L
+GeometryTemplate.file Vehicle/SU37/SU37Stabilizer_L
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10
+GeometryTemplate.setLodDistance 2 15
+GeometryTemplate.setLodDistance 3 30
+GeometryTemplate.setLodDistance 4 50
+GeometryTemplate.setLodDistance 5 100
+
+GeometryTemplate.create StandardMesh SU37Stabilizer_R
+GeometryTemplate.file Vehicle/SU37/SU37Stabilizer_R
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10
+GeometryTemplate.setLodDistance 2 15
+GeometryTemplate.setLodDistance 3 30
+GeometryTemplate.setLodDistance 4 50
+GeometryTemplate.setLodDistance 5 100
+rem ***************************************
+
+rem ***** thrust *********
+GeometryTemplate.create StandardMesh SU37Thrust_L
+GeometryTemplate.file Vehicle/SU37/SU37Thrust_L
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10
+GeometryTemplate.setLodDistance 2 15
+GeometryTemplate.setLodDistance 3 30
+GeometryTemplate.setLodDistance 4 50
+GeometryTemplate.setLodDistance 5 100
+
+GeometryTemplate.create StandardMesh SU37Thrust_R
+GeometryTemplate.file Vehicle/SU37/SU37Thrust_R
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10
+GeometryTemplate.setLodDistance 2 15
+GeometryTemplate.setLodDistance 3 30
+GeometryTemplate.setLodDistance 4 50
+GeometryTemplate.setLodDistance 5 100
+rem ***************************************
+
+rem **** wheel ****
+GeometryTemplate.create StandardMesh SU37Wheel_L
+GeometryTemplate.file Vehicle/SU37/SU37Wheel_L
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh SU37Wheel_R
+GeometryTemplate.file Vehicle/SU37/SU37Wheel_R
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 20
+GeometryTemplate.setLodDistance 2 60
+GeometryTemplate.setLodDistance 3 100
+
+GeometryTemplate.create StandardMesh SU37WheelFront
+GeometryTemplate.file Vehicle/SU37/SU37WheelFront
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 10
+GeometryTemplate.setLodDistance 2 15
+GeometryTemplate.setLodDistance 3 30
+GeometryTemplate.setLodDistance 4 50
+GeometryTemplate.setLodDistance 5 100
+rem ***************************************
+
+rem **** aileron *****
+GeometryTemplate.create StandardMesh SU37Flap_L
+GeometryTemplate.file Vehicle/SU37/SU37Flap_L
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+GeometryTemplate.setLodDistance 4 200
+GeometryTemplate.setLodDistance 5 500
+
+GeometryTemplate.create StandardMesh SU37Flap_R
+GeometryTemplate.file Vehicle/SU37/SU37Flap_R
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 30
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 100
+GeometryTemplate.setLodDistance 4 200
+GeometryTemplate.setLodDistance 5 500
+rem ***************************************
+
+renderer.endGlobalCluster
+
+
+rem ********** cockpit **********
+GeometryTemplate.create StandardMesh SU37Cockpit
+GeometryTemplate.file Vehicle/SU37/SU37Cockpit
+
+
+rem ********** miscenelious **********
+GeometryTemplate.create StandardMesh SU37Fuselage_Low
+GeometryTemplate.file Vehicle/SU37/SU37Fuselage_Low
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 500
+GeometryTemplate.setLodDistance 2 600
+GeometryTemplate.setLodDistance 3 700
+
+
+GeometryTemplate.create StandardMesh SU37Fuselage_Wreck
+GeometryTemplate.file Vehicle/SU37/SU37Fuselage_Wreck
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 200
+GeometryTemplate.setLodDistance 2 250
+GeometryTemplate.setLodDistance 3 300
+GeometryTemplate.setLodDistance 4 400
+GeometryTemplate.setLodDistance 5 500
+rem ***************************************

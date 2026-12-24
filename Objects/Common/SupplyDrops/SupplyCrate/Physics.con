@@ -1,0 +1,74 @@
+rem *** H6Skid ***
+beginrem
+ObjectTemplate.create Spring SupplySkid
+ObjectTemplate.geometry SupplyCrateSpring_m1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+ObjectTemplate.Grip c_PGFEngineDummyGrip
+ObjectTemplate.setStrength 6
+ObjectTemplate.setDamping 5
+endrem
+
+ObjectTemplate.create Spring USMobileSpawn_Wheel
+ObjectTemplate.geometry ve_nullwheel_m1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.Grip c_PGFDummyGrip
+ObjectTemplate.strength 15
+ObjectTemplate.damping 5	
+ObjectTemplate.createInvisible 1
+
+ObjectTemplate.create Engine CrateDummyEngine
+rem ObjectTemplate.setNetworkableInfo DummyCrateEngineInfo
+ObjectTemplate.setAttachToListener 1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasResponsePhysics 1
+rem -------------------------------------
+ObjectTemplate.addTemplate USMobileSpawn_Wheel
+ObjectTemplate.setPosition -1.148/0.2/-1.11
+ObjectTemplate.addTemplate USMobileSpawn_Wheel
+ObjectTemplate.setPosition -1.148/0.2/1.11
+ObjectTemplate.addTemplate USMobileSpawn_Wheel
+ObjectTemplate.setPosition 1.148/0.2/1.11
+ObjectTemplate.addTemplate USMobileSpawn_Wheel
+ObjectTemplate.setPosition 1.148/0.2/-1.11
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/0/-100
+ObjectTemplate.setMaxRotation 0/0/100
+ObjectTemplate.setMaxSpeed 0/0/100
+ObjectTemplate.setAcceleration 0/0/1000
+ObjectTemplate.setInputToRoll c_PIThrottle
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.setEngineType c_ETCar
+ObjectTemplate.setTorque 0.1
+ObjectTemplate.setDifferential 0.1
+ObjectTemplate.setNumberOfGears 1
+
+
+
+rem *** Disabled old Springs. Replaced with dummy spring meshes from BFV. ***
+rem *** Now the crate will crush soldiers properly if it falls on them. :P ***
+beginrem
+ObjectTemplate.addTemplate SupplySkid
+ObjectTemplate.setPosition -0.8/-0.3/0.8
+ObjectTemplate.addTemplate SupplySkid
+ObjectTemplate.setPosition  0.8/-0.3/0.8
+ObjectTemplate.addTemplate SupplySkid
+ObjectTemplate.setPosition -0.8/-0.3/-0.8
+ObjectTemplate.addTemplate SupplySkid
+ObjectTemplate.setPosition  0.8/-0.3/-0.8
+ObjectTemplate.addTemplate SupplySkid
+ObjectTemplate.setPosition -0.8/1.72/0.8
+ObjectTemplate.setRotation 0/180/0
+ObjectTemplate.addTemplate SupplySkid
+ObjectTemplate.setPosition  0.8/1.72/0.8
+ObjectTemplate.setRotation 0/180/0
+ObjectTemplate.addTemplate SupplySkid
+ObjectTemplate.setPosition -0.8/1.72/-0.8
+ObjectTemplate.setRotation 0/180/0
+ObjectTemplate.addTemplate SupplySkid
+ObjectTemplate.setPosition  0.8/1.72/-0.8
+ObjectTemplate.setRotation 0/180/0
+endrem

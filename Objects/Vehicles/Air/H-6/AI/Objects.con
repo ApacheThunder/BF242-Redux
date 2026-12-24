@@ -1,0 +1,624 @@
+rem ---------------------------------------------------------------------
+rem AH-6
+rem ---------------------------------------------------------------------
+
+rem *** Plugins ***
+aiTemplatePlugIn.create Cover AH6Cover
+aiTemplatePlugIn.coverValue 2.0
+
+aiTemplatePlugIn.create Physical AH6Physical
+aiTemplatePlugIn.setStrType Air
+
+aiTemplatePlugIn.create Unit AH6Unit
+aiTemplatePlugIn.equipmentType 18
+aiTemplatePlugIn.setStrategicStrength 0 5
+aiTemplatePlugIn.setStrategicStrength 1 3
+
+aiTemplatePlugIn.create ControlInfo3d AH6Ctrl
+aiTemplatePlugIn.driveTurnControl     PIYaw
+aiTemplatePlugIn.driveThrottleControl PIThrottle
+aiTemplatePlugIn.aimHorizontalControl PIYaw
+aiTemplatePlugIn.aimVerticalControl   PIPitch
+aiTemplatePlugIn.driveRollControl     PIRoll
+aiTemplatePlugIn.drivePitchControl    PIPitch
+aiTemplatePlugIn.aimRollControl       PIRoll
+aiTemplatePlugIn.aimThrottleControl   PIThrottle
+
+
+
+aiTemplatePlugIn.throttleSensitivity -0.28
+aiTemplatePlugIn.pitchSensitivity     0.28
+aiTemplatePlugIn.rollSensitivity      0.28
+aiTemplatePlugIn.yawSensitivity      -0.28
+aiTemplatePlugIn.throttleLookAhead    0.1
+aiTemplatePlugIn.pitchLookAhead       0.4
+aiTemplatePlugIn.rollLookAhead        0.3
+aiTemplatePlugIn.yawLookAhead         0.2
+aiTemplatePlugIn.throttleScale        0.6
+rem *** Angle in radians ***
+aiTemplatePlugIn.pitchScale           0.0010
+aiTemplatePlugIn.rollScale            0.0020
+aiTemplatePlugIn.yawScale             0.0060
+aiTemplatePlugIn.maxRollAngle         0.0010
+aiTemplatePlugIn.maxClimbAngle       -0.0175
+
+aiTemplatePlugIn.create Mobile AH6Mobile
+aiTemplatePlugIn.vehicleNumber -1
+aiTemplatePlugIn.maxSpeed 40.0
+aiTemplatePlugIn.turnRadius 25.0
+aiTemplatePlugIn.coverSearchRadius 150.0
+aiTemplatePlugIn.avoidCollisionLookAhead 80.0
+
+aiTemplatePlugIn.create Armament AH6Arms
+
+
+rem *** AITemplate ***
+aiTemplate.create AH6
+aiTemplate.addType ITUnit
+aiTemplate.addType ITMobile
+aiTemplate.addType ITAir
+aiTemplate.degeneration 5
+aiTemplate.allowedTimeDiff 0.5
+aiTemplate.basicTemp 18
+aiTemplate.commonKnowledge 0
+aiTemplate.addPlugIn AH6Unit
+aiTemplate.addPlugIn AH6Cover
+aiTemplate.addPlugIn AH6Physical
+aiTemplate.addPlugIn AH6Ctrl
+aiTemplate.addPlugIn AH6Mobile
+aiTemplate.addPlugIn AH6Arms
+
+rem ---------------------------------------------------------------------
+rem OH-6
+rem ---------------------------------------------------------------------
+
+rem *** Plugins ***
+aiTemplatePlugIn.create Cover OH6Cover
+aiTemplatePlugIn.coverValue 2.0
+
+aiTemplatePlugIn.create Physical OH6Physical
+aiTemplatePlugIn.setStrType Air
+
+aiTemplatePlugIn.create Unit OH6Unit
+aiTemplatePlugIn.equipmentType 18
+aiTemplatePlugIn.setStrategicStrength 0 5
+aiTemplatePlugIn.setStrategicStrength 1 3
+
+aiTemplatePlugIn.create ControlInfo3d OH6Ctrl
+aiTemplatePlugIn.driveTurnControl     PIYaw
+aiTemplatePlugIn.driveThrottleControl PIThrottle
+aiTemplatePlugIn.aimHorizontalControl PIYaw
+aiTemplatePlugIn.aimVerticalControl   PIPitch
+aiTemplatePlugIn.driveRollControl     PIRoll
+aiTemplatePlugIn.drivePitchControl    PIPitch
+aiTemplatePlugIn.aimRollControl       PIYaw
+aiTemplatePlugIn.aimThrottleControl  PIThrottle
+
+
+
+aiTemplatePlugIn.throttleSensitivity -0.28
+aiTemplatePlugIn.pitchSensitivity     0.28
+aiTemplatePlugIn.rollSensitivity      0.28
+aiTemplatePlugIn.yawSensitivity      -0.28
+aiTemplatePlugIn.throttleLookAhead    0.1
+aiTemplatePlugIn.pitchLookAhead       0.4
+aiTemplatePlugIn.rollLookAhead        0.3
+aiTemplatePlugIn.yawLookAhead         0.2
+aiTemplatePlugIn.throttleScale        0.6
+rem *** Angle in radians ***
+aiTemplatePlugIn.pitchScale           0.0010
+aiTemplatePlugIn.rollScale            0.0020
+aiTemplatePlugIn.yawScale             0.0060
+aiTemplatePlugIn.maxRollAngle         0.0010
+aiTemplatePlugIn.maxClimbAngle       -0.0175
+
+
+aiTemplatePlugIn.create Mobile OH6Mobile
+aiTemplatePlugIn.vehicleNumber 1
+aiTemplatePlugIn.maxSpeed 60.0
+aiTemplatePlugIn.turnRadius 20.0
+aiTemplatePlugIn.coverSearchRadius 950.0
+aiTemplatePlugIn.avoidCollisionLookAhead 140.0
+
+aiTemplatePlugIn.create Armament OH6Arms
+
+
+rem *** AITemplate ***
+aiTemplate.create OH6
+aiTemplate.addType ITUnit
+aiTemplate.addType ITMobile
+aiTemplate.addType ITAir
+aiTemplate.degeneration 5
+aiTemplate.allowedTimeDiff 0.5
+aiTemplate.basicTemp 18
+aiTemplate.commonKnowledge 0
+aiTemplate.addPlugIn OH6Unit
+aiTemplate.addPlugIn OH6Cover
+aiTemplate.addPlugIn OH6Physical
+aiTemplate.addPlugIn OH6Ctrl
+aiTemplate.addPlugIn OH6Mobile
+aiTemplate.addPlugIn OH6Arms
+
+
+rem ---------------------------------------------------------------------
+rem MH-6
+rem ---------------------------------------------------------------------
+
+rem *** Plugins ***
+aiTemplatePlugIn.create Cover MH6Cover
+aiTemplatePlugIn.coverValue 2.0
+
+aiTemplatePlugIn.create Physical MH6Physical
+aiTemplatePlugIn.setStrType Air
+
+aiTemplatePlugIn.create Unit MH6Unit
+aiTemplatePlugIn.equipmentType 18
+aiTemplatePlugIn.setStrategicStrength 0 1
+aiTemplatePlugIn.setStrategicStrength 1 1
+
+aiTemplatePlugIn.create ControlInfo3d MH6Ctrl
+aiTemplatePlugIn.driveTurnControl     PIYaw
+aiTemplatePlugIn.driveThrottleControl PIThrottle
+aiTemplatePlugIn.aimHorizontalControl PIYaw
+aiTemplatePlugIn.aimVerticalControl   PIPitch
+aiTemplatePlugIn.driveRollControl     PIRoll
+aiTemplatePlugIn.drivePitchControl    PIPitch
+aiTemplatePlugIn.aimRollControl       PIYaw
+aiTemplatePlugIn.aimThrottleControl  PIThrottle
+aiTemplatePlugIn.throttleSensitivity -0.28
+aiTemplatePlugIn.pitchSensitivity     0.28
+aiTemplatePlugIn.rollSensitivity      0.28
+aiTemplatePlugIn.yawSensitivity      -0.28
+aiTemplatePlugIn.throttleLookAhead    0.1
+aiTemplatePlugIn.pitchLookAhead       0.4
+aiTemplatePlugIn.rollLookAhead        0.3
+aiTemplatePlugIn.yawLookAhead         0.2
+aiTemplatePlugIn.throttleScale        0.6
+rem *** Angle in radians ***
+aiTemplatePlugIn.pitchScale           0.0010
+aiTemplatePlugIn.rollScale            0.0020
+aiTemplatePlugIn.yawScale             0.0060
+aiTemplatePlugIn.maxRollAngle         0.0010
+aiTemplatePlugIn.maxClimbAngle       -0.0175
+
+aiTemplatePlugIn.create Mobile MH6Mobile
+aiTemplatePlugIn.vehicleNumber 1
+aiTemplatePlugIn.maxSpeed 40.0
+aiTemplatePlugIn.turnRadius 25.0
+aiTemplatePlugIn.coverSearchRadius 250.0
+aiTemplatePlugIn.avoidCollisionLookAhead 180.0
+
+aiTemplatePlugIn.create Armament MH6Arms
+
+
+rem *** AITemplate ***
+aiTemplate.create MH6
+aiTemplate.addType ITUnit
+aiTemplate.addType ITMobile
+aiTemplate.addType ITAir
+aiTemplate.degeneration 5
+aiTemplate.allowedTimeDiff 0.5
+aiTemplate.basicTemp 18
+aiTemplate.commonKnowledge 0
+aiTemplate.addPlugIn MH6Unit
+aiTemplate.addPlugIn MH6Cover
+aiTemplate.addPlugIn MH6Physical
+aiTemplate.addPlugIn MH6Ctrl
+aiTemplate.addPlugIn MH6Mobile
+aiTemplate.addPlugIn MH6Arms
+
+rem ---------------------------------------------------------------------
+rem MD-500
+rem ---------------------------------------------------------------------
+
+rem *** Plugins ***
+aiTemplatePlugIn.create Cover MD500Cover
+aiTemplatePlugIn.coverValue 2.0
+
+aiTemplatePlugIn.create Physical MD500Physical
+aiTemplatePlugIn.setStrType Air
+
+aiTemplatePlugIn.create Unit MD500Unit
+aiTemplatePlugIn.equipmentType 18
+aiTemplatePlugIn.setStrategicStrength 0 5
+aiTemplatePlugIn.setStrategicStrength 1 3
+
+aiTemplatePlugIn.create ControlInfo3d MD500Ctrl
+aiTemplatePlugIn.driveTurnControl     PIYaw
+aiTemplatePlugIn.driveThrottleControl PIThrottle
+aiTemplatePlugIn.aimHorizontalControl PIYaw
+aiTemplatePlugIn.aimVerticalControl   PIPitch
+aiTemplatePlugIn.driveRollControl     PIRoll
+aiTemplatePlugIn.drivePitchControl    PIPitch
+aiTemplatePlugIn.aimRollControl       PIYaw
+aiTemplatePlugIn.aimThrottleControl  PIThrottle
+
+
+
+aiTemplatePlugIn.throttleSensitivity -0.28
+aiTemplatePlugIn.pitchSensitivity     0.28
+aiTemplatePlugIn.rollSensitivity      0.28
+aiTemplatePlugIn.yawSensitivity      -0.28
+aiTemplatePlugIn.throttleLookAhead    0.1
+aiTemplatePlugIn.pitchLookAhead       0.4
+aiTemplatePlugIn.rollLookAhead        0.3
+aiTemplatePlugIn.yawLookAhead         0.2
+aiTemplatePlugIn.throttleScale        0.6
+rem *** Angle in radians ***
+aiTemplatePlugIn.pitchScale           0.0010
+aiTemplatePlugIn.rollScale            0.0020
+aiTemplatePlugIn.yawScale             0.0060
+aiTemplatePlugIn.maxRollAngle         0.0010
+aiTemplatePlugIn.maxClimbAngle       -0.0175
+
+
+aiTemplatePlugIn.create Mobile MD500Mobile
+aiTemplatePlugIn.vehicleNumber 1
+aiTemplatePlugIn.maxSpeed 60.0
+aiTemplatePlugIn.turnRadius 25.0
+aiTemplatePlugIn.coverSearchRadius 950.0
+aiTemplatePlugIn.avoidCollisionLookAhead 160.0
+
+aiTemplatePlugIn.create Armament MD500Arms
+
+
+rem *** AITemplate ***
+aiTemplate.create MD500
+aiTemplate.addType ITUnit
+aiTemplate.addType ITMobile
+aiTemplate.addType ITAir
+aiTemplate.degeneration 5
+aiTemplate.allowedTimeDiff 0.5
+aiTemplate.basicTemp 18
+aiTemplate.commonKnowledge 0
+aiTemplate.addPlugIn MD500Unit
+aiTemplate.addPlugIn MD500Cover
+aiTemplate.addPlugIn MD500Physical
+aiTemplate.addPlugIn MD500Ctrl
+aiTemplate.addPlugIn MD500Mobile
+aiTemplate.addPlugIn MD500Arms
+
+rem ---------------------------------------------------------------------
+rem MH-500
+rem ---------------------------------------------------------------------
+
+rem *** Plugins ***
+aiTemplatePlugIn.create Cover MH500Cover
+aiTemplatePlugIn.coverValue 2.0
+
+aiTemplatePlugIn.create Physical MH500Physical
+aiTemplatePlugIn.setStrType Air
+
+aiTemplatePlugIn.create Unit MH500Unit
+aiTemplatePlugIn.equipmentType 18
+aiTemplatePlugIn.setStrategicStrength 0 5
+aiTemplatePlugIn.setStrategicStrength 1 3
+
+aiTemplatePlugIn.create ControlInfo3d MH500Ctrl
+aiTemplatePlugIn.driveTurnControl     PIYaw
+aiTemplatePlugIn.driveThrottleControl PIThrottle
+aiTemplatePlugIn.aimHorizontalControl PIYaw
+aiTemplatePlugIn.aimVerticalControl   PIPitch
+aiTemplatePlugIn.driveRollControl     PIRoll
+aiTemplatePlugIn.drivePitchControl    PIPitch
+aiTemplatePlugIn.aimRollControl       PIYaw
+aiTemplatePlugIn.aimThrottleControl  PIThrottle
+
+
+
+aiTemplatePlugIn.throttleSensitivity -0.28
+aiTemplatePlugIn.pitchSensitivity     0.28
+aiTemplatePlugIn.rollSensitivity      0.28
+aiTemplatePlugIn.yawSensitivity      -0.28
+aiTemplatePlugIn.throttleLookAhead    0.1
+aiTemplatePlugIn.pitchLookAhead       0.4
+aiTemplatePlugIn.rollLookAhead        0.3
+aiTemplatePlugIn.yawLookAhead         0.2
+aiTemplatePlugIn.throttleScale        0.6
+rem *** Angle in radians ***
+aiTemplatePlugIn.pitchScale           0.0010
+aiTemplatePlugIn.rollScale            0.0020
+aiTemplatePlugIn.yawScale             0.0060
+aiTemplatePlugIn.maxRollAngle         0.0010
+aiTemplatePlugIn.maxClimbAngle       -0.0175
+
+aiTemplatePlugIn.create Mobile MH500Mobile
+aiTemplatePlugIn.vehicleNumber 1
+aiTemplatePlugIn.maxSpeed 60.0
+aiTemplatePlugIn.turnRadius 20.0
+aiTemplatePlugIn.coverSearchRadius 950.0
+aiTemplatePlugIn.avoidCollisionLookAhead 140.0
+
+aiTemplatePlugIn.create Armament MH500Arms
+
+
+rem *** AITemplate ***
+aiTemplate.create MH500
+aiTemplate.addType ITUnit
+aiTemplate.addType ITMobile
+aiTemplate.addType ITAir
+aiTemplate.degeneration 5
+aiTemplate.allowedTimeDiff 0.5
+aiTemplate.basicTemp 18
+aiTemplate.commonKnowledge 0
+aiTemplate.addPlugIn MH500Unit
+aiTemplate.addPlugIn MH500Cover
+aiTemplate.addPlugIn MH500Physical
+aiTemplate.addPlugIn MH500Ctrl
+aiTemplate.addPlugIn MH500Mobile
+aiTemplate.addPlugIn MH500Arms
+
+rem ---------------------------------------------------------------------
+rem H6CoPilot
+rem ---------------------------------------------------------------------
+aiTemplatePlugIn.create Unit H6CoPilotUnit
+aiTemplatePlugIn.equipmentType 8
+aiTemplatePlugIn.setStrategicStrength 0 1
+aiTemplatePlugIn.setStrategicStrength 1 0
+aiTemplatePlugIn.setSelectKey PIMenuSelect3
+
+aiTemplatePlugIn.create ControlInfo H6CoPilotCtrl
+aiTemplatePlugIn.driveTurnControl           PIYaw
+aiTemplatePlugIn.driveThrottleControl       PIThrottle
+aiTemplatePlugIn.aimHorizontalControl       PIMouseLookX
+aiTemplatePlugIn.aimVerticalControl         PIMouseLookY
+aiTemplatePlugIn.lookHorizontalControl      PIMouseLookX
+aiTemplatePlugIn.lookVerticalControl        PIMouseLookY
+aiTemplatePlugIn.throttleSensitivity       -1.0
+aiTemplatePlugIn.pitchSensitivity           0.21817
+aiTemplatePlugIn.rollSensitivity           -0.21817
+aiTemplatePlugIn.yawSensitivity            -2.5
+aiTemplatePlugIn.lookVerticalSensitivity    0.21817
+aiTemplatePlugIn.lookHorizontalSensitivity -0.21817
+aiTemplatePlugIn.throttleLookAhead          1.0
+aiTemplatePlugIn.pitchLookAhead             1.0
+aiTemplatePlugIn.rollLookAhead              1.0
+aiTemplatePlugIn.yawLookAhead               1.0
+aiTemplatePlugIn.lookVerticalLookAhead      1.0
+aiTemplatePlugIn.lookHorizontalLookAhead    1.0
+aiTemplatePlugIn.throttleScale              1.0
+rem *** Angle in radians ***
+aiTemplatePlugIn.pitchScale                 5.0
+aiTemplatePlugIn.rollScale                  5.0
+aiTemplatePlugIn.yawScale                   0.0020
+aiTemplatePlugIn.lookVerticalScale          1.0
+aiTemplatePlugIn.lookHorizontalScale        1.0
+aiTemplatePlugIn.setCameraRelativeMinRotationDeg -70/-60/0
+aiTemplatePlugIn.setCameraRelativeMaxRotationDeg 70/45/0
+
+
+rem *** AITemplate ***
+aiTemplate.create H6CoPilot
+aiTemplate.addType ITUnit
+aiTemplate.addType ITBiological
+aiTemplate.addType ITAir
+aiTemplate.addType ITObstructedView
+aiTemplate.degeneration 20
+aiTemplate.allowedTimeDiff 1
+aiTemplate.basicTemp 4
+aiTemplate.commonKnowledge 0
+aiTemplate.secondary 1
+aiTemplate.addPlugIn H6CoPilotUnit
+aiTemplate.addPlugIn H6CoPilotCtrl
+
+
+rem ---------------------------------------------------------------------
+rem MH6_Passenger3
+rem ---------------------------------------------------------------------
+rem *** Plugins ***
+
+aiTemplatePlugIn.create Unit MH6_Passenger3Unit
+aiTemplatePlugIn.equipmentType 10
+aiTemplatePlugIn.setStrategicStrength 0 1
+aiTemplatePlugIn.setStrategicStrength 1 0
+aiTemplatePlugIn.setSelectKey PIMenuSelect3
+
+aiTemplatePlugIn.create ControlInfo MH6_Passenger3Ctrl
+aiTemplatePlugIn.driveTurnControl           PIYaw
+aiTemplatePlugIn.driveThrottleControl       PIThrottle
+aiTemplatePlugIn.aimHorizontalControl       PIMouseLookX
+aiTemplatePlugIn.aimVerticalControl         PIMouseLookY
+aiTemplatePlugIn.lookHorizontalControl      PIMouseLookX
+aiTemplatePlugIn.lookVerticalControl        PIMouseLookY
+aiTemplatePlugIn.throttleSensitivity       -1.0
+aiTemplatePlugIn.pitchSensitivity           0.21817
+aiTemplatePlugIn.rollSensitivity           -0.21817
+aiTemplatePlugIn.yawSensitivity            -2.5
+aiTemplatePlugIn.lookVerticalSensitivity    0.21817
+aiTemplatePlugIn.lookHorizontalSensitivity -0.21817
+aiTemplatePlugIn.throttleLookAhead          1.0
+aiTemplatePlugIn.pitchLookAhead             1.0
+aiTemplatePlugIn.rollLookAhead              1.0
+aiTemplatePlugIn.yawLookAhead               1.0
+aiTemplatePlugIn.lookVerticalLookAhead      1.0
+aiTemplatePlugIn.lookHorizontalLookAhead    1.0
+aiTemplatePlugIn.throttleScale              1.0
+rem *** Angle in radians ***
+aiTemplatePlugIn.pitchScale                 5.0
+aiTemplatePlugIn.rollScale                  5.0
+aiTemplatePlugIn.yawScale                   0.0020
+aiTemplatePlugIn.lookVerticalScale          1.0
+aiTemplatePlugIn.lookHorizontalScale        1.0
+aiTemplatePlugIn.setCameraRelativeMinRotationDeg -70/-60/0
+aiTemplatePlugIn.setCameraRelativeMaxRotationDeg 70/45/0
+
+
+rem *** AITemplate ***
+aiTemplate.create MH6_Passenger3
+aiTemplate.addType ITUnit
+aiTemplate.addType ITBiological
+aiTemplate.addType ITAir
+aiTemplate.addType ITObstructedView
+aiTemplate.degeneration 20
+aiTemplate.allowedTimeDiff 1
+aiTemplate.basicTemp 4
+aiTemplate.commonKnowledge 0
+aiTemplate.secondary 1
+aiTemplate.addPlugIn MH6_Passenger3Unit
+aiTemplate.addPlugIn MH6_Passenger3Ctrl
+
+rem ---------------------------------------------------------------------
+rem MH6_Passenger4
+rem ---------------------------------------------------------------------
+rem *** Plugins ***
+
+aiTemplatePlugIn.create Unit MH6_Passenger4Unit
+aiTemplatePlugIn.equipmentType 10
+aiTemplatePlugIn.setStrategicStrength 0 1
+aiTemplatePlugIn.setStrategicStrength 1 0
+aiTemplatePlugIn.setSelectKey PIMenuSelect4
+
+aiTemplatePlugIn.create ControlInfo MH6_Passenger4Ctrl
+aiTemplatePlugIn.driveTurnControl           PIYaw
+aiTemplatePlugIn.driveThrottleControl       PIThrottle
+aiTemplatePlugIn.aimHorizontalControl       PIMouseLookX
+aiTemplatePlugIn.aimVerticalControl         PIMouseLookY
+aiTemplatePlugIn.lookHorizontalControl      PIMouseLookX
+aiTemplatePlugIn.lookVerticalControl        PIMouseLookY
+aiTemplatePlugIn.throttleSensitivity       -1.0
+aiTemplatePlugIn.pitchSensitivity           0.21817
+aiTemplatePlugIn.rollSensitivity           -0.21817
+aiTemplatePlugIn.yawSensitivity            -2.5
+aiTemplatePlugIn.lookVerticalSensitivity    0.21817
+aiTemplatePlugIn.lookHorizontalSensitivity -0.21817
+aiTemplatePlugIn.throttleLookAhead          1.0
+aiTemplatePlugIn.pitchLookAhead             1.0
+aiTemplatePlugIn.rollLookAhead              1.0
+aiTemplatePlugIn.yawLookAhead               1.0
+aiTemplatePlugIn.lookVerticalLookAhead      1.0
+aiTemplatePlugIn.lookHorizontalLookAhead    1.0
+aiTemplatePlugIn.throttleScale              1.0
+rem *** Angle in radians ***
+aiTemplatePlugIn.pitchScale                 5.0
+aiTemplatePlugIn.rollScale                  5.0
+aiTemplatePlugIn.yawScale                   0.0020
+aiTemplatePlugIn.lookVerticalScale          1.0
+aiTemplatePlugIn.lookHorizontalScale        1.0
+aiTemplatePlugIn.setCameraRelativeMinRotationDeg -70/-60/0
+aiTemplatePlugIn.setCameraRelativeMaxRotationDeg 70/45/0
+
+
+rem *** AITemplate ***
+aiTemplate.create MH6_Passenger4
+aiTemplate.addType ITUnit
+aiTemplate.addType ITBiological
+aiTemplate.addType ITAir
+aiTemplate.addType ITObstructedView
+aiTemplate.degeneration 20
+aiTemplate.allowedTimeDiff 1
+aiTemplate.basicTemp 4
+aiTemplate.commonKnowledge 0
+aiTemplate.secondary 1
+aiTemplate.addPlugIn MH6_Passenger4Unit
+aiTemplate.addPlugIn MH6_Passenger4Ctrl
+
+rem ---------------------------------------------------------------------
+rem MH6_Passenger5
+rem ---------------------------------------------------------------------
+rem *** Plugins ***
+
+aiTemplatePlugIn.create Unit MH6_Passenger5Unit
+aiTemplatePlugIn.equipmentType 10
+aiTemplatePlugIn.setStrategicStrength 0 1
+aiTemplatePlugIn.setStrategicStrength 1 0
+aiTemplatePlugIn.setSelectKey PIMenuSelect5
+
+aiTemplatePlugIn.create ControlInfo MH6_Passenger5Ctrl
+aiTemplatePlugIn.driveTurnControl           PIYaw
+aiTemplatePlugIn.driveThrottleControl       PIThrottle
+aiTemplatePlugIn.aimHorizontalControl       PIMouseLookX
+aiTemplatePlugIn.aimVerticalControl         PIMouseLookY
+aiTemplatePlugIn.lookHorizontalControl      PIMouseLookX
+aiTemplatePlugIn.lookVerticalControl        PIMouseLookY
+aiTemplatePlugIn.throttleSensitivity       -1.0
+aiTemplatePlugIn.pitchSensitivity           0.21817
+aiTemplatePlugIn.rollSensitivity           -0.21817
+aiTemplatePlugIn.yawSensitivity            -2.5
+aiTemplatePlugIn.lookVerticalSensitivity    0.21817
+aiTemplatePlugIn.lookHorizontalSensitivity -0.21817
+aiTemplatePlugIn.throttleLookAhead          1.0
+aiTemplatePlugIn.pitchLookAhead             1.0
+aiTemplatePlugIn.rollLookAhead              1.0
+aiTemplatePlugIn.yawLookAhead               1.0
+aiTemplatePlugIn.lookVerticalLookAhead      1.0
+aiTemplatePlugIn.lookHorizontalLookAhead    1.0
+aiTemplatePlugIn.throttleScale              1.0
+rem *** Angle in radians ***
+aiTemplatePlugIn.pitchScale                 5.0
+aiTemplatePlugIn.rollScale                  5.0
+aiTemplatePlugIn.yawScale                   0.0020
+aiTemplatePlugIn.lookVerticalScale          1.0
+aiTemplatePlugIn.lookHorizontalScale        1.0
+aiTemplatePlugIn.setCameraRelativeMinRotationDeg -70/-60/0
+aiTemplatePlugIn.setCameraRelativeMaxRotationDeg 70/45/0
+
+
+rem *** AITemplate ***
+aiTemplate.create MH6_Passenger5
+aiTemplate.addType ITUnit
+aiTemplate.addType ITBiological
+aiTemplate.addType ITAir
+aiTemplate.addType ITObstructedView
+aiTemplate.degeneration 20
+aiTemplate.allowedTimeDiff 1
+aiTemplate.basicTemp 4
+aiTemplate.commonKnowledge 0
+aiTemplate.secondary 1
+aiTemplate.addPlugIn MH6_Passenger5Unit
+aiTemplate.addPlugIn MH6_Passenger5Ctrl
+
+rem ---------------------------------------------------------------------
+rem MH6_Passenger6
+rem ---------------------------------------------------------------------
+rem *** Plugins ***
+
+aiTemplatePlugIn.create Unit MH6_Passenger6Unit
+aiTemplatePlugIn.equipmentType 10
+aiTemplatePlugIn.setStrategicStrength 0 1
+aiTemplatePlugIn.setStrategicStrength 1 0
+aiTemplatePlugIn.setSelectKey PIMenuSelect6
+
+aiTemplatePlugIn.create ControlInfo MH6_Passenger6Ctrl
+aiTemplatePlugIn.driveTurnControl           PIYaw
+aiTemplatePlugIn.driveThrottleControl       PIThrottle
+aiTemplatePlugIn.aimHorizontalControl       PIMouseLookX
+aiTemplatePlugIn.aimVerticalControl         PIMouseLookY
+aiTemplatePlugIn.lookHorizontalControl      PIMouseLookX
+aiTemplatePlugIn.lookVerticalControl        PIMouseLookY
+aiTemplatePlugIn.throttleSensitivity       -1.0
+aiTemplatePlugIn.pitchSensitivity           0.21817
+aiTemplatePlugIn.rollSensitivity           -0.21817
+aiTemplatePlugIn.yawSensitivity            -2.5
+aiTemplatePlugIn.lookVerticalSensitivity    0.21817
+aiTemplatePlugIn.lookHorizontalSensitivity -0.21817
+aiTemplatePlugIn.throttleLookAhead          1.0
+aiTemplatePlugIn.pitchLookAhead             1.0
+aiTemplatePlugIn.rollLookAhead              1.0
+aiTemplatePlugIn.yawLookAhead               1.0
+aiTemplatePlugIn.lookVerticalLookAhead      1.0
+aiTemplatePlugIn.lookHorizontalLookAhead    1.0
+aiTemplatePlugIn.throttleScale              1.0
+rem *** Angle in radians ***
+aiTemplatePlugIn.pitchScale                 5.0
+aiTemplatePlugIn.rollScale                  5.0
+aiTemplatePlugIn.yawScale                   0.0020
+aiTemplatePlugIn.lookVerticalScale          1.0
+aiTemplatePlugIn.lookHorizontalScale        1.0
+aiTemplatePlugIn.setCameraRelativeMinRotationDeg -70/-60/0
+aiTemplatePlugIn.setCameraRelativeMaxRotationDeg 70/45/0
+
+
+rem *** AITemplate ***
+aiTemplate.create MH6_Passenger6
+aiTemplate.addType ITUnit
+aiTemplate.addType ITBiological
+aiTemplate.addType ITAir
+aiTemplate.addType ITObstructedView
+aiTemplate.degeneration 20
+aiTemplate.allowedTimeDiff 1
+aiTemplate.basicTemp 4
+aiTemplate.commonKnowledge 0
+aiTemplate.secondary 1
+aiTemplate.addPlugIn MH6_Passenger6Unit
+aiTemplate.addPlugIn MH6_Passenger6Ctrl
+

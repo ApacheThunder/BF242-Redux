@@ -1,0 +1,32 @@
+ObjectTemplate.create FireArms ats_hj8_Launcher
+ObjectTemplate.setNetworkableInfo ATSHJ8Weapon_Info
+ObjectTemplate.loadSoundScript ../ATS_TOW/Sounds/TOW.ssc
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.aiTemplate Static_TOW 
+ObjectTemplate.projectileTemplate TOW_Projectile
+ObjectTemplate.projectilePosition 0.3/0.05/0.4
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.magSize 1
+ObjectTemplate.numOfMag -1
+ObjectTemplate.setHasMag 0
+ObjectTemplate.velocity 100
+ObjectTemplate.magType 0
+ObjectTemplate.reloadtime 7
+ObjectTemplate.recoilSpeed 13
+ObjectTemplate.recoilSize 3
+ObjectTemplate.roundOfFire 1
+ObjectTemplate.autoReload 1
+ObjectTemplate.FireOnce 1
+ObjectTemplate.fireInCameraDof 1
+ObjectTemplate.addDevFire 0
+ObjectTemplate.addRootSpeed 0
+ObjectTemplate.addSkeletonIK Bip01_L_Hand -0.0995325/-0.0408701/0.125087 30/-100/-90
+ObjectTemplate.addSkeletonIK Bip01_R_Hand 0.202923/-0.00862503/-0.0216523 -30/80/90
+rem ----------------------------------
+ObjectTemplate.addTemplate e_MuzzHeavy
+ObjectTemplate.startOnEffects 1
+ObjectTemplate.setPosition -0.32711/-0.0883/-0.489
+ObjectTemplate.addTemplate e_MuzzPriest
+ObjectTemplate.startOnEffects 1
+ObjectTemplate.setPosition -0.00886226/-0.0390144/-1.95411
+ObjectTemplate.setRotation 180/0/0

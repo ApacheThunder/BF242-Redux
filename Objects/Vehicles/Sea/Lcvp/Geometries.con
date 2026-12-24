@@ -1,0 +1,52 @@
+renderer.beginGlobalCluster lcvp
+
+GeometryTemplate.create StandardMesh RHIB_Hull_M1
+GeometryTemplate.file Vehicle/RHIB/RHIB_hull
+GeometryTemplate.hasDynamicShadow 1
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 25
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 75
+GeometryTemplate.setLodDistance 4 100
+GeometryTemplate.setLodDistance 5 200
+
+GeometryTemplate.create StandardMesh RHwheel
+GeometryTemplate.file Vehicle/RHIB/RHIB_wheel
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 25
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 75
+GeometryTemplate.setLodDistance 4 100
+GeometryTemplate.setLodDistance 5 200
+
+GeometryTemplate.create StandardMesh RHIB_motor
+GeometryTemplate.file Vehicle/RHIB/RHIB_motor
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 25
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 75
+GeometryTemplate.setLodDistance 4 100
+GeometryTemplate.setLodDistance 5 200
+
+GeometryTemplate.create StandardMesh RHIB_prop
+GeometryTemplate.file Vehicle/RHIB/RHIB_prop
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 25
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 75
+GeometryTemplate.setLodDistance 4 100
+GeometryTemplate.setLodDistance 5 200
+
+renderer.endGlobalCluster
+
+GeometryTemplate.create StandardMesh RHIB_Hull_L1
+GeometryTemplate.file Vehicle/RHIB/RHIB_hull
+
+GeometryTemplate.create StandardMesh 1p_RHIB_hull_m1
+GeometryTemplate.file Vehicle/RHIB/RHIB_hull
+GeometryTemplate.setLodDistance 0 0
+GeometryTemplate.setLodDistance 1 25
+GeometryTemplate.setLodDistance 2 50
+GeometryTemplate.setLodDistance 3 75
+GeometryTemplate.setLodDistance 4 100
+GeometryTemplate.setLodDistance 5 200

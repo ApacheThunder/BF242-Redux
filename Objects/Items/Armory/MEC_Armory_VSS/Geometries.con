@@ -1,0 +1,6 @@
+
+GeometryTemplate.create StandardMesh VSS_Crate
+GeometryTemplate.file Armory\VSS_Crate
+GeometryTemplate.textureFadeMaxDist 70
+
+

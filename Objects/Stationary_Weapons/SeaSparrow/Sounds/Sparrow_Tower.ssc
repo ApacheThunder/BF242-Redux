@@ -1,0 +1,11 @@
+#templateLevel HIGH
+
+	#include High/SparrowTower.ssc
+	
+#templateLevel MEDIUM
+
+	#include Mid/SparrowTower.ssc
+	
+#templateLevel LOW
+
+	#include Low/SparrowTower.ssc

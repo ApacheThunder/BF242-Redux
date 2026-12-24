@@ -1,0 +1,325 @@
+rem *** Converted from BF2 and coded by: DACV ***
+rem *** Converted from BFVietnam for use in BF242 by: Apache Thunder ***
+
+rem *** Type95 ***
+ObjectTemplate.create PlayerControlObject aav_Type95
+ObjectTemplate.NameTagOffset 0/-0.5/0
+ObjectTemplate.setNetworkableInfo Type95BodyInfo
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.cullRadiusScale 5
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasDynamicShadow 1
+ObjectTemplate.drag 8
+ObjectTemplate.mass 25000
+ObjectTemplate.hasArmor 1
+ObjectTemplate.hitpoints 250
+ObjectTemplate.maxhitpoints 250
+ObjectTemplate.material 50
+ObjectTemplate.speedMod 0.75
+ObjectTemplate.criticalDamage 10
+ObjectTemplate.hpLostWhileCriticalDamage 1.5
+ObjectTemplate.explosionForceMod 13
+ObjectTemplate.explosionRadius 8
+ObjectTemplate.explosionDamage 5
+ObjectTemplate.hpLostWhileUpSideDown 8
+ObjectTemplate.submarineData 0 0 0 100 110 0.75 10
+ObjectTemplate.damageFromWater 0
+ObjectTemplate.waterDamageDelay 15
+ObjectTemplate.hpLostWhileDamageFromWater 10
+ObjectTemplate.timetoliveafterdeath 20
+ObjectTemplate.timeToStartFadeAfterDeath 3
+ObjectTemplate.addArmorEffect 50 e_PanzDamage 0/1.1854/-3.0685
+ObjectTemplate.addArmorEffect 10 e_PanzFire 0/1.1854/-3.0685
+ObjectTemplate.addArmorEffect 0 e_ExplGas_tank 0/0/0
+ObjectTemplate.addArmorEffect 0 e_scrapmetalsmoke 0/0/0
+ObjectTemplate.addArmorEffect 0 e_scrapmetal_Tunguska 0/2.3854/0.5685
+ObjectTemplate.addArmorEffect -1 WaterWaterExplosion  0/0/0
+ObjectTemplate.aiTemplate Type95Driver
+rem -------------------------------------
+ObjectTemplate.addTemplate lodType95
+rem -------------------------------------
+ObjectTemplate.setSoldierExitLocation -2.5/0.5/0 0/0/0
+ObjectTemplate.GUIIndex 76
+ObjectTemplate.setVehicleIcon "Vehicle/AAV_Type95.tga"
+ObjectTemplate.setVehicleIconPos 54/13
+ObjectTemplate.setNumberOfWeaponIcons 2
+ObjectTemplate.setPrimaryAmmoIcon "Ammo/Icon_30mmDU.tga"
+ObjectTemplate.setPrimaryAmmoBar ABAmmoBarHeatBar
+ObjectTemplate.setSecondaryAmmoIcon "Ammo/Icon_AA10.tga"
+ObjectTemplate.setSecondaryAmmoBar ABAmmoBarReloadBar
+ObjectTemplate.setPrimaryAmmoBar ABAmmoBarHeatBar
+ObjectTemplate.setSecondaryAmmoBar ABAmmoBarReloadBar
+ObjectTemplate.sethasTurretIcon 1
+ObjectTemplate.setCrossHairType CHTNone
+ObjectTemplate.setVehicleCategory VCLand
+ObjectTemplate.setVehicleType  VTLightTank
+ObjectTemplate.setMinimapIcon "Minimap/minimap_icon_mobileAA_16x16.dds"
+ObjectTemplate.hasRestrictedExit 1
+ObjectTemplate.sonarPos 1
+
+
+rem *** LodType95 ***
+ObjectTemplate.create lodobject lodType95
+ObjectTemplate.setHasMobilePhysics 1
+ObjectTemplate.hasDynamicShadow 1
+rem -------------------------------------
+ObjectTemplate.addTemplate Type95Complex
+ObjectTemplate.addTemplate Type95Simple
+ObjectTemplate.addTemplate Type95Wreck
+rem -------------------------------------
+ObjectTemplate.lodSelector Type95LodSelector
+
+
+rem *** Type95Complex ***
+ObjectTemplate.create Bundle Type95Complex
+ObjectTemplate.geometry Type95_Hull_m1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasDynamicShadow 1
+rem -------------------------------------
+ObjectTemplate.addTemplate Type95Entry
+ObjectTemplate.setPosition 0.0/0.0/1.2
+ObjectTemplate.addTemplate Type95Entry
+ObjectTemplate.setPosition 0.0/0.0/-1.2
+ObjectTemplate.addTemplate Type95Engine
+ObjectTemplate.setPosition 0/0.6799/0
+ObjectTemplate.addTemplate Type95Turret
+ObjectTemplate.setPosition 0/0/-1.5308
+ObjectTemplate.addTemplate TunguskaRadar
+
+
+rem *** Type95Turret ***
+ObjectTemplate.create Rotationalbundle Type95Turret
+ObjectTemplate.setNetworkableInfo Type95TurretInfo
+ObjectTemplate.setAttachToListener 1
+ObjectTemplate.loadSoundScript ../aav_Tunguska/Sounds/tunguska_turret.ssc
+ObjectTemplate.geometry Type95_Turret_m1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasDynamicShadow 1
+rem -------------------------------------
+ObjectTemplate.addTemplate AAV_TYPE95_Radar
+ObjectTemplate.setPosition 0/2.5479/-0.8601
+ObjectTemplate.addTemplate AAV_TYPE95_Barrel_Base
+ObjectTemplate.setPosition 0/2.0791/-0.4579
+ObjectTemplate.addTemplate AAV_TYPE95_NoseRadar
+ObjectTemplate.setPosition 0/1.9110/1.4604
+rem -------------------------------------
+ObjectTemplate.setMaxSpeed 70/0/0
+ObjectTemplate.setAcceleration 1500/0/0
+ObjectTemplate.setInputToYaw c_PIMouseLookX
+
+
+rem *** Type95_GunBase ***
+ObjectTemplate.create rotationalBundle AAV_TYPE95_Barrel_Base
+ObjectTemplate.setNetworkableInfo Type95GunInfo
+ObjectTemplate.attachToListener 1
+ObjectTemplate.loadSoundScript ../aav_Tunguska/Sounds/ShilkaGunBase.ssc
+ObjectTemplate.geometry Type95_GunBase_m1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasDynamicShadow 1
+rem -------------------------------------
+ObjectTemplate.addTemplate lodType95_HUD
+ObjectTemplate.setPosition 0/0.609/2.73128
+rem -------------------------------------
+ObjectTemplate.addTemplate Type95Cannon
+ObjectTemplate.setPosition 0/-0.0656/-0.3463
+ObjectTemplate.addTemplate Type95Camera
+ObjectTemplate.setPosition 0.0/0.609/2.43128
+ObjectTemplate.addTemplate Type95MissleLauncher
+rem -------------------------------------
+ObjectTemplate.setMinRotation 0/-75/0
+ObjectTemplate.setMaxRotation 0/5/0
+ObjectTemplate.setMaxSpeed 0/70/0
+ObjectTemplate.setAcceleration 0/1500/0
+ObjectTemplate.setInputToPitch c_PIMouseLookY
+
+ObjectTemplate.create SimpleObject AAV_TYPE95_L_barrel01
+ObjectTemplate.geometry Type95_LeftUpperGuns_m1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasDynamicShadow 1
+
+ObjectTemplate.create SimpleObject AAV_TYPE95_L_barrel02
+ObjectTemplate.geometry Type95_LeftLowerGuns_m1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasDynamicShadow 1
+
+ObjectTemplate.create SimpleObject AAV_TYPE95_R_barrel01
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.geometry Type95_RightUpperGuns_m1
+ObjectTemplate.hasDynamicShadow 1
+
+ObjectTemplate.create SimpleObject AAV_TYPE95_R_barrel02
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.geometry Type95_RightLowerGuns_m1
+ObjectTemplate.hasDynamicShadow 1
+
+ObjectTemplate.create RotationalBundle AAV_TYPE95_Radar
+ObjectTemplate.geometry Type95_UpperRadar_M1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasDynamicShadow 1
+rem -----------------------------------------
+ObjectTemplate.setMaxSpeed 235/0/0
+ObjectTemplate.setAcceleration 500/0/0
+ObjectTemplate.setAutomaticYawStabilization 1
+ObjectTemplate.continousRotationSpeed 235/0/0
+
+ObjectTemplate.create RotationalBundle AAV_TYPE95_NoseRadar
+ObjectTemplate.geometry Type95_NoseRadar_M1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasDynamicShadow 1
+rem ---------------------------------
+ObjectTemplate.setMinRotation 0/-75/0
+ObjectTemplate.setMaxRotation 0/5/0
+ObjectTemplate.setMaxSpeed 0/70/0
+ObjectTemplate.setAcceleration 0/500/0
+ObjectTemplate.setInputToPitch c_PIMouseLookY
+
+rem *** Type95Entry ***
+ObjectTemplate.create EntryPoint Type95Entry
+ObjectTemplate.setEntryRadius 4.5
+
+
+rem *** Type95Camera ***
+ObjectTemplate.create Camera Type95Camera
+ObjectTemplate.setMinRotation -1/-0.2/-0.4
+ObjectTemplate.setMaxRotation 1/0.2/0.4
+ObjectTemplate.setMaxSpeed 5/5/5
+ObjectTemplate.setAcceleration 1/5/5
+ObjectTemplate.setAutomaticReset 1
+ObjectTemplate.lesserYawAtSpeed 50
+ObjectTemplate.setInputToYaw c_PIMouseLookX
+ObjectTemplate.setInputToPitch c_PIMouseLookY
+
+rem *** Type95_Ltrack ***
+ObjectTemplate.create Animatedbundle Type95_Ltrack
+ObjectTemplate.geometry Type95_Track_L
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.createSkeleton animations/Type95_TrackL_m1.ske
+ObjectTemplate.setAnimatedTextureSpeed 0.008/0
+rem -------------------------------------
+ObjectTemplate.addTemplate Type95WheelLFront
+ObjectTemplate.setPosition -1.336/0/-2.944
+ObjectTemplate.addTemplate Type95WheelLDust
+ObjectTemplate.setPosition -1.336/-0.42/2.218
+ObjectTemplate.useAsBone 0/0/0
+ObjectTemplate.setBoneOriginOffset 0/0/0
+ObjectTemplate.addTemplate Type95WheelLDummy
+ObjectTemplate.setPosition -1.336/-0.42/1.287
+ObjectTemplate.useAsBone 0/0/0
+ObjectTemplate.setBoneOriginOffset 0/0/0
+ObjectTemplate.addTemplate Type95WheelLNoDust
+ObjectTemplate.setPosition -1.336/-0.42/0.396
+ObjectTemplate.useAsBone 0/0/0
+ObjectTemplate.setBoneOriginOffset 0/0/0
+ObjectTemplate.addTemplate Type95WheelLDummy
+ObjectTemplate.setPosition -1.336/-0.42/-0.508
+ObjectTemplate.useAsBone 0/0/0
+ObjectTemplate.setBoneOriginOffset 0/0/0
+ObjectTemplate.addTemplate Type95WheelLDummy
+ObjectTemplate.setPosition -1.336/-0.42/-1.418
+ObjectTemplate.useAsBone 0/0/0
+ObjectTemplate.setBoneOriginOffset 0/0/0
+ObjectTemplate.addTemplate Type95WheelLDust
+ObjectTemplate.setPosition -1.336/-0.42/-2.314
+ObjectTemplate.useAsBone 0/0/0
+ObjectTemplate.setBoneOriginOffset 0/0/0
+ObjectTemplate.addTemplate Type95WheelLBack
+ObjectTemplate.setPosition -1.336/0/2.994
+
+
+rem *** Type95_Rtrack ***
+ObjectTemplate.create animatedbundle Type95_Rtrack
+ObjectTemplate.loadSoundScript Sounds/ShilkaTrackR.ssc
+ObjectTemplate.geometry Type95_Track_R
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.createSkeleton animations/Type95_TrackR_m1.ske
+ObjectTemplate.setAnimatedTextureSpeed 0.008/0
+rem -------------------------------------
+ObjectTemplate.addTemplate Type95WheelRFront
+ObjectTemplate.setPosition 1.336/0/-2.944
+ObjectTemplate.addTemplate Type95WheelRDust
+ObjectTemplate.setPosition 1.336/-0.42/2.218
+ObjectTemplate.useAsBone 0/0/0
+ObjectTemplate.setBoneOriginOffset 0/0/0
+ObjectTemplate.addTemplate Type95WheelRDummy
+ObjectTemplate.setPosition 1.336/-0.42/1.287
+ObjectTemplate.useAsBone 0/0/0
+ObjectTemplate.setBoneOriginOffset 0/0/0
+ObjectTemplate.addTemplate Type95WheelRNoDust
+ObjectTemplate.setPosition 1.336/-0.38/0.396
+ObjectTemplate.useAsBone 0/0/0
+ObjectTemplate.setBoneOriginOffset 0/0/0
+ObjectTemplate.addTemplate Type95WheelRDummy
+ObjectTemplate.setPosition 1.336/-0.42/-0.508
+ObjectTemplate.useAsBone 0/0/0
+ObjectTemplate.setBoneOriginOffset 0/0/0
+ObjectTemplate.addTemplate Type95WheelRDummy
+ObjectTemplate.setPosition 1.336/-0.42/-1.418
+ObjectTemplate.useAsBone 0/0/0
+ObjectTemplate.setBoneOriginOffset 0/0/0
+ObjectTemplate.addTemplate Type95WheelRDust
+ObjectTemplate.setPosition 1.336/-0.42/-2.314
+ObjectTemplate.useAsBone 0/0/0
+ObjectTemplate.setBoneOriginOffset 0/0/0
+ObjectTemplate.addTemplate Type95WheelRBack
+ObjectTemplate.setPosition 1.336/0/2.994
+
+
+rem *** Type95Simple ***
+ObjectTemplate.create SimpleObject Type95Simple
+ObjectTemplate.geometry Type95_Hull_L1
+
+
+rem *** Type95_Antenna ***
+ObjectTemplate.create RotationalBundle Type95_Antenna
+ObjectTemplate.geometry Type95_Antenna_m1
+ObjectTemplate.loadSoundScript Sounds/Radarbun.ssc
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.hasDynamicShadow 1
+rem --------------------------------------------
+ObjectTemplate.setMaxSpeed 500/0/0
+ObjectTemplate.setAcceleration 500/0/0
+ObjectTemplate.setContinousRotationSpeed 500/0/0
+
+
+rem *** Type95LodSelector ***
+LodSelectorTemplate.create DistCompareSelector2 Type95LodSelector
+LodSelectorTemplate.hasDestroyedLod 1
+LodSelectorTemplate.addLodDistance 100
+
+ObjectTemplate.create lodObject lodType95_HUD
+rem ---------------------------------------------
+ObjectTemplate.addTemplate Type95HUDComplex
+ObjectTemplate.addTemplate NULL
+rem ---------------------------------------------
+ObjectTemplate.lodSelector Type95HUDSelector
+
+LodSelectorTemplate.create DistanceSelector Type95HUDSelector
+LodSelectorTemplate.hasDestroyedLod 0
+LodSelectorTemplate.addLodDistance 0.35
+
+ObjectTemplate.create Bundle Type95HUDComplex
+ObjectTemplate.geometry Type95_Crosshair_m1
+rem -----------------------------------------
+ObjectTemplate.addTemplate Type95HUDMESH
+ObjectTemplate.setPosition 0/0/-0.18
+
+ObjectTemplate.create SimpleObject Type95HUDMESH
+ObjectTemplate.geometry Type95_HUD_M1
+
+rem ***************************************
+rem ***           WRECKAGE              ***
+rem ***************************************
+
+
+rem *** Type95Wreck ***
+ObjectTemplate.create Bundle Type95Wreck
+ObjectTemplate.geometry Type95_W_Hull_m1
+ObjectTemplate.addTemplate e_scrapmetal
+ObjectTemplate.setPosition 0.0/0.7/-1.7
