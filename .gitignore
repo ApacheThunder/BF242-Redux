@@ -6,6 +6,7 @@ mods/BF1942/archives/bf1942/*.rfa
 mods/BF1942/Logs/*
 mods/BF1942/Music/*
 mods/BF1942/archives/bf1942/levels/*.rfa
+RFAs/*
 cache/*
 ShadowWork/*
 Screenshots/*
