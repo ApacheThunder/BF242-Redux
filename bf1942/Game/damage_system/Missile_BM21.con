@@ -1,0 +1,137 @@
+rem 
+rem *
+MaterialManager.material 716
+MaterialManager.materialAttGroup 716
+MaterialManager.materialDefGroup 716
+MaterialManager.materialDamage 10
+rem *
+rem * ***** BM21 Artillary rocket explosion SPLASH DAMAGE*****
+rem *
+rem * *************************************************
+rem *		Infantry target
+rem * *************************************************
+MaterialManager.attGroup 716
+MaterialManager.setCell 40 14
+MaterialManager.setCell 41 14
+MaterialManager.setCell 42 14
+
+rem * *************************************************
+rem *		scout cars target
+rem * *************************************************
+
+MaterialManager.attGroup 716
+MaterialManager.defGroup 43
+MaterialManager.damageMod 30
+
+MaterialManager.attGroup 716
+MaterialManager.defGroup 44
+MaterialManager.damageMod 30
+
+rem * *************************************************
+rem *		Light Vehicle target
+rem * *************************************************
+
+MaterialManager.attGroup 716
+MaterialManager.defGroup 45
+MaterialManager.damageMod 15
+
+MaterialManager.attGroup 716
+MaterialManager.defGroup 46
+MaterialManager.damageMod 15
+
+MaterialManager.attGroup 716
+MaterialManager.defGroup 47
+MaterialManager.damageMod 15
+
+MaterialManager.attGroup 716
+MaterialManager.defGroup 48
+MaterialManager.damageMod 14
+
+MaterialManager.attGroup 716
+MaterialManager.defGroup 49
+MaterialManager.damageMod 14
+
+rem * *************************************************
+rem *		Heavy Vehicle target
+rem * *************************************************
+
+MaterialManager.attGroup 716
+MaterialManager.defGroup 50
+MaterialManager.damageMod 5
+
+MaterialManager.attGroup 716
+MaterialManager.defGroup 51
+MaterialManager.damageMod 4
+
+MaterialManager.attGroup 716
+MaterialManager.defGroup 52
+MaterialManager.damageMod 2.8
+
+MaterialManager.attGroup 716
+MaterialManager.defGroup 53
+MaterialManager.damageMod 1.5
+
+MaterialManager.attGroup 716
+MaterialManager.defGroup 54
+MaterialManager.damageMod 0.7
+
+rem * *************************************************
+rem *		Ship target
+rem * *************************************************
+
+
+MaterialManager.attGroup 716
+MaterialManager.defGroup 55
+MaterialManager.damageMod 0
+
+MaterialManager.attGroup 716
+MaterialManager.defGroup 56
+MaterialManager.damageMod 2
+
+MaterialManager.attGroup 716
+MaterialManager.defGroup 57
+MaterialManager.damageMod 0
+
+MaterialManager.attGroup 716
+MaterialManager.defGroup 58
+MaterialManager.damageMod 0
+
+MaterialManager.attGroup 716
+MaterialManager.defGroup 59
+MaterialManager.damageMod 0
+
+rem  *************************************************
+rem *		Planes target
+rem * *************************************************
+
+MaterialManager.attGroup 716
+MaterialManager.defGroup 60
+MaterialManager.damageMod 20
+
+MaterialManager.attGroup 716
+MaterialManager.defGroup 61
+MaterialManager.damageMod 20
+
+MaterialManager.attGroup 716
+MaterialManager.defGroup 62
+MaterialManager.damageMod 20
+
+MaterialManager.attGroup 716
+MaterialManager.defGroup 63
+MaterialManager.damageMod 15
+
+MaterialManager.attGroup 716
+MaterialManager.defGroup 64
+MaterialManager.damageMod 5
+
+rem * *************************************************
+rem *		Default
+rem * *************************************************
+
+MaterialManager.attGroup 716
+MaterialManager.defGroup 0
+MaterialManager.damageMod 0.0
+
+MaterialManager.attGroup 716
+MaterialManager.defGroup 1
+MaterialManager.damageMod 0.0

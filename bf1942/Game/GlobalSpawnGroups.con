@@ -1,0 +1,229 @@
+rem global spawn groups
+
+rem -------------------------------------------------------------------
+
+rem *** Yamato ***
+spawnPointManager.group 64
+spawnPointManager.groupTeam 1
+spawnPointManager.groupIcon test2.tga
+rem spawnPointManager.groupStatus 0
+
+rem *** Yamato Driver ***
+spawnPointManager.group 65
+spawnPointManager.groupTeam 1
+spawnPointManager.groupIcon test2.tga
+rem spawnPointManager.groupStatus 0
+
+rem -------------------------------------------------------------------
+
+rem *** PrinceOW Driver ***
+spawnPointManager.group 66
+spawnPointManager.groupTeam 2
+spawnPointManager.groupIcon test2.tga
+rem spawnPointManager.groupStatus 0
+
+rem *** PrinceOW ***
+spawnPointManager.group 67
+spawnPointManager.groupTeam 2
+spawnPointManager.groupIcon test2.tga
+rem spawnPointManager.groupStatus 0
+
+rem -------------------------------------------------------------------
+
+rem *** Fletcher Driver ***
+spawnPointManager.group 68
+spawnPointManager.groupTeam 2
+spawnPointManager.groupIcon test2.tga
+rem spawnPointManager.groupStatus 0
+
+rem *** Fletcher ***
+spawnPointManager.group 69
+spawnPointManager.groupTeam 2
+spawnPointManager.groupIcon test2.tga
+rem spawnPointManager.groupStatus 0
+
+rem -------------------------------------------------------------------
+
+rem *** Hatsuzuki Driver ***
+spawnPointManager.group 70
+spawnPointManager.groupTeam 1
+spawnPointManager.groupIcon test2.tga
+rem spawnPointManager.groupStatus 0
+
+rem *** Hatsuzuki ***
+spawnPointManager.group 71
+spawnPointManager.groupTeam 1
+spawnPointManager.groupIcon test2.tga
+rem spawnPointManager.groupStatus 0
+
+rem -------------------------------------------------------------------
+
+rem *** Enterprise Driver ***
+spawnPointManager.group 72
+spawnPointManager.groupTeam 2
+spawnPointManager.groupIcon test2.tga
+spawnPointManager.onlyForHuman 1
+rem spawnPointManager.groupStatus 0
+
+rem *** Enterprise Lcvp ***
+spawnPointManager.group 73
+spawnPointManager.groupTeam 2
+spawnPointManager.groupIcon test2.tga
+rem spawnPointManager.groupStatus 0
+
+rem *** Enterprise AirCraft ***
+spawnPointManager.group 74
+spawnPointManager.groupTeam 2
+spawnPointManager.groupIcon test2.tga
+rem spawnPointManager.groupStatus 0
+
+rem -------------------------------------------------------------------
+
+rem *** Shokaku Driver ***
+spawnPointManager.group 75
+spawnPointManager.groupTeam 1
+spawnPointManager.groupIcon test2.tga
+spawnPointManager.onlyForHuman 1
+rem spawnPointManager.groupStatus 0
+
+rem *** Shokaku Lcvp ***
+spawnPointManager.group 76
+spawnPointManager.groupTeam 1
+spawnPointManager.groupIcon test2.tga
+rem spawnPointManager.groupStatus 0
+
+rem *** Shokaku AirCraft ***
+spawnPointManager.group 77
+spawnPointManager.groupTeam 1
+spawnPointManager.groupIcon test2.tga
+rem spawnPointManager.groupStatus 0
+
+rem -------------------------------------------------------------------
+
+rem *** Sub7c Driver ***
+spawnPointManager.group 78
+spawnPointManager.groupTeam 1
+spawnPointManager.groupIcon test2.tga
+rem spawnPointManager.groupStatus 0
+
+rem -------------------------------------------------------------------
+
+rem *** Gato Driver ***
+spawnPointManager.group 79
+spawnPointManager.groupTeam 2
+spawnPointManager.groupIcon test2.tga
+rem spawnPointManager.groupStatus 0
+
+rem -------------------------------------------------------------------
+
+rem *** Alternative Fletcher Driver ***
+spawnPointManager.group 80
+spawnPointManager.groupTeam 2
+spawnPointManager.groupIcon test2.tga
+rem spawnPointManager.groupStatus 0
+
+rem *** Alternative Fletcher ***
+spawnPointManager.group 81
+spawnPointManager.groupTeam 2
+spawnPointManager.groupIcon test2.tga
+rem spawnPointManager.groupStatus 0
+
+rem -------------------------------------------------------------------
+
+rem *** Alternative Hatsuzuki Driver ***
+spawnPointManager.group 82
+spawnPointManager.groupTeam 1
+spawnPointManager.groupIcon test2.tga
+rem spawnPointManager.groupStatus 0
+
+rem *** Alternative Hatsuzuki ***
+spawnPointManager.group 83
+spawnPointManager.groupTeam 1
+spawnPointManager.groupIcon test2.tga
+rem spawnPointManager.groupStatus 0
+
+rem -------------------------------------------------------------------
+
+rem *** C47 Driver ***
+spawnPointManager.group 84
+spawnPointManager.groupTeam 2
+spawnPointManager.groupIcon test2.tga
+rem spawnPointManager.groupStatus 0
+
+rem *** LCAC ***
+spawnPointManager.group 85
+spawnPointManager.groupTeam 2
+spawnPointManager.groupIcon test2.tga
+rem spawnPointManager.groupStatus 0
+
+rem -------------------------------------------------------------------
+
+rem *** US Squad Spawns ***
+spawnPointManager.group 90
+spawnPointManager.groupTeam 2
+spawnPointManager.groupIcon Squad_Dot.tga
+spawnPointManager.onlyforHuman 1
+
+spawnPointManager.group 91
+spawnPointManager.groupTeam 2
+spawnPointManager.groupIcon Squad_Dot.tga
+spawnPointManager.onlyforHuman 1
+
+spawnPointManager.group 92
+spawnPointManager.groupTeam 2
+spawnPointManager.groupIcon Squad_Dot.tga
+spawnPointManager.onlyforHuman 1
+
+spawnPointManager.group 93
+spawnPointManager.groupTeam 2
+spawnPointManager.groupIcon Squad_Dot.tga
+spawnPointManager.onlyforHuman 1
+
+spawnPointManager.group 94
+spawnPointManager.groupTeam 2
+spawnPointManager.groupIcon Squad_Dot.tga
+spawnPointManager.onlyforHuman 1
+
+spawnPointManager.group 95
+spawnPointManager.groupTeam 2
+spawnPointManager.groupIcon Squad_Dot.tga
+spawnPointManager.onlyforHuman 1
+
+rem *** MEC/China Squad Spawns ***
+spawnPointManager.group 96
+spawnPointManager.groupTeam 1
+spawnPointManager.groupIcon Squad_Dot.tga
+spawnPointManager.onlyforHuman 1
+
+spawnPointManager.group 97
+spawnPointManager.groupTeam 1
+spawnPointManager.groupIcon Squad_Dot.tga
+spawnPointManager.onlyforHuman 1
+
+spawnPointManager.group 98
+spawnPointManager.groupTeam 1
+spawnPointManager.groupIcon Squad_Dot.tga
+spawnPointManager.onlyforHuman 1
+
+spawnPointManager.group 99
+spawnPointManager.groupTeam 1
+spawnPointManager.groupIcon Squad_Dot.tga
+spawnPointManager.onlyforHuman 1
+
+spawnPointManager.group 100
+spawnPointManager.groupTeam 1
+spawnPointManager.groupIcon Squad_Dot.tga
+spawnPointManager.onlyforHuman 1
+
+spawnPointManager.group 101
+spawnPointManager.groupTeam 1
+spawnPointManager.groupIcon Squad_Dot.tga
+spawnPointManager.onlyforHuman 1
+
+rem -------------------------------------------------------------------
+
+rem *** Mi8 ***
+spawnPointManager.group 107
+spawnPointManager.groupTeam 1
+spawnPointManager.groupIcon test2.tga
+rem spawnPointManager.groupStatus 0

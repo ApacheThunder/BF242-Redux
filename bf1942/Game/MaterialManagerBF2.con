@@ -1,0 +1,77 @@
+run damage_system/105mm_AP
+run damage_system/105mmHE
+run damage_system/120mmSABOT
+run damage_system/125mmHEAT
+run damage_system/127x99mm
+run damage_system/127x99Sniper
+run damage_system/155mmHE
+
+run damage_system/20mm_tracer
+run damage_system/25mm_tracer
+run damage_system/25mm_HEDP
+run damage_system/30mm
+run damage_system/30mm_AP
+run damage_system/30mmAPI
+run damage_system/30mmHEI
+
+run damage_system/30mmHEI_tracer
+run damage_system/30mmOSAGUN
+run damage_system/40mm_HEDP
+run damage_system/40mmHE
+run damage_system/50cal_OLD
+run damage_system/556mm_tracer
+
+run damage_system/556x45mm
+run damage_system/61mmHE
+run damage_system/73mmHEAT
+run damage_system/762mm_tracer
+run damage_system/762mmHEI
+run damage_system/762mmHEI_tracer
+
+run damage_system/762mmHVMG
+run damage_system/762x39mm
+run damage_system/762x54mm
+run damage_system/80mmHE
+run damage_system/90mmHEAT
+run damage_system/9mm
+
+run damage_system/Airstrike
+run damage_system/ATC4
+run damage_system/ATMine
+run damage_system/ATSatchel
+
+run damage_system/Bomb_1000lbs
+run damage_system/Bomb_BunkerBuster
+run damage_system/Bomb_Cluster
+
+run damage_system/FFAR_53mm
+run damage_system/FFAR_70mm
+run damage_system/FFAR_80mm
+
+
+run damage_system/Missile_BM21
+run damage_system/Missile_MLRS
+run damage_system/Missile_SCUD
+
+run damage_system/Rocket_AMRAAM
+run damage_system/Rocket_AT3
+run damage_system/Rocket_AT4
+run damage_system/Rocket_AT5
+run damage_system/Rocket_ATOW2
+run damage_system/Rocket_Exocet
+run damage_system/Rocket_Hellfire
+run damage_system/Rocket_Maverick
+run damage_system/Rocket_RPG7
+run damage_system/Rocket_SA3
+run damage_system/Rocket_SMAW
+run damage_system/Rocket_Stinger
+run damage_system/Rocket_Tow
+
+run damage_system/Ship_18inch
+run damage_system/Ship_5inch
+
+run damage_system/destroyer
+run damage_system/battleship
+
+run damage_system/GrenadeAllies
+run damage_system/mines

@@ -1,0 +1,62 @@
+############################
+### GainControlPoint	 ###
+############################
+newPatch
+load @ROOT/Sound/@RTD/@Language/AUTO_RULES_wecapturedacp.wav
+load @ROOT/Sound/@RTD/@Language/AUTO_RULES_wecapturedacp_alt.wav
+load @ROOT/Sound/@RTD/@Language/auto_rules_ticketbleedend.wav
+
+randomPlay 1
+priority 11
+
+############################
+### LoseControlPoint	 ###
+############################
+newPatch
+load @ROOT/Sound/@RTD/@Language/AUTO_RULES_welostacp.wav
+load @ROOT/Sound/@RTD/@Language/AUTO_RULES_welostacp.wav
+load @ROOT/Sound/@RTD/@Language/AUTO_RULES_losingcontrol.wav
+load @ROOT/Sound/@RTD/@Language/AUTO_RULES_losingcontrol_alt.wav
+
+randomPlay 1
+priority 11
+
+############################
+### AutoLoseTickets	 ###
+############################
+newPatch
+load @ROOT/Sound/@RTD/@Language/AUTO_RULES_runninglowonreinforcements.wav
+load @ROOT/Sound/@RTD/@Language/AUTO_RULES_runninglowonreinforcements_alt.wav
+load @ROOT/Sound/@RTD/@Language/auto_rules_ticketbleedstart.wav
+
+randomPlay 1
+priority 11
+
+############################
+### TicketLow	 ###
+############################
+newPatch
+load @ROOT/Sound/@RTD/@Language/AUTO_RULES_runningreallylowonreinforcements.wav
+load @ROOT/Sound/@RTD/@Language/AUTO_RULES_runningreallylowonreinforcements_alt.wav
+
+randomPlay 1
+priority 11
+
+############################
+### LeavingCombat	 ###
+############################
+newPatch
+load @ROOT/Sound/@RTD/@Language/AUTO_MOODGP_leavingcombatarea.wav
+load @ROOT/Sound/@RTD/@Language/AUTO_MOODGP_leavingcombatarea_alt.wav
+
+randomPlay 1
+priority 11
+
+
+############################
+### RadioCrackle	 ###
+############################
+newPatch
+load @ROOT/Sound/@RTD/Radio_filter_Ground.wav
+
+priority 11

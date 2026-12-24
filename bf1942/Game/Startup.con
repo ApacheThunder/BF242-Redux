@@ -1,0 +1,4 @@
+renderer.playBink Mods/BF2/Movies/ApacheMods.bik 0.5
+renderer.playBink Mods/BF2/Movies/blacknife.bik 0.5
+renderer.playBink Mods/BF2/Movies/Intro.bik 0.5
+renderer.playBink Mods/BF2/Movies/welcome.bik 2.0

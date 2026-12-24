@@ -1,0 +1,21 @@
+rem Homing missile - material used for Air-Air homing missile guidance
+rem
+rem *
+rem *
+MaterialManager.attGroup 998
+MaterialManager.defGroup 60
+MaterialManager.damageMod 0
+
+MaterialManager.attGroup 998
+MaterialManager.defGroup 61
+MaterialManager.damageMod 0
+
+MaterialManager.attGroup 998
+MaterialManager.defGroup 62
+MaterialManager.damageMod 0
+
+MaterialManager.attGroup 998
+MaterialManager.defGroup 63
+MaterialManager.damageMod 0
+
+

@@ -1,0 +1,1494 @@
+rem **************************
+rem ***   updated 3-2-06   ***
+rem ---  removed all dc damages ------ 
+rem set all weapons types to same groups
+rem fixed all conflicts with damage system from
+rem using dc values
+rem 
+rem 
+
+
+rem *********************************
+rem ***	 AT Rockets FFARs       *****
+rem *********************************
+
+rem  70mm FFAR splash 
+MaterialManager.material 401
+MaterialManager.materialAttGroup 401
+MaterialManager.materialDefGroup 401
+MaterialManager.materialDamage 10
+
+rem 80mmffar
+MaterialManager.material 402
+MaterialManager.materialAttGroup 402
+MaterialManager.materialDefGroup 402
+MaterialManager.materialDamage 10
+
+MaterialManager.material 403
+MaterialManager.materialAttGroup 403
+MaterialManager.materialDefGroup 403
+MaterialManager.materialDamage 10
+
+rem exocet
+MaterialManager.material 408
+MaterialManager.materialAttGroup 408
+MaterialManager.materialDefGroup 408
+MaterialManager.materialDamage 10
+
+rem Hydra 53mm
+MaterialManager.material 412
+MaterialManager.materialAttGroup 412
+MaterialManager.materialDefGroup 412
+MaterialManager.materialDamage 10
+
+MaterialManager.material 413
+MaterialManager.materialAttGroup 413
+MaterialManager.materialDefGroup 413
+MaterialManager.materialDamage 10
+
+rem Hellfire
+MaterialManager.material 417
+MaterialManager.materialAttGroup 417
+MaterialManager.materialDefGroup 417
+MaterialManager.materialDamage 10
+
+MaterialManager.material 418
+MaterialManager.materialAttGroup 418
+MaterialManager.materialDefGroup 418
+MaterialManager.materialDamage 10
+
+rem AT4-RPG18
+MaterialManager.material 420
+MaterialManager.materialAttGroup 420
+MaterialManager.materialDefGroup 420
+MaterialManager.materialDamage 10
+
+MaterialManager.material 421
+MaterialManager.materialAttGroup 421
+MaterialManager.materialDefGroup 421
+MaterialManager.materialDamage 10
+
+rem not used yet adjust first
+MaterialManager.material 423
+MaterialManager.materialAttGroup 423
+MaterialManager.materialDefGroup 423
+MaterialManager.materialDamage 10
+
+rem spigot AT5
+MaterialManager.material 450
+MaterialManager.materialAttGroup 450
+MaterialManager.materialDefGroup 450
+MaterialManager.materialDamage 10
+
+MaterialManager.material 451
+MaterialManager.materialAttGroup 451
+MaterialManager.materialDefGroup 451
+MaterialManager.materialDamage 10
+
+rem spigot at3
+MaterialManager.material 453
+MaterialManager.materialAttGroup 453
+MaterialManager.materialDefGroup 453
+MaterialManager.materialDamage 10
+
+MaterialManager.material 452
+MaterialManager.materialAttGroup 452
+MaterialManager.materialDefGroup 452
+MaterialManager.materialDamage 10
+
+rem maverick
+MaterialManager.material 454
+MaterialManager.materialAttGroup 454
+MaterialManager.materialDefGroup 454
+MaterialManager.materialDamage 10
+
+MaterialManager.material 455
+MaterialManager.materialAttGroup 455
+MaterialManager.materialDefGroup 455
+MaterialManager.materialDamage 10
+
+rem Tow splash
+MaterialManager.material 486
+MaterialManager.materialAttGroup 486
+MaterialManager.materialDefGroup 486
+MaterialManager.materialDamage 10
+
+rem Tow
+MaterialManager.material 487
+MaterialManager.materialAttGroup 487
+MaterialManager.materialDefGroup 487
+MaterialManager.materialDamage 10
+
+rem A-Tow2 splash
+MaterialManager.material 488
+MaterialManager.materialAttGroup 488
+MaterialManager.materialDefGroup 488
+MaterialManager.materialDamage 10
+
+rem A-Tow2
+MaterialManager.material 489
+MaterialManager.materialAttGroup 489
+MaterialManager.materialDefGroup 489
+MaterialManager.materialDamage 10
+
+
+rem  RPG-7 material 
+MaterialManager.material 490
+MaterialManager.materialAttGroup 490
+MaterialManager.materialDefGroup 490
+MaterialManager.materialDamage 12
+
+MaterialManager.material 491
+MaterialManager.materialAttGroup 491
+MaterialManager.materialDefGroup 491
+MaterialManager.materialDamage 12
+
+rem  SMAW material 
+MaterialManager.material 492
+MaterialManager.materialAttGroup 492
+MaterialManager.materialDefGroup 492
+MaterialManager.materialDamage 10
+
+MaterialManager.material 493
+MaterialManager.materialAttGroup 493
+MaterialManager.materialDefGroup 493
+MaterialManager.materialDamage 10
+
+rem 
+rem ----- Bullets -----------
+rem 
+
+rem 30mm airplanes
+MaterialManager.material 500
+MaterialManager.materialAttGroup 500
+MaterialManager.materialDefGroup 500
+MaterialManager.materialDamage 10
+
+MaterialManager.material 501
+MaterialManager.materialAttGroup 501
+MaterialManager.materialDefGroup 501
+MaterialManager.materialDamage 10
+
+rem avenger 30mmHEI tracer avenger
+MaterialManager.material 502
+MaterialManager.materialAttGroup 502
+MaterialManager.materialDefGroup 502
+MaterialManager.materialDamage 10
+
+rem Avenger 30mmAPI avengercannon
+MaterialManager.material 503
+MaterialManager.materialAttGroup 503
+MaterialManager.materialDefGroup 503
+MaterialManager.materialDamage 10
+
+MaterialManager.material 504
+MaterialManager.materialAttGroup 504
+MaterialManager.materialDefGroup 504
+MaterialManager.materialDamage 10
+
+rem 762HEI miniguns
+MaterialManager.material 505
+MaterialManager.materialAttGroup 505
+MaterialManager.materialDefGroup 505
+MaterialManager.materialDamage 10
+
+MaterialManager.material 506
+MaterialManager.materialAttGroup 506
+MaterialManager.materialDefGroup 506
+MaterialManager.materialDamage 10
+
+rem  7.62x39 rifle bullet  
+MaterialManager.material 550
+MaterialManager.materialAttGroup 550
+MaterialManager.materialDefGroup 550
+MaterialManager.materialDamage 10
+
+rem 762x54 rifle bullet
+MaterialManager.material 551
+MaterialManager.materialAttGroup 551
+MaterialManager.materialDefGroup 551
+MaterialManager.materialDamage 10
+
+rem 556x45 bullet
+MaterialManager.material 552
+MaterialManager.materialAttGroup 552
+MaterialManager.materialDefGroup 552
+MaterialManager.materialDamage 10
+
+rem 762x54 machinegun bullet
+MaterialManager.material 561
+MaterialManager.materialAttGroup 561
+MaterialManager.materialDefGroup 561
+MaterialManager.materialDamage 10
+
+rem 50Cal 
+MaterialManager.material 570
+MaterialManager.materialAttGroup 570
+MaterialManager.materialDefGroup 570
+MaterialManager.materialDamage 10
+
+rem 50cal sniper
+MaterialManager.material 571
+MaterialManager.materialAttGroup 571
+MaterialManager.materialDefGroup 571
+MaterialManager.materialDamage 10
+
+MaterialManager.material 572
+MaterialManager.materialAttGroup 572
+MaterialManager.materialDefGroup 572
+MaterialManager.materialDamage 10
+
+rem 25mmHEDP m2a3 lav
+MaterialManager.material 573
+MaterialManager.materialAttGroup 573
+MaterialManager.materialDefGroup 573
+MaterialManager.materialDamage 10
+
+MaterialManager.material 574
+MaterialManager.materialAttGroup 574
+MaterialManager.materialDefGroup 574
+MaterialManager.materialDamage 10
+
+rem OSA 30MM
+MaterialManager.material 575
+MaterialManager.materialAttGroup 575
+MaterialManager.materialDefGroup 575
+MaterialManager.materialDamage 10
+
+MaterialManager.material 576
+MaterialManager.materialAttGroup 576
+MaterialManager.materialDefGroup 576
+MaterialManager.materialDamage 10
+
+rem 556 tracer
+MaterialManager.material 580
+MaterialManager.materialAttGroup 580
+MaterialManager.materialDefGroup 580
+MaterialManager.materialDamage 10
+
+rem  762 tracer
+MaterialManager.material 581
+MaterialManager.materialAttGroup 581
+MaterialManager.materialDefGroup 581
+MaterialManager.materialDamage 10
+
+rem 20mmtracer large tracer
+MaterialManager.material 582
+MaterialManager.materialAttGroup 582
+MaterialManager.materialDefGroup 582
+MaterialManager.materialDamage 10
+
+rem 25mm tracer explosive tracer
+MaterialManager.material 583
+MaterialManager.materialAttGroup 583
+MaterialManager.materialDefGroup 583
+MaterialManager.materialDamage 10
+
+rem 30mmAP BMP2GUn
+MaterialManager.material 584
+MaterialManager.materialAttGroup 584
+MaterialManager.materialDefGroup 584
+MaterialManager.materialDamage 10
+
+rem 762 miniguns tracer
+MaterialManager.material 589
+MaterialManager.materialAttGroup 589
+MaterialManager.materialDefGroup 589
+MaterialManager.materialDamage 10
+
+rem 30MM HEI and AA GUNS
+MaterialManager.material 594
+MaterialManager.materialAttGroup 594
+MaterialManager.materialDefGroup 594
+MaterialManager.materialDamage 10
+
+rem still used by wildfirev2
+MaterialManager.material 670
+MaterialManager.materialAttGroup 670
+MaterialManager.materialDefGroup 670
+MaterialManager.materialDamage 10
+
+rem 
+rem ----- ANTI Tank GUns -------
+rem
+
+rem  125mm HEAT T72Cannon
+MaterialManager.material 603
+MaterialManager.materialAttGroup 603
+MaterialManager.materialDefGroup 603
+MaterialManager.materialDamage 10
+
+MaterialManager.material 602
+MaterialManager.materialAttGroup 602
+MaterialManager.materialDefGroup 602
+MaterialManager.materialDamage 10
+
+rem  120MMsabot m1a1 sabot
+MaterialManager.material 604
+MaterialManager.materialAttGroup 604
+MaterialManager.materialDefGroup 604
+MaterialManager.materialDamage 10
+
+rem 5inch destroyer cannons
+MaterialManager.material 608
+MaterialManager.materialAttGroup 608
+MaterialManager.materialDefGroup 608
+MaterialManager.materialDamage 10
+
+MaterialManager.material 609
+MaterialManager.materialAttGroup 609
+MaterialManager.materialDefGroup 609
+MaterialManager.materialDamage 10
+
+rem 90mm HEAT ee-9cannon
+MaterialManager.material 611
+MaterialManager.materialAttGroup 611
+MaterialManager.materialDefGroup 611
+MaterialManager.materialDamage 10
+
+MaterialManager.material 610
+MaterialManager.materialAttGroup 610
+MaterialManager.materialDefGroup 610
+MaterialManager.materialDamage 10
+
+rem  73mm HEAT bmp1 cannon
+MaterialManager.material 653
+MaterialManager.materialAttGroup 653
+MaterialManager.materialDefGroup 653
+MaterialManager.materialDamage 10
+
+MaterialManager.material 652
+MaterialManager.materialAttGroup 652
+MaterialManager.materialDefGroup 652
+MaterialManager.materialDamage 10
+
+rem battleship cannons
+MaterialManager.material 654
+MaterialManager.materialAttGroup 654
+MaterialManager.materialDefGroup 654
+MaterialManager.materialDamage 10
+
+MaterialManager.material 655
+MaterialManager.materialAttGroup 655
+MaterialManager.materialDefGroup 655
+MaterialManager.materialDamage 10
+
+rem AT mines
+MaterialManager.material 690
+MaterialManager.materialAttGroup 690
+MaterialManager.materialDefGroup 690
+MaterialManager.materialDamage 10
+
+rem AT C4
+MaterialManager.material 691
+MaterialManager.materialAttGroup 691
+MaterialManager.materialDefGroup 691
+MaterialManager.materialDamage 10
+
+rem AT satchel bomb
+MaterialManager.material 693
+MaterialManager.materialAttGroup 693
+MaterialManager.materialDefGroup 693
+MaterialManager.materialDamage 10
+
+rem 
+rem -------- High Explosive --------
+rem
+
+rem Artillary (155mm)
+MaterialManager.material 700
+MaterialManager.materialAttGroup 700
+MaterialManager.materialDefGroup 700
+MaterialManager.materialDamage 10
+
+MaterialManager.material 701
+MaterialManager.materialAttGroup 701
+MaterialManager.materialDefGroup 701
+MaterialManager.materialDamage 10
+
+rem SCUD
+MaterialManager.material 703
+MaterialManager.materialAttGroup 703
+MaterialManager.materialDefGroup 703
+MaterialManager.materialDamage 10
+
+MaterialManager.material 704
+MaterialManager.materialAttGroup 704
+MaterialManager.materialDefGroup 704
+MaterialManager.materialDamage 10
+
+rem Mortar 61mmHE (mortars)
+MaterialManager.material 705
+MaterialManager.materialAttGroup 705
+MaterialManager.materialDefGroup 705
+MaterialManager.materialDamage 10
+
+MaterialManager.material 706
+MaterialManager.materialAttGroup 706
+MaterialManager.materialDefGroup 706
+MaterialManager.materialDamage 10
+
+rem 40mmHE (M203)
+MaterialManager.material 707
+MaterialManager.materialAttGroup 707
+MaterialManager.materialDefGroup 707
+MaterialManager.materialDamage 10
+
+MaterialManager.material 708
+MaterialManager.materialAttGroup 708
+MaterialManager.materialDefGroup 708
+MaterialManager.materialDamage 10
+
+rem HighPoweredBombs (1000lbs)
+MaterialManager.material 710
+MaterialManager.materialAttGroup 710
+MaterialManager.materialDefGroup 710
+MaterialManager.materialDamage 10
+
+MaterialManager.material 711
+MaterialManager.materialAttGroup 711
+MaterialManager.materialDefGroup 711
+MaterialManager.materialDamage 10
+
+rem 105mmHE
+MaterialManager.material 712
+MaterialManager.materialAttGroup 712
+MaterialManager.materialDefGroup 712
+MaterialManager.materialDamage 10
+
+MaterialManager.material 713
+MaterialManager.materialAttGroup 713
+MaterialManager.materialDefGroup 713
+MaterialManager.materialDamage 10
+
+rem 80mmHE mortar
+MaterialManager.material 720
+MaterialManager.materialAttGroup 720
+MaterialManager.materialDefGroup 720
+MaterialManager.materialDamage 10
+
+MaterialManager.material 721
+MaterialManager.materialAttGroup 721
+MaterialManager.materialDefGroup 721
+MaterialManager.materialDamage 10
+
+rem 105mm (AC130 howitzer)
+MaterialManager.material 722
+MaterialManager.materialAttGroup 722
+MaterialManager.materialDefGroup 722
+MaterialManager.materialDamage 10
+
+MaterialManager.material 723
+MaterialManager.materialAttGroup 723
+MaterialManager.materialDefGroup 723
+MaterialManager.materialDamage 10
+
+rem 40mmHEDP (MK19 BOFORS)
+MaterialManager.material 760
+MaterialManager.materialAttGroup 760
+MaterialManager.materialDefGroup 760
+MaterialManager.materialDamage 10
+
+MaterialManager.material 761
+MaterialManager.materialAttGroup 761
+MaterialManager.materialDefGroup 761
+MaterialManager.materialDamage 10
+
+
+rem AMRAAM
+MaterialManager.material 800
+MaterialManager.materialAttGroup 800
+MaterialManager.materialDefGroup 800
+MaterialManager.materialDamage 10
+
+MaterialManager.material 801
+MaterialManager.materialAttGroup 801
+MaterialManager.materialDefGroup 801
+MaterialManager.materialDamage 10
+
+rem === added by MuRa start =====================================
+rem Cluster Bomb
+MaterialManager.material 853
+MaterialManager.materialAttGroup 853
+MaterialManager.materialDefGroup 853
+MaterialManager.materialDamage 10
+rem === added by MuRa end =====================================
+
+rem Stinger Missile
+MaterialManager.material 850
+MaterialManager.materialAttGroup 850
+MaterialManager.materialDefGroup 850
+MaterialManager.materialDamage 10
+
+rem sa-3 missile
+MaterialManager.material 851
+MaterialManager.materialAttGroup 851
+MaterialManager.materialDefGroup 851
+MaterialManager.materialDamage 10
+
+rem Bunker Buster
+MaterialManager.material 857
+MaterialManager.materialAttGroup 857
+MaterialManager.materialDefGroup 857
+MaterialManager.materialDamage 10
+
+MaterialManager.material 858
+MaterialManager.materialAttGroup 858
+MaterialManager.materialDefGroup 858
+MaterialManager.materialDamage 10
+
+
+rem *** Homing missiles
+MaterialManager.material 998
+MaterialManager.materialAttGroup 998
+MaterialManager.materialDefGroup 998
+MaterialManager.materialDamage 0
+
+rem *********************************
+rem ***	 End Desert Combat Materials *****
+rem *********************************
+
+rem *** Terrain ***
+
+rem Default
+MaterialManager.material 0
+MaterialManager.materialAttGroup 0
+MaterialManager.materialDefGroup 0
+MaterialManager.materialDamage 30
+MaterialManager.materialFriction 1.0
+MaterialManager.materialElasticity 0
+MaterialManager.materialResistance 0.02
+
+rem Water
+MaterialManager.material 1
+MaterialManager.materialAttGroup 1
+MaterialManager.materialDefGroup 1
+MaterialManager.materialDamage 30
+MaterialManager.materialFriction 0.1
+MaterialManager.materialElasticity 0
+MaterialManager.materialResistance 0.1
+
+rem Dry grass
+MaterialManager.material 2
+MaterialManager.materialAttGroup 2
+MaterialManager.materialDefGroup 2
+MaterialManager.materialDamage 30
+MaterialManager.materialFriction 0.8
+MaterialManager.materialElasticity 0
+MaterialManager.materialResistance 0.06
+
+rem Juicy grass
+MaterialManager.material 3
+MaterialManager.materialAttGroup 3
+MaterialManager.materialDefGroup 3
+MaterialManager.materialDamage 30
+MaterialManager.materialFriction 0.8
+MaterialManager.materialElasticity 0
+MaterialManager.materialResistance 0.08
+
+rem Dry dirt
+MaterialManager.material 4
+MaterialManager.materialAttGroup 4
+MaterialManager.materialDefGroup 4
+MaterialManager.materialDamage 30
+MaterialManager.materialFriction 1.0
+MaterialManager.materialElasticity 0
+MaterialManager.materialResistance 0.04
+
+rem Wet dirt
+MaterialManager.material 5
+MaterialManager.materialAttGroup 5
+MaterialManager.materialDefGroup 5
+MaterialManager.materialDamage 30
+MaterialManager.materialFriction 0.8
+MaterialManager.materialElasticity 0
+MaterialManager.materialResistance 0.06
+
+rem Mud
+MaterialManager.material 6
+MaterialManager.materialAttGroup 6
+MaterialManager.materialDefGroup 6
+MaterialManager.materialDamage 30
+MaterialManager.materialFriction 0.5
+MaterialManager.materialElasticity 0
+MaterialManager.materialResistance 0.1
+
+rem Reserved (Outside map)
+MaterialManager.material 7
+MaterialManager.materialAttGroup 7
+MaterialManager.materialDefGroup 7
+MaterialManager.materialDamage 30
+MaterialManager.materialFriction 0.5
+MaterialManager.materialElasticity 0
+MaterialManager.materialResistance 0.08
+
+rem Gravel
+MaterialManager.material 8
+MaterialManager.materialAttGroup 8
+MaterialManager.materialDefGroup 8
+MaterialManager.materialDamage 30
+MaterialManager.materialFriction 1.1
+MaterialManager.materialElasticity 0
+MaterialManager.materialResistance 0.02
+
+rem Frozen ground
+MaterialManager.material 9
+MaterialManager.materialAttGroup 9
+MaterialManager.materialDefGroup 9
+MaterialManager.materialDamage 30
+MaterialManager.materialFriction 0.8
+MaterialManager.materialElasticity 0
+MaterialManager.materialResistance 0.05
+
+rem Dry sand (El Alamein)
+MaterialManager.material 10
+MaterialManager.materialAttGroup 10
+MaterialManager.materialDefGroup 10
+MaterialManager.materialDamage 30
+MaterialManager.materialFriction 0.8
+MaterialManager.materialElasticity 0
+MaterialManager.materialResistance 0.05
+
+rem Wet sand
+MaterialManager.material 11
+MaterialManager.materialAttGroup 11
+MaterialManager.materialDefGroup 11
+MaterialManager.materialDamage 30
+MaterialManager.materialFriction 0.8
+MaterialManager.materialElasticity 0
+MaterialManager.materialResistance 0.04
+
+rem Rock  (Omaha beach)
+MaterialManager.material 12
+MaterialManager.materialAttGroup 12
+MaterialManager.materialDefGroup 12
+MaterialManager.materialDamage 30
+MaterialManager.materialFriction 0.6
+MaterialManager.materialElasticity 0
+MaterialManager.materialResistance 0.01
+
+rem Sand Road
+MaterialManager.material 13
+MaterialManager.materialAttGroup 13
+MaterialManager.materialDefGroup 13
+MaterialManager.materialDamage 30
+MaterialManager.materialFriction 1.0
+MaterialManager.materialElasticity 0
+MaterialManager.materialResistance 0.02
+
+rem Dirt road
+MaterialManager.material 14
+MaterialManager.materialAttGroup 14
+MaterialManager.materialDefGroup 14
+MaterialManager.materialDamage 30
+MaterialManager.materialFriction 1.0
+MaterialManager.materialElasticity 0
+MaterialManager.materialResistance 0.02
+
+rem Paved road
+MaterialManager.material 15
+MaterialManager.materialAttGroup 15
+MaterialManager.materialDefGroup 15
+MaterialManager.materialDamage 30
+MaterialManager.materialFriction 1.1
+MaterialManager.materialElasticity 0
+MaterialManager.materialResistance 0.01
+
+rem *** Armor ***
+
+MaterialManager.material 39
+MaterialManager.materialAttGroup 39
+MaterialManager.materialDefGroup 39
+MaterialManager.materialDamage 0
+
+MaterialManager.material 40
+MaterialManager.materialAttGroup 40
+MaterialManager.materialDefGroup 40
+MaterialManager.materialDamage 10
+
+MaterialManager.material 41
+MaterialManager.materialAttGroup 41
+MaterialManager.materialDefGroup 41
+MaterialManager.materialDamage 10
+
+MaterialManager.material 42
+MaterialManager.materialAttGroup 42
+MaterialManager.materialDefGroup 42
+MaterialManager.materialDamage 10
+
+MaterialManager.material 43
+MaterialManager.materialAttGroup 43
+MaterialManager.materialDefGroup 43
+MaterialManager.materialDamage 1
+
+MaterialManager.material 44
+MaterialManager.materialAttGroup 44
+MaterialManager.materialDefGroup 44
+MaterialManager.materialDamage 1
+
+MaterialManager.material 45
+MaterialManager.materialAttGroup 45
+MaterialManager.materialDefGroup 45
+MaterialManager.materialDamage 1
+
+MaterialManager.material 46
+MaterialManager.materialAttGroup 46
+MaterialManager.materialDefGroup 46
+MaterialManager.materialDamage 1
+
+MaterialManager.material 47
+MaterialManager.materialAttGroup 47
+MaterialManager.materialDefGroup 47
+MaterialManager.materialDamage 1
+
+MaterialManager.material 48
+MaterialManager.materialAttGroup 48
+MaterialManager.materialDefGroup 48
+MaterialManager.materialDamage 1
+
+MaterialManager.material 49
+MaterialManager.materialAttGroup 49
+MaterialManager.materialDefGroup 49
+MaterialManager.materialDamage 1
+
+MaterialManager.material 50
+MaterialManager.materialAttGroup 50
+MaterialManager.materialDefGroup 50
+MaterialManager.materialDamage 1
+
+MaterialManager.material 51
+MaterialManager.materialAttGroup 51
+MaterialManager.materialDefGroup 51
+MaterialManager.materialDamage 1
+
+MaterialManager.material 52
+MaterialManager.materialAttGroup 52
+MaterialManager.materialDefGroup 52
+MaterialManager.materialDamage 1
+
+MaterialManager.material 53
+MaterialManager.materialAttGroup 53
+MaterialManager.materialDefGroup 53
+MaterialManager.materialDamage 1
+
+MaterialManager.material 54
+MaterialManager.materialAttGroup 54
+MaterialManager.materialDefGroup 54
+MaterialManager.materialDamage 1
+
+MaterialManager.material 55
+MaterialManager.materialAttGroup 55
+MaterialManager.materialDefGroup 55
+MaterialManager.materialDamage 1
+
+MaterialManager.material 56
+MaterialManager.materialAttGroup 56
+MaterialManager.materialDefGroup 56
+MaterialManager.materialDamage 1
+
+MaterialManager.material 57
+MaterialManager.materialAttGroup 57
+MaterialManager.materialDefGroup 57
+MaterialManager.materialDamage 1
+
+MaterialManager.material 58
+MaterialManager.materialAttGroup 58
+MaterialManager.materialDefGroup 58
+MaterialManager.materialDamage 1
+
+MaterialManager.material 59
+MaterialManager.materialAttGroup 59
+MaterialManager.materialDefGroup 59
+MaterialManager.materialDamage 1
+
+MaterialManager.material 60
+MaterialManager.materialAttGroup 60
+MaterialManager.materialDefGroup 60
+MaterialManager.materialDamage 1
+
+MaterialManager.material 61
+MaterialManager.materialAttGroup 61
+MaterialManager.materialDefGroup 61
+MaterialManager.materialDamage 1
+
+MaterialManager.material 62
+MaterialManager.materialAttGroup 62
+MaterialManager.materialDefGroup 62
+MaterialManager.materialDamage 1
+
+MaterialManager.material 63
+MaterialManager.materialAttGroup 63
+MaterialManager.materialDefGroup 63
+MaterialManager.materialDamage 1
+
+MaterialManager.material 64
+MaterialManager.materialAttGroup 64
+MaterialManager.materialDefGroup 64
+MaterialManager.materialDamage 1
+
+MaterialManager.material 65
+MaterialManager.materialAttGroup 65
+MaterialManager.materialDefGroup 65
+MaterialManager.materialDamage 1
+
+MaterialManager.material 66
+MaterialManager.materialAttGroup 66
+MaterialManager.materialDefGroup 66
+MaterialManager.materialDamage 1
+
+MaterialManager.material 67
+MaterialManager.materialAttGroup 67
+MaterialManager.materialDefGroup 67
+MaterialManager.materialDamage 1
+
+MaterialManager.material 68
+MaterialManager.materialAttGroup 68
+MaterialManager.materialDefGroup 68
+MaterialManager.materialDamage 1
+
+MaterialManager.material 69
+MaterialManager.materialAttGroup 69
+MaterialManager.materialDefGroup 69
+MaterialManager.materialDamage 1
+
+rem **** Grenades *********
+MaterialManager.material 70
+MaterialManager.materialAttGroup 70
+MaterialManager.materialDefGroup 70
+MaterialManager.materialDamage 0
+MaterialManager.materialFriction 2.0
+MaterialManager.materialElasticity 2.0
+MaterialManager.materialResistance 2.0
+
+rem **** Ptboat Armor ****
+MaterialManager.material 72
+MaterialManager.materialAttGroup 72
+MaterialManager.materialDefGroup 72
+MaterialManager.materialDamage 1
+
+rem *** Basic Materials ***
+
+MaterialManager.material 79
+MaterialManager.materialAttGroup 79
+MaterialManager.materialDefGroup 79
+MaterialManager.materialDamage 0
+
+MaterialManager.material 80
+MaterialManager.materialAttGroup 80
+MaterialManager.materialDefGroup 80
+MaterialManager.materialDamage 1
+
+MaterialManager.material 81
+MaterialManager.materialAttGroup 81
+MaterialManager.materialDefGroup 81
+MaterialManager.materialDamage 1
+
+MaterialManager.material 82
+MaterialManager.materialAttGroup 82
+MaterialManager.materialDefGroup 82
+MaterialManager.materialDamage 1
+
+MaterialManager.material 83
+MaterialManager.materialAttGroup 83
+MaterialManager.materialDefGroup 83
+MaterialManager.materialDamage 1
+
+MaterialManager.material 84
+MaterialManager.materialAttGroup 84
+MaterialManager.materialDefGroup 84
+MaterialManager.materialDamage 1
+
+MaterialManager.material 85
+MaterialManager.materialAttGroup 85
+MaterialManager.materialDefGroup 85
+MaterialManager.materialDamage 1
+
+MaterialManager.material 86
+MaterialManager.materialAttGroup 86
+MaterialManager.materialDefGroup 86
+MaterialManager.materialDamage 1
+
+MaterialManager.material 87
+MaterialManager.materialAttGroup 87
+MaterialManager.materialDefGroup 87
+MaterialManager.materialDamage 1
+
+MaterialManager.material 88
+MaterialManager.materialAttGroup 88
+MaterialManager.materialDefGroup 88
+MaterialManager.materialDamage 1
+
+MaterialManager.material 89
+MaterialManager.materialAttGroup 89
+MaterialManager.materialDefGroup 89
+MaterialManager.materialDamage 1
+
+MaterialManager.material 90
+MaterialManager.materialAttGroup 90
+MaterialManager.materialDefGroup 90
+MaterialManager.materialDamage 1
+
+MaterialManager.material 91
+MaterialManager.materialAttGroup 91
+MaterialManager.materialDefGroup 91
+MaterialManager.materialDamage 1
+
+MaterialManager.material 92
+MaterialManager.materialAttGroup 92
+MaterialManager.materialDefGroup 92
+MaterialManager.materialDamage 1
+
+MaterialManager.material 93
+MaterialManager.materialAttGroup 93
+MaterialManager.materialDefGroup 93
+MaterialManager.materialDamage 1
+
+MaterialManager.material 94
+MaterialManager.materialAttGroup 94
+MaterialManager.materialDefGroup 94
+MaterialManager.materialDamage 1
+
+MaterialManager.material 95
+MaterialManager.materialAttGroup 95
+MaterialManager.materialDefGroup 95
+MaterialManager.materialDamage 1
+
+MaterialManager.material 96
+MaterialManager.materialAttGroup 96
+MaterialManager.materialDefGroup 96
+MaterialManager.materialDamage 1
+
+MaterialManager.material 97
+MaterialManager.materialAttGroup 97
+MaterialManager.materialDefGroup 97
+MaterialManager.materialDamage 1
+
+MaterialManager.material 98
+MaterialManager.materialAttGroup 98
+MaterialManager.materialDefGroup 98
+MaterialManager.materialDamage 1
+
+rem *** Building Materials ***
+
+rem Stone stairs
+MaterialManager.material 96
+MaterialManager.materialFriction 10.0
+MaterialManager.materialElasticity 0
+MaterialManager.materialResistance 1
+
+rem Wood stairs
+MaterialManager.material 97
+MaterialManager.materialFriction 10.0
+MaterialManager.materialElasticity 0
+MaterialManager.materialResistance 1
+
+rem Iron stairs
+MaterialManager.material 98
+MaterialManager.materialFriction 10.0
+MaterialManager.materialElasticity 0
+MaterialManager.materialResistance 1
+
+MaterialManager.material 100
+MaterialManager.materialAttGroup 100
+MaterialManager.materialDefGroup 100
+MaterialManager.materialDamage 1
+
+MaterialManager.material 101
+MaterialManager.materialAttGroup 101
+MaterialManager.materialDefGroup 101
+MaterialManager.materialDamage 1
+
+MaterialManager.material 102
+MaterialManager.materialAttGroup 102
+MaterialManager.materialDefGroup 102
+MaterialManager.materialDamage 1
+
+MaterialManager.material 103
+MaterialManager.materialAttGroup 103
+MaterialManager.materialDefGroup 103
+MaterialManager.materialDamage 1
+
+MaterialManager.material 104
+MaterialManager.materialAttGroup 104
+MaterialManager.materialDefGroup 104
+MaterialManager.materialDamage 1
+
+MaterialManager.material 105
+MaterialManager.materialAttGroup 105
+MaterialManager.materialDefGroup 105
+MaterialManager.materialDamage 1
+
+MaterialManager.material 106
+MaterialManager.materialAttGroup 106
+MaterialManager.materialDefGroup 106
+MaterialManager.materialDamage 1
+
+MaterialManager.material 107
+MaterialManager.materialAttGroup 107
+MaterialManager.materialDefGroup 107
+MaterialManager.materialDamage 0
+
+MaterialManager.material 108
+MaterialManager.materialAttGroup 108
+MaterialManager.materialDefGroup 108
+MaterialManager.materialDamage 1
+
+MaterialManager.material 109
+MaterialManager.materialAttGroup 109
+MaterialManager.materialDefGroup 109
+MaterialManager.materialDamage 1
+
+MaterialManager.material 110
+MaterialManager.materialAttGroup 110
+MaterialManager.materialDefGroup 110
+MaterialManager.materialDamage 0
+
+MaterialManager.material 111
+MaterialManager.materialAttGroup 111
+MaterialManager.materialDefGroup 111
+MaterialManager.materialDamage 1
+
+MaterialManager.material 112
+MaterialManager.materialAttGroup 112
+MaterialManager.materialDefGroup 112
+MaterialManager.materialDamage 1
+
+MaterialManager.material 113
+MaterialManager.materialAttGroup 113
+MaterialManager.materialDefGroup 113
+MaterialManager.materialDamage 1
+
+MaterialManager.material 114
+MaterialManager.materialAttGroup 114
+MaterialManager.materialDefGroup 114
+MaterialManager.materialDamage 1
+
+MaterialManager.material 115
+MaterialManager.materialAttGroup 115
+MaterialManager.materialDefGroup 115
+MaterialManager.materialDamage 1
+
+MaterialManager.material 115
+MaterialManager.materialAttGroup 115
+MaterialManager.materialDefGroup 115
+MaterialManager.materialDamage 1
+
+MaterialManager.material 116
+MaterialManager.materialAttGroup 116
+MaterialManager.materialDefGroup 116
+MaterialManager.materialDamage 1
+
+MaterialManager.material 116
+MaterialManager.materialAttGroup 116
+MaterialManager.materialDefGroup 116
+MaterialManager.materialDamage 1
+
+MaterialManager.material 117
+MaterialManager.materialAttGroup 117
+MaterialManager.materialDefGroup 117
+MaterialManager.materialDamage 1
+
+MaterialManager.material 118
+MaterialManager.materialAttGroup 118
+MaterialManager.materialDefGroup 118
+MaterialManager.materialDamage 1
+
+MaterialManager.material 119
+MaterialManager.materialAttGroup 119
+MaterialManager.materialDefGroup 119
+MaterialManager.materialDamage 1
+
+MaterialManager.material 120
+MaterialManager.materialAttGroup 119
+MaterialManager.materialDefGroup 119
+MaterialManager.materialDamage 1
+
+MaterialManager.material 165
+MaterialManager.materialAttGroup 165
+MaterialManager.materialDefGroup 165
+MaterialManager.materialDamage 1
+
+MaterialManager.material 166
+MaterialManager.materialAttGroup 165
+MaterialManager.materialDefGroup 165
+MaterialManager.materialDamage 1
+
+MaterialManager.material 178
+MaterialManager.materialAttGroup 178
+MaterialManager.materialDefGroup 178
+MaterialManager.materialDamage 1
+
+MaterialManager.material 192
+MaterialManager.materialAttGroup 192
+MaterialManager.materialDefGroup 192
+MaterialManager.materialDamage 1
+
+MaterialManager.material 193
+MaterialManager.materialAttGroup 193
+MaterialManager.materialDefGroup 193
+MaterialManager.materialDamage 1
+
+MaterialManager.material 195
+MaterialManager.materialAttGroup 195
+MaterialManager.materialDefGroup 195
+MaterialManager.materialDamage 0
+
+
+rem *********************************
+rem ***	 	SPLASH DAMAGE	*****
+rem *********************************
+
+MaterialManager.material 199
+MaterialManager.materialAttGroup 199
+MaterialManager.materialDefGroup 199
+MaterialManager.materialDamage 10
+
+MaterialManager.material 200
+MaterialManager.materialAttGroup 200
+MaterialManager.materialDefGroup 200
+MaterialManager.materialDamage 10
+
+MaterialManager.material 201
+MaterialManager.materialAttGroup 201
+MaterialManager.materialDefGroup 201
+MaterialManager.materialDamage 10
+
+MaterialManager.material 202
+MaterialManager.materialAttGroup 202
+MaterialManager.materialDefGroup 202
+MaterialManager.materialDamage 10
+
+MaterialManager.material 203
+MaterialManager.materialAttGroup 203
+MaterialManager.materialDefGroup 203
+MaterialManager.materialDamage 10
+
+MaterialManager.material 204
+MaterialManager.materialAttGroup 204
+MaterialManager.materialDefGroup 204
+MaterialManager.materialDamage 20
+
+MaterialManager.material 205
+MaterialManager.materialAttGroup 205
+MaterialManager.materialDefGroup 205
+MaterialManager.materialDamage 10
+
+MaterialManager.material 206
+MaterialManager.materialAttGroup 206
+MaterialManager.materialDefGroup 206
+MaterialManager.materialDamage 10
+
+MaterialManager.material 207
+MaterialManager.materialAttGroup 207
+MaterialManager.materialDefGroup 207
+MaterialManager.materialDamage 4
+
+MaterialManager.material 208
+MaterialManager.materialAttGroup 208
+MaterialManager.materialDefGroup 208
+MaterialManager.materialDamage 8
+
+MaterialManager.material 209
+MaterialManager.materialAttGroup 209
+MaterialManager.materialDefGroup 209
+MaterialManager.materialDamage 8
+
+rem *********************************
+rem ***	 	HAND GUNS	*****
+rem *********************************
+
+rem *********** Knives **************
+MaterialManager.material 210
+MaterialManager.materialAttGroup 210
+MaterialManager.materialDefGroup 210
+MaterialManager.materialDamage 4
+
+MaterialManager.material 211
+MaterialManager.materialAttGroup 211
+MaterialManager.materialDefGroup 211
+MaterialManager.materialDamage 4
+
+rem *********** Shovels **************
+MaterialManager.material 212
+MaterialManager.materialAttGroup 212
+MaterialManager.materialDefGroup 212
+MaterialManager.materialDamage 4
+
+
+rem *********** Airplanes **************
+MaterialManager.material 213
+MaterialManager.materialAttGroup 213
+MaterialManager.materialDefGroup 213
+MaterialManager.materialDamage 8
+
+rem *********** Pistols **************
+MaterialManager.material 214
+MaterialManager.materialAttGroup 214
+MaterialManager.materialDefGroup 214
+MaterialManager.materialDamage 5
+
+MaterialManager.material 215
+MaterialManager.materialAttGroup 215
+MaterialManager.materialDefGroup 215
+MaterialManager.materialDamage 5
+
+rem *********** SMG **************
+MaterialManager.material 216
+MaterialManager.materialAttGroup 216
+MaterialManager.materialDefGroup 216
+MaterialManager.materialDamage 5
+
+MaterialManager.material 217
+MaterialManager.materialAttGroup 217
+MaterialManager.materialDefGroup 217
+MaterialManager.materialDamage 5
+
+rem *********** Rifle **************
+MaterialManager.material 218
+MaterialManager.materialAttGroup 218
+MaterialManager.materialDefGroup 218
+MaterialManager.materialDamage 5
+
+MaterialManager.material 219
+MaterialManager.materialAttGroup 219
+MaterialManager.materialDefGroup 219
+MaterialManager.materialDamage 5
+
+rem *********** Auto Rifles **************
+MaterialManager.material 220
+MaterialManager.materialAttGroup 220
+MaterialManager.materialDefGroup 220
+MaterialManager.materialDamage 5
+
+MaterialManager.material 221
+MaterialManager.materialAttGroup 221
+MaterialManager.materialDefGroup 221
+MaterialManager.materialDamage 5
+
+rem *********** Assault Rifles **************
+MaterialManager.material 222
+MaterialManager.materialAttGroup 222
+MaterialManager.materialDefGroup 222
+MaterialManager.materialDamage 9
+
+MaterialManager.material 223
+MaterialManager.materialAttGroup 223
+MaterialManager.materialDefGroup 223
+MaterialManager.materialDamage 7
+
+rem *********** Machine Guns **************
+MaterialManager.material 224
+MaterialManager.materialAttGroup 224
+MaterialManager.materialDefGroup 224
+MaterialManager.materialDamage 7
+
+MaterialManager.material 225
+MaterialManager.materialAttGroup 225
+MaterialManager.materialDefGroup 225
+MaterialManager.materialDamage 5
+
+rem *********** Bazookas **************
+MaterialManager.material 226
+MaterialManager.materialAttGroup 226
+MaterialManager.materialDefGroup 226
+MaterialManager.materialDamage 10
+
+MaterialManager.material 227
+MaterialManager.materialAttGroup 227
+MaterialManager.materialDefGroup 227
+MaterialManager.materialDamage 10
+
+rem *********** AA guns **************
+MaterialManager.material 228
+MaterialManager.materialAttGroup 228
+MaterialManager.materialDefGroup 228
+MaterialManager.materialDamage 5
+
+MaterialManager.material 229
+MaterialManager.materialAttGroup 229
+MaterialManager.materialDefGroup 229
+MaterialManager.materialDamage 3
+
+rem *********************************
+rem ***	 	VEHICLE GUNS	*****
+rem *********************************
+
+MaterialManager.material 230
+MaterialManager.materialAttGroup 230
+MaterialManager.materialDefGroup 230
+MaterialManager.materialDamage 0
+
+MaterialManager.material 231
+MaterialManager.materialAttGroup 231
+MaterialManager.materialDefGroup 231
+MaterialManager.materialDamage 10
+
+MaterialManager.material 232
+MaterialManager.materialAttGroup 232
+MaterialManager.materialDefGroup 232
+MaterialManager.materialDamage 20
+
+MaterialManager.material 233
+MaterialManager.materialAttGroup 233
+MaterialManager.materialDefGroup 233
+MaterialManager.materialDamage 10
+
+MaterialManager.material 234
+MaterialManager.materialAttGroup 234
+MaterialManager.materialDefGroup 234
+MaterialManager.materialDamage 3
+
+MaterialManager.material 235
+MaterialManager.materialAttGroup 235
+MaterialManager.materialDefGroup 235
+MaterialManager.materialDamage 3
+
+REM **** ALLIED LIGHT TANK ********
+MaterialManager.material 236
+MaterialManager.materialAttGroup 236
+MaterialManager.materialDefGroup 236
+MaterialManager.materialDamage 10
+
+REM **** AXIS LIGHT TANK ********
+MaterialManager.material 237
+MaterialManager.materialAttGroup 237
+MaterialManager.materialDefGroup 237
+MaterialManager.materialDamage 10
+
+REM **** ALLIED HEAVY TANK ********
+MaterialManager.material 238
+MaterialManager.materialAttGroup 238
+MaterialManager.materialDefGroup 238
+MaterialManager.materialDamage 13
+
+REM **** AXIS HEAVY TANK ********
+MaterialManager.material 239
+MaterialManager.materialAttGroup 239
+MaterialManager.materialDefGroup 239
+MaterialManager.materialDamage 11
+
+MaterialManager.material 240
+MaterialManager.materialAttGroup 240
+MaterialManager.materialDefGroup 240
+MaterialManager.materialDamage 7
+
+MaterialManager.material 241
+MaterialManager.materialAttGroup 241
+MaterialManager.materialDefGroup 241
+MaterialManager.materialDamage 10
+
+MaterialManager.material 242
+MaterialManager.materialAttGroup 242
+MaterialManager.materialDefGroup 242
+MaterialManager.materialDamage 10
+
+MaterialManager.material 243
+MaterialManager.materialAttGroup 243
+MaterialManager.materialDefGroup 243
+MaterialManager.materialDamage 10
+
+MaterialManager.material 244
+MaterialManager.materialAttGroup 244
+MaterialManager.materialDefGroup 244
+MaterialManager.materialDamage 10
+
+MaterialManager.material 245
+MaterialManager.materialAttGroup 245
+MaterialManager.materialDefGroup 245
+MaterialManager.materialDamage 10
+
+MaterialManager.material 246
+MaterialManager.materialAttGroup 246
+MaterialManager.materialDefGroup 246
+MaterialManager.materialDamage 10
+
+MaterialManager.material 247
+MaterialManager.materialAttGroup 247
+MaterialManager.materialDefGroup 247
+MaterialManager.materialDamage 10
+
+MaterialManager.material 248
+MaterialManager.materialAttGroup 248
+MaterialManager.materialDefGroup 248
+MaterialManager.materialDamage 10
+
+MaterialManager.material 249
+MaterialManager.materialAttGroup 249
+MaterialManager.materialDefGroup 249
+MaterialManager.materialDamage 10
+
+rem *********************************
+rem ***	 	NAVAL GUNS	*****
+rem *********************************
+
+MaterialManager.material 250
+MaterialManager.materialAttGroup 250
+MaterialManager.materialDefGroup 250
+MaterialManager.materialDamage 20
+
+MaterialManager.material 251
+MaterialManager.materialAttGroup 251
+MaterialManager.materialDefGroup 251
+MaterialManager.materialDamage 10
+
+MaterialManager.material 252
+MaterialManager.materialAttGroup 252
+MaterialManager.materialDefGroup 252
+MaterialManager.materialDamage 10
+
+MaterialManager.material 253
+MaterialManager.materialAttGroup 253
+MaterialManager.materialDefGroup 253
+MaterialManager.materialDamage 10
+
+MaterialManager.material 254
+MaterialManager.materialAttGroup 254
+MaterialManager.materialDefGroup 254
+MaterialManager.materialDamage 10
+
+MaterialManager.material 255
+MaterialManager.materialAttGroup 255
+MaterialManager.materialDefGroup 255
+MaterialManager.materialDamage 10
+
+rem *********************************
+rem ***	 	New WEAPONS	*****
+rem *********************************
+
+rem *** 	DP		****
+
+MaterialManager.material 256
+MaterialManager.materialAttGroup 256
+MaterialManager.materialDefGroup 256
+MaterialManager.materialDamage 6.2
+
+
+rem *** 	Bayonet		****
+
+MaterialManager.material 257
+MaterialManager.materialAttGroup 257
+MaterialManager.materialDefGroup 257
+MaterialManager.materialDamage 12
+
+rem *** New Claymore related stuff ***
+
+rem *********** Claymore Mine Collision ***********
+MaterialManager.material 1035
+MaterialManager.materialAttGroup 1035
+MaterialManager.materialDefGroup 1035
+MaterialManager.materialDamage 10
+MaterialManager.materialFriction 100
+MaterialManager.materialElasticity 0
+MaterialManager.materialResistance 0
+
+rem *** Claymore Explosion Material ****
+MaterialManager.material 855
+MaterialManager.materialAttGroup 855
+MaterialManager.materialDefGroup 855
+MaterialManager.materialDamage 10
+
+rem *********** Claymore Arming Projectile **************
+MaterialManager.material 880
+MaterialManager.materialAttGroup 880
+MaterialManager.materialDefGroup 880
+MaterialManager.materialDamage 10

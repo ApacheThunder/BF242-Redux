@@ -1,0 +1,233 @@
+rem *** Added damage values used on destructible statics. (only the wreck objects)
+
+rem *** Vehicles vs Thin Metal ***
+MaterialManager.attGroup 43
+MaterialManager.defGroup 86
+MaterialManager.damageMod 10
+MaterialManager.setEffectTemplate e_collision_metal
+
+MaterialManager.attGroup 44
+MaterialManager.defGroup 86
+MaterialManager.damageMod 10
+MaterialManager.setEffectTemplate e_collision_metal
+
+MaterialManager.attGroup 45
+MaterialManager.defGroup 86
+MaterialManager.damageMod 10
+MaterialManager.setEffectTemplate e_collision_metal
+
+MaterialManager.attGroup 46
+MaterialManager.defGroup 86
+MaterialManager.damageMod 10
+MaterialManager.setEffectTemplate e_collision_metal
+
+MaterialManager.attGroup 47
+MaterialManager.defGroup 86
+MaterialManager.damageMod 10
+MaterialManager.setEffectTemplate e_collision_metal
+
+MaterialManager.attGroup 48
+MaterialManager.defGroup 86
+MaterialManager.damageMod 10
+MaterialManager.setEffectTemplate e_collision_metal
+
+MaterialManager.attGroup 49
+MaterialManager.defGroup 86
+MaterialManager.damageMod 10
+MaterialManager.setEffectTemplate e_collision_metal
+
+MaterialManager.attGroup 50
+MaterialManager.defGroup 86
+MaterialManager.damageMod 10
+MaterialManager.setEffectTemplate e_collision_metal
+
+MaterialManager.attGroup 51
+MaterialManager.defGroup 86
+MaterialManager.damageMod 10
+MaterialManager.setEffectTemplate e_collision_metal
+
+MaterialManager.attGroup 52
+MaterialManager.defGroup 86
+MaterialManager.damageMod 10
+MaterialManager.setEffectTemplate e_collision_metal
+
+MaterialManager.attGroup 53
+MaterialManager.defGroup 86
+MaterialManager.damageMod 10
+MaterialManager.setEffectTemplate e_collision_metal
+
+MaterialManager.attGroup 54
+MaterialManager.defGroup 86
+MaterialManager.damageMod 10
+MaterialManager.setEffectTemplate e_collision_metal
+
+MaterialManager.attGroup 55
+MaterialManager.defGroup 86
+MaterialManager.damageMod 10
+MaterialManager.setEffectTemplate e_collision_metal
+
+MaterialManager.attGroup 56
+MaterialManager.defGroup 86
+MaterialManager.damageMod 10
+MaterialManager.setEffectTemplate e_collision_metal
+
+MaterialManager.attGroup 57
+MaterialManager.defGroup 86
+MaterialManager.damageMod 10
+MaterialManager.setEffectTemplate e_collision_metal
+
+MaterialManager.attGroup 58
+MaterialManager.defGroup 86
+MaterialManager.damageMod 10
+MaterialManager.setEffectTemplate e_collision_metal
+
+MaterialManager.attGroup 59
+MaterialManager.defGroup 86
+MaterialManager.damageMod 10
+MaterialManager.setEffectTemplate e_collision_metal
+
+MaterialManager.attGroup 60
+MaterialManager.defGroup 86
+MaterialManager.damageMod 10
+MaterialManager.setEffectTemplate e_collision_metal
+
+MaterialManager.attGroup 61
+MaterialManager.defGroup 86
+MaterialManager.damageMod 10
+MaterialManager.setEffectTemplate e_collision_metal
+
+MaterialManager.attGroup 62
+MaterialManager.defGroup 86
+MaterialManager.damageMod 10
+MaterialManager.setEffectTemplate e_collision_metal
+
+MaterialManager.attGroup 65
+MaterialManager.defGroup 86
+MaterialManager.damageMod 10
+MaterialManager.setEffectTemplate e_collision_metal
+
+MaterialManager.attGroup 66
+MaterialManager.defGroup 86
+MaterialManager.damageMod 10
+MaterialManager.setEffectTemplate e_collision_metal
+
+
+
+rem *** Vehicles vs Thin Wood ***
+
+MaterialManager.attGroup 43
+MaterialManager.defGroup 82
+MaterialManager.damageMod 10
+MaterialManager.setEffectTemplate e_collision_wood
+
+MaterialManager.attGroup 44
+MaterialManager.defGroup 82
+MaterialManager.damageMod 10
+MaterialManager.setEffectTemplate e_collision_wood
+
+MaterialManager.attGroup 45
+MaterialManager.defGroup 82
+MaterialManager.damageMod 10
+MaterialManager.setEffectTemplate e_collision_wood
+
+MaterialManager.attGroup 46
+MaterialManager.defGroup 82
+MaterialManager.damageMod 10
+MaterialManager.setEffectTemplate e_collision_wood
+
+MaterialManager.attGroup 47
+MaterialManager.defGroup 82
+MaterialManager.damageMod 10
+MaterialManager.setEffectTemplate e_collision_wood
+
+MaterialManager.attGroup 48
+MaterialManager.defGroup 82
+MaterialManager.damageMod 10
+MaterialManager.setEffectTemplate e_collision_wood
+
+MaterialManager.attGroup 49
+MaterialManager.defGroup 82
+MaterialManager.damageMod 10
+MaterialManager.setEffectTemplate e_collision_wood
+
+MaterialManager.attGroup 50
+MaterialManager.defGroup 82
+MaterialManager.damageMod 10
+MaterialManager.setEffectTemplate e_collision_wood
+
+MaterialManager.attGroup 51
+MaterialManager.defGroup 82
+MaterialManager.damageMod 10
+MaterialManager.setEffectTemplate e_collision_wood
+
+MaterialManager.attGroup 52
+MaterialManager.defGroup 82
+MaterialManager.damageMod 10
+MaterialManager.setEffectTemplate e_collision_wood
+
+MaterialManager.attGroup 53
+MaterialManager.defGroup 82
+MaterialManager.damageMod 10
+MaterialManager.setEffectTemplate e_collision_wood
+
+MaterialManager.attGroup 54
+MaterialManager.defGroup 82
+MaterialManager.damageMod 10
+MaterialManager.setEffectTemplate e_collision_wood
+
+MaterialManager.attGroup 55
+MaterialManager.defGroup 82
+MaterialManager.damageMod 10
+MaterialManager.setEffectTemplate e_collision_wood
+
+MaterialManager.attGroup 56
+MaterialManager.defGroup 82
+MaterialManager.damageMod 10
+MaterialManager.setEffectTemplate e_collision_wood
+
+MaterialManager.attGroup 57
+MaterialManager.defGroup 82
+MaterialManager.damageMod 10
+MaterialManager.setEffectTemplate e_collision_wood
+
+MaterialManager.attGroup 58
+MaterialManager.defGroup 82
+MaterialManager.damageMod 10
+MaterialManager.setEffectTemplate e_collision_wood
+
+MaterialManager.attGroup 59
+MaterialManager.defGroup 82
+MaterialManager.damageMod 10
+MaterialManager.setEffectTemplate e_collision_wood
+
+MaterialManager.attGroup 60
+MaterialManager.defGroup 82
+MaterialManager.damageMod 10
+MaterialManager.setEffectTemplate e_collision_wood
+
+MaterialManager.attGroup 61
+MaterialManager.defGroup 82
+MaterialManager.damageMod 10
+MaterialManager.setEffectTemplate e_collision_wood
+
+MaterialManager.attGroup 62
+MaterialManager.defGroup 82
+MaterialManager.damageMod 10
+MaterialManager.setEffectTemplate e_collision_wood
+
+MaterialManager.attGroup 65
+MaterialManager.defGroup 82
+MaterialManager.damageMod 10
+MaterialManager.setEffectTemplate e_collision_wood
+
+MaterialManager.attGroup 66
+MaterialManager.defGroup 82
+MaterialManager.damageMod 10
+MaterialManager.setEffectTemplate e_collision_wood
+
+
+rem *** Tank Round Explosion ***
+MaterialManager.attGroup 602
+MaterialManager.defGroup 86
+MaterialManager.damageMod 1
+MaterialManager.setEffectTemplate e_collision_metal

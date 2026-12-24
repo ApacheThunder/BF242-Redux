@@ -1,0 +1,536 @@
+rem *********** 20mm tracer bullet material **************
+rem ** Tan created this to cover all the heavy tracer references **
+
+rem *** Replaced most effect templates with that of my custom BF2 style flak explosion effect! :P ***
+rem *** 8/27/09 ***
+
+
+rem ***************************************************
+rem * ***** .50 cal rifle bullet - DIRECT DAMAGE *****
+rem ***************************************************
+
+rem * *************************************************
+rem *		Infantry target
+rem * *************************************************
+
+MaterialManager.attGroup 582
+MaterialManager.defGroup 40
+MaterialManager.damageMod 9
+MaterialManager.setEffectTemplate e_blood01
+
+MaterialManager.attGroup 582
+MaterialManager.defGroup 41
+MaterialManager.damageMod 5
+MaterialManager.setEffectTemplate e_blood01
+
+MaterialManager.attGroup 582
+MaterialManager.defGroup 42
+MaterialManager.damageMod 5
+MaterialManager.setEffectTemplate e_blood01
+
+
+rem * *************************************************
+rem *		scout cars target
+rem * *************************************************
+
+MaterialManager.attGroup 582
+MaterialManager.defGroup 43
+MaterialManager.damageMod 2
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+MaterialManager.attGroup 582
+MaterialManager.defGroup 44
+MaterialManager.damageMod 2
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+rem * *************************************************
+rem *		Light Vehicle target
+rem * *************************************************
+
+MaterialManager.attGroup 582
+MaterialManager.defGroup 45
+MaterialManager.damageMod 0.85
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+MaterialManager.attGroup 582
+MaterialManager.defGroup 46
+MaterialManager.damageMod 1
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+MaterialManager.attGroup 582
+MaterialManager.defGroup 47
+MaterialManager.damageMod 1
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+MaterialManager.attGroup 582
+MaterialManager.defGroup 48
+MaterialManager.damageMod 0.85
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+MaterialManager.attGroup 582
+MaterialManager.defGroup 49
+MaterialManager.damageMod 1
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+rem * *************************************************
+rem *		Heavy Vehicle target
+rem * *************************************************
+
+MaterialManager.attGroup 582
+MaterialManager.defGroup 50
+MaterialManager.damageMod 0.5
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+MaterialManager.attGroup 582
+MaterialManager.defGroup 51
+MaterialManager.damageMod 0.35
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+MaterialManager.attGroup 582
+MaterialManager.defGroup 52
+MaterialManager.damageMod 0.3
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+MaterialManager.attGroup 582
+MaterialManager.defGroup 53
+MaterialManager.damageMod 0.2
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+MaterialManager.attGroup 582
+MaterialManager.defGroup 54
+MaterialManager.damageMod 0
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+
+rem * *************************************************
+rem *		Ship Armors
+rem * *************************************************
+
+MaterialManager.attGroup 582
+MaterialManager.defGroup 55
+MaterialManager.damageMod 0.0
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+MaterialManager.attGroup 582
+MaterialManager.defGroup 56
+MaterialManager.damageMod 0.0
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+MaterialManager.attGroup 582
+MaterialManager.defGroup 57
+MaterialManager.damageMod 0.0
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+MaterialManager.attGroup 582
+MaterialManager.defGroup 58
+MaterialManager.damageMod 0.0
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+MaterialManager.attGroup 582
+MaterialManager.defGroup 59
+MaterialManager.damageMod 0.0
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+rem * *************************************************
+rem *		Planes target
+rem * *************************************************
+
+MaterialManager.attGroup 582
+MaterialManager.defGroup 60
+MaterialManager.damageMod 1.15
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+MaterialManager.attGroup 582
+MaterialManager.defGroup 61
+MaterialManager.damageMod 1.15
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+MaterialManager.attGroup 582
+MaterialManager.defGroup 62
+MaterialManager.damageMod 1.15
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+MaterialManager.attGroup 582
+MaterialManager.defGroup 63
+MaterialManager.damageMod 0.55
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+MaterialManager.attGroup 582
+MaterialManager.defGroup 64
+MaterialManager.damageMod 0.05
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+rem *** BOAT WOOD ARMOR ***
+
+MaterialManager.attGroup 582
+MaterialManager.defGroup 65
+MaterialManager.damageMod 0.015
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+MaterialManager.attGroup 582
+MaterialManager.defGroup 66
+MaterialManager.damageMod 0.015
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+
+rem * *************************************************
+rem *		Default
+rem * *************************************************
+
+MaterialManager.attGroup 582
+MaterialManager.defGroup 0
+MaterialManager.damageMod 0.0
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+MaterialManager.attGroup 582
+MaterialManager.defGroup 1
+MaterialManager.damageMod 0.0
+MaterialManager.setEffectTemplate e_RichoWater
+
+rem * *************************************************
+rem *		Other Materials
+rem * *************************************************
+
+
+rem * *** Dry Grass (yellow) ***
+MaterialManager.attGroup 582
+MaterialManager.defGroup 2
+MaterialManager.damageMod 0.0
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+rem * *** Juicy Grass (Green) ***
+MaterialManager.attGroup 582
+MaterialManager.defGroup 3
+MaterialManager.damageMod 0.0
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+rem * *** Dry Dirt ***
+MaterialManager.attGroup 582
+MaterialManager.defGroup 4
+MaterialManager.damageMod 0.0
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+rem * *** Wet Dirt ***
+MaterialManager.attGroup 582
+MaterialManager.defGroup 5
+MaterialManager.damageMod 0.0
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+rem * *** Mud ***
+MaterialManager.attGroup 582
+MaterialManager.defGroup 6
+MaterialManager.damageMod 0.0
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+rem * *** Deep Mud ***
+MaterialManager.attGroup 582
+MaterialManager.defGroup 7
+MaterialManager.damageMod 0.0
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+rem * *** Gravel ***
+MaterialManager.attGroup 582
+MaterialManager.defGroup 8
+MaterialManager.damageMod 0.0
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+rem * *** Frozen ground ***
+MaterialManager.attGroup 582
+MaterialManager.defGroup 9
+MaterialManager.damageMod 0.0
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+rem * *** Dry Sand ***
+MaterialManager.attGroup 582
+MaterialManager.defGroup 10
+MaterialManager.damageMod 0.0
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+rem * *** Wet Sand ***
+MaterialManager.attGroup 582
+MaterialManager.defGroup 11
+MaterialManager.damageMod 0.0
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+rem * *** Rock ***
+MaterialManager.attGroup 582
+MaterialManager.defGroup 12
+MaterialManager.damageMod 0.0
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+rem * *** Forest Floor ***
+MaterialManager.attGroup 582
+MaterialManager.defGroup 13
+MaterialManager.damageMod 0.0
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+rem * *** Dirt Road ***
+MaterialManager.attGroup 582
+MaterialManager.defGroup 14
+MaterialManager.damageMod 0.0
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+rem * *** Paved Road ***
+MaterialManager.attGroup 582
+MaterialManager.defGroup 15
+MaterialManager.damageMod 0.0
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+rem * *** Solid Wood ***
+MaterialManager.attGroup 582
+MaterialManager.defGroup 80
+MaterialManager.damageMod 0.0
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+rem * *** Wood ***
+MaterialManager.attGroup 582
+MaterialManager.defGroup 81
+MaterialManager.damageMod 0.0
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+rem * *** Thin Wood ***
+MaterialManager.attGroup 582
+MaterialManager.defGroup 82
+MaterialManager.damageMod 0.0
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+rem * *** Hollow Wood ***
+MaterialManager.attGroup 582
+MaterialManager.defGroup 83
+MaterialManager.damageMod 0.0
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+rem * *** Solid Metal ***
+MaterialManager.attGroup 582
+MaterialManager.defGroup 84
+MaterialManager.damageMod 0.0
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+rem * *** Metal ***
+MaterialManager.attGroup 582
+MaterialManager.defGroup 85
+MaterialManager.damageMod 0.0
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+rem * *** Thin Metal ***
+MaterialManager.attGroup 582
+MaterialManager.defGroup 86
+MaterialManager.damageMod 0.0
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+rem * *** Hollow Metal ***
+MaterialManager.attGroup 582
+MaterialManager.defGroup 87
+MaterialManager.damageMod 0.0
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+rem * *** Solid Stone (Rock) ***
+MaterialManager.attGroup 582
+MaterialManager.defGroup 88
+MaterialManager.damageMod 0.0
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+rem * *** Concrete ***
+MaterialManager.attGroup 582
+MaterialManager.defGroup 92
+MaterialManager.damageMod 0.0
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+rem * *** Reinforced Concrete ***
+MaterialManager.attGroup 582
+MaterialManager.defGroup 93
+MaterialManager.damageMod 0.0
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+rem * *** Flesh ***
+MaterialManager.attGroup 582
+MaterialManager.defGroup 94
+MaterialManager.damageMod 0.0
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+rem * *** Rubber ***
+MaterialManager.attGroup 582
+MaterialManager.defGroup 95
+MaterialManager.damageMod 0.0
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+rem * *** Stairs ***
+MaterialManager.attGroup 582
+MaterialManager.defGroup 96
+MaterialManager.damageMod 0.0
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+MaterialManager.attGroup 582
+MaterialManager.defGroup 97
+MaterialManager.damageMod 0.0
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+MaterialManager.attGroup 582
+MaterialManager.defGroup 98
+MaterialManager.damageMod 0.0
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+rem * *** Exterior Stone Wall ***
+MaterialManager.attGroup 582
+MaterialManager.defGroup 100
+MaterialManager.damageMod 0.0
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+rem * *** Interior Stone Wall ***
+MaterialManager.attGroup 582
+MaterialManager.defGroup 101
+MaterialManager.damageMod 0.0
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+rem * *** Exterior brick Wall ***
+MaterialManager.attGroup 582
+MaterialManager.defGroup 102
+MaterialManager.damageMod 0.0
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+rem * *** Interior brick Wall ***
+MaterialManager.attGroup 582
+MaterialManager.defGroup 103
+MaterialManager.damageMod 0.0
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+rem * *** Exterior wooden Wall ***
+MaterialManager.attGroup 582
+MaterialManager.defGroup 104
+MaterialManager.damageMod 0.0
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+rem * *** Interior wooden Wall ***
+MaterialManager.attGroup 582
+MaterialManager.defGroup 105
+MaterialManager.damageMod 0.0
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+rem * *** Wooden Fence ***
+MaterialManager.attGroup 582
+MaterialManager.defGroup 106
+MaterialManager.damageMod 0.0
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+rem * *** Sandbags ***
+MaterialManager.attGroup 582
+MaterialManager.defGroup 107
+MaterialManager.damageMod 0.0
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+rem * *** Grate ***
+MaterialManager.attGroup 582
+MaterialManager.defGroup 108
+MaterialManager.damageMod 0.0
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+rem * *** Wooden Fence ***
+MaterialManager.attGroup 582
+MaterialManager.defGroup 109
+MaterialManager.damageMod 0.0
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+rem * *** Wire Fence ***
+MaterialManager.attGroup 582
+MaterialManager.defGroup 110
+MaterialManager.damageMod 0.0
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+rem * *** Grated Fence ***
+MaterialManager.attGroup 582
+MaterialManager.defGroup 111
+MaterialManager.damageMod 0.0
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+rem * *** Mesh Fence ***
+MaterialManager.attGroup 582
+MaterialManager.defGroup 112
+MaterialManager.damageMod 0.0
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+rem * *** Bamboo Exterior wall ***
+MaterialManager.attGroup 582
+MaterialManager.defGroup 113
+MaterialManager.damageMod 0.0
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+rem * *** Bamboo Interior wall ***
+MaterialManager.attGroup 582
+MaterialManager.defGroup 114
+MaterialManager.damageMod 0.0
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+rem * *** Bamboo Fence ***
+MaterialManager.attGroup 582
+MaterialManager.defGroup 115
+MaterialManager.damageMod 0.0
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+rem * *** Bamboo Fence ***
+MaterialManager.attGroup 582
+MaterialManager.defGroup 116
+MaterialManager.damageMod 0.0
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+rem * *** Wooden Floor ***
+MaterialManager.attGroup 582
+MaterialManager.defGroup 117
+MaterialManager.damageMod 0.0
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+rem * *** Stone Floor ***
+MaterialManager.attGroup 582
+MaterialManager.defGroup 118
+MaterialManager.damageMod 0.0
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+rem * *** Glass Pane ***
+MaterialManager.attGroup 582
+MaterialManager.defGroup 119
+MaterialManager.damageMod 0.0
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+rem * *** Tree Trunk ***
+MaterialManager.attGroup 582
+MaterialManager.defGroup 165
+MaterialManager.damageMod 0.0
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+rem * *************************************************
+rem *		Special items
+rem * *************************************************
+
+rem * *** Wooden door ***
+MaterialManager.attGroup 582
+MaterialManager.defGroup 190
+MaterialManager.damageMod 0.0
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+rem * *** Metal Door ***
+MaterialManager.attGroup 582
+MaterialManager.defGroup 191
+MaterialManager.damageMod 0.0
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+rem * *** Wooden Ladder ***
+MaterialManager.attGroup 582
+MaterialManager.defGroup 192
+MaterialManager.damageMod 0.0
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+rem * *** Metal Ladder ***
+MaterialManager.attGroup 582
+MaterialManager.defGroup 193
+MaterialManager.damageMod 0.0
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+rem * *** Switch/control panel ***
+MaterialManager.attGroup 582
+MaterialManager.defGroup 194
+MaterialManager.damageMod 0.0
+MaterialManager.setEffectTemplate e_RichoFlakExplosions
+
+rem * *** Climbing net ***
+MaterialManager.attGroup 582
+MaterialManager.defGroup 195
+MaterialManager.damageMod 0.0

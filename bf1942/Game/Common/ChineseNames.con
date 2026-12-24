@@ -1,0 +1,132 @@
+rem *** Added quotes around names with spaces since the game will complain about "to many arguments"
+rem
+rem
+game.addFirstNameOnTeam 1 Bruce
+game.addFirstNameOnTeam 1 Sun
+game.addFirstNameOnTeam 1 Jerry
+game.addFirstNameOnTeam 1 "General Guo"
+game.addFirstNameOnTeam 1 Huang
+game.addFirstNameOnTeam 1 Song
+game.addFirstNameOnTeam 1 Zhang
+game.addFirstNameOnTeam 1 Qing
+game.addFirstNameOnTeam 1 Mingxiong
+game.addFirstNameOnTeam 1 Shihao
+game.addFirstNameOnTeam 1 Ronghuang
+game.addFirstNameOnTeam 1 Huifeng
+game.addFirstNameOnTeam 1 Mingsheng
+game.addFirstNameOnTeam 1 Lizhen
+game.addFirstNameOnTeam 1 Wenhui
+game.addFirstNameOnTeam 1 Chengde
+game.addFirstNameOnTeam 1 Hongren
+game.addFirstNameOnTeam 1 Guonan
+game.addFirstNameOnTeam 1 Kanghua
+game.addFirstNameOnTeam 1 Bihai
+game.addFirstNameOnTeam 1 Xiao
+game.addFirstNameOnTeam 1 Wulong
+game.addFirstNameOnTeam 1 Meizhu
+game.addFirstNameOnTeam 1 Wu
+game.addFirstNameOnTeam 1 Meifeng
+game.addFirstNameOnTeam 1 Jiawen
+game.addFirstNameOnTeam 1 Zongxian
+game.addFirstNameOnTeam 1 Yun
+game.addFirstNameOnTeam 1 Tsung-Dao
+game.addFirstNameOnTeam 1 Meizhi
+game.addFirstNameOnTeam 1 Dazhong
+game.addFirstNameOnTeam 1 Enlai
+game.addFirstNameOnTeam 1 Meique
+game.addFirstNameOnTeam 1 Liling
+game.addFirstNameOnTeam 1 Bihai
+game.addFirstNameOnTeam 1 He
+game.addFirstNameOnTeam 1 Qingren
+game.addFirstNameOnTeam 1 Ying
+game.addFirstNameOnTeam 1 Yating
+game.addFirstNameOnTeam 1 Xiaozhi
+game.addFirstNameOnTeam 1 Li
+game.addFirstNameOnTeam 1 Dehua
+game.addFirstNameOnTeam 1 Qingde
+game.addFirstNameOnTeam 1 Lifang
+game.addFirstNameOnTeam 1 Ying
+game.addFirstNameOnTeam 1 Kuo
+game.addFirstNameOnTeam 1 Yuting
+game.addFirstNameOnTeam 1 Kaiping
+game.addFirstNameOnTeam 1 Jingyu
+game.addFirstNameOnTeam 1 Yuhui
+game.addFirstNameOnTeam 1 Minglong
+game.addFirstNameOnTeam 1 Zongxian
+game.addFirstNameOnTeam 1 Huifen
+game.addFirstNameOnTeam 1 Jianmin
+game.addFirstNameOnTeam 1 Yun
+game.addFirstNameOnTeam 1 Gongming
+game.addFirstNameOnTeam 1 Zhengde
+game.addFirstNameOnTeam 1 Jiawen
+game.addFirstNameOnTeam 1 Kanghua
+game.addFirstNameOnTeam 1 Zemin
+game.addFirstNameOnTeam 1 Guonan
+game.addFirstNameOnTeam 1 Wenlong
+game.addFirstNameOnTeam 1 Zedong
+game.addFirstNameOnTeam 1 Dawei
+rem ***
+game.addSecondNameOnTeam 1 Lee
+game.addSecondNameOnTeam 1 Tzu
+game.addSecondNameOnTeam 1 Yáng
+game.addSecondNameOnTeam 1 Ziyi
+game.addSecondNameOnTeam 1 Gai
+game.addSecondNameOnTeam 1 "Zhe Yuan"
+game.addSecondNameOnTeam 1 "Xueliang"
+game.addSecondNameOnTeam 1 Qong
+game.addSecondNameOnTeam 1 Lín
+game.addSecondNameOnTeam 1 Zhou
+game.addSecondNameOnTeam 1 Yè
+game.addSecondNameOnTeam 1 Zhào
+game.addSecondNameOnTeam 1 Lü
+game.addSecondNameOnTeam 1 Xú
+game.addSecondNameOnTeam 1 Zhu
+game.addSecondNameOnTeam 1 Gao
+game.addSecondNameOnTeam 1 Liáng
+game.addSecondNameOnTeam 1 Xing
+game.addSecondNameOnTeam 1 Hé
+game.addSecondNameOnTeam 1 Zhèng
+game.addSecondNameOnTeam 1 Hú
+game.addSecondNameOnTeam 1 Cài
+game.addSecondNameOnTeam 1 "Céng Zeng"
+game.addSecondNameOnTeam 1 Xiàng
+game.addSecondNameOnTeam 1 "Hué Huà"
+game.addSecondNameOnTeam 1 "Qín Tán"
+game.addSecondNameOnTeam 1 "Che Ju"
+game.addSecondNameOnTeam 1 "Dùo Súi"
+game.addSecondNameOnTeam 1 Fèi
+game.addSecondNameOnTeam 1 "Gu Yù"
+game.addSecondNameOnTeam 1 Mîn
+game.addSecondNameOnTeam 1 Jing
+game.addSecondNameOnTeam 1 Qiáo
+game.addSecondNameOnTeam 1 Hán
+game.addSecondNameOnTeam 1 Tien
+game.addSecondNameOnTeam 1 Zhang
+game.addSecondNameOnTeam 1 Wang
+game.addSecondNameOnTeam 1 Guo
+game.addSecondNameOnTeam 1 Pei
+game.addSecondNameOnTeam 1 Tan
+game.addSecondNameOnTeam 1 Chèn
+game.addSecondNameOnTeam 1 Líu
+game.addSecondNameOnTeam 1 Wú
+game.addSecondNameOnTeam 1 Kwan
+game.addSecondNameOnTeam 1 Zou
+game.addSecondNameOnTeam 1 Shi
+game.addSecondNameOnTeam 1 Lu
+game.addSecondNameOnTeam 1 "Shi Dan"
+game.addSecondNameOnTeam 1 Peng
+game.addSecondNameOnTeam 1 Qin
+game.addSecondNameOnTeam 1 Liao
+game.addSecondNameOnTeam 1 Huáng
+game.addSecondNameOnTeam 1 Lai
+game.addSecondNameOnTeam 1 Jiang
+game.addSecondNameOnTeam 1 Shao
+game.addSecondNameOnTeam 1 Mao
+game.addSecondNameOnTeam 1 Xing
+game.addSecondNameOnTeam 1 Lî
+game.addSecondNameOnTeam 1 Yan
+game.addSecondNameOnTeam 1 Kang
+game.addSecondNameOnTeam 1 Tao
+game.addSecondNameOnTeam 1 Meng
+game.addSecondNameOnTeam 1 Yi
+game.addSecondNameOnTeam 1 "Cheng Sheng"
