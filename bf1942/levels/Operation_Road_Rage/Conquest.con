@@ -1,0 +1,27 @@
+run Init/Mods
+
+Game.setNumberOfTickets 1 100
+Game.setNumberOfTickets 2 100
+Game.setTicketLostPerMin 1 10
+Game.setTicketLostPerMin 2 10
+
+run Conquest/SpawnpointManagerSettings
+run Conquest/SoldierSpawnTemplates
+run Conquest/SoldierSpawns
+run Conquest/ObjectSpawnTemplates
+run Conquest/ControlPointTemplates
+
+rem
+rem *** Offset ControlPoint with lowered flag. FlagPole acts as visible dummy for Overpass CP. ***
+rem
+Object.create FlagPole_bf2
+Object.absolutePosition 991.893/60.813/1055.94
+
+if v_arg1 == host
+
+run Conquest/ObjectSpawns
+run Conquest/ControlPoints
+
+else
+
+endIf

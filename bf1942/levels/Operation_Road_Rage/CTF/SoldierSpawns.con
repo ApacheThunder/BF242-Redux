@@ -1,0 +1,153 @@
+Object.create cp_64p_rr_mall_4
+Object.absolutePosition 833.614/48.333/821.068
+Object.rotation 13.634/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_mall_3
+Object.absolutePosition 896.721/48.311/843.067
+Object.rotation -79.318/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_mall_2
+Object.absolutePosition 891.976/48.332/892.972
+Object.rotation -154.956/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_mall_1
+Object.absolutePosition 826.171/48.282/845.788
+Object.rotation 60.989/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_mall_0_0
+Object.absolutePosition 840.405/48.288/794.458
+Object.rotation 56.464/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_mall_0
+Object.absolutePosition 841.101/48.332/891.722
+Object.rotation 114.057/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_southernoildepot_1
+Object.absolutePosition 1066.03/48.782/306.319
+Object.rotation -167.799/0/0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_southernoildepot_0_3
+Object.absolutePosition 1036.4/48.782/286.263
+Object.rotation 87.828/0/0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_southernoildepot_5_0
+Object.absolutePosition 1029.88/48.782/233.632
+Object.rotation 67.688/0/0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_southernoildepot_8_0
+Object.absolutePosition 1032.7/48.8309/304.951
+Object.rotation 25.616/0/0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_southernoildepot_7_0
+Object.absolutePosition 1077.58/48.782/286.369
+Object.rotation -158.758/0/0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_southernoildepot_6_0
+Object.absolutePosition 1031.09/48.7949/325.84
+Object.rotation 68.852/0/0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_southernoildepot_0_2
+Object.absolutePosition 1082.05/48.782/234.947
+Object.rotation -73.423/0/0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_farmhouse_9
+Object.absolutePosition 1237.95/55.3386/792.522
+Object.rotation -88.699/0/0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_farmhouse_8_0
+Object.absolutePosition 1184.86/55.2293/883.189
+Object.rotation 96.215/0/0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_farmhouse_7_0
+Object.absolutePosition 1205.14/57.1978/836.466
+Object.rotation 60.071/0/0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_farmhouse_6
+Object.absolutePosition 1228.82/56.6408/848.506
+Object.rotation 88.555/0/0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_farmhouse_5
+Object.absolutePosition 1217.96/56.533/865.716
+Object.rotation 166.012/0/0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_farmhouse_0_0
+Object.absolutePosition 1210.92/55.0119/905.186
+Object.rotation 140.318/0/0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_farmhouse_8
+Object.absolutePosition 1266.06/54.971/887.441
+Object.rotation -20.013/0/0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_farmhouse_7
+Object.absolutePosition 1262.53/55.5454/841.113
+Object.rotation -93.567/0/0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_farmhouse_0
+Object.absolutePosition 1168.5/55.5629/856.889
+Object.rotation -275.494/0/0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_truckstop_2
+Object.absolutePosition 1116.55/48.782/644.342
+Object.rotation -72.446/0/0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_truckstop_1
+Object.absolutePosition 1120.01/48.782/630.695
+Object.rotation -122.08/0/0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_truckstop_4
+Object.absolutePosition 1130.48/48.782/664.291
+Object.rotation -101.421/0/0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_truckstop_3
+Object.absolutePosition 1122.76/48.782/647.765
+Object.rotation -59.814/0/0

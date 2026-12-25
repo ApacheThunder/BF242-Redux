@@ -1,0 +1,150 @@
+rem
+rem ***  ***
+rem
+Object.create cp_16p_rr_hillcrest_1_0
+Object.absolutePosition 1257.28/55.15/794.871
+Object.rotation -23.168/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_16p_rr_hillcrest_2_0
+Object.absolutePosition 1245.85/55.059/782.558
+Object.rotation -84.552/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_16p_rr_hillcrest_3_0
+Object.absolutePosition 1211.68/55.161/775.573
+Object.rotation -39.21/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_16p_rr_hillcrest_4_0
+Object.absolutePosition 1231.93/55.029/767.969
+Object.rotation 11.756/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_16p_rr_hillcrest_5_0
+Object.absolutePosition 1272.31/55.029/818.478
+Object.rotation -49.182/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_16p_rr_junctionpark_1_0
+Object.absolutePosition 1108.27/53.39/946.878
+Object.rotation -166.412/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_16p_rr_junctionpark_2_0
+Object.absolutePosition 1077.95/53.868/883.322
+Object.rotation 40.063/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_16p_rr_junctionpark_3_0
+Object.absolutePosition 1086.31/52.922/906.627
+Object.rotation 81.045/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_16p_rr_junctionpark_4_0
+Object.absolutePosition 1096.61/53.104/912.734
+Object.rotation 174.435/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_16p_rr_junctionpark_5_0
+Object.absolutePosition 1083.77/54.203/861.519
+Object.rotation 60.574/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_16p_rr_mall_1
+Object.absolutePosition 828.831/47.928/814.27
+Object.rotation 46.719/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_16p_rr_mall_2
+Object.absolutePosition 826.163/48.326/846.044
+Object.rotation 66.951/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_16p_rr_mall_3
+Object.absolutePosition 833.278/48.318/828.027
+Object.rotation 80.309/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_16p_rr_mall_4
+Object.absolutePosition 861.373/47.928/845.048
+Object.rotation -110.906/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_16p_rr_mall_5
+Object.absolutePosition 864.537/47.928/812.649
+Object.rotation -56.299/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_16p_rr_oceanfront_1_0
+Object.absolutePosition 1364.83/52.535/1128.96
+Object.rotation -60.184/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_16p_rr_oceanfront_2_0
+Object.absolutePosition 1319.96/52.581/1173.36
+Object.rotation 143.259/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_16p_rr_oceanfront_3_0
+Object.absolutePosition 1316.1/52.972/1143.39
+Object.rotation 37.127/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_16p_rr_oceanfront_4_0
+Object.absolutePosition 1367.03/52.535/1169.51
+Object.rotation -160.184/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_16p_rr_oceanfront_5_0
+Object.absolutePosition 1361.94/52.538/1184.71
+Object.rotation -121.44/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_16p_rr_overpass_1
+Object.absolutePosition 993.141/51.449/1044.66
+Object.rotation -13.864/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_16p_rr_overpass_2
+Object.absolutePosition 994.682/51.421/1087.47
+Object.rotation 176.906/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_16p_rr_overpass_3
+Object.absolutePosition 974.075/51.071/1065.02
+Object.rotation 132.577/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_16p_rr_overpass_4
+Object.absolutePosition 1012.42/51.036/1056.9
+Object.rotation -76.954/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_16p_rr_overpass_5
+Object.absolutePosition 973.535/51.066/1056.07
+Object.rotation 100.414/0.0/0.0

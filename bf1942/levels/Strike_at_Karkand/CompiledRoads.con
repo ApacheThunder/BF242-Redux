@@ -1,0 +1,96 @@
+rem
+rem *** Compiled Road Meshes (Generated in 3DS Max using line tool)***
+rem *** Geometry Templates ***
+rem
+
+GeometryTemplate.create StandardMesh Karkand_Highway_m1
+GeometryTemplate.file Roads/Compiled/Karkand/Highway_m1
+
+GeometryTemplate.create StandardMesh Karkand_Industrial_Arrows_m1
+GeometryTemplate.file Roads/Compiled/Karkand/Industrial_Arrows_m1
+
+GeometryTemplate.create StandardMesh Karkand_Industrial_m1
+GeometryTemplate.file Roads/Compiled/Karkand/Industrial_m1
+
+GeometryTemplate.create StandardMesh Karkand_ParkingLots_m1
+GeometryTemplate.file Roads/Compiled/Karkand/ParkingLots_m1
+
+GeometryTemplate.create StandardMesh Karkand_PedestrianCrossing_m1
+GeometryTemplate.file Roads/Compiled/Karkand/PedestrianCrossing_m1
+
+GeometryTemplate.create StandardMesh Karkand_T_Intersection_Compiled_m1
+GeometryTemplate.file Roads/Compiled/Karkand/t_intersection_compiled_m1
+
+rem
+rem *** Road Templates ***
+rem
+
+ObjectTemplate.create SimpleObject Karkand_Highway
+ObjectTemplate.setGeometry Karkand_Highway_m1
+ObjectTemplate.createNotInGrid 0
+ObjectTemplate.cullRadiusScale 10
+
+ObjectTemplate.create SimpleObject Karkand_Industrial_Arrows
+ObjectTemplate.setGeometry Karkand_Industrial_Arrows_m1
+ObjectTemplate.createNotInGrid 0
+ObjectTemplate.cullRadiusScale 10
+
+ObjectTemplate.create SimpleObject Karkand_Industrial
+ObjectTemplate.setGeometry Karkand_Industrial_m1
+ObjectTemplate.createNotInGrid 0
+ObjectTemplate.cullRadiusScale 10
+
+ObjectTemplate.create SimpleObject Karkand_ParkingLots
+ObjectTemplate.setGeometry Karkand_ParkingLots_m1
+ObjectTemplate.createNotInGrid 0
+ObjectTemplate.cullRadiusScale 10
+
+ObjectTemplate.create SimpleObject Karkand_PedestrianCrossing
+ObjectTemplate.setGeometry Karkand_PedestrianCrossing_m1
+ObjectTemplate.createNotInGrid 0
+ObjectTemplate.cullRadiusScale 10
+
+ObjectTemplate.create SimpleObject Karkand_PedestrianCrossing
+ObjectTemplate.setGeometry Karkand_PedestrianCrossing_m1
+ObjectTemplate.createNotInGrid 0
+ObjectTemplate.cullRadiusScale 10
+
+ObjectTemplate.create SimpleObject Karkand_T_Intersection
+ObjectTemplate.setGeometry Karkand_T_Intersection_Compiled_m1
+ObjectTemplate.createNotInGrid 0
+ObjectTemplate.cullRadiusScale 10
+
+
+rem
+rem *** Road Placements ***
+rem
+
+Object.create Karkand_Highway
+Object.absolutePosition 0/0.02/0
+Object.setName Highway
+Object.isInGrid 1
+
+Object.create Karkand_Industrial_Arrows
+Object.absolutePosition 0/0.01/0
+Object.setName Industrial_Arrows
+Object.isInGrid 1
+
+Object.create Karkand_Industrial
+Object.absolutePosition 0/0.01/0
+Object.setName Industrial
+Object.isInGrid 1
+
+Object.create Karkand_ParkingLots
+Object.absolutePosition 0/-0.01/0
+Object.setName ParkingLots
+Object.isInGrid 1
+
+Object.create Karkand_PedestrianCrossing
+Object.absolutePosition 0/-0.004/0
+Object.setName PedestrianCrossing
+Object.isInGrid 1
+
+Object.create Karkand_T_Intersection
+Object.absolutePosition 362.035/161.34/206.22
+Object.setName T_Intersection
+Object.isInGrid 1

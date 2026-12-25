@@ -1,0 +1,17 @@
+newPatch
+load @ROOT/Sound/@RTD/LevelAmbients/Karkand/hangar_large_1.wav
+loop
+stereo
+volume 1
+minDistance 10
+priority -10
+
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 13
+	param 16
+	param 1
+	param -1
+endEffect

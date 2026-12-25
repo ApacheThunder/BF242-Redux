@@ -1,0 +1,28 @@
+run Init/Mods_TDM
+
+Game.setNumberOfTickets 1 100
+Game.setNumberOfTickets 2 100
+Game.setTicketLostPerMin 1 10
+Game.setTicketLostPerMin 2 10
+
+run TDM/SpawnpointManagerSettings
+run TDM/SoldierSpawnTemplates
+run TDM/SoldierSpawns
+run TDM/ObjectSpawnTemplates
+run TDM/ControlPointTemplates
+
+rem
+rem *** Offset ControlPoint with lowered flag. FlagPole acts as visible dummy for Overpass CP. ***
+rem
+
+Object.create FlagPole_bf2
+Object.absolutePosition 992.945/51.319/1078.65
+
+if v_arg1 == host
+
+run TDM/ObjectSpawns
+run TDM/ControlPoints
+
+else
+
+endIf

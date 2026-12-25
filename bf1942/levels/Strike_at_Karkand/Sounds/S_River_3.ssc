@@ -1,0 +1,17 @@
+newPatch
+load @ROOT/Sound/@RTD/LevelAmbients/Karkand/dry_river_in_city_light_water_movement.wav
+loop
+stereo
+volume 1
+minDistance 23
+priority -10
+
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 26
+	param 30
+	param 1
+	param -1
+endEffect

@@ -1,0 +1,130 @@
+Rem
+Rem PreCache Objects
+Rem
+
+Object.active __BF_NONE__
+Object.create US_CallVehicleDrop
+Object.delete
+Object.create Claymore
+Object.delete
+Object.create Iraq_Sniper_VD
+Object.delete
+Object.create US_HeavyAssault_CM
+Object.delete
+Object.create US_Sniper_VD
+Object.delete
+Object.create SoldierMineTriggerPCO
+Object.delete
+Object.create fueltankwagon_PCO
+Object.delete
+Object.create sign_streetcrossing_dest_PCO
+Object.delete
+Object.create xp2_highway_exit_PCO
+Object.delete
+Object.create xp2_sign_01_PCO
+Object.delete
+Object.create sign_yieldright_dest_PCO
+Object.delete
+Object.create sign_parking_dest_PCO
+Object.delete
+Object.create Tunguska
+Object.delete
+Object.create FAAV
+Object.delete
+Object.create Jep_Paratrooper
+Object.delete
+Object.create Vodnik
+Object.delete
+Object.create HMMWV
+Object.delete
+Object.create M6-Linebacker
+Object.delete
+Object.create Type-98
+Object.delete
+Object.create AK47
+Object.delete
+Object.create AK47GP30
+Object.delete
+Object.create BinocularsProjectile
+Object.delete
+Object.create Browninghipo
+Object.delete
+Object.create ExpPackProjectile
+Object.delete
+Object.create GrenadeAllies
+Object.delete
+Object.create GrenadeAlliesProjectile
+Object.delete
+Object.create Landmine
+Object.delete
+Object.create LandmineProjectile
+Object.delete
+Object.create M249
+Object.delete
+Object.create M25Sniper
+Object.delete
+Object.create M9_beretta
+Object.delete
+Object.create MedPack
+Object.delete
+Object.create Mortar_weap
+Object.delete
+Object.create Remington
+Object.delete
+Object.create RepairPack
+Object.delete
+Object.create RPG7
+Object.delete
+Object.create Saiga12k
+Object.delete
+Object.create SMAW
+Object.delete
+Object.create SmokeGrenadeProjectile
+Object.delete
+Object.create Stinger
+Object.delete
+Object.create TabukSniper
+Object.delete
+Object.create Iraq_AT
+Object.delete
+Object.create Iraq_Assault
+Object.delete
+Object.create Iraq_Support
+Object.delete
+Object.create US_AT
+Object.delete
+Object.create US_Support
+Object.delete
+Object.create MultiPlayerFreeCamera
+Object.delete
+Object.create IraqSoldier
+Object.delete
+Object.create USSoldier
+Object.delete
+Object.create ZPU-4
+Object.delete
+Object.create A10_C
+Object.delete
+Object.create AH-6
+Object.delete
+Object.create SA-342G
+Object.delete
+Object.create SU-25
+Object.delete
+Object.create M1A1
+Object.delete
+Object.create CP_64p_RR_truckstop
+Object.delete
+Object.create CP_64p_RR_Mall
+Object.delete
+Object.create CP_64p_RR_Overpass
+Object.delete
+Object.create CP_64p_RR_Junkyard
+Object.delete
+Object.create CP_64p_RR_GasStation
+Object.delete
+Object.create CP_64p_RR_FarmHouse
+Object.delete
+Object.create CP_64p_RR_SouthernOilDepot
+Object.delete
+Object.active __BF_NONE__

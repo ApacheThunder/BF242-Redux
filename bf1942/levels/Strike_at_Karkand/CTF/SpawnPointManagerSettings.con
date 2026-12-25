@@ -1,0 +1,18 @@
+rem Hotel Control Point
+spawnPointManager.group 1
+spawnPointManager.groupTeam 0
+
+rem Axis Base
+spawnPointManager.group 2
+spawnPointManager.groupTeam 1
+
+rem Allied Base
+spawnPointManager.group 3
+spawnPointManager.groupTeam 2
+
+rem Alternate spawn groups for allied base.
+spawnPointManager.group 5
+spawnPointManager.groupTeam 2
+
+spawnPointManager.group 6
+spawnPointManager.groupTeam 2

@@ -1,0 +1,158 @@
+ObjectTemplate.create ObjectSpawner CPNAME_SK_16_gasstation_APC
+ObjectTemplate.setObjectTemplate 1 BTR60
+ObjectTemplate.setObjectTemplate 2 LAV25
+ObjectTemplate.SpawnDelayAtStart 0
+ObjectTemplate.MinSpawnDelay 30
+ObjectTemplate.MaxSpawnDelay 40
+ObjectTemplate.TimeToLive 45
+ObjectTemplate.radius 10
+ObjectTemplate.Distance 40
+ObjectTemplate.DamageWhenLost 10
+
+ObjectTemplate.create ObjectSpawner CPNAME_SK_16_gasstation_Jeep
+ObjectTemplate.setObjectTemplate 1 JEP_VODNIK
+ObjectTemplate.setObjectTemplate 2 HMMWV
+ObjectTemplate.SpawnDelayAtStart 0
+ObjectTemplate.TimeToLive 45
+ObjectTemplate.radius 10
+ObjectTemplate.Distance 40
+ObjectTemplate.DamageWhenLost 10
+
+ObjectTemplate.create ObjectSpawner CPNAME_SK_16_gasstation_HeavyTank
+ObjectTemplate.setObjectTemplate 1 T90
+ObjectTemplate.setObjectTemplate 2 M1A1
+ObjectTemplate.minSpawnDelay 20
+ObjectTemplate.maxSpawnDelay 50
+
+ObjectTemplate.create ObjectSpawner CPNAME_SK_16_market_ATS
+ObjectTemplate.setObjectTemplate 1 ATS_HJ8
+ObjectTemplate.setObjectTemplate 2 ATS_TOW
+ObjectTemplate.MinSpawnDelay 70
+ObjectTemplate.MaxSpawnDelay 75
+ObjectTemplate.SpawnDelayAtStart 0
+
+ObjectTemplate.create ObjectSpawner CPNAME_SK_16_market_HeavyTank
+ObjectTemplate.setObjectTemplate 1 T90
+ObjectTemplate.setObjectTemplate 2 M1A1
+ObjectTemplate.MinSpawnDelay 45
+ObjectTemplate.MaxSpawnDelay 55
+ObjectTemplate.SpawnDelayAtStart 0
+ObjectTemplate.TimeToLive 45
+ObjectTemplate.radius 10
+ObjectTemplate.Distance 40
+ObjectTemplate.DamageWhenLost 10
+
+ObjectTemplate.create ObjectSpawner CPNAME_SK_16_gasstation_ART
+ObjectTemplate.setObjectTemplate 2 USART_LW155
+ObjectTemplate.minSpawnDelay 360
+ObjectTemplate.maxSpawnDelay 360
+ObjectTemplate.teamOnVehicle 1
+
+ObjectTemplate.create ObjectSpawner CPNAME_SK_16_gasstation_ART_0
+ObjectTemplate.setObjectTemplate 2 USART_LW155
+ObjectTemplate.minSpawnDelay 360
+ObjectTemplate.maxSpawnDelay 360
+ObjectTemplate.teamOnVehicle 1
+
+ObjectTemplate.create ObjectSpawner CPNAME_SK_16_market_ART
+ObjectTemplate.setObjectTemplate 1 ARS_D30
+ObjectTemplate.minSpawnDelay 360
+ObjectTemplate.maxSpawnDelay 360
+ObjectTemplate.teamOnVehicle 1
+
+ObjectTemplate.create ObjectSpawner CPNAME_SK_16_market_ART_0
+ObjectTemplate.setObjectTemplate 1 ARS_D30
+ObjectTemplate.minSpawnDelay 360
+ObjectTemplate.maxSpawnDelay 360
+ObjectTemplate.teamOnVehicle 1
+
+ObjectTemplate.create ObjectSpawner CPNAME_SK_16_square_ATS
+ObjectTemplate.setObjectTemplate 1 ATS_HJ8
+ObjectTemplate.setObjectTemplate 2 ATS_TOW
+ObjectTemplate.MinSpawnDelay 70
+ObjectTemplate.MaxSpawnDelay 75
+ObjectTemplate.SpawnDelayAtStart 0
+
+ObjectTemplate.create ObjectSpawner CPNAME_SK_16_market_HeavyJeep
+ObjectTemplate.setObjectTemplate 1 JEP_VODNIK
+ObjectTemplate.setObjectTemplate 2 HMMWV
+ObjectTemplate.SpawnDelayAtStart 0
+ObjectTemplate.TimeToLive 45
+ObjectTemplate.radius 10
+ObjectTemplate.Distance 40
+ObjectTemplate.DamageWhenLost 10
+
+ObjectTemplate.create ObjectSpawner CPNAME_SK_16_gasstation_UAV
+ObjectTemplate.setObjectTemplate 2 aircontroltower
+ObjectTemplate.minSpawnDelay 360
+ObjectTemplate.maxSpawnDelay 360
+ObjectTemplate.teamOnVehicle 1
+ObjectTemplate.spawnOffset 0/1.3/0
+
+ObjectTemplate.create ObjectSpawner CPNAME_SK_16_gasstation_Radar
+ObjectTemplate.setObjectTemplate 2 mobileradar_us_dest
+ObjectTemplate.minSpawnDelay 360
+ObjectTemplate.maxSpawnDelay 360
+ObjectTemplate.teamOnVehicle 1
+
+ObjectTemplate.create ObjectSpawner CPNAME_SK_16_market_UAV
+ObjectTemplate.setObjectTemplate 1 aircontroltower_mec
+ObjectTemplate.minSpawnDelay 360
+ObjectTemplate.maxSpawnDelay 360
+ObjectTemplate.teamOnVehicle 1
+ObjectTemplate.spawnOffset 0/1.3/0
+
+ObjectTemplate.create ObjectSpawner CPNAME_SK_16_market_Radar_0
+ObjectTemplate.setObjectTemplate 1 mobileradar_mech_dest
+ObjectTemplate.minSpawnDelay 360
+ObjectTemplate.maxSpawnDelay 360
+ObjectTemplate.teamOnVehicle 1
+
+ObjectTemplate.create ObjectSpawner CPNAME_SK_16_gasstation_SMG
+ObjectTemplate.setObjectTemplate 1 MEC_BIPOD
+ObjectTemplate.setObjectTemplate 2 US_BIPOD
+ObjectTemplate.MinSpawnDelay 50
+ObjectTemplate.MaxSpawnDelay 60
+ObjectTemplate.SpawnDelayAtStart 0
+
+ObjectTemplate.create ObjectSpawner CPNAME_SK_16_gasstation_SMG_0
+ObjectTemplate.setObjectTemplate 1 MEC_BIPOD
+ObjectTemplate.setObjectTemplate 2 US_BIPOD
+ObjectTemplate.MinSpawnDelay 50
+ObjectTemplate.MaxSpawnDelay 60
+ObjectTemplate.SpawnDelayAtStart 0
+
+ObjectTemplate.create ObjectSpawner CPNAME_SK_16_gasstation_SMG_1
+ObjectTemplate.setObjectTemplate 1 MEC_BIPOD
+ObjectTemplate.setObjectTemplate 2 US_BIPOD
+ObjectTemplate.MinSpawnDelay 50
+ObjectTemplate.MaxSpawnDelay 60
+ObjectTemplate.SpawnDelayAtStart 0
+
+ObjectTemplate.create ObjectSpawner CPNAME_SK_16_hotel_SMG
+ObjectTemplate.setObjectTemplate 1 MEC_BIPOD
+ObjectTemplate.setObjectTemplate 2 US_BIPOD
+ObjectTemplate.MinSpawnDelay 50
+ObjectTemplate.MaxSpawnDelay 60
+ObjectTemplate.SpawnDelayAtStart 0
+
+ObjectTemplate.create ObjectSpawner CPNAME_SK_16_square_SMG
+ObjectTemplate.setObjectTemplate 1 MEC_BIPOD
+ObjectTemplate.setObjectTemplate 2 US_BIPOD
+ObjectTemplate.MinSpawnDelay 50
+ObjectTemplate.MaxSpawnDelay 60
+ObjectTemplate.SpawnDelayAtStart 0
+
+ObjectTemplate.create ObjectSpawner CPNAME_SK_16_market_SMG
+ObjectTemplate.setObjectTemplate 1 MEC_BIPOD
+ObjectTemplate.setObjectTemplate 2 US_BIPOD
+ObjectTemplate.MinSpawnDelay 50
+ObjectTemplate.MaxSpawnDelay 60
+ObjectTemplate.SpawnDelayAtStart 0
+
+ObjectTemplate.create ObjectSpawner CPNAME_SK_16_gasstation_ATS
+ObjectTemplate.setObjectTemplate 1 ATS_HJ8
+ObjectTemplate.setObjectTemplate 2 ATS_TOW
+ObjectTemplate.MinSpawnDelay 70
+ObjectTemplate.MaxSpawnDelay 75
+ObjectTemplate.SpawnDelayAtStart 0

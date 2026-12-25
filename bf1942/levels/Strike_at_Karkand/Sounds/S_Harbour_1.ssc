@@ -1,0 +1,17 @@
+newPatch
+load @ROOT/Sound/@RTD/LevelAmbients/Karkand/harbour_ambient.wav
+loop
+stereo
+volume 0.91
+minDistance 200
+priority -10
+
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 256
+	param 270
+	param 1
+	param -1
+endEffect

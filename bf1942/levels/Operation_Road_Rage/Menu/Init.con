@@ -1,0 +1,13 @@
+Game.setLocalized 1
+
+game.setAlliedCampaign "The MEC forces have made landfall on the Eastern Coast of the United States, and are preparing to push inland.  Caught by surprise, the US Marines are deploying nearby, hastily preparing a base of operations to stop the MEC advance.  The key objective for both armies is a highway junction in the middle of the battlefield that grants access to nearly every key military target in the area.  Whoever controls this overpass controls most of the Eastern Seaboard!"
+game.setAlliedSkirmish "The MEC forces have made landfall on the Eastern Coast of the United States, and are preparing to push inland.  Caught by surprise, the US Marines are deploying nearby, hastily preparing a base of operations to stop the MEC advance.  The key objective for both armies is a highway junction in the middle of the battlefield that grants access to nearly every key military target in the area.  Whoever controls this overpass controls most of the Eastern Seaboard!"
+
+game.setAxisCampaign "The MEC forces have made landfall on the Eastern Coast of the United States, and are preparing to push inland.  Caught by surprise, the US Marines are deploying nearby, hastily preparing a base of operations to stop the MEC advance.  The key objective for both armies is a highway junction in the middle of the battlefield that grants access to nearly every key military target in the area.  Whoever controls this overpass controls most of the Eastern Seaboard!"
+game.setAxisSkirmish "The MEC forces have made landfall on the Eastern Coast of the United States, and are preparing to push inland.  Caught by surprise, the US Marines are deploying nearby, hastily preparing a base of operations to stop the MEC advance.  The key objective for both armies is a highway junction in the middle of the battlefield that grants access to nearly every key military target in the area.  Whoever controls this overpass controls most of the Eastern Seaboard!"
+
+game.setMultiplayerBriefingObjectives "The MEC forces have made landfall on the Eastern Coast of the United States, and are preparing to push inland.  Caught by surprise, the US Marines are deploying nearby, hastily preparing a base of operations to stop the MEC advance.  The key objective for both armies is a highway junction in the middle of the battlefield that grants access to nearly every key military target in the area.  Whoever controls this overpass controls most of the Eastern Seaboard!"
+game.setMultiplayerBriefingMapType MULTIPLAYER_MAP_TYPE_HEADON_MAP
+
+Game.setMapId "BF2"
+Game.setServerInfoIcon ../../Menu/Texture/serverInfo.tga

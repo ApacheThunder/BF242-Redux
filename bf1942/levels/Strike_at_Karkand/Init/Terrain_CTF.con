@@ -1,0 +1,26 @@
+rem 
+rem **** Initialize Terrain *****
+rem
+GeometryTemplate.create patchTerrain patchGeometry_CTF
+GeometryTemplate.file bf1942\levels\Strike_at_Karkand\HeightMap
+GeometryTemplate.materialMap bf1942\levels\Strike_at_Karkand\MaterialMap_CTF
+GeometryTemplate.materialSize 1024
+GeometryTemplate.targetTriCount 8192
+GeometryTemplate.worldSize 2048
+GeometryTemplate.yScale 1.17188
+GeometryTemplate.texBaseName bf1942\levels\Strike_at_Karkand\Textures\Tx
+GeometryTemplate.texOffsetX 0
+GeometryTemplate.texOffsetY 0
+GeometryTemplate.detailTexName bf1942\levels\Strike_at_Karkand\Textures\Detail
+GeometryTemplate.waterLevel 146
+GeometryTemplate.waveHeight 0.1
+GeometryTemplate.seaFloorLevel 0
+GeometryTemplate.waveScale 0.01
+GeometryTemplate.lodDistance 1512
+
+ObjectTemplate.create SimpleObject terrainObject_CTF
+ObjectTemplate.geometry patchGeometry_CTF
+ObjectTemplate.createNotInGrid 1
+
+Object.create terrainObject_CTF
+Object.setName Terrain

@@ -1,0 +1,25 @@
+rem
+rem ***  ***
+rem
+Object.create cp_16p_rr_hillcrest
+Object.absolutePosition 1241.24/58.972/788.759
+rem
+rem ***  ***
+rem
+Object.create cp_16p_rr_junctionpark
+Object.absolutePosition 1088.59/53.868/875.691
+rem
+rem ***  ***
+rem
+Object.create cp_16p_rr_mall
+Object.absolutePosition 836.798/47.928/835.682
+rem
+rem ***  ***
+rem
+Object.create cp_16p_rr_oceanfront
+Object.absolutePosition 1339.5/51.522/1153.67
+rem
+rem ***  ***
+rem
+Object.create cp_16p_rr_overpass
+Object.absolutePosition 992.945/61.319/1078.65

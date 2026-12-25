@@ -1,0 +1,26 @@
+rem 
+rem **** Initialize Terrain *****
+rem
+GeometryTemplate.create patchTerrain patchGeometry_TDM
+GeometryTemplate.file bf1942\levels\Operation_Road_Rage\Heightmap
+GeometryTemplate.materialMap bf1942\levels\Operation_Road_Rage\Materialmap_TDM
+GeometryTemplate.materialSize 1024
+GeometryTemplate.targetTriCount 8192
+GeometryTemplate.worldSize 2048
+GeometryTemplate.yScale 0.390625
+GeometryTemplate.texBaseName bf1942\levels\Operation_Road_Rage\Textures\Tx
+GeometryTemplate.texOffsetX 0
+GeometryTemplate.texOffsetY 0
+GeometryTemplate.detailTexName bf1942\levels\Operation_Road_Rage\Textures\Detail
+GeometryTemplate.waterLevel 44
+GeometryTemplate.waveHeight 0
+GeometryTemplate.seaFloorLevel 0
+GeometryTemplate.waveScale 0.01
+GeometryTemplate.lodDistance 1024
+
+ObjectTemplate.create SimpleObject terrainObject_TDM
+ObjectTemplate.geometry patchGeometry_TDM
+ObjectTemplate.createNotInGrid 1
+
+Object.create terrainObject_TDM
+Object.setName track

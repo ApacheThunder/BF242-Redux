@@ -1,0 +1,211 @@
+Object.create cp_64p_rr_mall_me_us_lightjeep
+Object.absolutePosition 849.149/47.931/875.4
+Object.rotation 90.0/0.0/0.0
+Object.setOSId 2
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_mall_heavytank_0
+Object.absolutePosition 833.04/47.928/809.697
+Object.rotation 90.0/0.0/0.0
+Object.setOSId 2
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_mall_ats
+Object.absolutePosition 894.583/48.266/850.738
+Object.rotation -90.0/0.0/0.0
+Object.setOSId 2
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_mall_aas
+Object.absolutePosition 842.751/48.271/803.152
+Object.rotation 44.725/0.0/0.0
+Object.setOSId 2
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_mall_5
+Object.absolutePosition 859.103/47.928/836.088
+Object.rotation -87.419/0.0/0.0
+Object.setOSId 2
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_farmhouse_me_us_aav
+Object.absolutePosition 1238.32/54.8739/797.07
+Object.rotation -55/0/0
+Object.setOSId 6
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_southernoildepot_me_us_aav
+Object.absolutePosition 1036.93/48.782/281.927
+Object.rotation 90/0/0
+Object.setOSId 7
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_farmhouse_me_us_aas
+Object.absolutePosition 1221.1/59.1649/941.265
+Object.rotation 134.995/0/0
+Object.setOSId 6
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_southernoildepot_me_us_aas
+Object.absolutePosition 1056/48.782/252
+Object.setOSId 7
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_southernoildepot_me_us_lightjeep
+Object.absolutePosition 1077.67/49.047/267.036
+Object.rotation -90/0/0
+Object.setOSId 7
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_farmhouse_me_us_lightjeep
+Object.absolutePosition 1264.23/55.0299/835.602
+Object.rotation -78.393/0/0
+Object.setOSId 6
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_southernoildepot_heavytank
+Object.absolutePosition 1061.61/48.782/305.645
+Object.rotation 180/0/0
+Object.setOSId 7
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_southernoildepot_1_1
+Object.absolutePosition 1092.98/49.7133/254.463
+Object.rotation -92/0/0
+Object.setOSId 7
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_southernoildepot_1_0
+Object.absolutePosition 1081.02/48.782/240.953
+Object.rotation -90/0/0
+Object.setOSId 7
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_southernoildepot_lightjeep
+Object.absolutePosition 1036.04/48.782/293.634
+Object.rotation 90/0/0
+Object.setOSId 7
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_southernoildepot_attakheli
+Object.absolutePosition 1067.01/48.782/241.348
+Object.setOSId 7
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_farmhouse_aas
+Object.absolutePosition 1162.97/59.1587/868.634
+Object.rotation 90/0/0
+Object.setOSId 6
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_farmhouse_lightjeep_0
+Object.absolutePosition 1171.63/55.3631/862.744
+Object.rotation 120/0/0
+Object.setOSId 6
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_farmhouse_heavytank
+Object.absolutePosition 1169.57/54.9977/829.588
+Object.rotation 81.206/0/0
+Object.setOSId 6
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_farmhouse_0_2
+Object.absolutePosition 1266.32/54.9539/894.599
+Object.rotation 263.199/0/0
+Object.setOSId 6
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_farmhouse_lightjeep
+Object.absolutePosition 1231.82/56.4572/871.248
+Object.rotation 126/0/0
+Object.setOSId 6
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_truckstop_ats
+Object.absolutePosition 1077.08/48.782/712.633
+Object.rotation 180/0/0
+Object.setOSId 1
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_truckstop_0
+Object.absolutePosition 1110.12/48.782/634.545
+Object.rotation -90/0/0
+Object.setOSId 1
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_truckstop_heavytank
+Object.absolutePosition 1119.08/48.782/709.973
+Object.rotation 180/0/0
+Object.setOSId 1
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_truckstop_aas
+Object.absolutePosition 1117.61/53.623/638.245
+Object.rotation -90/0/0
+Object.setOSId 1
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_truckstop_aav
+Object.absolutePosition 1084.54/48.782/653.318
+Object.setOSId 1
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_truckstop_5
+Object.absolutePosition 1065.81/48.782/705.633
+Object.rotation -179.392/0/0
+Object.setOSId 1
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_truckstop_lightjeep
+Object.absolutePosition 1110.89/48.782/667.711
+Object.rotation -90.737/0/0
+Object.setOSId 1
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_farmhouse_attakheli
+Object.absolutePosition 1204.74/59.9163/913.859
+Object.rotation 166/0/0
+Object.setOSId 6
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_farmhouse_heavytank
+Object.absolutePosition 1200.14/54.9903/797.436
+Object.rotation 26/0/0
+Object.setOSId 6
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_overpass_1_1
+Object.absolutePosition 1242.03/60.2029/790.318
+Object.rotation -39.8997/0/0
+Object.setOSId 3

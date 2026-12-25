@@ -1,0 +1,29 @@
+rem *** Setup Commander Artillery Assets ***
+ObjectTemplate.active MECFXHowitzerBundle
+rem -------------------------------------
+ObjectTemplate.addTemplate 2a65DummyHowitzer
+ObjectTemplate.setPosition -33.683/0/33.8679
+ObjectTemplate.setRotation 180/0/0
+ObjectTemplate.addTemplate 2a65DummyHowitzer
+ObjectTemplate.setPosition 67.5091/0/-23
+ObjectTemplate.setRotation 180/0/0
+
+ObjectTemplate.active USCVFXHowitzerBundle
+rem -------------------------------------
+ObjectTemplate.addTemplate M777DummyHowitzer
+ObjectTemplate.setPosition 157.398/1.20401/-53.157
+ObjectTemplate.setRotation 90/0/0
+ObjectTemplate.addTemplate M777DummyHowitzer
+ObjectTemplate.setPosition 132.945/2.10098/280768
+ObjectTemplate.setRotation 90/0/0
+
+
+rem
+rem  *** Alternate Vehicles for Vehicle Drops. ***
+rem
+
+ObjectTemplate.active US_VehicleCrateSpawner
+ObjectTemplate.setObjectTemplate 2 hmmwv
+
+ObjectTemplate.active MEC_VehicleCrateSpawner
+ObjectTemplate.setObjectTemplate 1 jep_vodnik

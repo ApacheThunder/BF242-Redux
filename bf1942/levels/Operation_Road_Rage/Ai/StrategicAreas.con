@@ -1,0 +1,77 @@
+aiStrategicArea.create CP_64p_RR_FarmHouse 883/1843 888/1848 5
+aiStrategicArea.create CP_64p_RR_GasStation 880/1408 895/1423 15
+aiStrategicArea.create CP_64p_RR_Junkyard 1093/1241.6 1110/1258.6 17
+aiStrategicArea.create CP_64p_RR_Mall 823/819 838/834 15
+aiStrategicArea.create CP_64p_RR_Overpass 982/1046 992/1056 10
+aiStrategicArea.create CP_64p_RR_SouthernOilDepot 1057/273 1062/278 5
+aiStrategicArea.create CP_64p_RR_truckstop 1100/639 1115/654 15
+
+
+aiStrategicArea.setActive CP_64p_RR_FarmHouse
+aiStrategicArea.addObjectTypeFlag ControlPoint
+AIStrategicArea.setOrderPosition Infantry 885.506/1845.703
+AIStrategicArea.setOrderPosition Tank 899.265/1845.003
+aiStrategicArea.setSide 2
+aiStrategicArea.vehicleSearchRadius 14.1421
+
+aiStrategicArea.setActive CP_64p_RR_GasStation
+AIStrategicArea.addNeighbour CP_64p_RR_FarmHouse
+AIStrategicArea.addNeighbour CP_64p_RR_Junkyard
+AIStrategicArea.addNeighbour CP_64p_RR_Overpass
+AIStrategicArea.addNeighbour CP_64p_RR_Mall
+aiStrategicArea.addObjectTypeFlag ControlPoint
+AIStrategicArea.setOrderPosition Infantry 891.59/1423.112
+AIStrategicArea.setOrderPosition Tank 907.065/1423.003
+aiStrategicArea.setSide 2
+aiStrategicArea.vehicleSearchRadius 42.4264
+
+aiStrategicArea.setActive CP_64p_RR_Junkyard
+AIStrategicArea.addNeighbour CP_64p_RR_GasStation
+AIStrategicArea.addNeighbour CP_64p_RR_FarmHouse
+AIStrategicArea.addNeighbour CP_64p_RR_Overpass
+AIStrategicArea.addNeighbour CP_64p_RR_truckstop
+aiStrategicArea.addObjectTypeFlag ControlPoint
+AIStrategicArea.setOrderPosition Infantry 1106.8337/1261.065
+AIStrategicArea.setOrderPosition Tank 1109.7051/1251.698
+aiStrategicArea.setSide 2
+aiStrategicArea.vehicleSearchRadius 48.0833
+
+aiStrategicArea.setActive CP_64p_RR_Mall
+AIStrategicArea.addNeighbour CP_64p_RR_GasStation
+AIStrategicArea.addNeighbour CP_64p_RR_Overpass
+AIStrategicArea.addNeighbour CP_64p_RR_truckstop
+AIStrategicArea.addNeighbour CP_64p_RR_SouthernOilDepot
+aiStrategicArea.addObjectTypeFlag ControlPoint
+AIStrategicArea.setOrderPosition Infantry 838.713/830.397
+AIStrategicArea.setOrderPosition Tank 849.687/833.866
+aiStrategicArea.setSide 2
+aiStrategicArea.vehicleSearchRadius 42.4264
+
+aiStrategicArea.setActive CP_64p_RR_Overpass
+AIStrategicArea.addNeighbour CP_64p_RR_Junkyard
+AIStrategicArea.addNeighbour CP_64p_RR_GasStation
+AIStrategicArea.addNeighbour CP_64p_RR_Mall
+AIStrategicArea.addNeighbour CP_64p_RR_truckstop
+aiStrategicArea.addObjectTypeFlag ControlPoint
+AIStrategicArea.setOrderPosition Infantry 999.9518/1053.8597
+AIStrategicArea.setOrderPosition Tank 985.207/1060.4142
+aiStrategicArea.setSide 0
+aiStrategicArea.vehicleSearchRadius 42.4264
+
+aiStrategicArea.setActive CP_64p_RR_SouthernOilDepot
+aiStrategicArea.addObjectTypeFlag ControlPoint
+AIStrategicArea.setOrderPosition Infantry 1058.3923/276.361
+AIStrategicArea.setOrderPosition Tank 1050.3851/273.771
+aiStrategicArea.setSide 1
+aiStrategicArea.vehicleSearchRadius 14.1421
+
+aiStrategicArea.setActive CP_64p_RR_truckstop
+AIStrategicArea.addNeighbour CP_64p_RR_Junkyard
+AIStrategicArea.addNeighbour CP_64p_RR_Overpass
+AIStrategicArea.addNeighbour CP_64p_RR_Mall
+AIStrategicArea.addNeighbour CP_64p_RR_SouthernOilDepot
+aiStrategicArea.addObjectTypeFlag ControlPoint
+AIStrategicArea.setOrderPosition Infantry 1115.0061/658.086
+AIStrategicArea.setOrderPosition Tank 1108.9601/652.11
+aiStrategicArea.setSide 1
+aiStrategicArea.vehicleSearchRadius 42.4264

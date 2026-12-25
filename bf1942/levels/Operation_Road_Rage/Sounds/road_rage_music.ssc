@@ -1,0 +1,18 @@
+newPatch
+load @ROOT/Sound/@RTD/LevelAmbients/road_rage_music.wav
+loop
+minDistance 40
+volume 0.74
+stereo
+dopplerOff
+priority -15
+
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 15
+	param 40
+	param 1
+	param -1	
+endEffect

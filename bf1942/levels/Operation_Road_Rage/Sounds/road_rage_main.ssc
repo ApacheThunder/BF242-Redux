@@ -1,0 +1,7 @@
+newPatch
+load @ROOT/Sound/@RTD/LevelAmbients/road_rage_main.wav
+loop
+stereo
+minDistance 300000
+volume 0.74
+priority -15

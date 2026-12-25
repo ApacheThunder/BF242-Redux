@@ -1,0 +1,7551 @@
+rem
+rem *** Init Destructibles ***
+rem
+run Init/Destructibles
+rem
+rem *** Static Objects ***
+rem
+Object.create xp2_pylon_01_bf2
+Object.absolutePosition 978.937/52.151/1047.4
+Object.rotation -162.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_picnictable_01_bf2
+Object.absolutePosition 1300.25/53.031/1144.83
+Object.rotation -7.40001/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_picnictable_01_bf2
+Object.absolutePosition 1388.65/52.982/1174.8
+Object.rotation -84.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create construct_metal_plate_ramp_bf2
+Object.absolutePosition 1293.5/53.491/1136.68
+Object.rotation 101.1/8.7/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pylon_01_bf2
+Object.absolutePosition 980.066/52.063/1041.82
+Object.rotation -137.2/6.4/-3.29996
+rem
+rem ***  ***
+rem
+Object.create xp2_oiltruck_01_tank_bf2
+Object.absolutePosition 940.23/51.0/1488.1
+Object.rotation -118.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oiltruck_01_tank_bf2
+Object.absolutePosition 1090.62/48.783/665.621
+Object.rotation -5.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 890.913/57.41/1795.86
+Object.rotation 180.0/9.5/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 893.924/56.807/1792.99
+Object.rotation -90.0/0.0/11.9
+rem
+rem ***  ***
+rem
+Object.create xp2_farmfence_post_bf2
+Object.absolutePosition 857.973/52.577/1772.61
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_farmfence_post_bf2
+Object.absolutePosition 906.169/56.911/1796.14
+Object.rotation 0.0/-9.5/0.0
+rem
+rem ***  ***
+rem
+Object.create civiliancar2wreck4_bf2
+Object.absolutePosition 900.366/51.719/1412.02
+Object.rotation -109.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oiltruck_01_box_bf2
+Object.absolutePosition 943.959/51.0/1375.56
+Object.rotation 1.10003/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oiltruck_01_tank_bf2
+Object.absolutePosition 824.476/51.0/1391.8
+Object.rotation -87.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oiltruck_01_flatbed_bf2
+Object.absolutePosition 824.109/50.989/1383.14
+Object.rotation 87.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oiltruck_01_box_bf2
+Object.absolutePosition 824.744/50.989/1466.83
+Object.rotation 90.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oiltruck_01_tank_bf2
+Object.absolutePosition 854.976/50.989/1427.97
+Object.rotation -178.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oiltruck_01_box_bf2
+Object.absolutePosition 920.37/51.0/1470.07
+Object.rotation -79.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oiltruck_01_box_bf2
+Object.absolutePosition 833.449/47.928/853.36
+Object.rotation 90.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oiltruck_01_flatbed_bf2
+Object.absolutePosition 890.117/51.0/1457.05
+Object.rotation -93.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oiltruck_01_box_bf2
+Object.absolutePosition 1137.61/48.783/635.05
+Object.rotation 93.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oiltruck_01_tank_bf2
+Object.absolutePosition 923.914/50.989/1407.19
+Object.rotation 54.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oiltruck_01_box_bf2
+Object.absolutePosition 958.888/50.909/1402.3
+Object.rotation 172.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oiltruck_01_tank_bf2
+Object.absolutePosition 1175.87/48.772/695.79
+Object.rotation -93.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oiltruck_01_flatbed_bf2
+Object.absolutePosition 1177.09/48.772/606.477
+Object.rotation -89.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oiltruck_01_tank_bf2
+Object.absolutePosition 1136.81/48.772/666.556
+Object.rotation 88.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oiltruck_01_box_bf2
+Object.absolutePosition 1176.07/48.769/653.641
+Object.rotation -83.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oiltruck_01_tank_bf2
+Object.absolutePosition 1060.02/48.783/590.732
+Object.rotation 3.00003/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oiltruck_01_flatbed_bf2
+Object.absolutePosition 1137.48/48.783/657.236
+Object.rotation 94.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oiltruck_01_box_bf2
+Object.absolutePosition 1056.18/48.783/618.569
+Object.rotation 31.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oiltruck_01_box_bf2
+Object.absolutePosition 1096.6/48.783/646.883
+Object.rotation 0.100871/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oiltruck_01_tank_bf2
+Object.absolutePosition 1055.51/48.772/677.135
+Object.rotation -34.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oiltruck_01_flatbed_bf2
+Object.absolutePosition 1070.58/48.772/652.486
+Object.rotation 3.00003/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oiltruck_01_box_bf2
+Object.absolutePosition 1043.83/48.783/712.504
+Object.rotation 177.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rr_dividers_04_bf2
+Object.absolutePosition 991.352/51.673/908.29
+Object.rotation -180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rr_dividers_05_bf2
+Object.absolutePosition 991.142/51.311/634.359
+Object.rotation -180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create ambstat_bp2onlysmoke2
+Object.absolutePosition 1228.18/55.378/800.298
+Object.rotation -116.4/7.10002/32.2
+rem
+rem ***  ***
+rem
+Object.create ambstat_bp2onlysmoke2
+Object.absolutePosition 1248.52/55.356/895.926
+Object.rotation -164.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create ambstat_bp2onlysmoke2
+Object.absolutePosition 859.647/48.349/857.102
+Object.rotation -71.2/34.3/6.79999
+rem
+rem ***  ***
+rem
+Object.create ambstat_bp2onlysmoke2
+Object.absolutePosition 901.233/51.228/1417.83
+Object.rotation -78.3/-3.37743e-006/37.8
+rem
+rem ***  ***
+rem
+Object.create ambstat_bp2onlysmoke2
+Object.absolutePosition 1045.51/49.751/1197.52
+Object.rotation 0.0/18.9/0.0
+rem
+rem ***  ***
+rem
+Object.create ambstat_bp2onlysmoke2
+Object.absolutePosition 1028.02/49.739/1342.99
+Object.rotation -58.0/-1.8/22.8
+rem
+rem ***  ***
+rem
+Object.create ambstat_bp2onlysmoke2
+Object.absolutePosition 1060.49/61.391/1050.72
+Object.rotation 1.39998/-23.6/-3.49995
+rem
+rem ***  ***
+rem
+Object.create ambstat_bp2onlysmoke2
+Object.absolutePosition 992.232/61.524/1056.42
+Object.rotation 13.2/9.19998/2.09994
+rem
+rem ***  ***
+rem
+Object.create ambstat_bp2onlysmoke2
+Object.absolutePosition 955.796/62.435/1064.58
+Object.rotation -0.301316/39.4/-0.600357
+rem
+rem ***  ***
+rem
+Object.create xp2_highway_service_bf2
+Object.absolutePosition 1020.15/48.847/567.571
+Object.rotation -145.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highway_service_bf2
+Object.absolutePosition 979.0/48.631/1611.0
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create barrel_green_bf2
+Object.absolutePosition 1090.88/49.319/1275.98
+Object.rotation 134.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create construct_metal_plate_ramp_bf2
+Object.absolutePosition 1088.91/49.57/1277.53
+Object.rotation -3.00009/9.69999/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewallpost_01_bf2
+Object.absolutePosition 1390.39/47.143/1068.35
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 1028.7/60.679/1056.71
+Object.rotation 12.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_interchange_03_bf2
+Object.absolutePosition 992.929/60.269/1055.98
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rr_dividers_02_bf2
+Object.absolutePosition 992.328/49.472/1312.84
+Object.rotation -180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highway_service_bf2
+Object.absolutePosition 959.012/50.361/1522.92
+Object.rotation 26.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highway_service_bf2
+Object.absolutePosition 1004.57/51.929/514.0
+Object.rotation -180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fueltank_01_bf2
+Object.absolutePosition 1077.05/49.891/719.095
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create container_cargo_red_bf2
+Object.absolutePosition 1055.23/50.082/1319.24
+Object.rotation -80.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create container_cargo_red_bf2
+Object.absolutePosition 1042.58/50.082/1317.4
+Object.rotation -95.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create container_cargo_red_bf2
+Object.absolutePosition 1102.14/50.082/1276.54
+Object.rotation -6.49999/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rr_junkyardfence_bf2
+Object.absolutePosition 1070.98/50.214/1298.97
+Object.rotation 180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rr_brickwall_bf2
+Object.absolutePosition 941.746/47.277/744.438
+Object.rotation -180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pylon_01_bf2
+Object.absolutePosition 992.732/51.785/1331.36
+Object.rotation -18.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pylon_01_bf2
+Object.absolutePosition 979.907/52.151/1044.79
+Object.rotation -26.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pylon_01_bf2
+Object.absolutePosition 987.601/51.989/793.463
+Object.rotation -7.79999/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 1126.42/48.791/654.089
+Object.rotation -88.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 1187.11/48.791/694.433
+Object.rotation -91.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 1187.07/48.791/688.382
+Object.rotation -88.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 1187.39/48.821/646.239
+Object.rotation -88.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 1179.92/48.791/700.995
+Object.rotation -1.29996/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 1126.57/48.791/666.87
+Object.rotation -91.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 1187.22/48.791/670.416
+Object.rotation -88.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 1187.38/48.791/677.734
+Object.rotation -96.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 1146.96/48.791/705.948
+Object.rotation -88.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 1127.17/48.791/635.271
+Object.rotation -88.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 1147.0/48.791/716.652
+Object.rotation -91.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 1187.33/48.791/664.244
+Object.rotation -88.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 1151.52/48.791/701.735
+Object.rotation 12.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 1160.55/48.786/700.333
+Object.rotation -10.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 1187.84/48.791/652.399
+Object.rotation -78.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 1188.69/48.951/633.233
+Object.rotation -100.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 1187.31/48.791/658.462
+Object.rotation -91.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 1167.7/48.791/700.917
+Object.rotation 1.20008/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 1173.87/48.791/701.028
+Object.rotation 1.20008/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaybridge_02_bf2
+Object.absolutePosition 992.889/45.84/1763.11
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rr_dividers_01_bf2
+Object.absolutePosition 993.808/49.373/1787.02
+Object.rotation 180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 936.013/57.633/1829.01
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 936.012/57.633/1823.01
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 935.984/57.617/1883.0
+Object.rotation 89.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 936.013/57.631/1877.01
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 936.013/57.632/1871.01
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 936.013/57.633/1865.01
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 936.013/57.633/1859.01
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 936.013/57.633/1853.01
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 936.013/57.633/1847.01
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 936.013/57.633/1841.01
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 936.013/57.633/1835.01
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 933.012/57.633/1820.06
+Object.rotation -180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_pole_3m_bf2
+Object.absolutePosition 1147.12/50.201/1234.15
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_3x12m_broken_bf2
+Object.absolutePosition 1170.83/50.081/1264.01
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_3x12m_bf2
+Object.absolutePosition 1170.83/50.081/1252.01
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_3x24m_corner_01_bf2
+Object.absolutePosition 1153.49/49.574/1288.5
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_3x24m_bf2
+Object.absolutePosition 1134.99/50.081/1293.9
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_3x12m_broken_bf2
+Object.absolutePosition 1153.01/50.081/1234.17
+Object.rotation 180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_3x12m_corner_02_bf2
+Object.absolutePosition 1159.0/50.081/1282.0
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_3x24m_corner_01_bf2
+Object.absolutePosition 1165.5/49.574/1239.51
+Object.rotation -180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_3x12m_corner_01_bf2
+Object.absolutePosition 1170.83/50.081/1270.08
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_pole_3m_bf2
+Object.absolutePosition 1093.82/50.09/331.127
+Object.rotation 180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_pole_3m_bf2
+Object.absolutePosition 1016.11/50.496/253.19
+Object.rotation 180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_3x12m_corner_01_bf2
+Object.absolutePosition 1093.83/50.33/331.081
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_3x12m_corner_01_bf2
+Object.absolutePosition 1027.92/50.33/336.832
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_3x12m_bf2
+Object.absolutePosition 1022.17/50.33/276.991
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_3x12m_corner_02_bf2
+Object.absolutePosition 1016.0/50.33/265.0
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_3x12m_corner_02_bf2
+Object.absolutePosition 1022.0/50.33/247.0
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_3x24m_bf2
+Object.absolutePosition 1022.17/50.33/294.991
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_3x24m_bf2
+Object.absolutePosition 1022.17/50.33/318.991
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_3x24m_bf2
+Object.absolutePosition 906.832/49.333/694.009
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_3x24m_bf2
+Object.absolutePosition 1051.99/50.33/336.832
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_3x72m_bf2
+Object.absolutePosition 853.01/49.333/676.168
+Object.rotation 180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_3x24m_bf2
+Object.absolutePosition 1022.17/50.33/162.991
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_3x12m_broken_bf2
+Object.absolutePosition 1033.99/50.33/336.832
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_3x24m_bf2
+Object.absolutePosition 1075.99/50.33/336.832
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_gas_pumps_bf2
+Object.absolutePosition 1100.76/49.744/1258.79
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_watertower_02_bf2
+Object.absolutePosition 918.852/82.017/1260.05
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create flower_pot_bf2
+Object.absolutePosition 1272.29/55.058/885.384
+Object.rotation -92.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create flower_pot_bf2
+Object.absolutePosition 1246.95/55.05/801.56
+Object.rotation -40.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create flower_pot_bf2
+Object.absolutePosition 1166.13/55.309/854.914
+Object.rotation 115.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create flower_pot_bf2
+Object.absolutePosition 1229.9/55.135/930.379
+Object.rotation 89.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_lrgstrgbuilding_02_bf2
+Object.absolutePosition 1084.85/53.544/284.053
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create container_cl_blue_trash_bf2
+Object.absolutePosition 920.711/49.325/811.982
+Object.rotation -11.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create container_cl_blue_trash_bf2
+Object.absolutePosition 831.389/48.877/716.248
+Object.rotation 89.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 1363.12/52.409/1100.36
+Object.rotation 164.0/10.3/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_bush_02_bf2
+Object.absolutePosition 1334.5/53.809/1024.85
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_01_bf2
+Object.absolutePosition 1326.71/58.001/1039.9
+Object.rotation 178.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create ladder_rr_noholders_bf2
+Object.absolutePosition 1368.65/50.165/1080.83
+Object.rotation -90.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_bungalow_02_bf2
+Object.absolutePosition 1363.41/55.637/1086.13
+Object.rotation -90.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaysign_bracket_bf2
+Object.absolutePosition 745.13/58.111/1055.99
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_freewaysign_01_bf2
+Object.absolutePosition 998.083/56.312/981.942
+Object.rotation -180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create ambstat_bp2onlysmoke
+Object.absolutePosition 889.528/49.574/799.746
+Object.rotation -35.4/-17.3/0.0
+rem
+rem ***  ***
+rem
+Object.create ambstat_bp2onlysmoke
+Object.absolutePosition 988.572/53.915/1033.84
+Object.rotation -19.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create ambstat_bp2onlysmoke
+Object.absolutePosition 988.675/53.116/789.67
+Object.rotation 28.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create ambstat_bp2onlysmoke
+Object.absolutePosition 875.014/49.131/897.038
+Object.rotation 34.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create ambstat_bp2onlysmoke
+Object.absolutePosition 918.435/50.388/884.471
+Object.rotation 7.79999/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create ambstat_bp2onlysmoke
+Object.absolutePosition 891.854/48.891/919.454
+Object.rotation -65.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create ambstat_bp2onlysmoke
+Object.absolutePosition 985.831/53.29/1315.44
+Object.rotation -57.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create ladder_rr_noholders_bf2
+Object.absolutePosition 1388.53/51.987/1228.78
+Object.rotation -79.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create ladder_rr_noholders_bf2
+Object.absolutePosition 1323.8/50.165/1213.3
+Object.rotation 113.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create ladder_rr_noholders_bf2
+Object.absolutePosition 1419.37/51.982/1144.51
+Object.rotation -89.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create ladder_rr_noholders_bf2
+Object.absolutePosition 1342.1/50.415/1017.77
+Object.rotation -0.600031/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create ladder_rr_noholders_bf2
+Object.absolutePosition 1276.6/54.482/832.338
+Object.rotation -75.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create ladder_rr_noholders_bf2
+Object.absolutePosition 1200.56/54.482/917.248
+Object.rotation 139.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_swingset_bf2
+Object.absolutePosition 1300.11/53.616/1121.6
+Object.rotation 82.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_bush_01_bf2
+Object.absolutePosition 1328.29/52.097/1072.5
+Object.rotation 38.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_bush_01_bf2
+Object.absolutePosition 1365.3/54.141/1199.37
+Object.rotation 38.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_bush_01_bf2
+Object.absolutePosition 1317.37/54.216/1161.55
+Object.rotation 38.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_bush_02_bf2
+Object.absolutePosition 1367.88/55.238/1160.22
+Object.rotation -90.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_bush_02_bf2
+Object.absolutePosition 1321.53/54.042/1235.01
+Object.rotation -159.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_bush_02_bf2
+Object.absolutePosition 1322.2/55.266/1183.0
+Object.rotation 157.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_bush_01_bf2
+Object.absolutePosition 1352.92/54.129/1129.86
+Object.rotation 38.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_bush_02_bf2
+Object.absolutePosition 1351.11/52.694/1073.39
+Object.rotation -169.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_picketfence_post_01_bf2
+Object.absolutePosition 1363.94/52.91/1103.76
+Object.rotation -93.9/0.0/4.10002
+rem
+rem ***  ***
+rem
+Object.create xp2_picketfence_01_bf2
+Object.absolutePosition 1363.68/53.142/1107.74
+Object.rotation -93.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_picketfence_01_bf2
+Object.absolutePosition 1363.81/53.068/1105.74
+Object.rotation -93.9/0.0/4.10002
+rem
+rem ***  ***
+rem
+Object.create xp2_picketfence_01_bf2
+Object.absolutePosition 1363.54/53.142/1109.73
+Object.rotation -93.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 1366.57/51.22/1031.03
+Object.rotation -128.5/-4.2/3.69999
+rem
+rem ***  ***
+rem
+Object.create xp2_picketfence_01_bf2
+Object.absolutePosition 1364.13/51.158/1076.36
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_picketfence_01_bf2
+Object.absolutePosition 1362.13/51.158/1076.36
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_picketfence_01_bf2
+Object.absolutePosition 1361.07/51.158/1075.44
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_ladder_40m_bf2
+Object.absolutePosition 918.605/70.141/1263.65
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaysign_bracket_bf2
+Object.absolutePosition 1238.92/58.184/1055.99
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaysign_03_bf2
+Object.absolutePosition 1238.5/60.757/1051.01
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaysign_04_bf2
+Object.absolutePosition 1239.38/60.757/1060.51
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaysign_bracket_bf2
+Object.absolutePosition 1045.65/68.087/1056.06
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaysign_bracket_wrecked_bf2
+Object.absolutePosition 940.006/68.461/1055.88
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_lrgstrgbuilding_02_bf2
+Object.absolutePosition 1159.8/53.544/1256.74
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_picketfence_01_bf2
+Object.absolutePosition 1361.07/50.885/1071.46
+Object.rotation -90.0/-4.90342e-007/7.30004
+rem
+rem ***  ***
+rem
+Object.create xp2_picketfence_01_bf2
+Object.absolutePosition 1361.07/51.081/1073.45
+Object.rotation -90.0/0.0/3.40001
+rem
+rem ***  ***
+rem
+Object.create xp2_picketfence_01_bf2
+Object.absolutePosition 1366.14/51.158/1076.36
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_picketfence_01_bf2
+Object.absolutePosition 1361.07/50.552/1069.48
+Object.rotation -90.0/0.0/11.5
+rem
+rem ***  ***
+rem
+Object.create xp2_rr_picketfence_04_bf2
+Object.absolutePosition 1148.47/55.035/848.52
+Object.rotation 180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rr_picketfence_03_bf2
+Object.absolutePosition 1193.12/55.452/921.981
+Object.rotation -180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_01_bf2
+Object.absolutePosition 1323.83/61.043/1099.91
+Object.rotation -3.20002/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_01_bf2
+Object.absolutePosition 1234.77/59.083/1074.11
+Object.rotation -122.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_01_bf2
+Object.absolutePosition 1368.02/57.678/1008.45
+Object.rotation -67.8/-6.2/1.49998
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaysign_05_bf2
+Object.absolutePosition 951.554/63.014/1055.92
+Object.rotation -153.4/13.8/0.699975
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaysign_04_bf2
+Object.absolutePosition 745.591/60.684/1060.51
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaysign_03_bf2
+Object.absolutePosition 744.709/60.684/1051.01
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaysign_02_bf2
+Object.absolutePosition 1045.2/70.663/1050.88
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaysign_01_bf2
+Object.absolutePosition 1046.14/70.663/1060.79
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewallpost_01_bf2
+Object.absolutePosition 1009.97/46.741/702.652
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewallpost_01_bf2
+Object.absolutePosition 969.566/46.821/1496.84
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_bush_01_bf2
+Object.absolutePosition 1098.48/55.399/887.083
+Object.rotation 66.4/-4.91596e-007/4.8
+rem
+rem ***  ***
+rem
+Object.create xp2_bush_02_bf2
+Object.absolutePosition 1096.49/56.682/861.71
+Object.rotation -83.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_bush_02_bf2
+Object.absolutePosition 1210.03/59.065/830.392
+Object.rotation -149.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_picketfence_post_01_bf2
+Object.absolutePosition 1268.82/55.677/929.85
+Object.rotation -6.60001/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_picketfence_post_01_bf2
+Object.absolutePosition 1262.07/55.676/984.331
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_picketfence_post_01_bf2
+Object.absolutePosition 1286.11/55.677/984.331
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_picketfece_broken_02_bf2
+Object.absolutePosition 1287.65/55.675/983.855
+Object.rotation -133.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_picketfence_broken_01_bf2
+Object.absolutePosition 1275.75/55.698/984.792
+Object.rotation 146.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_picketfence_post_01_bf2
+Object.absolutePosition 1284.04/55.677/1009.3
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_picketfence_broken_01_bf2
+Object.absolutePosition 1290.72/55.698/944.316
+Object.rotation 56.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_picketfece_broken_02_bf2
+Object.absolutePosition 1290.37/55.675/954.182
+Object.rotation 136.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_picketfence_post_01_bf2
+Object.absolutePosition 1290.27/55.68/943.645
+Object.rotation 0.0/3.6/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_picketfece_broken_02_bf2
+Object.absolutePosition 1294.83/55.675/898.4
+Object.rotation 136.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_picketfence_broken_01_bf2
+Object.absolutePosition 1293.91/55.698/888.475
+Object.rotation 56.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_picketfence_post_01_bf2
+Object.absolutePosition 1293.47/55.688/887.816
+Object.rotation 0.0/3.6/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_picketfece_broken_02_bf2
+Object.absolutePosition 1285.57/55.675/1008.83
+Object.rotation -133.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_picketfence_broken_01_bf2
+Object.absolutePosition 1275.9/55.698/1009.66
+Object.rotation 177.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rr_picketfence_02_bf2
+Object.absolutePosition 1280.72/54.786/862.591
+Object.rotation 180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rr_picketfence_01_bf2
+Object.absolutePosition 1277.68/53.439/956.805
+Object.rotation 180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_bush_02_bf2
+Object.absolutePosition 1126.18/58.367/935.731
+Object.rotation 59.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_bush_01_bf2
+Object.absolutePosition 1218.93/58.263/848.78
+Object.rotation 66.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_bush_01_bf2
+Object.absolutePosition 1267.62/56.785/848.066
+Object.rotation 28.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_bush_01_bf2
+Object.absolutePosition 1268.48/56.624/929.805
+Object.rotation 66.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_bush_01_bf2
+Object.absolutePosition 1238.98/56.789/787.471
+Object.rotation -29.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_bush_01_bf2
+Object.absolutePosition 1179.4/56.801/803.144
+Object.rotation 66.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_bush_01_bf2
+Object.absolutePosition 1170.58/56.871/795.194
+Object.rotation 38.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_bush_01_bf2
+Object.absolutePosition 1187.25/56.778/890.917
+Object.rotation 38.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_bush_02_bf2
+Object.absolutePosition 1286.07/57.74/958.156
+Object.rotation 171.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_bush_02_bf2
+Object.absolutePosition 1270.52/58.281/789.982
+Object.rotation 112.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_bush_02_bf2
+Object.absolutePosition 1227.72/57.74/767.127
+Object.rotation 112.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_bush_02_bf2
+Object.absolutePosition 1145.57/57.931/810.361
+Object.rotation 58.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_bush_02_bf2
+Object.absolutePosition 1152.18/57.773/876.952
+Object.rotation -149.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_bush_02_bf2
+Object.absolutePosition 1234.95/58.25/955.221
+Object.rotation -84.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_bush_01_bf2
+Object.absolutePosition 1229.89/56.721/926.327
+Object.rotation 38.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_interchange_fence_01_bf2
+Object.absolutePosition 1017.96/62.936/1064.5
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_interchange_fence_02_bf2
+Object.absolutePosition 1018.13/62.71/1047.48
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_interchange_fence_02_bf2
+Object.absolutePosition 967.756/62.71/1064.45
+Object.rotation -180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_interchange_fence_01_bf2
+Object.absolutePosition 967.922/62.936/1047.43
+Object.rotation -180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 1344.6/51.671/1137.99
+Object.rotation 119.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create civiliancar2wreck6_bf2
+Object.absolutePosition 1339.49/51.406/1206.78
+Object.rotation 108.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create civiliancar1wreck_bf2
+Object.absolutePosition 1325.45/52.935/1109.24
+Object.rotation 82.0/2.8/0.0
+rem
+rem ***  ***
+rem
+Object.create ladder_rr_noholders_bf2
+Object.absolutePosition 1214.47/54.482/776.448
+Object.rotation -1.49998/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create ladder_rr_noholders_bf2
+Object.absolutePosition 1246.99/54.39/784.8
+Object.rotation -40.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create civiliancar2wreck6_bf2
+Object.absolutePosition 1268.7/55.694/870.235
+Object.rotation -88.1/1.09999/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highway_billboard_02_bf2
+Object.absolutePosition 972.35/52.901/611.124
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highway_billboard_02_bf2
+Object.absolutePosition 1011.16/53.745/1528.42
+Object.rotation -180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highway_billboard_01_bf2
+Object.absolutePosition 966.815/52.678/1570.07
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highway_billboard_01_bf2
+Object.absolutePosition 1011.13/55.034/907.523
+Object.rotation -160.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highway_billboard_01_bf2
+Object.absolutePosition 974.083/54.993/1201.33
+Object.rotation 16.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewallpost_01_bf2
+Object.absolutePosition 1289.05/50.654/1128.64
+Object.rotation 84.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 1291.85/55.088/1012.79
+Object.rotation 77.5/-2.8/14.5
+rem
+rem ***  ***
+rem
+Object.create ladder_rr_noholders_bf2
+Object.absolutePosition 1307.14/51.987/1148.46
+Object.rotation 87.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 1309.58/48.012/1211.09
+Object.rotation -65.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 1306.81/48.012/1205.02
+Object.rotation -66.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 1304.2/48.012/1198.88
+Object.rotation -68.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_gardenshed_01_bf2
+Object.absolutePosition 1138.95/55.079/849.583
+Object.rotation 92.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pedestrian_railing_end_bf2
+Object.absolutePosition 1214.0/53.232/972.597
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pedestrian_railing_12m_bf2
+Object.absolutePosition 1214.0/53.232/978.897
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pedestrian_railing_end_bf2
+Object.absolutePosition 1214.0/53.232/985.197
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pedestrian_railing_12m_bf2
+Object.absolutePosition 1214.02/53.232/1009.11
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pedestrian_railing_end_bf2
+Object.absolutePosition 1214.03/53.232/1002.81
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 1141.58/59.425/851.773
+Object.rotation 68.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_recyclingdumpster_01_bf2
+Object.absolutePosition 940.599/49.425/522.94
+Object.rotation 126.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_recyclingdumpster_01_bf2
+Object.absolutePosition 905.541/47.686/707.626
+Object.rotation 126.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_recyclingdumpster_01_bf2
+Object.absolutePosition 820.053/48.207/804.232
+Object.rotation -106.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create basket_hoops_bf2
+Object.absolutePosition 1174.61/56.471/866.368
+Object.rotation -62.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create basket_hoops_bf2
+Object.absolutePosition 1274.02/56.859/911.551
+Object.rotation -4.50002/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create basket_hoops_bf2
+Object.absolutePosition 1197.2/56.837/790.902
+Object.rotation 118.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 1205.98/60.231/788.207
+Object.rotation 156.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 1263.59/59.77/854.299
+Object.rotation 97.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 1250.55/59.81/808.3
+Object.rotation 131.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 1290.27/59.91/873.17
+Object.rotation -17.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 1168.39/60.064/845.763
+Object.rotation -17.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 1259.69/59.538/958.029
+Object.rotation -17.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 1263.5/59.835/903.157
+Object.rotation 171.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 1083.39/55.212/941.872
+Object.rotation 36.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 1100.59/51.954/909.06
+Object.rotation 36.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rock25m_bf2
+Object.absolutePosition 1130.03/53.354/925.16
+Object.rotation -96.1/-1.13069e-006/90.0
+rem
+rem ***  ***
+rem
+Object.create ladder_rr_platform_bf2
+Object.absolutePosition 1014.96/51.27/1065.07
+Object.rotation -180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create ladder_rr_platform_bf2
+Object.absolutePosition 970.923/51.285/1046.87
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create parkbench1_bf2
+Object.absolutePosition 1214.93/57.062/846.875
+Object.rotation -61.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create parkbench1_bf2
+Object.absolutePosition 1218.35/57.011/844.587
+Object.rotation 118.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create parkbench1_bf2
+Object.absolutePosition 1126.0/54.122/917.001
+Object.rotation -104.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create parkbench1_bf2
+Object.absolutePosition 1123.0/54.106/923.0
+Object.rotation -126.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create parkbench1_bf2
+Object.absolutePosition 1184.53/52.51/995.355
+Object.rotation 91.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create parkbench1_bf2
+Object.absolutePosition 1209.18/52.503/978.901
+Object.rotation -86.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create parkbench1_bf2
+Object.absolutePosition 1206.03/52.492/1003.47
+Object.rotation -113.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create parkbench1_bf2
+Object.absolutePosition 1184.32/52.51/989.075
+Object.rotation 78.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create basket_hoops_bf2
+Object.absolutePosition 1196.97/53.5/1005.78
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create basket_hoops_bf2
+Object.absolutePosition 1196.97/53.5/978.151
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pylon_01_bf2
+Object.absolutePosition 969.517/50.547/1523.94
+Object.rotation -149.3/-1.4/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pylon_01_bf2
+Object.absolutePosition 976.92/49.744/1533.4
+Object.rotation -163.2/0.899991/6.99995
+rem
+rem ***  ***
+rem
+Object.create xp2_pylon_01_bf2
+Object.absolutePosition 966.042/51.025/1513.67
+Object.rotation -142.6/-2.1/-1.3997
+rem
+rem ***  ***
+rem
+Object.create xp2_pylon_01_bf2
+Object.absolutePosition 1008.57/49.673/571.591
+Object.rotation 30.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pylon_01_bf2
+Object.absolutePosition 1004.5/49.824/564.56
+Object.rotation 16.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pylon_01_bf2
+Object.absolutePosition 1014.43/49.612/579.427
+Object.rotation 37.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 1128.26/53.663/1330.2
+Object.rotation 73.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_house_highway_01_bf2
+Object.absolutePosition 1119.24/51.506/661.428
+Object.rotation -180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rock25m_bf2
+Object.absolutePosition 742.077/49.377/995.187
+Object.rotation -9.49999/5.11297e-007/-90.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rock25m_bf2
+Object.absolutePosition 758.887/47.629/996.473
+Object.rotation 36.9/3.28285e-007/-90.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rock25m_bf2
+Object.absolutePosition 717.903/51.057/990.623
+Object.rotation 9.59999/-1.24272e-007/-90.0
+rem
+rem ***  ***
+rem
+Object.create civiliancar2wreck6_bf2
+Object.absolutePosition 956.842/47.511/744.964
+Object.rotation -133.2/22.9/-13.4
+rem
+rem ***  ***
+rem
+Object.create civiliancar2wreck6_bf2
+Object.absolutePosition 1046.01/49.964/1196.02
+Object.rotation -20.6/15.4/168.3
+rem
+rem ***  ***
+rem
+Object.create civiliancar2wreck6_bf2
+Object.absolutePosition 996.753/52.216/1087.48
+Object.rotation 50.6/4.10002/90.0
+rem
+rem ***  ***
+rem
+Object.create civiliancar2wreck6_bf2
+Object.absolutePosition 1059.94/49.441/1289.27
+Object.rotation 53.8/-5.67069e-007/90.0
+rem
+rem ***  ***
+rem
+Object.create civiliancar2wreck6_bf2
+Object.absolutePosition 1069.68/49.441/1310.31
+Object.rotation -29.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create civiliancar2wreck6_bf2
+Object.absolutePosition 878.146/48.632/854.321
+Object.rotation 100.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create civiliancar2wreck6_bf2
+Object.absolutePosition 986.077/51.732/1343.53
+Object.rotation -163.7/1.89999/90.0
+rem
+rem ***  ***
+rem
+Object.create civiliancar2wreck6_bf2
+Object.absolutePosition 1027.45/49.747/1344.82
+Object.rotation 144.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create civiliancar2wreck6_bf2
+Object.absolutePosition 1091.78/50.339/1329.12
+Object.rotation 168.8/8.79999/6.50005
+rem
+rem ***  ***
+rem
+Object.create civiliancar2wreck6_bf2
+Object.absolutePosition 1072.77/50.337/1281.37
+Object.rotation 154.6/8.79999/6.50005
+rem
+rem ***  ***
+rem
+Object.create civiliancar2wreck6_bf2
+Object.absolutePosition 1105.92/49.607/1281.1
+Object.rotation 126.0/-6.6/0.0
+rem
+rem ***  ***
+rem
+Object.create civiliancar2wreck6_bf2
+Object.absolutePosition 1067.18/49.412/1304.37
+Object.rotation 168.7/1.09999/0.0
+rem
+rem ***  ***
+rem
+Object.create barrel_green_bf2
+Object.absolutePosition 1056.32/49.319/239.27
+Object.rotation -32.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create barrel_green_bf2
+Object.absolutePosition 1078.78/49.247/330.048
+Object.rotation -32.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_house_shed_01_bf2
+Object.absolutePosition 1075.0/49.827/332.224
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create Axis_air_repairstation_bf2
+Object.absolutePosition 915.303/53.541/278.724
+Object.rotation -61.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create concretebarrier_bf2
+Object.absolutePosition 1097.71/53.555/914.376
+Object.rotation 17.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create concretebarrier_bf2
+Object.absolutePosition 1242.04/59.555/790.324
+Object.rotation 50.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 1277.74/56.122/793.061
+Object.rotation 143.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create floodlight_bf2
+Object.absolutePosition 1039.26/54.344/272.391
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create antennamast_bf2
+Object.absolutePosition 1084.25/66.535/306.959
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create storage_shed_bf2
+Object.absolutePosition 1034.0/52.33/288.196
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create storage_shed_bf2
+Object.absolutePosition 1056.15/52.408/309.97
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oilsilo_01_bf2
+Object.absolutePosition 1054.74/55.38/200.556
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oilsilo_01_bf2
+Object.absolutePosition 1140.1/55.38/240.87
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oilsilo_01_bf2
+Object.absolutePosition 1097.01/55.38/200.556
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_house_shed_01_bf2
+Object.absolutePosition 1046.0/50.004/1279.0
+Object.rotation -180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_pole_3m_bf2
+Object.absolutePosition 846.844/49.347/970.063
+Object.rotation 180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_3x12m_broken_bf2
+Object.absolutePosition 763.168/49.333/927.991
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_3x12m_corner_01_bf2
+Object.absolutePosition 768.919/49.333/987.832
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_3x72m_bf2
+Object.absolutePosition 763.168/49.333/885.99
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_3x12m_corner_01_bf2
+Object.absolutePosition 846.832/49.33/982.081
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_3x12m_broken_bf2
+Object.absolutePosition 846.832/49.33/976.009
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_3x24m_bf2
+Object.absolutePosition 763.168/49.333/945.991
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_3x24m_bf2
+Object.absolutePosition 781.009/49.333/688.168
+Object.rotation 180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_3x72m_bf2
+Object.absolutePosition 804.99/49.333/987.832
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_3x12m_broken_bf2
+Object.absolutePosition 811.009/49.333/676.168
+Object.rotation 180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_3x72m_bf2
+Object.absolutePosition 763.168/49.333/813.99
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_3x72m_bf2
+Object.absolutePosition 763.168/49.333/729.99
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_3x72m_bf2
+Object.absolutePosition 1022.17/50.33/210.99
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_3x24m_bf2
+Object.absolutePosition 763.168/49.333/969.991
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_3x12m_broken_bf2
+Object.absolutePosition 763.168/49.333/771.991
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_3x12m_corner_01_bf2
+Object.absolutePosition 799.168/49.333/681.919
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_3x12m_broken_bf2
+Object.absolutePosition 895.009/49.362/676.168
+Object.rotation 180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_3x12m_corner_01_bf2
+Object.absolutePosition 901.081/49.362/676.168
+Object.rotation -180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_3x12m_corner_02_bf2
+Object.absolutePosition 799.0/49.333/682.0
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_3x12m_corner_01_bf2
+Object.absolutePosition 763.168/49.333/693.919
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_truckstop_01_bf2
+Object.absolutePosition 1072.46/52.698/652.845
+Object.rotation 179.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_stripmall_office_02_bf2
+Object.absolutePosition 906.808/48.057/767.794
+Object.rotation -180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 1043.0/57.903/371.983
+Object.rotation 152.8/-5.3/1.99998
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_01_bf2
+Object.absolutePosition 1019.0/59.221/352.0
+Object.rotation 109.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create gatehouse_bf2
+Object.absolutePosition 1028.98/50.767/267.854
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create Axis_concreteblock_helipad_bf2
+Object.absolutePosition 1044.99/48.9/241.006
+Object.rotation 180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create Axis_concreteblock_helipad_bf2
+Object.absolutePosition 1066.99/48.9/241.006
+Object.rotation 180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_motel_01_bf2
+Object.absolutePosition 933.578/49.452/549.432
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_newgasstation_01_bf2
+Object.absolutePosition 927.282/54.096/1454.93
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_fastfood_01_bf2
+Object.absolutePosition 883.807/55.103/1426.76
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_stripmall_section02_bf2
+Object.absolutePosition 810.669/47.93/968.376
+Object.rotation -180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_stripmall_section02_bf2
+Object.absolutePosition 868.397/47.93/703.156
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_stripmall_section02_bf2
+Object.absolutePosition 908.757/47.93/834.837
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_swingset_bf2
+Object.absolutePosition 1389.36/53.616/1127.64
+Object.rotation 93.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_swingset_bf2
+Object.absolutePosition 1264.88/56.122/783.419
+Object.rotation -40.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_swingset_bf2
+Object.absolutePosition 1202.72/53.215/965.352
+Object.rotation -35.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_swingset_bf2
+Object.absolutePosition 1197.15/53.215/961.325
+Object.rotation -35.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_swingset_bf2
+Object.absolutePosition 1101.98/54.967/866.619
+Object.rotation -8.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 1014.02/53.67/244.001
+Object.rotation 51.4/-4.1/2.99996
+rem
+rem ***  ***
+rem
+Object.create gate_boom_bf2
+Object.absolutePosition 1013.09/49.528/267.376
+Object.rotation -36.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create gate_boom_hold_bf2
+Object.absolutePosition 1014.86/49.575/259.0
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create mi_hangar_us_v2_bf2
+Object.absolutePosition 901.482/54.594/289.466
+Object.rotation -61.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create mi_hangar_us_v2_bf2
+Object.absolutePosition 884.427/54.594/258.055
+Object.rotation -61.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create mi_hangar_us_v2_bf2
+Object.absolutePosition 1053.24/54.855/1854.97
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create mi_hangar_us_v2_bf2
+Object.absolutePosition 1053.24/54.855/1818.95
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_dairyfarm_01_bf2
+Object.absolutePosition 868.292/64.54/1820.74
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_house_shed_01_bf2
+Object.absolutePosition 894.783/58.284/1875.45
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oiltruck_02_cab_bf2
+Object.absolutePosition 835.429/47.928/942.459
+Object.rotation 151.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oiltruck_02_tank_bf2
+Object.absolutePosition 838.114/47.928/943.237
+Object.rotation -175.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oiltruck_02_cab_bf2
+Object.absolutePosition 994.204/52.643/787.678
+Object.rotation -57.6/-1.0/99.3001
+rem
+rem ***  ***
+rem
+Object.create xp2_oiltruck_02_tank_bf2
+Object.absolutePosition 994.692/51.298/786.773
+Object.rotation -57.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oiltruck_02_cab_bf2
+Object.absolutePosition 952.301/52.542/1177.31
+Object.rotation 168.4/9.00007/105.7
+rem
+rem ***  ***
+rem
+Object.create xp2_oiltruck_02_tank_bf2
+Object.absolutePosition 952.445/50.882/1177.74
+Object.rotation 156.3/5.1/0.699975
+rem
+rem ***  ***
+rem
+Object.create mi_sandbags_circle_half_bf2
+Object.absolutePosition 1100.21/50.558/1837.09
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create mi_sandbags_circle_half_bf2
+Object.absolutePosition 851.349/50.558/296.816
+Object.rotation -61.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create parkbench1_bf2
+Object.absolutePosition 868.973/48.305/838.459
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_01_bf2
+Object.absolutePosition 870.114/57.146/836.914
+Object.rotation 38.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create civiliancar2wreck4_bf2
+Object.absolutePosition 1171.64/55.708/816.383
+Object.rotation 47.0/0.700012/0.0
+rem
+rem ***  ***
+rem
+Object.create civiliancar2wreck4_bf2
+Object.absolutePosition 1005.6/52.094/1067.23
+Object.rotation 39.1/-4.5/-5.1
+rem
+rem ***  ***
+rem
+Object.create civiliancar2wreck4_bf2
+Object.absolutePosition 858.987/48.648/826.892
+Object.rotation 80.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create civiliancar2wreck4_bf2
+Object.absolutePosition 897.035/48.819/749.611
+Object.rotation -148.6/1.8/81.9
+rem
+rem ***  ***
+rem
+Object.create civiliancar2wreck4_bf2
+Object.absolutePosition 888.873/48.78/800.102
+Object.rotation 118.3/2.6/90.0
+rem
+rem ***  ***
+rem
+Object.create civiliancar2wreck4_bf2
+Object.absolutePosition 939.334/50.387/562.025
+Object.rotation -88.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create civiliancar2wreck4_bf2
+Object.absolutePosition 1077.42/49.45/1303.73
+Object.rotation 137.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create civiliancar2wreck4_bf2
+Object.absolutePosition 981.999/51.97/805.489
+Object.rotation 153.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create civiliancar2wreck4_bf2
+Object.absolutePosition 955.049/61.765/1063.11
+Object.rotation 8.8/-21.6/-0.100871
+rem
+rem ***  ***
+rem
+Object.create civiliancar2wreck4_bf2
+Object.absolutePosition 994.084/61.534/1057.12
+Object.rotation -124.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create civiliancar2wreck4_bf2
+Object.absolutePosition 1066.03/49.478/1277.68
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create civiliancar2wreck4_bf2
+Object.absolutePosition 1087.13/50.361/1273.28
+Object.rotation -93.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create civiliancar2wreck4_bf2
+Object.absolutePosition 1098.21/49.467/1296.47
+Object.rotation -170.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_01_bf2
+Object.absolutePosition 1115.05/64.224/860.611
+Object.rotation 57.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_01_bf2
+Object.absolutePosition 1184.78/63.146/1015.91
+Object.rotation 165.8/-7.9/0.0
+rem
+rem ***  ***
+rem
+Object.create ladder_rr_noholders_bf2
+Object.absolutePosition 929.744/51.239/1367.16
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create ladder_8m_noholders_bf2
+Object.absolutePosition 905.485/50.921/868.856
+Object.rotation -180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 1159.82/53.663/706.122
+Object.rotation 70.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_03_bf2
+Object.absolutePosition 871.643/64.677/1873.64
+Object.rotation 164.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fueltank_01_bf2
+Object.absolutePosition 935.532/52.086/1501.0
+Object.rotation 180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create container_op_yellow_cluster_bf2
+Object.absolutePosition 867.374/48.877/866.961
+Object.rotation -166.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create container_op_yellow_cluster_bf2
+Object.absolutePosition 1058.98/49.825/1242.68
+Object.rotation -94.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 965.356/50.769/1271.23
+Object.rotation -151.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rock25m_bf2
+Object.absolutePosition 952.791/52.549/1289.81
+Object.rotation -90.0/29.7/-90.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rock25m_bf2
+Object.absolutePosition 946.433/51.362/1228.31
+Object.rotation 119.0/26.8/-90.4
+rem
+rem ***  ***
+rem
+Object.create xp2_recyclingdumpster_01_bf2
+Object.absolutePosition 1099.37/48.724/1236.73
+Object.rotation 175.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_recyclingdumpster_01_bf2
+Object.absolutePosition 901.732/50.94/1502.78
+Object.rotation -106.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_recyclingdumpster_01_bf2
+Object.absolutePosition 917.557/48.209/860.613
+Object.rotation 44.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_recyclingdumpster_01_bf2
+Object.absolutePosition 826.87/47.686/817.491
+Object.rotation -91.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 1029.71/49.532/1407.31
+Object.rotation 93.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 1047.59/48.788/1237.83
+Object.rotation -151.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 938.167/54.028/591.663
+Object.rotation -60.6/-16.3/4.90005
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 1054.29/55.891/875.486
+Object.rotation -60.4/2.29999/4.89993
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_03_bf2
+Object.absolutePosition 940.094/56.921/1014.54
+Object.rotation -67.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create floodlight_bf2
+Object.absolutePosition 895.609/56.523/1442.26
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create floodlight_bf2
+Object.absolutePosition 1055.89/54.306/1287.7
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create floodlight_bf2
+Object.absolutePosition 1112.51/54.306/1266.87
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_gardenshed_01_bf2
+Object.absolutePosition 1163.5/55.102/891.544
+Object.rotation 132.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_gardenshed_01_bf2
+Object.absolutePosition 1337.96/50.743/1250.48
+Object.rotation 113.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_gardenshed_01_bf2
+Object.absolutePosition 1299.47/50.744/1086.38
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_gardenshed_01_bf2
+Object.absolutePosition 1390.31/52.513/1117.77
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_gardenshed_01_bf2
+Object.absolutePosition 1290.95/55.057/880.314
+Object.rotation -89.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_gardenshed_01_bf2
+Object.absolutePosition 1281.55/55.054/824.644
+Object.rotation -75.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_gardenshed_01_bf2
+Object.absolutePosition 1285.55/55.058/1004.11
+Object.rotation -89.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_gardenshed_01_bf2
+Object.absolutePosition 1229.16/55.008/771.898
+Object.rotation -1.49998/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_gardenshed_01_bf2
+Object.absolutePosition 1149.44/55.263/809.521
+Object.rotation 48.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cablepole_bf2
+Object.absolutePosition 1111.41/53.617/1272.05
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cable12m_bf2
+Object.absolutePosition 1085.17/55.945/1245.9
+Object.rotation -158.8/1.30001/18.5
+rem
+rem ***  ***
+rem
+Object.create cable40m_bf2
+Object.absolutePosition 1131.89/57.832/1273.36
+Object.rotation 176.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cablepole_bf2
+Object.absolutePosition 1151.88/53.617/1274.3
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cable40m_bf2
+Object.absolutePosition 1095.94/57.821/1259.99
+Object.rotation 142.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cablepole_bf2
+Object.absolutePosition 1079.96/53.617/1247.44
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cable40m_bf2
+Object.absolutePosition 1052.86/58.582/1267.74
+Object.rotation 98.3/-0.9/-2.19998
+rem
+rem ***  ***
+rem
+Object.create cablepole_bf2
+Object.absolutePosition 1049.96/53.617/1247.44
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cable30m_bf2
+Object.absolutePosition 1064.96/57.823/1247.85
+Object.rotation 180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 1237.21/59.952/919.949
+Object.rotation 68.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_03_bf2
+Object.absolutePosition 1087.01/60.848/892.993
+Object.rotation 60.7/1.49998/-5.9
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 1076.43/54.298/874.932
+Object.rotation 40.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create barrel_green_bf2
+Object.absolutePosition 833.355/48.238/721.959
+Object.rotation 32.0/0.0/-90.0
+rem
+rem ***  ***
+rem
+Object.create barrel_green_bf2
+Object.absolutePosition 833.359/48.238/724.284
+Object.rotation -68.3/69.1/-90.0
+rem
+rem ***  ***
+rem
+Object.create container_op_yellow_cluster_bf2
+Object.absolutePosition 886.304/48.955/827.188
+Object.rotation -147.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 1076.0/54.298/879.142
+Object.rotation 130.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create concretebarrier_3_bf2
+Object.absolutePosition 832.015/51.556/1763.53
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create concretebarrier_3_bf2
+Object.absolutePosition 1282.08/50.532/1763.46
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create concretebarrier_3_bf2
+Object.absolutePosition 565.436/50.445/1055.83
+Object.rotation 0.0/0.0/-5.30001
+rem
+rem ***  ***
+rem
+Object.create concretebarrier_3_bf2
+Object.absolutePosition 1431.73/50.441/1048.76
+Object.rotation 9.19999/-3.45313e-007/5.99999
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 1199.43/55.337/766.063
+Object.rotation -142.2/17.6/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 1242.42/55.357/770.432
+Object.rotation 22.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 1138.15/56.444/806.09
+Object.rotation -60.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_cafe_01_bf2
+Object.absolutePosition 1131.47/51.41/716.965
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_gasstation_sign_bf2
+Object.absolutePosition 1009.99/53.061/587.012
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create civiliancar2wreck4_bf2
+Object.absolutePosition 989.292/48.653/1659.71
+Object.rotation 166.0/-0.9/0.0
+rem
+rem ***  ***
+rem
+Object.create civiliancar2wreck4_bf2
+Object.absolutePosition 995.048/49.903/567.909
+Object.rotation -22.5/0.9/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_picketfence_01_bf2
+Object.absolutePosition 1200.42/56.047/768.889
+Object.rotation -72.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_picnictable_01_bf2
+Object.absolutePosition 833.987/48.711/847.419
+Object.rotation -86.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_picnictable_01_bf2
+Object.absolutePosition 829.021/48.711/847.6
+Object.rotation -95.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_icemachine_bf2
+Object.absolutePosition 923.923/51.683/1431.42
+Object.rotation -180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_icemachine_bf2
+Object.absolutePosition 824.159/48.949/845.323
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_icemachine_bf2
+Object.absolutePosition 1115.65/49.466/648.61
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pedestrian_railing_6m_ends_bf2
+Object.absolutePosition 1118.76/49.182/1234.57
+Object.rotation 0.100871/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pedestrian_railing_6m_ends_bf2
+Object.absolutePosition 1122.55/49.182/1238.47
+Object.rotation -89.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oiltruck_01_bf2
+Object.absolutePosition 940.23/51.0/1488.1
+Object.rotation -118.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_recyclingdumpster_01_bf2
+Object.absolutePosition 886.098/50.942/1412.85
+Object.rotation 73.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_picnictable_01_bf2
+Object.absolutePosition 893.877/51.452/1405.74
+Object.rotation -84.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highway_light_bf2
+Object.absolutePosition 993.851/59.347/1950.01
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highway_light_bf2
+Object.absolutePosition 993.033/53.318/1776.59
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highway_light_bf2
+Object.absolutePosition 992.966/56.073/1834.2
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highway_light_bf2
+Object.absolutePosition 991.869/55.76/1653.02
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highway_light_bf2
+Object.absolutePosition 993.006/54.03/1710.69
+Object.rotation 4.20007/-1.6/-4.10002
+rem
+rem ***  ***
+rem
+Object.create xp2_highway_light_bf2
+Object.absolutePosition 991.104/56.116/1537.62
+Object.rotation 0.500068/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highway_light_bf2
+Object.absolutePosition 991.064/56.067/1595.26
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highway_light_bf2
+Object.absolutePosition 991.511/55.999/1475.02
+Object.rotation 7.79999/-5.3/-3.69999
+rem
+rem ***  ***
+rem
+Object.create xp2_highway_light_bf2
+Object.absolutePosition 991.763/56.863/1414.48
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highway_light_bf2
+Object.absolutePosition 993.025/58.823/1306.05
+Object.rotation 0.900051/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highway_light_bf2
+Object.absolutePosition 992.675/58.186/1360.8
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highway_light_bf2
+Object.absolutePosition 992.954/58.799/1195.34
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highway_light_bf2
+Object.absolutePosition 992.868/58.847/1249.46
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highway_light_bf2
+Object.absolutePosition 992.388/58.802/1143.01
+Object.rotation -10.4/7.29999/3.69999
+rem
+rem ***  ***
+rem
+Object.create xp2_highway_light_bf2
+Object.absolutePosition 992.957/58.799/1088.68
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highway_light_bf2
+Object.absolutePosition 991.567/57.074/560.515
+Object.rotation -8.99997/0.599995/3.69999
+rem
+rem ***  ***
+rem
+Object.create xp2_highway_light_bf2
+Object.absolutePosition 992.308/56.944/608.251
+Object.rotation 0.300014/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highway_light_bf2
+Object.absolutePosition 993.02/57.72/660.848
+Object.rotation 12.7/-3.6/-3.69999
+rem
+rem ***  ***
+rem
+Object.create xp2_highway_light_bf2
+Object.absolutePosition 992.946/58.605/710.791
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highway_light_bf2
+Object.absolutePosition 992.563/59.032/760.904
+Object.rotation -23.7/5.80001/2.29985
+rem
+rem ***  ***
+rem
+Object.create xp2_highway_light_bf2
+Object.absolutePosition 992.932/58.799/867.154
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highway_light_bf2
+Object.absolutePosition 992.938/58.799/920.485
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highway_light_bf2
+Object.absolutePosition 992.935/58.799/969.721
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highway_light_bf2
+Object.absolutePosition 992.93/58.799/1023.05
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_streetlight_01_bf2
+Object.absolutePosition 1008.59/51.055/1804.26
+Object.rotation -31.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_streetlight_01_bf2
+Object.absolutePosition 978.586/51.596/1804.26
+Object.rotation -153.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highway_light_bf2
+Object.absolutePosition 991.745/61.935/465.317
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highway_light_bf2
+Object.absolutePosition 991.745/62.408/434.452
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highway_light_bf2
+Object.absolutePosition 991.77/60.317/502.052
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_freewaysign_01_bf2
+Object.absolutePosition 987.77/56.343/1130.74
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create wreck_btr90_wheel_bf2
+Object.absolutePosition 1273.82/48.817/1082.08
+Object.rotation -49.0/4.29999/13.3
+rem
+rem ***  ***
+rem
+Object.create poolwater_big_bf2
+Object.absolutePosition 1272.69/48.89/1084.93
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_small_bf2
+Object.absolutePosition 1200.9/56.378/844.853
+Object.rotation 140.4/13.8/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 1224.82/56.985/859.43
+Object.rotation -60.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_03_bf2
+Object.absolutePosition 1224.0/63.186/816.0
+Object.rotation -15.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 1261.17/54.651/1090.66
+Object.rotation 96.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_03_bf2
+Object.absolutePosition 1338.97/58.541/1265.02
+Object.rotation 153.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_03_bf2
+Object.absolutePosition 1351.3/59.933/1159.72
+Object.rotation 96.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_01_bf2
+Object.absolutePosition 1388.8/61.616/1101.55
+Object.rotation 98.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 1395.19/57.415/1128.6
+Object.rotation 84.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_03_bf2
+Object.absolutePosition 1298.65/59.504/1098.93
+Object.rotation -50.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_03_bf2
+Object.absolutePosition 1396.21/61.013/1195.13
+Object.rotation -98.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_01_bf2
+Object.absolutePosition 1314.72/61.15/1224.32
+Object.rotation -103.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_gasstation_sign_bf2
+Object.absolutePosition 969.969/54.511/1509.03
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create civiliancar1wreck_bf2
+Object.absolutePosition 1182.26/55.637/878.281
+Object.rotation 132.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_picnictable_01_bf2
+Object.absolutePosition 1108.33/54.323/872.656
+Object.rotation 43.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_picnictable_01_bf2
+Object.absolutePosition 1085.24/54.32/875.389
+Object.rotation 56.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_picnictable_01_bf2
+Object.absolutePosition 1093.99/54.411/866.953
+Object.rotation -54.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_house_shed_01_bf2
+Object.absolutePosition 1081.53/55.031/880.696
+Object.rotation -139.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rock25m_bf2
+Object.absolutePosition 1089.55/51.6/901.131
+Object.rotation -62.1/7.99864e-007/90.0
+rem
+rem ***  ***
+rem
+Object.create civiliancar2wreck6_bf2
+Object.absolutePosition 1226.61/55.536/801.015
+Object.rotation 100.2/0.400003/0.0
+rem
+rem ***  ***
+rem
+Object.create civiliancar1wreck_bf2
+Object.absolutePosition 1256.65/55.576/822.304
+Object.rotation -68.7/1.3/0.0
+rem
+rem ***  ***
+rem
+Object.create civiliancar2wreck4_bf2
+Object.absolutePosition 1249.85/55.286/897.399
+Object.rotation -154.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create civiliancar2wreck4_bf2
+Object.absolutePosition 1072.51/49.444/1311.54
+Object.rotation -128.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create civiliancar2wreck6_bf2
+Object.absolutePosition 1079.05/49.452/1290.49
+Object.rotation -137.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create ladder_rr_noholders_bf2
+Object.absolutePosition 1217.09/54.438/941.068
+Object.rotation 89.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create ladder_rr_noholders_bf2
+Object.absolutePosition 1160.63/54.482/806.815
+Object.rotation 48.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create ladder_rr_noholders_bf2
+Object.absolutePosition 1159.12/54.443/870.148
+Object.rotation 115.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oiltruck_01_bf2
+Object.absolutePosition 943.959/51.0/1375.56
+Object.rotation 1.10003/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oiltruck_01_bf2
+Object.absolutePosition 824.109/50.989/1383.14
+Object.rotation 87.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oiltruck_01_bf2
+Object.absolutePosition 824.744/50.989/1466.83
+Object.rotation 90.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oiltruck_01_bf2
+Object.absolutePosition 854.976/50.989/1427.97
+Object.rotation -178.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oiltruck_01_bf2
+Object.absolutePosition 824.476/51.0/1391.8
+Object.rotation -87.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oiltruck_01_bf2
+Object.absolutePosition 890.117/51.0/1457.05
+Object.rotation -93.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oiltruck_01_bf2
+Object.absolutePosition 958.888/50.909/1402.3
+Object.rotation 172.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highway_light_bf2
+Object.absolutePosition 993.092/60.114/2007.65
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highway_light_bf2
+Object.absolutePosition 993.253/58.474/1892.1
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highway_light_bf2
+Object.absolutePosition 991.746/61.935/403.062
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highway_light_bf2
+Object.absolutePosition 992.928/58.799/813.803
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 1359.68/54.947/1312.02
+Object.rotation 96.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_01_bf2
+Object.absolutePosition 1310.0/66.381/878.0
+Object.rotation 8.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_01_bf2
+Object.absolutePosition 1280.0/66.031/768.0
+Object.rotation -55.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_01_bf2
+Object.absolutePosition 1241.0/64.268/760.0
+Object.rotation 75.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 1125.0/50.801/795.0
+Object.rotation 47.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 1252.99/58.426/747.055
+Object.rotation -9.8/-10.9/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_small_bf2
+Object.absolutePosition 1087.91/54.376/861.516
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 1073.0/54.827/923.776
+Object.rotation 141.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 1140.2/55.611/935.323
+Object.rotation -60.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 1216.0/57.423/970.0
+Object.rotation 154.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 1136.38/61.368/952.85
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 1212.0/60.673/764.0
+Object.rotation 81.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 1203.0/60.531/818.0
+Object.rotation -60.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_01_bf2
+Object.absolutePosition 1159.0/65.596/787.0
+Object.rotation -161.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 1237.0/60.366/836.0
+Object.rotation 29.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 1197.0/60.427/857.0
+Object.rotation -150.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 1242.0/60.055/891.0
+Object.rotation 66.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 1173.21/60.228/916.815
+Object.rotation 119.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_03_bf2
+Object.absolutePosition 1241.0/63.453/861.0
+Object.rotation 139.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_03_bf2
+Object.absolutePosition 1216.68/64.247/845.156
+Object.rotation 73.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_03_bf2
+Object.absolutePosition 1191.0/63.121/834.0
+Object.rotation 29.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_03_bf2
+Object.absolutePosition 1218.0/63.394/877.0
+Object.rotation -53.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 1137.0/60.477/930.002
+Object.rotation 75.8/-0.7/-0.699975
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 1131.98/61.025/870.495
+Object.rotation 119.8/0.0/-0.900051
+rem
+rem ***  ***
+rem
+Object.create xp2_picnictable_01_bf2
+Object.absolutePosition 1166.0/52.585/968.0
+Object.rotation -24.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_picnictable_01_bf2
+Object.absolutePosition 1172.0/52.585/975.0
+Object.rotation -51.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pedestrian_railing_end_bf2
+Object.absolutePosition 1240.0/53.232/997.3
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pedestrian_railing_end_bf2
+Object.absolutePosition 1240.0/53.232/985.253
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pedestrian_railing_12m_bf2
+Object.absolutePosition 1240.0/53.232/1009.15
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pedestrian_railing_end_bf2
+Object.absolutePosition 1240.0/53.232/1002.84
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pedestrian_railing_end_bf2
+Object.absolutePosition 1240.0/53.232/1015.45
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create bus_stop_bf2
+Object.absolutePosition 1238.0/54.082/1000.0
+Object.rotation 180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pedestrian_railing_end_bf2
+Object.absolutePosition 1214.03/53.232/1015.41
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pedestrian_railing_end_bf2
+Object.absolutePosition 1239.3/53.232/1016.0
+Object.rotation 180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pedestrian_railing_24m_bf2
+Object.absolutePosition 1227.0/53.232/1015.99
+Object.rotation 180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pedestrian_railing_end_bf2
+Object.absolutePosition 1214.7/53.232/1016.0
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pedestrian_railing_end_bf2
+Object.absolutePosition 1239.3/53.232/972.007
+Object.rotation 180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pedestrian_railing_24m_bf2
+Object.absolutePosition 1227.0/53.232/971.998
+Object.rotation 180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pedestrian_railing_12m_bf2
+Object.absolutePosition 1240.0/53.232/978.953
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pedestrian_railing_end_bf2
+Object.absolutePosition 1240.0/53.232/972.653
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pedestrian_railing_end_bf2
+Object.absolutePosition 1240.0/53.232/996.7
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_recyclingdumpster_01_bf2
+Object.absolutePosition 1220.2/52.59/974.149
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pedestrian_railing_end_bf2
+Object.absolutePosition 1214.7/53.232/972.007
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_picnictable_01_bf2
+Object.absolutePosition 1186.22/52.585/954.806
+Object.rotation -81.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create floodlight_bf2
+Object.absolutePosition 1184.61/57.657/992.263
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_01_bf2
+Object.absolutePosition 1121.53/65.957/953.029
+Object.rotation 26.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_03_bf2
+Object.absolutePosition 1185.84/59.701/949.363
+Object.rotation -150.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_03_bf2
+Object.absolutePosition 1168.06/61.54/997.595
+Object.rotation 129.0/6.70002/3.30002
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_01_bf2
+Object.absolutePosition 1146.92/62.976/906.718
+Object.rotation 178.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 1114.02/59.76/931.365
+Object.rotation -45.0/-0.3/4.8
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 1144.4/60.802/885.483
+Object.rotation -69.6/-5.49886e-007/-4.30002
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 1128.81/61.068/831.22
+Object.rotation 119.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 1089.86/61.118/941.758
+Object.rotation 119.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_03_bf2
+Object.absolutePosition 1065.52/62.614/902.339
+Object.rotation 149.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_03_bf2
+Object.absolutePosition 1132.27/62.234/974.766
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 1235.0/56.407/1022.0
+Object.rotation -173.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_01_bf2
+Object.absolutePosition 1098.56/62.698/911.127
+Object.rotation -55.5/-13.2/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_03_bf2
+Object.absolutePosition 1084.28/61.551/863.143
+Object.rotation 150.8/5.90001/1.49998
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 1031.0/54.757/847.0
+Object.rotation 122.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create poolwater_big_bf2
+Object.absolutePosition 1101.88/51.8/904.206
+Object.rotation -41.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_bungalow_02_bf2
+Object.absolutePosition 1219.68/59.954/781.79
+Object.rotation -1.49998/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_bungalow_01_bf2
+Object.absolutePosition 1156.58/58.088/832.72
+Object.rotation 84.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_bungalow_02_bf2
+Object.absolutePosition 1199.89/59.954/909.813
+Object.rotation 139.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_bungalow_02_bf2
+Object.absolutePosition 1168.06/59.954/806.286
+Object.rotation 48.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_interchange_02_bf2
+Object.absolutePosition 1110.19/53.349/938.208
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oiltruck_01_bf2
+Object.absolutePosition 1176.07/48.769/653.641
+Object.rotation -83.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oiltruck_01_bf2
+Object.absolutePosition 1060.02/48.783/590.732
+Object.rotation 3.00003/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oiltruck_01_bf2
+Object.absolutePosition 1175.87/48.772/695.79
+Object.rotation -93.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oiltruck_01_bf2
+Object.absolutePosition 1136.81/48.772/666.556
+Object.rotation 88.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 864.346/55.88/1417.34
+Object.rotation -97.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_03_bf2
+Object.absolutePosition 865.229/58.567/1447.02
+Object.rotation -8.69999/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_03_bf2
+Object.absolutePosition 885.0/58.567/1447.0
+Object.rotation -118.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_picnictable_01_bf2
+Object.absolutePosition 892.219/51.452/1446.54
+Object.rotation -91.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_picnictable_01_bf2
+Object.absolutePosition 875.328/51.452/1389.26
+Object.rotation -91.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 893.297/51.008/1357.93
+Object.rotation 179.899/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 889.093/51.008/1357.92
+Object.rotation 179.899/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 885.007/51.008/1357.92
+Object.rotation 179.899/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 880.706/51.008/1357.47
+Object.rotation 175.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 876.804/51.008/1357.9
+Object.rotation 179.899/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 872.6/51.008/1357.89
+Object.rotation 179.899/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 868.514/51.008/1357.89
+Object.rotation 179.899/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 864.447/51.008/1357.88
+Object.rotation 179.899/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 860.336/51.008/1357.95
+Object.rotation 175.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 858.501/51.008/1358.5
+Object.rotation -155.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 860.216/51.008/1359.63
+Object.rotation -134.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 857.032/51.008/1360.42
+Object.rotation -166.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 893.771/51.008/1362.57
+Object.rotation -88.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 906.399/51.008/1362.31
+Object.rotation -88.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 906.482/51.008/1366.5
+Object.rotation -91.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 947.657/51.008/1362.02
+Object.rotation -176.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 943.568/51.008/1362.31
+Object.rotation 176.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 939.512/51.008/1362.1
+Object.rotation -177.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 935.466/51.008/1362.27
+Object.rotation 179.899/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 915.039/51.008/1361.76
+Object.rotation -176.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 910.95/51.008/1362.05
+Object.rotation 176.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 923.154/51.008/1361.67
+Object.rotation 179.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 927.264/51.008/1361.91
+Object.rotation 176.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 931.318/51.008/1362.25
+Object.rotation 175.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 919.104/51.008/1361.61
+Object.rotation -177.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fueltank_01_bf2
+Object.absolutePosition 911.186/52.09/1368.0
+Object.rotation 180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 906.009/51.008/1370.95
+Object.rotation -176.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 897.864/51.008/1371.03
+Object.rotation -177.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 901.92/51.008/1371.24
+Object.rotation 176.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 893.683/51.008/1358.37
+Object.rotation -88.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 893.854/51.008/1366.76
+Object.rotation -91.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 948.276/51.008/1366.57
+Object.rotation -90.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 948.503/51.008/1378.94
+Object.rotation -87.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_picnictable_01_bf2
+Object.absolutePosition 883.463/51.452/1389.1
+Object.rotation -86.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 948.318/51.008/1362.53
+Object.rotation -90.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 948.406/51.008/1374.79
+Object.rotation -92.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create woodencrate_4m_bf2
+Object.absolutePosition 1062.76/51.371/1835.49
+Object.rotation -84.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create woodencrate_4m_bf2
+Object.absolutePosition 1065.16/51.371/1838.33
+Object.rotation -92.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_small_bf2
+Object.absolutePosition 1049.67/49.98/1799.09
+Object.rotation -32.8/10.8/4.20002
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 1118.66/49.763/1898.55
+Object.rotation -150.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 1099.12/51.774/1783.28
+Object.rotation 55.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 1289.45/48.896/1891.42
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_03_bf2
+Object.absolutePosition 1025.04/60.693/755.394
+Object.rotation -12.7/-0.4/9.09999
+rem
+rem ***  ***
+rem
+Object.create trash_dumpster_bf2
+Object.absolutePosition 844.456/48.249/955.841
+Object.rotation -82.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_03_bf2
+Object.absolutePosition 1229.04/62.679/960.764
+Object.rotation -118.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_03_bf2
+Object.absolutePosition 1262.06/60.062/1020.32
+Object.rotation -162.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 948.253/51.008/1370.67
+Object.rotation -84.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 948.664/51.008/1383.11
+Object.rotation -75.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oiltruck_02_tank_bf2
+Object.absolutePosition 989.204/51.051/1320.63
+Object.rotation -164.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oiltruck_02_cab_bf2
+Object.absolutePosition 987.998/52.397/1320.73
+Object.rotation -145.3/-1.70002/98.9001
+rem
+rem ***  ***
+rem
+Object.create barrel_green_bf2
+Object.absolutePosition 892.341/48.24/799.146
+Object.rotation 7.90003/-59.3/-90.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_03_bf2
+Object.absolutePosition 940.0/58.567/1508.0
+Object.rotation -118.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create mi_sandbags_circle_half_bf2
+Object.absolutePosition 892.672/51.557/1389.8
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create mi_sandbags_circle_half_bf2
+Object.absolutePosition 923.711/51.557/1497.53
+Object.rotation 180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_small_bf2
+Object.absolutePosition 1026.95/51.129/818.516
+Object.rotation 32.6/-3.0/4.69999
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_small_bf2
+Object.absolutePosition 935.58/49.54/1015.66
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_small_bf2
+Object.absolutePosition 1027.91/48.965/569.516
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 949.0/59.747/318.0
+Object.rotation -178.3/-9.7/5.19999
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 960.0/57.662/310.0
+Object.rotation 72.0/7.2/-14.5
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_01_bf2
+Object.absolutePosition 956.0/61.039/269.0
+Object.rotation 38.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create concretebarrier_3_bf2
+Object.absolutePosition 998.711/50.384/1868.22
+Object.rotation 90.0/0.0/-2.19998
+rem
+rem ***  ***
+rem
+Object.create concretebarrier_3_bf2
+Object.absolutePosition 987.982/50.388/1868.17
+Object.rotation -90.0/0.0/2.10003
+rem
+rem ***  ***
+rem
+Object.create concretebarrier_3_bf2
+Object.absolutePosition 998.213/53.477/161.303
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create concretebarrier_3_bf2
+Object.absolutePosition 987.737/53.495/161.63
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_03_bf2
+Object.absolutePosition 941.081/55.631/809.341
+Object.rotation -67.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_03_bf2
+Object.absolutePosition 941.641/55.607/695.254
+Object.rotation -67.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_03_bf2
+Object.absolutePosition 941.152/55.754/775.42
+Object.rotation -67.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_03_bf2
+Object.absolutePosition 940.966/55.717/733.83
+Object.rotation -67.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_03_bf2
+Object.absolutePosition 937.682/55.694/856.639
+Object.rotation -67.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create mi_sandbags_circle_half_bf2
+Object.absolutePosition 1090.0/49.34/1267.48
+Object.rotation -180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create mi_sandbags_circle_half_bf2
+Object.absolutePosition 1117.12/54.177/638.197
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create mi_sandbags_circle_half_bf2
+Object.absolutePosition 1077.0/49.34/712.497
+Object.rotation -180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create mi_sandbags_circle_half_bf2
+Object.absolutePosition 1146.87/49.327/1266.94
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create concretebarrier_bf2
+Object.absolutePosition 821.823/48.428/861.297
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create concretebarrier_bf2
+Object.absolutePosition 821.59/48.428/864.205
+Object.rotation 16.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create concretebarrier_3_bf2
+Object.absolutePosition 826.536/48.428/811.891
+Object.rotation 6.89995/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create concretebarrier_bf2
+Object.absolutePosition 826.052/48.54/806.427
+Object.rotation -9.99999/11.5/0.699695
+rem
+rem ***  ***
+rem
+Object.create concretebarrier_3_bf2
+Object.absolutePosition 821.445/48.428/855.557
+Object.rotation -8.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 909.804/52.617/682.359
+Object.rotation 73.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create trash_dumpster_bf2
+Object.absolutePosition 842.466/48.643/953.083
+Object.rotation 164.7/5.49265e-007/83.6
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_03_bf2
+Object.absolutePosition 1035.19/56.456/1287.45
+Object.rotation -41.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 960.901/54.532/531.087
+Object.rotation 149.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_03_bf2
+Object.absolutePosition 966.54/58.567/1405.71
+Object.rotation 81.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_03_bf2
+Object.absolutePosition 966.54/58.567/1431.83
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_03_bf2
+Object.absolutePosition 966.54/58.567/1458.71
+Object.rotation -118.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_03_bf2
+Object.absolutePosition 966.54/58.567/1484.83
+Object.rotation -28.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create civiliancar2wreck4_bf2
+Object.absolutePosition 929.728/51.719/1437.84
+Object.rotation 167.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create civiliancar1wreck_bf2
+Object.absolutePosition 901.232/51.66/1418.09
+Object.rotation -160.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create Axis_air_repairstation_bf2
+Object.absolutePosition 1030.83/52.323/239.545
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_house_highway_01_bf2
+Object.absolutePosition 887.944/53.66/1500.77
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pedestrian_railing_end_bf2
+Object.absolutePosition 873.003/48.328/827.406
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pedestrian_railing_end_bf2
+Object.absolutePosition 873.002/48.33/826.807
+Object.rotation -90.0/0.0/-0.500068
+rem
+rem ***  ***
+rem
+Object.create xp2_pedestrian_railing_end_bf2
+Object.absolutePosition 872.982/48.327/829.772
+Object.rotation 90.0/-3.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pedestrian_railing_end_bf2
+Object.absolutePosition 872.981/48.33/829.172
+Object.rotation -90.0/3.00001/-0.500068
+rem
+rem ***  ***
+rem
+Object.create xp2_pedestrian_railing_end_bf2
+Object.absolutePosition 863.116/48.321/827.405
+Object.rotation 95.0/7.89998/0.699975
+rem
+rem ***  ***
+rem
+Object.create xp2_pedestrian_railing_end_bf2
+Object.absolutePosition 863.064/48.33/826.808
+Object.rotation -85.0/-7.9/-1.19992
+rem
+rem ***  ***
+rem
+Object.create xp2_pedestrian_railing_end_bf2
+Object.absolutePosition 863.036/48.328/829.772
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pedestrian_railing_end_bf2
+Object.absolutePosition 863.035/48.33/829.172
+Object.rotation -90.0/0.0/-0.500068
+rem
+rem ***  ***
+rem
+Object.create xp2_pedestrian_railing_end_bf2
+Object.absolutePosition 863.069/48.321/844.922
+Object.rotation 84.1/9.30001/0.199792
+rem
+rem ***  ***
+rem
+Object.create xp2_pedestrian_railing_end_bf2
+Object.absolutePosition 863.129/48.326/844.328
+Object.rotation -95.9/-9.3/-0.599705
+rem
+rem ***  ***
+rem
+Object.create xp2_pedestrian_railing_end_bf2
+Object.absolutePosition 863.117/48.33/842.595
+Object.rotation 94.5/9.60003/0.799908
+rem
+rem ***  ***
+rem
+Object.create xp2_pedestrian_railing_end_bf2
+Object.absolutePosition 863.071/48.341/841.997
+Object.rotation -85.5/-9.6/-1.20008
+rem
+rem ***  ***
+rem
+Object.create xp2_pedestrian_railing_end_bf2
+Object.absolutePosition 873.003/48.328/844.917
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pedestrian_railing_end_bf2
+Object.absolutePosition 873.002/48.33/844.317
+Object.rotation -90.0/0.0/-0.500068
+rem
+rem ***  ***
+rem
+Object.create xp2_pedestrian_railing_end_bf2
+Object.absolutePosition 872.98/48.328/842.594
+Object.rotation 95.1/-7.1/-0.600031
+rem
+rem ***  ***
+rem
+Object.create xp2_pedestrian_railing_end_bf2
+Object.absolutePosition 872.926/48.324/841.997
+Object.rotation -84.9/7.10002/0.201741
+rem
+rem ***  ***
+rem
+Object.create barrel_green_bf2
+Object.absolutePosition 954.792/46.439/704.932
+Object.rotation -129.1/-3.82794e-006/81.5
+rem
+rem ***  ***
+rem
+Object.create wreck_btr90_wheel_bf2
+Object.absolutePosition 965.657/47.888/540.407
+Object.rotation 76.7/18.1/2.19998
+rem
+rem ***  ***
+rem
+Object.create civiliancar1wreck_bf2
+Object.absolutePosition 877.435/48.588/811.864
+Object.rotation 111.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 920.566/52.511/1775.38
+Object.rotation -21.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 914.89/52.511/1773.48
+Object.rotation -16.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 926.098/52.511/1777.67
+Object.rotation -24.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 931.47/52.511/1780.3
+Object.rotation -28.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 936.661/52.511/1783.29
+Object.rotation -31.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 941.658/52.511/1786.59
+Object.rotation -35.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 946.401/52.511/1790.25
+Object.rotation -39.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 950.836/52.511/1794.26
+Object.rotation -44.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 954.874/52.511/1798.66
+Object.rotation -50.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 958.384/52.511/1803.49
+Object.rotation -57.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 961.4/52.511/1808.67
+Object.rotation -61.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 963.889/52.511/1814.1
+Object.rotation -68.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 965.637/52.511/1819.83
+Object.rotation -77.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 966.606/52.511/1825.72
+Object.rotation -84.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 966.874/52.511/1831.66
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create barrel_green_bf2
+Object.absolutePosition 1107.94/49.1/1280.16
+Object.rotation 118.3/-1.07691e-006/90.0
+rem
+rem ***  ***
+rem
+Object.create barrel_green_bf2
+Object.absolutePosition 1056.12/49.319/1274.85
+Object.rotation 108.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create construct_metal_plate_ramp_bf2
+Object.absolutePosition 1104.06/49.57/1282.14
+Object.rotation -58.1/9.69999/0.0
+rem
+rem ***  ***
+rem
+Object.create concretebarrier_bf2
+Object.absolutePosition 1105.93/49.247/1265.28
+Object.rotation 68.4/1.99999/1.39998
+rem
+rem ***  ***
+rem
+Object.create concretebarrier_bf2
+Object.absolutePosition 1109.07/49.242/1267.47
+Object.rotation 45.8/0.0/-1.49998
+rem
+rem ***  ***
+rem
+Object.create concretebarrier_bf2
+Object.absolutePosition 1095.13/49.236/1265.37
+Object.rotation 114.7/0.300018/-1.99998
+rem
+rem ***  ***
+rem
+Object.create concretebarrier_bf2
+Object.absolutePosition 1110.26/49.269/1271.2
+Object.rotation 13.2/-2.4/2.00017
+rem
+rem ***  ***
+rem
+Object.create ladder_8m_noholders_bf2
+Object.absolutePosition 896.768/50.633/756.85
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create plant_box_bf2
+Object.absolutePosition 844.656/48.225/755.762
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 845.853/52.529/755.275
+Object.rotation 143.3/13.8/7.80001
+rem
+rem ***  ***
+rem
+Object.create plant_box_bf2
+Object.absolutePosition 845.928/48.225/784.793
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 846.127/52.764/785.264
+Object.rotation 52.8/4.9/2.49991
+rem
+rem ***  ***
+rem
+Object.create plant_box_bf2
+Object.absolutePosition 845.928/48.225/914.157
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 846.175/52.809/914.641
+Object.rotation 52.8/4.9/2.49991
+rem
+rem ***  ***
+rem
+Object.create woodencrate_4m_bf2
+Object.absolutePosition 1145.09/50.154/1238.81
+Object.rotation 4.59998/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create barrel_green_bf2
+Object.absolutePosition 1135.68/49.319/1240.24
+Object.rotation 121.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create barrel_green_bf2
+Object.absolutePosition 1134.4/49.319/1236.17
+Object.rotation -141.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create barrel_green_bf2
+Object.absolutePosition 1131.18/49.089/1240.88
+Object.rotation 147.9/-3.89707e-007/90.0
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 966.874/53.142/1939.56
+Object.rotation -90.0/0.0/-0.799908
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 966.874/53.212/1933.6
+Object.rotation -90.0/0.0/-1.20008
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 966.874/53.267/1927.63
+Object.rotation -90.0/0.0/0.199792
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 966.874/53.224/1921.64
+Object.rotation -90.0/0.0/0.900051
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 966.874/53.125/1915.65
+Object.rotation -90.0/0.0/0.900051
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 891.01/52.513/1772.63
+Object.rotation 0.0/0.0/-0.799908
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 906.176/54.13/1781.48
+Object.rotation 90.0/5.67204e-007/-13.7
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 906.176/55.54/1787.26
+Object.rotation 90.0/5.67204e-007/-13.7
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 906.176/56.818/1793.08
+Object.rotation 90.0/1.7159e-007/-11.1
+rem
+rem ***  ***
+rem
+Object.create wreck_btr90_wheel_bf2
+Object.absolutePosition 885.071/48.353/828.767
+Object.rotation 76.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create parkbench1_bf2
+Object.absolutePosition 868.973/48.305/833.568
+Object.rotation 180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create parkbench1_bf2
+Object.absolutePosition 868.973/48.305/816.001
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create parkbench1_bf2
+Object.absolutePosition 866.867/48.19/815.988
+Object.rotation -72.8/22.3/-5.20003
+rem
+rem ***  ***
+rem
+Object.create parkbench1_bf2
+Object.absolutePosition 868.973/48.305/855.993
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create parkbench1_bf2
+Object.absolutePosition 866.986/48.305/855.993
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create civiliancar2wreck4_bf2
+Object.absolutePosition 839.735/48.648/825.199
+Object.rotation -17.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create civiliancar1wreck_bf2
+Object.absolutePosition 859.877/48.586/857.132
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pedestrian_railing_6m_ends_bf2
+Object.absolutePosition 872.51/48.181/835.983
+Object.rotation 95.4/-34.6/-1.50011
+rem
+rem ***  ***
+rem
+Object.create xp2_pedestrian_railing_6m_ends_bf2
+Object.absolutePosition 863.035/48.328/835.961
+Object.rotation 90.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pedestrian_railing_6m_ends_bf2
+Object.absolutePosition 872.984/48.328/817.096
+Object.rotation 90.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pedestrian_railing_6m_ends_bf2
+Object.absolutePosition 863.002/48.328/817.113
+Object.rotation 90.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pedestrian_railing_6m_ends_bf2
+Object.absolutePosition 873.049/48.328/854.83
+Object.rotation 90.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pedestrian_railing_6m_ends_bf2
+Object.absolutePosition 867.923/47.956/811.41
+Object.rotation 0.108352/81.8/-0.0442347
+rem
+rem ***  ***
+rem
+Object.create xp2_pedestrian_railing_6m_ends_bf2
+Object.absolutePosition 868.019/48.328/860.972
+Object.rotation 0.100871/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pedestrian_railing_6m_ends_bf2
+Object.absolutePosition 863.068/48.328/854.847
+Object.rotation 90.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_01_bf2
+Object.absolutePosition 874.042/57.146/849.779
+Object.rotation 38.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_01_bf2
+Object.absolutePosition 874.04/57.146/822.216
+Object.rotation 121.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_01_bf2
+Object.absolutePosition 932.956/60.214/211.973
+Object.rotation -178.1/-7.2/10.7
+rem
+rem ***  ***
+rem
+Object.create plant_box_bf2
+Object.absolutePosition 869.004/48.251/836.003
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create plant_box_bf2
+Object.absolutePosition 863.073/48.251/848.825
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 863.145/52.809/848.832
+Object.rotation 122.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create plant_box_bf2
+Object.absolutePosition 873.001/48.251/848.825
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create plant_box_bf2
+Object.absolutePosition 863.073/48.251/861.01
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 862.726/52.774/861.138
+Object.rotation 38.3/-3.0/3.2999
+rem
+rem ***  ***
+rem
+Object.create plant_box_bf2
+Object.absolutePosition 873.001/48.251/861.01
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 873.311/52.766/861.518
+Object.rotation 38.5/5.4/0.0
+rem
+rem ***  ***
+rem
+Object.create plant_box_bf2
+Object.absolutePosition 863.073/48.251/811.026
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 863.17/52.809/810.96
+Object.rotation 121.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create plant_box_bf2
+Object.absolutePosition 873.001/48.251/811.026
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 873.009/52.804/810.76
+Object.rotation -58.8/-1.8/1.10003
+rem
+rem ***  ***
+rem
+Object.create plant_box_bf2
+Object.absolutePosition 863.073/48.251/823.209
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 862.765/52.78/823.239
+Object.rotation 121.3/-2.9/-1.80005
+rem
+rem ***  ***
+rem
+Object.create plant_box_bf2
+Object.absolutePosition 809.014/48.589/849.674
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 808.935/52.809/849.852
+Object.rotation 38.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create container_cl_blue_trash_bf2
+Object.absolutePosition 841.339/49.329/977.772
+Object.rotation -168.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create ladder_8m_noholders_bf2
+Object.absolutePosition 831.746/50.921/866.212
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create ladder_8m_noholders_bf2
+Object.absolutePosition 830.223/50.921/934.09
+Object.rotation -180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create container_op_yellow_cluster_bf2
+Object.absolutePosition 831.262/48.877/729.899
+Object.rotation 55.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create civiliancar1wreck_bf2
+Object.absolutePosition 955.0/50.325/522.0
+Object.rotation 111.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_stripmall_section01_bf2
+Object.absolutePosition 850.457/48.069/898.183
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create civiliancar2wreck4_bf2
+Object.absolutePosition 875.787/48.764/897.81
+Object.rotation -133.5/-6.5/0.300014
+rem
+rem ***  ***
+rem
+Object.create xp2_interchange_01_bf2
+Object.absolutePosition 876.986/53.149/939.348
+Object.rotation -180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 987.371/60.832/1055.2
+Object.rotation -44.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create plant_box_bf2
+Object.absolutePosition 844.656/48.225/885.126
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 845.899/52.809/884.644
+Object.rotation 143.3/13.8/7.80001
+rem
+rem ***  ***
+rem
+Object.create plant_box_bf2
+Object.absolutePosition 873.001/48.251/823.209
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create plant_box_bf2
+Object.absolutePosition 910.456/48.251/918.731
+Object.rotation 48.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create bus_stop_bf2
+Object.absolutePosition 1338.43/50.088/1291.25
+Object.rotation 30.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create bus_stop_bf2
+Object.absolutePosition 1257.76/51.247/1085.87
+Object.rotation 1.49998/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create bus_stop_bf2
+Object.absolutePosition 777.807/48.312/1016.82
+Object.rotation 103.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create ladder_rr_noholders_bf2
+Object.absolutePosition 876.582/51.67/1419.07
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create ladder_8m_noholders_bf2
+Object.absolutePosition 1166.31/52.173/1244.36
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create ladder_rr_noholders_bf2
+Object.absolutePosition 1095.12/49.022/1235.78
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create ladder_8m_noholders_bf2
+Object.absolutePosition 904.214/50.921/800.933
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create ladder_8m_noholders_bf2
+Object.absolutePosition 809.655/49.821/829.311
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create ladder_8m_noholders_bf2
+Object.absolutePosition 896.624/50.629/912.963
+Object.rotation -180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create ladder_8m_noholders_bf2
+Object.absolutePosition 831.746/50.921/736.857
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create ladder_8m_noholders_bf2
+Object.absolutePosition 830.255/50.921/804.736
+Object.rotation -180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_streetlight_01_bf2
+Object.absolutePosition 963.004/53.181/1534.49
+Object.rotation 28.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 1088.09/53.663/1041.52
+Object.rotation -165.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 1026.0/53.664/1034.66
+Object.rotation 73.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 976.174/54.641/676.046
+Object.rotation 73.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 956.125/54.572/510.807
+Object.rotation 73.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 1010.26/55.567/707.619
+Object.rotation 73.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 970.148/54.04/833.939
+Object.rotation 73.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 1163.91/53.966/1286.0
+Object.rotation -97.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 1110.09/53.996/1030.03
+Object.rotation -97.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 1098.1/57.81/958.827
+Object.rotation 132.8/-14.2/3.60011
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 1172.41/54.543/1088.26
+Object.rotation -97.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 961.514/54.235/1075.77
+Object.rotation -97.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 1015.06/54.801/1299.11
+Object.rotation -97.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 1057.3/55.144/1173.97
+Object.rotation 70.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 1029.37/54.551/1218.02
+Object.rotation 123.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 961.696/54.78/1245.59
+Object.rotation 70.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_02_bf2
+Object.absolutePosition 1034.09/53.73/1315.65
+Object.rotation 70.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_03_bf2
+Object.absolutePosition 752.76/55.948/1007.71
+Object.rotation 71.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_03_bf2
+Object.absolutePosition 720.119/55.495/1011.39
+Object.rotation -67.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_03_bf2
+Object.absolutePosition 784.547/55.69/1001.89
+Object.rotation -51.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_03_bf2
+Object.absolutePosition 1077.33/56.35/582.974
+Object.rotation -67.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_03_bf2
+Object.absolutePosition 910.734/55.495/919.35
+Object.rotation -67.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_03_bf2
+Object.absolutePosition 944.246/57.652/1094.54
+Object.rotation -67.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_03_bf2
+Object.absolutePosition 1018.11/56.34/1167.72
+Object.rotation 36.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_03_bf2
+Object.absolutePosition 1047.18/56.749/1013.99
+Object.rotation -118.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_03_bf2
+Object.absolutePosition 1020.14/56.373/1420.58
+Object.rotation -118.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_03_bf2
+Object.absolutePosition 1047.9/57.621/1110.07
+Object.rotation -118.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_03_bf2
+Object.absolutePosition 865.16/58.567/1391.1
+Object.rotation 143.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_03_bf2
+Object.absolutePosition 952.848/58.567/1353.16
+Object.rotation -118.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_03_bf2
+Object.absolutePosition 1012.22/58.012/608.429
+Object.rotation 81.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_03_bf2
+Object.absolutePosition 1014.47/57.858/635.463
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_03_bf2
+Object.absolutePosition 1013.05/57.958/661.86
+Object.rotation -118.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oaktree_03_bf2
+Object.absolutePosition 1012.61/58.596/689.919
+Object.rotation -28.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create trash_dumpster_bf2
+Object.absolutePosition 890.462/48.247/893.286
+Object.rotation -9.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create trash_dumpster_bf2
+Object.absolutePosition 809.495/48.257/821.821
+Object.rotation 152.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create trash_dumpster_bf2
+Object.absolutePosition 915.069/48.257/802.042
+Object.rotation -103.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create gate_boom_bf2
+Object.absolutePosition 1011.93/49.528/252.583
+Object.rotation -98.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create bus_stop_bf2
+Object.absolutePosition 954.962/49.074/801.997
+Object.rotation 180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_haybale_01_bf2
+Object.absolutePosition 915.367/57.919/1825.31
+Object.rotation -36.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create concretebarrier_bf2
+Object.absolutePosition 990.84/61.299/1063.81
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create wreck_btr90_wheel_bf2
+Object.absolutePosition 917.957/48.102/880.821
+Object.rotation 76.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create civiliancar2wreck4_bf2
+Object.absolutePosition 951.023/48.384/881.208
+Object.rotation 94.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create civiliancar2wreck4_bf2
+Object.absolutePosition 867.427/48.648/813.096
+Object.rotation 171.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_stripmall_office_bf2
+Object.absolutePosition 906.633/48.057/902.016
+Object.rotation 180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create barrel_green_bf2
+Object.absolutePosition 887.011/48.236/803.705
+Object.rotation 80.5/3.29672e-007/90.0
+rem
+rem ***  ***
+rem
+Object.create civiliancar1wreck_bf2
+Object.absolutePosition 889.21/48.717/781.18
+Object.rotation 73.0/-9.1/0.0
+rem
+rem ***  ***
+rem
+Object.create truck1wreck_bf2
+Object.absolutePosition 916.896/49.338/883.36
+Object.rotation 59.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_stripmall_section01_bf2
+Object.absolutePosition 850.457/48.069/768.828
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oiltruck_01_bf2
+Object.absolutePosition 833.449/47.928/853.36
+Object.rotation 90.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create civiliancar2wreck4_bf2
+Object.absolutePosition 891.006/48.648/920.228
+Object.rotation 132.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create civiliancar2wreck4_bf2
+Object.absolutePosition 858.686/48.648/814.936
+Object.rotation -75.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create barrel_green_bf2
+Object.absolutePosition 1048.15/49.275/1197.58
+Object.rotation 91.6/2.65518e-007/90.0
+rem
+rem ***  ***
+rem
+Object.create barrel_green_bf2
+Object.absolutePosition 1056.0/49.273/1204.43
+Object.rotation -99.8/-2.61041e-006/90.0
+rem
+rem ***  ***
+rem
+Object.create civiliancar1wreck_bf2
+Object.absolutePosition 1098.44/50.502/1297.33
+Object.rotation -165.1/-10.7/-0.999755
+rem
+rem ***  ***
+rem
+Object.create civiliancar2wreck4_bf2
+Object.absolutePosition 990.818/52.087/1204.85
+Object.rotation 139.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create civiliancar2wreck4_bf2
+Object.absolutePosition 994.429/51.992/958.01
+Object.rotation 32.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_house_shed_01_bf2
+Object.absolutePosition 1138.28/50.004/1237.95
+Object.rotation -180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create barrel_green_bf2
+Object.absolutePosition 1106.08/49.319/1272.37
+Object.rotation -141.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create barrel_green_bf2
+Object.absolutePosition 1057.87/49.319/1319.47
+Object.rotation -141.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create wreck_btr90_wheel_bf2
+Object.absolutePosition 1045.2/48.956/1310.97
+Object.rotation 159.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create concretebarrier_bf2
+Object.absolutePosition 995.029/61.309/1048.11
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oiltruck_01_bf2
+Object.absolutePosition 1096.6/48.783/646.883
+Object.rotation 0.100871/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 969.576/46.828/1429.93
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 969.576/46.828/1436.64
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 969.576/46.828/1443.32
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 969.576/46.828/1450.0
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 969.576/46.828/1456.69
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 969.576/46.828/1396.47
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 969.576/46.828/1403.18
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 969.576/46.828/1409.86
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 969.576/46.828/1416.55
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 969.576/46.828/1423.23
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 969.576/46.828/1483.46
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 969.576/46.828/1476.78
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 969.576/46.828/1470.09
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 969.576/46.828/1463.39
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 969.576/46.828/1490.15
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create woodencrate_4m_bf2
+Object.absolutePosition 1128.67/50.154/1280.31
+Object.rotation -172.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create woodencrate_4m_bf2
+Object.absolutePosition 1144.64/50.154/1286.8
+Object.rotation 95.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 995.599/51.353/763.146
+Object.rotation 112.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 992.686/51.378/1047.11
+Object.rotation 121.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 993.836/51.378/1046.04
+Object.rotation 63.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 995.836/51.378/1078.38
+Object.rotation 118.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 990.668/51.378/1074.74
+Object.rotation 70.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_bungalow_02_bf2
+Object.absolutePosition 1384.38/57.459/1234.98
+Object.rotation -79.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_bungalow_02_bf2
+Object.absolutePosition 1326.46/55.637/1206.34
+Object.rotation 113.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_bungalow_02_bf2
+Object.absolutePosition 1414.21/57.454/1149.89
+Object.rotation -89.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_bungalow_02_bf2
+Object.absolutePosition 1312.57/57.459/1143.34
+Object.rotation 87.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_bungalow_02_bf2
+Object.absolutePosition 1347.39/55.887/1023.01
+Object.rotation -0.600031/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_bungalow_02_bf2
+Object.absolutePosition 1247.74/59.862/792.224
+Object.rotation -40.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_bungalow_02_bf2
+Object.absolutePosition 1272.86/59.954/838.787
+Object.rotation -75.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_bungalow_02_bf2
+Object.absolutePosition 1275.84/59.954/917.059
+Object.rotation -94.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_bungalow_02_bf2
+Object.absolutePosition 1222.33/59.91/935.761
+Object.rotation 89.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_bungalow_02_bf2
+Object.absolutePosition 1161.51/59.915/863.092
+Object.rotation 115.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create storage_shed_bf2
+Object.absolutePosition 1138.19/52.408/1283.64
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oilsilo_01_bf2
+Object.absolutePosition 1154.0/55.595/1138.0
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oilsilo_01_bf2
+Object.absolutePosition 1154.0/55.38/1174.0
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oilsilo_01_bf2
+Object.absolutePosition 1154.0/55.38/1210.0
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oilsilo_01_bf2
+Object.absolutePosition 1118.0/55.38/1174.0
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oilsilo_01_bf2
+Object.absolutePosition 1118.0/55.38/1210.0
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oilsilo_01_bf2
+Object.absolutePosition 1082.0/55.595/1210.0
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_3x12m_broken_bf2
+Object.absolutePosition 1049.99/50.188/1331.83
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_3x12m_broken_bf2
+Object.absolutePosition 1109.83/50.188/1284.01
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create civiliancar2wreck4_bf2
+Object.absolutePosition 1067.18/50.337/1304.35
+Object.rotation -0.500068/-1.1/1.80005
+rem
+rem ***  ***
+rem
+Object.create civiliancar1wreck_bf2
+Object.absolutePosition 1091.7/49.404/1329.11
+Object.rotation 160.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oiltruck_01_bf2
+Object.absolutePosition 920.37/51.0/1470.07
+Object.rotation -79.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create barrel_green_bf2
+Object.absolutePosition 894.631/51.536/1396.76
+Object.rotation 36.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create ladder_rr_noholders_bf2
+Object.absolutePosition 1124.9/49.023/636.985
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_gas_station_bf2
+Object.absolutePosition 1119.1/52.026/640.238
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 1009.97/46.771/635.75
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 1009.97/46.771/642.458
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 1009.97/46.771/649.141
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 1009.97/46.771/655.825
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 1009.97/46.771/662.512
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 1009.97/46.771/602.294
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 1009.97/46.771/609.002
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 1009.97/46.771/615.685
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 1009.97/46.771/622.369
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 1009.97/46.771/629.055
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 1009.97/46.771/689.282
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 1009.97/46.771/682.598
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 1009.97/46.771/675.916
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 1009.97/46.771/669.207
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 1009.97/46.771/695.969
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_picnictable_01_bf2
+Object.absolutePosition 1116.83/49.916/630.773
+Object.rotation 0.0/-62.4/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_picnictable_01_bf2
+Object.absolutePosition 1116.83/49.914/631.521
+Object.rotation 0.0/-62.4/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oiltruck_01_bf2
+Object.absolutePosition 1177.09/48.772/606.477
+Object.rotation -89.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 995.233/60.807/1055.34
+Object.rotation -16.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 1015.86/60.745/1048.33
+Object.rotation -28.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 1022.5/60.714/1051.31
+Object.rotation 51.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaybridge_02_bf2
+Object.absolutePosition 1469.41/44.045/1042.33
+Object.rotation 8.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 1403.75/47.127/1068.34
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 1397.04/47.16/1068.34
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 1384.46/47.16/1068.33
+Object.rotation -180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 1331.36/47.132/1068.35
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 1311.32/47.152/1068.35
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 1297.96/48.02/1068.35
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 1304.64/47.152/1068.35
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 1318.0/47.152/1068.35
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 1324.68/47.152/1068.35
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 1301.74/48.89/1192.66
+Object.rotation -69.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 1299.38/49.787/1186.42
+Object.rotation -69.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 1297.06/49.787/1180.16
+Object.rotation -72.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 1295.11/49.787/1173.77
+Object.rotation -74.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 1293.31/49.787/1167.34
+Object.rotation -74.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 1291.58/49.787/1160.93
+Object.rotation -79.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 1290.33/49.787/1154.4
+Object.rotation -81.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 1289.37/49.787/1147.82
+Object.rotation -85.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 1288.85/49.787/1141.18
+Object.rotation -88.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 1288.74/50.652/1134.52
+Object.rotation -93.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 1289.93/50.652/1122.09
+Object.rotation 82.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 1290.86/50.652/1115.46
+Object.rotation 82.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 1291.54/50.652/1108.83
+Object.rotation 84.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 1291.62/49.77/1088.81
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 1291.62/48.868/1082.11
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 1291.62/48.868/1075.4
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 1312.58/48.012/1217.03
+Object.rotation -63.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 1291.62/50.652/1102.19
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 1291.62/48.02/1068.71
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 1291.62/49.77/1095.51
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 1351.06/47.132/1068.33
+Object.rotation -180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 1371.1/47.16/1068.33
+Object.rotation 180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 1410.45/46.218/1068.34
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 1377.78/47.16/1068.33
+Object.rotation 180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 1364.42/47.16/1068.33
+Object.rotation -180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaynoisewall_01_bf2
+Object.absolutePosition 1357.74/47.16/1068.33
+Object.rotation -180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_picnictable_01_bf2
+Object.absolutePosition 1116.83/49.728/629.275
+Object.rotation 0.0/-32.6/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oiltruck_01_bf2
+Object.absolutePosition 1055.51/48.772/677.135
+Object.rotation -34.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oiltruck_01_bf2
+Object.absolutePosition 1090.62/48.783/665.621
+Object.rotation -5.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oiltruck_01_bf2
+Object.absolutePosition 1070.58/48.772/652.486
+Object.rotation 3.00003/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create barrel_green_bf2
+Object.absolutePosition 886.037/51.536/1446.92
+Object.rotation -112.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pedestrian_railing_6m_ends_bf2
+Object.absolutePosition 1100.96/49.182/1234.6
+Object.rotation 0.100871/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pedestrian_railing_6m_ends_bf2
+Object.absolutePosition 1059.49/49.182/1235.7
+Object.rotation -179.899/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_3x12m_broken_bf2
+Object.absolutePosition 1050.01/50.188/1272.17
+Object.rotation 180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create woodencrate_4m_bf2
+Object.absolutePosition 1088.01/50.167/1232.64
+Object.rotation 90.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pedestrian_railing_6m_ends_bf2
+Object.absolutePosition 1064.28/49.182/1240.1
+Object.rotation 90.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pedestrian_railing_6m_ends_bf2
+Object.absolutePosition 1054.82/49.182/1240.11
+Object.rotation 90.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_gas_station_bf2
+Object.absolutePosition 924.0/54.243/1369.89
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create antennamast_bf2
+Object.absolutePosition 1044.8/66.535/586.637
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 1033.07/61.014/1055.3
+Object.rotation 171.6/76.5/-179.595
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 958.594/60.695/1062.73
+Object.rotation 27.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 950.834/60.648/1056.36
+Object.rotation 20.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_divider_01_bf2
+Object.absolutePosition 968.83/60.74/1063.53
+Object.rotation 145.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_stripmall_steakhouse_bf2
+Object.absolutePosition 823.287/47.89/834.992
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaybridge_02_bf2
+Object.absolutePosition 527.317/44.045/1055.28
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_streetlight_01_bf2
+Object.absolutePosition 1013.14/54.705/855.509
+Object.rotation -172.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_streetlight_01_bf2
+Object.absolutePosition 1031.99/54.498/907.975
+Object.rotation -150.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_streetlight_01_bf2
+Object.absolutePosition 1064.61/54.429/950.227
+Object.rotation -139.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_streetlight_01_bf2
+Object.absolutePosition 1103.12/54.551/988.513
+Object.rotation -131.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_streetlight_01_bf2
+Object.absolutePosition 1143.71/54.678/1016.01
+Object.rotation -121.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_streetlight_01_bf2
+Object.absolutePosition 1189.32/54.775/1037.48
+Object.rotation -112.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_streetlight_01_bf2
+Object.absolutePosition 841.969/54.919/1095.39
+Object.rotation 59.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_streetlight_01_bf2
+Object.absolutePosition 882.564/54.71/1122.89
+Object.rotation 49.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_streetlight_01_bf2
+Object.absolutePosition 921.074/54.662/1161.17
+Object.rotation 40.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_streetlight_01_bf2
+Object.absolutePosition 953.69/54.485/1203.43
+Object.rotation 29.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_streetlight_01_bf2
+Object.absolutePosition 972.541/54.282/1255.89
+Object.rotation 7.50002/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_streetlight_01_bf2
+Object.absolutePosition 796.448/54.691/1036.92
+Object.rotation -67.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_streetlight_01_bf2
+Object.absolutePosition 842.817/54.485/1015.9
+Object.rotation -60.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_streetlight_01_bf2
+Object.absolutePosition 884.145/54.665/987.72
+Object.rotation -51.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_streetlight_01_bf2
+Object.absolutePosition 922.317/52.517/947.582
+Object.rotation 52.1/-40.6/-46.2
+rem
+rem ***  ***
+rem
+Object.create xp2_streetlight_01_bf2
+Object.absolutePosition 953.555/54.165/907.452
+Object.rotation -32.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_streetlight_01_bf2
+Object.absolutePosition 972.947/54.506/855.414
+Object.rotation -10.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_streetlight_01_bf2
+Object.absolutePosition 980.084/54.801/987.893
+Object.rotation -148.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_streetlight_01_bf2
+Object.absolutePosition 1006.04/54.801/987.974
+Object.rotation -33.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_streetlight_01_bf2
+Object.absolutePosition 1006.09/54.801/1124.07
+Object.rotation 32.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_streetlight_01_bf2
+Object.absolutePosition 979.912/54.801/1123.9
+Object.rotation 147.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_streetlight_01_bf2
+Object.absolutePosition 1189.47/54.662/1074.36
+Object.rotation 112.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_streetlight_01_bf2
+Object.absolutePosition 1143.1/54.691/1095.38
+Object.rotation 119.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_streetlight_01_bf2
+Object.absolutePosition 1101.78/54.585/1123.56
+Object.rotation 128.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_streetlight_01_bf2
+Object.absolutePosition 1063.95/54.648/1160.97
+Object.rotation 137.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_streetlight_01_bf2
+Object.absolutePosition 1032.37/54.243/1203.83
+Object.rotation 148.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_streetlight_01_bf2
+Object.absolutePosition 1012.97/54.682/1255.87
+Object.rotation 169.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_streetlight_01_bf2
+Object.absolutePosition 961.0/52.656/573.0
+Object.rotation -20.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_streetlight_01_bf2
+Object.absolutePosition 1020.7/52.416/569.655
+Object.rotation -144.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_streetlight_01_bf2
+Object.absolutePosition 976.927/55.933/361.691
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_streetlight_01_bf2
+Object.absolutePosition 1006.93/55.884/361.681
+Object.rotation 180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_streetlight_01_bf2
+Object.absolutePosition 978.522/53.248/234.09
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_streetlight_01_bf2
+Object.absolutePosition 1008.52/53.226/234.09
+Object.rotation -180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_streetlight_01_bf2
+Object.absolutePosition 978.0/55.62/180.0
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_streetlight_01_bf2
+Object.absolutePosition 1008.0/55.698/180.0
+Object.rotation -180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_picnictable_01_bf2
+Object.absolutePosition 876.038/51.452/1446.92
+Object.rotation -91.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_cafe_01_bf2
+Object.absolutePosition 883.035/53.628/1402.47
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_house_highway_01_bf2
+Object.absolutePosition 921.72/53.986/225.213
+Object.rotation -151.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_freewaysign_01_bf2
+Object.absolutePosition 984.718/56.188/1300.77
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_freewaysign_01_bf2
+Object.absolutePosition 1000.29/56.196/809.634
+Object.rotation -180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create barrel_green_bf2
+Object.absolutePosition 994.622/51.704/1088.76
+Object.rotation 115.9/3.82921e-007/90.0
+rem
+rem ***  ***
+rem
+Object.create wreck_btr90_wheel_bf2
+Object.absolutePosition 987.823/51.568/1038.55
+Object.rotation -50.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create truck1wreck_bf2
+Object.absolutePosition 989.3/52.804/1036.11
+Object.rotation -159.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaybridge_01_bf2
+Object.absolutePosition 977.064/38.16/431.58
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create wreck_btr90_wheel_bf2
+Object.absolutePosition 1085.55/49.292/1268.35
+Object.rotation 0.0/0.0/65.1
+rem
+rem ***  ***
+rem
+Object.create wreck_btr90_wheel_bf2
+Object.absolutePosition 1075.22/48.956/1280.03
+Object.rotation 82.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create gatehouse_bf2
+Object.absolutePosition 1100.76/50.472/1266.82
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create barrel_green_bf2
+Object.absolutePosition 1045.57/49.319/1282.36
+Object.rotation -32.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create barrel_green_bf2
+Object.absolutePosition 1056.09/49.319/1275.54
+Object.rotation -32.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create barrel_green_bf2
+Object.absolutePosition 1085.95/49.093/1276.37
+Object.rotation -63.4/2.29607e-007/90.0
+rem
+rem ***  ***
+rem
+Object.create barrel_green_bf2
+Object.absolutePosition 1064.41/49.089/1308.22
+Object.rotation -42.0/1.02419e-006/90.0
+rem
+rem ***  ***
+rem
+Object.create civiliancar1wreck_bf2
+Object.absolutePosition 1072.7/49.402/1281.34
+Object.rotation 145.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create civiliancar1wreck_bf2
+Object.absolutePosition 1060.36/61.5/1051.24
+Object.rotation 102.0/-6.4/19.2
+rem
+rem ***  ***
+rem
+Object.create civiliancar1wreck_bf2
+Object.absolutePosition 1041.49/51.545/1187.98
+Object.rotation 0.0/4.5/-8.60005
+rem
+rem ***  ***
+rem
+Object.create civiliancar1wreck_bf2
+Object.absolutePosition 1098.39/49.403/1280.25
+Object.rotation 1.59998/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create civiliancar2wreck6_bf2
+Object.absolutePosition 1087.13/49.435/1273.28
+Object.rotation 96.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create truck1wreck_bf2
+Object.absolutePosition 1106.46/50.193/1288.06
+Object.rotation 127.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_interchange_01_bf2
+Object.absolutePosition 1108.9/53.149/1172.59
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_picketfence_01_bf2
+Object.absolutePosition 1204.01/56.047/780.365
+Object.rotation -72.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_picketfence_01_bf2
+Object.absolutePosition 1204.61/56.047/782.273
+Object.rotation -72.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_picketfence_01_bf2
+Object.absolutePosition 1202.82/56.047/776.54
+Object.rotation -72.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_picketfence_01_bf2
+Object.absolutePosition 1203.41/56.047/778.451
+Object.rotation -72.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_picketfence_01_bf2
+Object.absolutePosition 1201.62/56.047/772.714
+Object.rotation -72.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_picketfence_01_bf2
+Object.absolutePosition 1202.21/56.047/774.622
+Object.rotation -72.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_picketfence_01_bf2
+Object.absolutePosition 1205.21/56.047/784.184
+Object.rotation -72.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_picketfence_01_bf2
+Object.absolutePosition 1205.8/56.047/786.092
+Object.rotation -72.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_picketfence_01_bf2
+Object.absolutePosition 1201.02/56.047/770.799
+Object.rotation -72.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_bungalow_01_bf2
+Object.absolutePosition 1278.38/58.088/864.651
+Object.rotation -85.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create civiliancar1wreck_bf2
+Object.absolutePosition 1101.02/49.44/1314.52
+Object.rotation -20.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create civiliancar2wreck4_bf2
+Object.absolutePosition 1105.7/49.451/1302.49
+Object.rotation 179.5/0.0/1.99998
+rem
+rem ***  ***
+rem
+Object.create xp2_highwaybridge_01_bf2
+Object.absolutePosition 978.253/38.036/100.726
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_interchange_02_bf2
+Object.absolutePosition 875.7/53.349/1173.73
+Object.rotation -180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create Axis_concreteblock_airstrip_long_endstr_bf2
+Object.absolutePosition 803.441/50.1/342.784
+Object.rotation -61.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create Axis_concreteblock_airstrip_long_endstr_bf2
+Object.absolutePosition 785.743/50.1/311.562
+Object.rotation -61.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create Allied_concreteblock_airstrip_long_endstr_bf2
+Object.absolutePosition 1155.66/48/1855.0
+Object.rotation 90/0/0
+Object.isVisible 0
+rem
+rem ***  ***
+rem
+Object.create Aliied_concreteblock_airstrip_long_endstr_bf2
+Object.absolutePosition 1155.66/48/1819.0
+Object.rotation 90/0/0
+Object.isVisible 0
+rem
+rem ***  ***
+rem
+Object.create container_cl_blue_trash_bf2
+Object.absolutePosition 1055.72/49.801/1267.16
+Object.rotation 172.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_picnictable_01_bf2
+Object.absolutePosition 921.0/57.561/1809.0
+Object.rotation 4.50002/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 848.96/53.132/1772.74
+Object.rotation -178.2/-0.3/0.699975
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 846.013/53.316/1775.81
+Object.rotation -90.0/0.0/2.6
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 846.013/53.657/1781.8
+Object.rotation -90.0/0.0/4.00003
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 846.013/54.302/1787.73
+Object.rotation -90.0/1.68496e-007/8.19999
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 846.013/55.323/1793.59
+Object.rotation -90.0/-7.19471e-007/11.4
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 846.013/56.437/1799.45
+Object.rotation -90.0/0.0/9.8
+rem
+rem ***  ***
+rem
+Object.create xp2_haybale_01_bf2
+Object.absolutePosition 885.402/57.902/1860.37
+Object.rotation 2.30002/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_haybale_01_bf2
+Object.absolutePosition 885.275/57.902/1857.53
+Object.rotation 4.10002/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_haybale_01_bf2
+Object.absolutePosition 885.282/57.902/1856.09
+Object.rotation -177.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_haybale_01_bf2
+Object.absolutePosition 885.526/57.902/1861.81
+Object.rotation 0.300014/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_haybale_01_bf2
+Object.absolutePosition 885.405/59.238/1858.24
+Object.rotation -177.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_haybale_01_bf2
+Object.absolutePosition 885.444/57.902/1858.96
+Object.rotation 2.19998/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_haybale_01_bf2
+Object.absolutePosition 885.296/59.238/1856.78
+Object.rotation 2.19998/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_haybale_01_bf2
+Object.absolutePosition 885.113/57.902/1854.66
+Object.rotation 4.10002/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_haybale_01_bf2
+Object.absolutePosition 885.955/57.902/1874.44
+Object.rotation -141.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_haybale_01_bf2
+Object.absolutePosition 886.768/57.902/1875.6
+Object.rotation 36.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_haybale_01_bf2
+Object.absolutePosition 888.335/57.902/1858.05
+Object.rotation 4.10002/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_haybale_01_bf2
+Object.absolutePosition 888.923/57.902/1854.6
+Object.rotation -36.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_haybale_01_bf2
+Object.absolutePosition 880.212/59.244/1812.79
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_haybale_01_bf2
+Object.absolutePosition 880.109/57.927/1812.07
+Object.rotation 1.99998/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_haybale_01_bf2
+Object.absolutePosition 880.224/57.927/1813.51
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_haybale_01_bf2
+Object.absolutePosition 854.675/57.853/1859.27
+Object.rotation 0.0/0.0/0.500068
+rem
+rem ***  ***
+rem
+Object.create xp2_haybale_01_bf2
+Object.absolutePosition 857.532/57.809/1897.14
+Object.rotation 0.0/0.0/0.100871
+rem
+rem ***  ***
+rem
+Object.create xp2_haybale_01_bf2
+Object.absolutePosition 907.459/57.809/1918.4
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_haybale_01_bf2
+Object.absolutePosition 922.273/56.596/1943.09
+Object.rotation 0.0/5.4/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_haybale_01_bf2
+Object.absolutePosition 919.955/57.907/1900.1
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_haybale_01_bf2
+Object.absolutePosition 937.152/54.351/1958.75
+Object.rotation 0.0/0.0/-2.10003
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 855.066/57.633/1838.16
+Object.rotation 0.0/-0.1/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 846.013/57.292/1805.32
+Object.rotation -90.0/-3.36228e-007/6.20001
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 846.013/57.633/1811.24
+Object.rotation -90.0/0.0/0.100871
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 846.013/57.633/1817.24
+Object.rotation -90.0/0.0/0.100871
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 846.013/57.633/1823.23
+Object.rotation -90.0/0.0/0.100871
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 846.013/57.633/1829.22
+Object.rotation -90.0/0.0/0.100871
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 846.013/57.633/1835.22
+Object.rotation -90.0/0.0/0.100871
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 849.076/57.633/1838.16
+Object.rotation 0.0/-0.1/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 858.004/57.633/1841.2
+Object.rotation -90.0/0.0/0.100871
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 858.004/57.633/1847.17
+Object.rotation -90.0/0.0/0.600031
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 858.004/57.633/1853.15
+Object.rotation -90.0/0.0/-0.199792
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 858.004/57.633/1859.13
+Object.rotation -90.0/0.0/-0.199792
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 858.004/57.633/1865.12
+Object.rotation -90.0/0.0/-0.199792
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 858.004/57.633/1871.1
+Object.rotation -90.0/0.0/0.699975
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 858.004/57.656/1877.06
+Object.rotation -90.0/0.0/0.500068
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 858.004/57.711/1883.03
+Object.rotation -90.0/0.0/0.500068
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 861.009/57.684/1885.94
+Object.rotation 0.0/0.0/-1.20008
+rem
+rem ***  ***
+rem
+Object.create barrel_green_bf2
+Object.absolutePosition 917.735/57.646/1856.28
+Object.rotation -31.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create barrel_green_bf2
+Object.absolutePosition 917.313/57.646/1855.73
+Object.rotation -171.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create barrel_green_bf2
+Object.absolutePosition 920.903/57.646/1850.8
+Object.rotation -171.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create barrel_green_bf2
+Object.absolutePosition 918.444/57.646/1855.39
+Object.rotation -31.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create barrel_green_bf2
+Object.absolutePosition 919.256/57.417/1859.26
+Object.rotation -69.5/-1.37079e-006/-90.0
+rem
+rem ***  ***
+rem
+Object.create barrel_green_bf2
+Object.absolutePosition 881.997/57.646/1815.38
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_haybale_01_bf2
+Object.absolutePosition 886.33/59.236/1875.03
+Object.rotation 36.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_haybale_01_bf2
+Object.absolutePosition 889.043/57.902/1870.64
+Object.rotation -163.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_haybale_01_bf2
+Object.absolutePosition 891.286/57.902/1869.21
+Object.rotation 70.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_haybale_01_bf2
+Object.absolutePosition 826.406/58.309/1895.99
+Object.rotation 0.0/0.0/0.300014
+rem
+rem ***  ***
+rem
+Object.create xp2_haybale_01_bf2
+Object.absolutePosition 942.158/57.537/1890.46
+Object.rotation 0.0/0.0/-4.20002
+rem
+rem ***  ***
+rem
+Object.create xp2_haybale_01_bf2
+Object.absolutePosition 840.721/57.901/1878.46
+Object.rotation 0.0/0.0/0.400074
+rem
+rem ***  ***
+rem
+Object.create xp2_haybale_01_bf2
+Object.absolutePosition 941.165/57.556/1838.22
+Object.rotation 0.0/0.0/-6.10002
+rem
+rem ***  ***
+rem
+Object.create xp2_haybale_01_bf2
+Object.absolutePosition 957.511/54.912/1863.37
+Object.rotation 0.0/0.0/-12.7
+rem
+rem ***  ***
+rem
+Object.create xp2_haybale_01_bf2
+Object.absolutePosition 840.64/56.748/1803.22
+Object.rotation 0.0/0.0/7.19999
+rem
+rem ***  ***
+rem
+Object.create xp2_haybale_01_bf2
+Object.absolutePosition 826.334/57.404/1820.76
+Object.rotation 0.0/0.0/3.50001
+rem
+rem ***  ***
+rem
+Object.create xp2_haybale_01_bf2
+Object.absolutePosition 756.495/61.525/1857.22
+Object.rotation 0.0989117/-3.1/-2.79988
+rem
+rem ***  ***
+rem
+Object.create xp2_haybale_01_bf2
+Object.absolutePosition 770.783/51.607/1801.39
+Object.rotation 0.0/0.0/5.19999
+rem
+rem ***  ***
+rem
+Object.create xp2_haybale_01_bf2
+Object.absolutePosition 756.467/54.199/1818.93
+Object.rotation 0.399095/-6.2/-3.6
+rem
+rem ***  ***
+rem
+Object.create xp2_haybale_01_bf2
+Object.absolutePosition 872.769/57.728/1919.17
+Object.rotation 0.0/0.0/-1.29996
+rem
+rem ***  ***
+rem
+Object.create xp2_bungalow_01_bf2
+Object.absolutePosition 1375.42/55.593/1205.66
+Object.rotation -66.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_bungalow_01_bf2
+Object.absolutePosition 1363.39/55.593/1174.59
+Object.rotation -70.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_bungalow_01_bf2
+Object.absolutePosition 1314.2/55.593/1173.11
+Object.rotation 104.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_bungalow_01_bf2
+Object.absolutePosition 1361.43/55.593/1120.23
+Object.rotation -99.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_bungalow_01_bf2
+Object.absolutePosition 1314.98/55.593/1113.19
+Object.rotation 81.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_bungalow_01_bf2
+Object.absolutePosition 1320.12/53.771/1083.86
+Object.rotation 86.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_bungalow_01_bf2
+Object.absolutePosition 1277.9/58.088/890.682
+Object.rotation -92.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_bungalow_01_bf2
+Object.absolutePosition 1264.32/58.088/813.247
+Object.rotation -65.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_bungalow_01_bf2
+Object.absolutePosition 1338.54/53.771/1234.52
+Object.rotation 113.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_bungalow_01_bf2
+Object.absolutePosition 1273.12/58.088/943.84
+Object.rotation -94.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_bungalow_01_bf2
+Object.absolutePosition 1177.83/58.088/889.071
+Object.rotation 132.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_bungalow_01_bf2
+Object.absolutePosition 1271.38/58.088/971.188
+Object.rotation -91.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_bungalow_01_bf2
+Object.absolutePosition 1270.22/58.088/997.086
+Object.rotation -89.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_bungalow_01_bf2
+Object.absolutePosition 1190.46/58.088/788.488
+Object.rotation 28.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 866.997/57.612/1885.94
+Object.rotation 0.0/0.0/-0.199792
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 872.995/57.633/1885.94
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 878.995/57.633/1885.94
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 884.995/57.633/1885.94
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 890.995/57.633/1885.94
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 896.995/57.633/1885.94
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 902.995/57.633/1885.94
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 908.995/57.633/1885.94
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 914.995/57.633/1885.94
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 920.995/57.633/1885.94
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 926.995/57.633/1885.94
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 932.995/57.621/1885.94
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 854.931/53.084/1772.62
+Object.rotation -179.4/-0.3/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 966.874/52.728/1861.65
+Object.rotation -90.0/0.0/0.900051
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 966.874/52.643/1855.65
+Object.rotation -90.0/0.0/0.699975
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 966.874/52.512/1837.66
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 966.874/52.564/1849.66
+Object.rotation -90.0/0.0/0.400074
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 966.874/52.523/1843.66
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 966.874/52.804/1867.65
+Object.rotation -90.0/0.0/0.600031
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 893.924/52.824/1775.59
+Object.rotation -90.0/-2.30074e-007/6.99998
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 893.924/53.92/1781.41
+Object.rotation -90.0/1.63118e-007/13.8
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 893.924/55.427/1787.19
+Object.rotation -90.0/-1.92791e-007/14.7
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 909.197/57.408/1796.05
+Object.rotation 0.0/-5.7/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 966.874/53.064/1909.66
+Object.rotation -90.0/0.0/0.500068
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 966.874/53.037/1903.66
+Object.rotation -90.0/0.0/0.199792
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 906.176/52.995/1775.68
+Object.rotation 90.0/1.79437e-007/-8.39999
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 966.874/52.872/1873.66
+Object.rotation -90.0/0.0/0.500068
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 966.874/52.919/1879.66
+Object.rotation -90.0/0.0/0.199792
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 966.874/52.962/1885.65
+Object.rotation -90.0/0.0/0.699975
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 879.012/52.713/1772.63
+Object.rotation 0.0/0.0/-0.999951
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 885.017/52.599/1772.63
+Object.rotation 0.0/0.0/-1.39998
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 861.013/53.009/1772.62
+Object.rotation -0.199792/0.0/-0.999951
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 867.01/52.923/1772.63
+Object.rotation 0.0/0.0/-0.799908
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 873.012/52.834/1772.63
+Object.rotation 0.0/0.0/-0.999951
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 966.874/53.017/1897.66
+Object.rotation -90.0/0.0/0.199792
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 966.874/53.007/1891.66
+Object.rotation -90.0/0.0/0.100871
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 909.121/52.496/1772.74
+Object.rotation 0.999951/-2.4/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_streetlight_01_bf2
+Object.absolutePosition 962.604/54.55/1361.65
+Object.rotation -23.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_streetlight_01_bf2
+Object.absolutePosition 1023.41/53.871/734.431
+Object.rotation 153.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_streetlight_01_bf2
+Object.absolutePosition 796.36/54.897/1073.92
+Object.rotation 67.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_streetlight_01_bf2
+Object.absolutePosition 978.012/53.268/295.818
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_streetlight_01_bf2
+Object.absolutePosition 1008.01/53.285/295.818
+Object.rotation -180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_streetlight_01_bf2
+Object.absolutePosition 977.939/50.748/1722.62
+Object.rotation 156.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_streetlight_01_bf2
+Object.absolutePosition 1008.97/51.03/1722.56
+Object.rotation 34.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 966.874/52.645/1945.4
+Object.rotation -90.0/4.8056e-007/-8.8
+rem
+rem ***  ***
+rem
+Object.create Allied_air_repairstation_bf2
+Object.absolutePosition 1078.18/53.541/1835.72
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create Axis_air_repairstation_bf2
+Object.absolutePosition 868.108/53.541/288.466
+Object.rotation -151.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oiltruck_01_bf2
+Object.absolutePosition 1137.48/48.783/657.236
+Object.rotation 94.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oiltruck_01_bf2
+Object.absolutePosition 1043.83/48.783/712.504
+Object.rotation 177.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oiltruck_01_bf2
+Object.absolutePosition 1056.18/48.783/618.569
+Object.rotation 31.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oiltruck_01_bf2
+Object.absolutePosition 1137.61/48.783/635.05
+Object.rotation 93.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_freewaysign_01_bf2
+Object.absolutePosition 996.203/57.843/367.781
+Object.rotation -180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create trash_dumpster_bf2
+Object.absolutePosition 877.327/50.99/1412.18
+Object.rotation 141.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oiltruck_01_bf2
+Object.absolutePosition 923.914/50.989/1407.19
+Object.rotation 54.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create trash_dumpster_bf2
+Object.absolutePosition 876.228/50.99/1433.53
+Object.rotation 0.900051/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_gas_station_bf2
+Object.absolutePosition 1089.35/52.026/1238.5
+Object.rotation 90.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create Allied_concreteblock_helipad_bf2
+Object.absolutePosition 916.614/57.3/1843.02
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create Allied_concreteblock_helipad_bf2
+Object.absolutePosition 916.643/57.3/1868.41
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create antennamast_bf2
+Object.absolutePosition 926.251/68.752/1507.96
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_house_highway_01_bf2
+Object.absolutePosition 1060.72/51.506/715.179
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_countryhouse_01_bf2
+Object.absolutePosition 911.915/61.788/1808.98
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fueltank_01_bf2
+Object.absolutePosition 1128.05/49.882/647.187
+Object.rotation -3.50001/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create trash_dumpster_bf2
+Object.absolutePosition 1121.92/48.773/645.266
+Object.rotation 173.7/0.0/0.0
+rem
+rem *** BF242 has other means of resupply. Remmed this out ***
+rem
+beginRem
+Object.create ammobox
+Object.absolutePosition 1076.2/53.5891/876.715
+Object.Rotation 0/0/0
+rem
+rem ***  ***
+rem
+Object.create mediclocker
+Object.absolutePosition 1080.17/53.8617/878.86
+Object.Rotation -141/0/0
+rem
+rem ***  ***
+rem
+Object.create ammobox
+Object.absolutePosition 1252.42/55.0264/787.176
+Object.Rotation 112.896/0/0
+rem
+rem ***  ***
+rem
+Object.create ammobox
+Object.absolutePosition 1164.79/55.3355/862.104
+Object.Rotation 0/0/0
+rem
+rem ***  ***
+rem
+Object.create mediclocker
+Object.absolutePosition 1278.27/54.9813/836.46
+Object.Rotation 107/0/0
+rem
+rem ***  ***
+rem
+Object.create mediclocker
+Object.absolutePosition 1205.73/55.0683/911.532
+Object.Rotation 139/0/0
+rem
+rem ***  ***
+rem
+Object.create ammobox
+Object.absolutePosition 1357.09/52.4865/1114.46
+Object.Rotation 220.463/0/0
+rem
+rem ***  ***
+rem
+Object.create mediclocker
+Object.absolutePosition 1355.08/52.5345/1124.46
+Object.Rotation 259.41/0/0
+rem
+rem ***  ***
+rem
+Object.create ammobox
+Object.absolutePosition 1318.89/52.8839/1170.49
+Object.Rotation 0/0/0
+rem
+rem ***  ***
+rem
+Object.create mediclocker
+Object.absolutePosition 1318.26/52.4385/1166.82
+Object.Rotation 104.52/0/0
+rem
+rem ***  ***
+rem
+Object.create ammobox
+Object.absolutePosition 1152.35/48.7104/1246.73
+Object.Rotation 245.874/0/0
+rem
+rem ***  ***
+rem
+Object.create mediclocker
+Object.absolutePosition 1094.68/48.7823/1237.72
+Object.Rotation 268.868/0/0
+rem
+rem ***  ***
+rem
+Object.create ammobox
+Object.absolutePosition 1084.39/48.8303/1237.71
+Object.Rotation -1.20557/0/0
+rem
+rem ***  ***
+rem
+Object.create ammobox
+Object.absolutePosition 1041.81/48.8366/1279.81
+Object.Rotation 107.468/0/0
+rem
+rem ***  ***
+rem
+Object.create ammobox
+Object.absolutePosition 926.891/50.9755/1447.79
+Object.Rotation 256.509/0/0
+rem
+rem ***  ***
+rem
+Object.create mediclocker
+Object.absolutePosition 910.529/50.9035/1456.09
+Object.Rotation 0/0/0
+rem
+rem ***  ***
+rem
+Object.create ammobox
+Object.absolutePosition 887.72/50.9755/1418.92
+Object.Rotation 24.0161/0/0
+rem
+rem ***  ***
+rem
+Object.create mediclocker
+Object.absolutePosition 875.72/50.9755/1409.77
+Object.Rotation -90/0/0
+rem
+rem ***  ***
+rem
+Object.create ammobox
+Object.absolutePosition 917.751/51.0474/1369.55
+Object.Rotation 324.163/0/0
+rem
+rem ***  ***
+rem
+Object.create ammobox
+Object.absolutePosition 1011.84/51.0287/1060.28
+Object.Rotation 55.8875/0/0
+rem
+rem ***  ***
+rem
+Object.create ammobox
+Object.absolutePosition 960.61/60.6441/1063.2
+Object.Rotation 0/0/0
+rem
+rem ***  ***
+rem
+Object.create mediclocker
+Object.absolutePosition 968.945/51.8445/1054.67
+Object.Rotation 81/-82.9/8
+rem
+rem ***  ***
+rem
+Object.create mediclocker
+Object.absolutePosition 846.918/48.1918/904.712
+Object.Rotation -90/0/0
+rem
+rem ***  ***
+rem
+Object.create ammobox
+Object.absolutePosition 846.453/48.1918/903.062
+Object.Rotation 0/0/0
+rem
+rem ***  ***
+rem
+Object.create ammobox
+Object.absolutePosition 833.037/48.233/840.589
+Object.Rotation 103.843/0/0
+rem
+rem ***  ***
+rem
+Object.create mediclocker
+Object.absolutePosition 810.27/48.1678/833.167
+Object.Rotation -90/0/0
+rem
+rem ***  ***
+rem
+Object.create ammobox
+Object.absolutePosition 846.362/48.2022/775.846
+Object.Rotation 71.7737/0/0
+rem
+rem ***  ***
+rem
+Object.create ammobox
+Object.absolutePosition 863.763/47.9148/842.232
+Object.Rotation 8.9209/0/0
+rem
+rem ***  ***
+rem
+Object.create ammobox
+Object.absolutePosition 913.739/55.1244/777.091
+Object.Rotation 0/0/0
+rem
+rem ***  ***
+rem
+Object.create ammobox
+Object.absolutePosition 1119.53/48.8303/634.024
+Object.Rotation 325.778/0/0
+rem
+rem ***  ***
+rem
+Object.create mediclocker
+Object.absolutePosition 1118.64/48.8063/640.618
+Object.Rotation 90/0/0
+rem
+rem ***  ***
+rem
+Object.create ammobox
+Object.absolutePosition 1058.38/49.2761/712.524
+Object.Rotation 217.046/0/0
+rem
+rem ***  ***
+rem
+Object.create ammobox
+Object.absolutePosition 936.156/49.7875/569.881
+Object.Rotation 277.394/0/0
+rem
+rem ***  ***
+rem
+Object.create ammobox
+Object.absolutePosition 1072.11/48.7344/299.054
+Object.Rotation 54.8987/0/0
+rem
+rem ***  ***
+rem
+Object.create mediclocker
+Object.absolutePosition 1078.23/48.7344/274.627
+Object.Rotation -90/0/0
+rem
+rem ***  ***
+rem
+Object.create ammobox
+Object.absolutePosition 920.387/51.7618/228.47
+Object.Rotation 303.761/0/0
+rem
+rem ***  ***
+rem
+Object.create ammobox
+Object.absolutePosition 1213.36/59.0866/779.982
+Object.Rotation 0/0/0
+rem
+rem ***  ***
+rem
+Object.create ammobox
+Object.absolutePosition 1383.68/56.5856/1228.17
+Object.Rotation 0/0/0
+rem
+rem ***  ***
+rem
+Object.create ammobox
+Object.absolutePosition 920.917/57.9902/1808.74
+Object.Rotation 102.03/0/0
+rem
+rem ***  ***
+rem
+Object.create mediclocker
+Object.absolutePosition 867.219/57.1992/1829.67
+Object.Rotation 90/0/0
+rem
+rem ***  ***
+rem
+Object.create ammobox
+Object.absolutePosition 1056.47/49.952/1838.75
+Object.Rotation 305.717/0/0
+endRem

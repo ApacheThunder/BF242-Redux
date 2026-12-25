@@ -1,0 +1,20 @@
+run Init/Mods_TDM
+
+Game.setNumberOfTickets 1 100
+Game.setNumberOfTickets 2 100
+Game.setTicketLostPerMin 1 10
+Game.setTicketLostPerMin 2 10
+
+run TDM/SoldierSpawnTemplates
+run TDM/SoldierSpawns
+run TDM/SpawnpointManagerSettings
+run TDM/ObjectSpawnTemplates
+run TDM/ControlPointTemplates
+
+if v_arg1 == host
+
+run TDM/ObjectSpawns
+run TDM/ControlPoints
+
+else
+endIf

@@ -1,0 +1,26 @@
+rem
+rem *** CTF Flags/Bases  ***
+rem
+Object.create MECFlag_CTF
+Object.absolutePosition 316.006/149.889/695.614
+rem
+rem ***  ***
+rem
+Object.create MECBase_CTF
+Object.absolutePosition 316.006/149.889/695.614
+rem
+rem ***  ***
+rem
+Object.create USBase_CTF
+Object.absolutePosition 350.97/161.287/249.172
+rem
+rem ***  ***
+rem
+Object.create USFlag_CTF
+Object.absolutePosition 350.97/161.287/249.172
+rem
+rem *** Control Points ***
+rem
+Object.create cpname_sk_16_hotel
+Object.absolutePosition 317.627/158.22/523.374
+Object.rotation 0/0/0

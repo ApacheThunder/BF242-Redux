@@ -1,0 +1,291 @@
+Object.create cpname_sk_64_gasstation_heavytank_0
+Object.absolutePosition 339.177/161.298/202.863
+Object.rotation 90.0/0.0/0.0
+Object.setOSid 1
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_gasstation_heavyjeep_0
+Object.absolutePosition 378.418/161.298/228.792
+Object.rotation -90.0/0.0/0.0
+Object.setOSid 1
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_square_heavyjeep
+Object.absolutePosition 263.0/155.8/623.39
+Object.rotation 90.0/0.0/0.0
+Object.setOSid 3
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_square_ats
+Object.absolutePosition 325.732/155.601/608.166
+Object.rotation -155.281/0.0/0.0
+Object.setOSid 3
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_cementfactory_heavyjeep
+Object.absolutePosition 547.0/149.996/685.974
+Object.rotation 0.0/0.0/0.0
+Object.setOSid 6
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_factory_apc
+Object.absolutePosition 718.537/152.696/657.5
+Object.rotation -92.841/0.0/0.0
+Object.setOSid 7
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_factory_heavytank
+Object.absolutePosition 709.112/152.696/715.275
+Object.rotation -89.373/0.0/0.0
+Object.setOSid 7
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_factory_heavyjeep
+Object.absolutePosition 694.039/152.696/653.089
+Object.rotation -91.957/0.0/0.0
+Object.setOSid 7
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_factory_ats
+Object.absolutePosition 712.068/154.168/652.236
+Object.rotation -61.977/0.0/0.0
+Object.setOSid 7
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_gatehouse_ats
+Object.absolutePosition 524.262/149.996/768.602
+Object.rotation -90.0/0.0/0.0
+Object.setOSid 5
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_factory_art
+Object.absolutePosition 701.277/152.696/758.062
+Object.rotation -90.0/0.0/0.0
+Object.setOSid 7
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_factory_art_0
+Object.absolutePosition 644.409/152.696/656.87
+Object.rotation -90.0/0.0/0.0
+Object.setOSid 7
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_gasstation_art
+Object.absolutePosition 370.419/162.502/389.91
+Object.rotation 0.0/0.0/0.0
+Object.setOSid 1
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_gasstation_art_0
+Object.absolutePosition 288.494/163.399/365.457
+Object.rotation 0.0/0.0/0.0
+Object.setOSid 1
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_cementfactory_ats
+Object.absolutePosition 534.029/149.996/673.003
+Object.rotation 0.0/0.0/0.0
+Object.setOSid 6
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_suburb_heavyjeep
+Object.absolutePosition 172.702/168.477/723.129
+Object.rotation 126.363/0.0/0.0
+Object.setOSid 9
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_trainaccident_heavyjeep
+Object.absolutePosition 380.975/149.799/794.623
+Object.rotation -180.0/0.0/0.0
+Object.setOSid 4
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_gasstation_uav
+Object.absolutePosition 317.262/161.298/232.512
+Object.rotation -90.0/0.0/0.0
+Object.setOSid 1
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_gasstation_radar
+Object.absolutePosition 380.0/162.219/194.0
+Object.rotation 0.0/0.0/0.0
+Object.setOSid 1
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_factory_uav
+Object.absolutePosition 667.409/152.696/724.379
+Object.rotation 90.0/0.0/0.0
+Object.setOSid 7
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_factory_radar
+Object.absolutePosition 718.267/153.593/670.657
+Object.rotation 0.0/0.0/0.0
+Object.setOSid 7
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_gasstation_smg
+Object.absolutePosition 349.66/162.407/253.918
+Object.rotation 0.0/0.0/0.0
+Object.setOSid 1
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_gasstation_smg_1
+Object.absolutePosition 338.956/163.606/408.361
+Object.rotation 0.0/0.0/0.0
+Object.setOSid 1
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_gasstation_smg_0
+Object.absolutePosition 259.406/164.708/389.274
+Object.rotation 38.37/0.0/0.0
+Object.setOSid 1
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_hotel_smg
+Object.absolutePosition 295.118/157.009/505.099
+Object.rotation -180.0/0.0/0.0
+Object.setOSid 2
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_square_smg
+Object.absolutePosition 284.017/156.909/596.107
+Object.rotation -180.0/0.0/0.0
+Object.setOSid 3
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_suburb_smg
+Object.absolutePosition 180.557/177.005/731.142
+Object.rotation -180.0/0.0/0.0
+Object.setOSid 9
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_gatehouse_smg_0
+Object.absolutePosition 475.363/151.473/771.333
+Object.rotation -47.256/0.0/0.0
+Object.setOSid 5
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_cementfactory_smg
+Object.absolutePosition 547.745/151.105/674.915
+Object.rotation -40.437/0.0/0.0
+Object.setOSid 6
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_warehouse_smg
+Object.absolutePosition 620.072/153.885/746.714
+Object.rotation 0.0/0.0/0.0
+Object.setOSid 8
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_warehouse_smg_0
+Object.absolutePosition 615.074/153.889/738.367
+Object.rotation -170.307/0.0/0.0
+Object.setOSid 8
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_factory_smg
+Object.absolutePosition 653.784/156.86/674.979
+Object.rotation -90.0/0.0/0.0
+Object.setOSid 7
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_factory_smg_0
+Object.absolutePosition 661.866/156.853/746.756
+Object.rotation 0.0/0.0/0.0
+Object.setOSid 7
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_warehouse_heavyjeep
+Object.absolutePosition 623.303/152.696/781.093
+Object.rotation -90.0/0.0/0.0
+Object.setOSid 8
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_trainaccident_me_us_smg
+Object.absolutePosition 383.771/150.908/784.544
+Object.rotation -166.503/0.0/0.0
+Object.setOSid 4
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_gasstation_me_us_apc
+Object.absolutePosition 365.547/161.298/243.396
+Object.rotation 0.0/0.0/0.0
+Object.setOSid 1
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_gatehouse_me_us_heavyjeep
+Object.absolutePosition 559.221/155.997/803.735
+Object.rotation 0.0/0.0/0.0
+Object.setOSid 5
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_suburb_me_us_ats
+Object.absolutePosition 197.773/168.904/739.918
+Object.rotation 172.943/0.0/0.0
+Object.setOSid 9
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_trainaccident_me_us_ats
+Object.absolutePosition 370.208/149.799/794.012
+Object.rotation -180.0/0.0/0.0
+Object.setOSid 4
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_gasstation_me_us_apc_0
+Object.absolutePosition 378.069/161.298/220.285
+Object.rotation -90.0/0.0/0.0
+Object.setOSid 1
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_factory_me_us_apc
+Object.absolutePosition 739.415/152.696/692.309
+Object.rotation -90.0/0.0/0.0
+Object.setOSid 7
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_gasstation_ats
+Object.absolutePosition 274.378/163.399/383.278
+Object.rotation 48.983/0.0/0.0
+Object.setOSid 1

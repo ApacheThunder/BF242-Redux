@@ -1,0 +1,112 @@
+Rem
+Rem PreCache Objects
+Rem
+
+Object.active __BF_NONE__
+Object.create fence_corrugated_partsPCO
+Object.delete
+Object.create fueltankwagon_PCO
+Object.delete
+Object.create barrel_blue_PCO
+Object.delete
+Object.create AK47
+Object.delete
+Object.create AmmokitAxis
+Object.delete
+Object.create BinocularsProjectile
+Object.delete
+Object.create Browninghipo
+Object.delete
+Object.create ExpPackProjectile
+Object.delete
+Object.create GrenadeAllies
+Object.delete
+Object.create GrenadeAlliesProjectile
+Object.delete
+Object.create LandmineProjectile
+Object.delete
+Object.create M16A2
+Object.delete
+Object.create M9_beretta
+Object.delete
+Object.create Medikit
+Object.delete
+Object.create MediKitAxis
+Object.delete
+Object.create MedPack
+Object.delete
+Object.create RPK
+Object.delete
+Object.create SmokeGrenadeProjectile
+Object.delete
+Object.create RequestSupplyDrop
+Object.delete
+Object.create RequestSupplyDrop_Axis
+Object.delete
+Object.create China_Medic
+Object.delete
+Object.create China_Support
+Object.delete
+Object.create US_Medic
+Object.delete
+Object.create MultiPlayerFreeCamera
+Object.delete
+Object.create SoldierMineTriggerPCO
+Object.delete
+Object.create ChinaSoldier
+Object.delete
+Object.create USSoldier
+Object.delete
+Object.create AH1
+Object.delete
+Object.create F-35B
+Object.delete
+Object.create Mi8T
+Object.delete
+Object.create Mig29
+Object.delete
+Object.create UAVArtProjectile
+Object.delete
+Object.create UH-60
+Object.delete
+Object.create z10
+Object.delete
+Object.create BTR80
+Object.delete
+Object.create Jeep_FAAV
+Object.delete
+Object.create Jep_Paratrooper
+Object.delete
+Object.create M1A1
+Object.delete
+Object.create tnk_type98
+Object.delete
+Object.create aircontroltower_chi
+Object.delete
+Object.create aircontroltower
+Object.delete
+Object.create UAVTrailerShadowPCO
+Object.delete
+Object.create ATS_HJ8
+Object.delete
+Object.create CH_BIPOD
+Object.delete
+Object.create USAAS_Stinger
+Object.delete
+Object.create CPNAME_DP_64_reactors
+Object.delete
+Object.create CPNAME_DP_64_airfield
+Object.delete
+Object.create CPNAME_DP_64_warehouse
+Object.delete
+Object.create CPNAME_DP_64_maintenancebuilding
+Object.delete
+Object.create CPNAME_DP_64_uscarrier
+Object.delete
+Object.create CPNAME_DP_64_northdocks
+Object.delete
+Object.create CPNAME_DP_64_southdocks
+Object.delete
+Object.create CPNAME_DP_64_mainentrance
+Object.delete
+Object.active __BF_NONE__

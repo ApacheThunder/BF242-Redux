@@ -1,0 +1,38 @@
+spawnPointManager.group 1
+spawnPointManager.groupTeam 2
+
+rem *** Alternate Spawn Selections for US Base ***
+spawnPointManager.group 12
+spawnPointManager.groupTeam 2
+
+spawnPointManager.group 13
+spawnPointManager.groupTeam 2
+
+
+rem *** MEC Control Points ***
+spawnPointManager.group 2
+spawnPointManager.groupTeam 1
+
+spawnPointManager.group 3
+spawnPointManager.groupTeam 1
+
+spawnPointManager.group 4
+spawnPointManager.groupTeam 1
+
+spawnPointManager.group 5
+spawnPointManager.groupTeam 1
+
+spawnPointManager.group 6
+spawnPointManager.groupTeam 1
+
+spawnPointManager.group 7
+spawnPointManager.groupTeam 1
+
+spawnPointManager.group 8
+spawnPointManager.groupTeam 1
+
+spawnPointManager.group 9
+spawnPointManager.groupTeam 1
+
+spawnPointManager.group 11
+spawnPointManager.groupTeam 1

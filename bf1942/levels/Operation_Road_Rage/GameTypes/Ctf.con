@@ -1,0 +1,16 @@
+run Init/Mods_CTF
+
+run CTF/SpawnpointManagerSettings
+run CTF/SoldierSpawnTemplates
+run CTF/SoldierSpawns
+run CTF/ObjectSpawnTemplates
+run CTF/ControlPointTemplates
+
+if v_arg1 == host
+
+run CTF/ObjectSpawns
+run CTF/ControlPoints
+
+else
+
+endIf

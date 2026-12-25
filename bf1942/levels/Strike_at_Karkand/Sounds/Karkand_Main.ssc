@@ -1,0 +1,7 @@
+newPatch
+load @ROOT/Sound/@RTD/LevelAmbients/strike_at_karkand_global_ambient.wav
+loop
+stereo
+minDistance 300000
+volume 1
+priority -10

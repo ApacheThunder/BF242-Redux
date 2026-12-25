@@ -1,0 +1,231 @@
+rem
+rem ***  ***
+rem
+Object.create cp_16p_rr_hillcrest_ats
+Object.absolutePosition 1238.21/55.212/772.229
+Object.rotation -10.266/0.0/0.0
+Object.setOSId 2
+rem
+rem ***  ***
+rem
+Object.create cp_16p_rr_hillcrest_heavyjeep
+Object.absolutePosition 1265.4/55.031/835.048
+Object.rotation -79.092/0.0/0.0
+Object.setOSId 2
+rem
+rem ***  ***
+rem
+Object.create cp_16p_rr_hillcrest_heavytank
+Object.absolutePosition 1239.23/54.859/797.287
+Object.rotation -39.841/0.0/0.0
+Object.setOSId 2
+rem
+rem ***  ***
+rem
+Object.create cp_16p_rr_hillcrest_lightjeep
+Object.absolutePosition 1214.16/55.023/790.589
+Object.rotation -1.32604/0.0/0.0
+Object.setOSId 2
+rem
+rem ***  ***
+rem
+Object.create cp_16p_rr_hillcrest_smg
+Object.absolutePosition 1242.02/60.173/790.336
+Object.rotation -40.0/0.0/0.0
+Object.setOSId 2
+rem
+rem ***  ***
+rem
+Object.create cp_16p_rr_junctionpark_ats
+Object.absolutePosition 1104.96/53.07/944.762
+Object.rotation -171.325/0.0/0.0
+Object.setOSId 1
+rem
+rem ***  ***
+rem
+Object.create cp_16p_rr_junctionpark_lightjeep_0
+Object.absolutePosition 1109.56/53.051/941.854
+Object.rotation -148.896/0.0/0.0
+Object.setOSId 1
+rem
+rem ***  ***
+rem
+Object.create cp_16p_rr_junctionpark_lightjeep
+Object.absolutePosition 1075.36/53.868/883.982
+Object.rotation 39.795/0.0/0.0
+Object.setOSId 1
+rem
+rem ***  ***
+rem
+Object.create cp_16p_rr_junctionpark_smg
+Object.absolutePosition 1097.7/54.173/914.359
+Object.rotation 107.524/0.0/0.0
+Object.setOSId 1
+rem
+rem ***  ***
+rem
+Object.create cp_16p_rr_mall_art
+Object.absolutePosition 851.833/47.928/790.536
+Object.rotation 51.206/0.0/0.0
+Object.setOSId 5
+rem
+rem ***  ***
+rem
+Object.create cp_16p_rr_mall_civilian_musclecar
+Object.absolutePosition 869.751/47.928/786.929
+Object.rotation 0.0/0.0/0.0
+Object.setOSId 5
+rem
+rem ***  ***
+rem
+Object.create cp_16p_rr_mall_heavytank02
+Object.absolutePosition 829.003/47.928/858.684
+Object.rotation 89.445/0.0/0.0
+Object.setOSId 5
+rem
+rem ***  ***
+rem
+Object.create cp_16p_rr_mall_heavytank
+Object.absolutePosition 833.491/47.928/809.902
+Object.rotation 91.46/0.0/0.0
+Object.setOSId 5
+rem
+rem ***  ***
+rem
+Object.create cp_16p_rr_mall_lightjeep
+Object.absolutePosition 858.489/47.928/820.917
+Object.rotation -90.305/0.0/0.0
+Object.setOSId 5
+rem
+rem ***  ***
+rem
+Object.create cp_16p_rr_mall_me_us_heavyjeep
+Object.absolutePosition 858.766/47.928/836.144
+Object.rotation -91.003/0.0/0.0
+Object.setOSId 5
+rem
+rem ***  ***
+rem
+Object.create cp_16p_rr_mall_me_us_lightjeep
+Object.absolutePosition 859.237/47.928/850.931
+Object.rotation -89.631/0.0/0.0
+Object.setOSId 5
+rem
+rem ***  ***
+rem
+Object.create cp_16p_rr_mall_radarscanner
+Object.absolutePosition 813.035/48.835/859.035
+Object.rotation 0.0/0.0/0.0
+Object.setOSId 5
+rem
+rem ***  ***
+rem
+Object.create cp_16p_rr_mall_uavtrailer
+Object.absolutePosition 815.531/48.261/800.108
+Object.rotation -90.0/0.0/0.0
+Object.setOSId 5
+rem
+rem ***  ***
+rem
+Object.create cp_16p_rr_oceanfront_art
+Object.absolutePosition 1398.09/52.535/1167.12
+Object.rotation -138.459/0.0/0.0
+Object.setOSId 3
+rem
+rem ***  ***
+rem
+Object.create cp_16p_rr_oceanfront_civilian_musclecar
+Object.absolutePosition 1405.17/52.499/1145.54
+Object.rotation -78.153/0.0/0.0
+Object.setOSId 3
+rem
+rem ***  ***
+rem
+Object.create cp_16p_rr_oceanfront_heavyjeep
+Object.absolutePosition 1319.64/52.445/1149.0
+Object.rotation 88.772/0.0/0.0
+Object.setOSId 3
+rem
+rem ***  ***
+rem
+Object.create cp_16p_rr_oceanfront_heavytank02
+Object.absolutePosition 1363.76/51.729/1150.24
+Object.rotation -90.969/0.0/0.0
+Object.setOSId 3
+rem
+rem ***  ***
+rem
+Object.create cp_16p_rr_oceanfront_heavytank
+Object.absolutePosition 1354.21/52.268/1183.61
+Object.rotation -66.742/0.0/0.0
+Object.setOSId 3
+rem
+rem ***  ***
+rem
+Object.create cp_16p_rr_oceanfront_lightjeep_0
+Object.absolutePosition 1322.16/52.48/1166.03
+Object.rotation 103.803/0.0/0.0
+Object.setOSId 3
+rem
+rem ***  ***
+rem
+Object.create cp_16p_rr_oceanfront_lightjeep
+Object.absolutePosition 1351.14/52.488/1123.94
+Object.rotation -95.741/0.0/0.0
+Object.setOSId 3
+rem
+rem ***  ***
+rem
+Object.create cp_16p_rr_oceanfront_radar
+Object.absolutePosition 1380.0/53.451/1120.79
+Object.rotation 29.891/0.0/0.0
+Object.setOSId 3
+rem
+rem ***  ***
+rem
+Object.create cp_16p_rr_oceanfront_uavtrailer
+Object.absolutePosition 1383.85/52.535/1221.67
+Object.rotation -156.235/0.0/0.0
+Object.setOSId 3
+rem
+rem ***  ***
+rem
+Object.create cp_16p_rr_overpass_heavyjeep
+Object.absolutePosition 1004.92/51.423/1042.1
+Object.rotation 177.307/0.0/0.0
+Object.setOSId 4
+rem
+rem ***  ***
+rem
+Object.create cp_16p_rr_overpass_heavytank
+Object.absolutePosition 989.358/50.999/1081.7
+Object.rotation -166.902/0.0/0.0
+Object.setOSId 4
+rem
+rem ***  ***
+rem
+Object.create cp_16p_rr_overpass_lightjeep_0
+Object.absolutePosition 979.771/51.427/1065.61
+Object.rotation -180.0/0.0/0.0
+Object.setOSId 4
+rem
+rem ***  ***
+rem
+Object.create cp_16p_rr_overpass_lightjeep
+Object.absolutePosition 976.535/60.769/1056.91
+Object.rotation 111.53/0.0/0.0
+Object.setOSId 4
+rem
+rem ***  ***
+rem
+Object.create cp_16p_rr_overpass_me_us_smg_0
+Object.absolutePosition 990.849/61.921/1063.82
+Object.rotation 0.0/0.0/0.0
+Object.setOSId 4
+rem
+rem ***  ***
+rem
+Object.create cp_16p_rr_overpass_me_us_smg
+Object.absolutePosition 995.02/61.942/1048.1
+Object.rotation -180.0/0.0/0.0
+Object.setOSId 4

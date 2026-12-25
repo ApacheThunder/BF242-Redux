@@ -1,0 +1,51 @@
+Object.create cpname_sk_64_gasstation
+Object.absolutePosition 350.97/161.287/249.172
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_hotel
+Object.absolutePosition 317.593/158.221/523.417
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_square
+Object.absolutePosition 291.933/155.8/610.08
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_trainaccident
+Object.absolutePosition 389.638/149.889/768.638
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_gatehouse
+Object.absolutePosition 525.954/155.986/800.937
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_cementfactory
+Object.absolutePosition 541.438/149.985/676.429
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_factory
+Object.absolutePosition 695.0/152.686/678.0
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_warehouse
+Object.absolutePosition 615.951/152.696/743.055
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_suburb
+Object.absolutePosition 188.277/168.393/732.168
+Object.rotation 0.0/0.0/0.0

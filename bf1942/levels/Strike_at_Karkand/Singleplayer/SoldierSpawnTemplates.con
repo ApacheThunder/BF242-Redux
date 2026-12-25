@@ -1,0 +1,211 @@
+ObjectTemplate.create SpawnPoint CPNAME_SK_64_gasstation_1
+ObjectTemplate.setSpawnId 1
+ObjectTemplate.setGroup 1
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_64_gasstation_2
+ObjectTemplate.setSpawnId 2
+ObjectTemplate.setGroup 1
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_64_gasstation_3
+ObjectTemplate.setSpawnId 3
+ObjectTemplate.setGroup 1
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_64_gasstation_4
+ObjectTemplate.setSpawnId 4
+ObjectTemplate.setGroup 1
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_64_hotel_1
+ObjectTemplate.setSpawnId 5
+ObjectTemplate.setGroup 2
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_64_hotel_2
+ObjectTemplate.setSpawnId 6
+ObjectTemplate.setGroup 2
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_64_hotel_3
+ObjectTemplate.setSpawnId 7
+ObjectTemplate.setGroup 2
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_64_hotel_4
+ObjectTemplate.setSpawnId 8
+ObjectTemplate.setGroup 2
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_64_square_1
+ObjectTemplate.setSpawnId 9
+ObjectTemplate.setGroup 3
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_64_square_2
+ObjectTemplate.setSpawnId 10
+ObjectTemplate.setGroup 3
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_64_square_3
+ObjectTemplate.setSpawnId 11
+ObjectTemplate.setGroup 3
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_64_square_4
+ObjectTemplate.setSpawnId 12
+ObjectTemplate.setGroup 3
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_64_trainaccident_2
+ObjectTemplate.setSpawnId 13
+ObjectTemplate.setGroup 4
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_64_trainaccident_3
+ObjectTemplate.setSpawnId 14
+ObjectTemplate.setGroup 4
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_64_trainaccident_4
+ObjectTemplate.setSpawnId 15
+ObjectTemplate.setGroup 4
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_64_trainaccident_5
+ObjectTemplate.setSpawnId 16
+ObjectTemplate.setGroup 4
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_64_gatehouse_1
+ObjectTemplate.setSpawnId 17
+ObjectTemplate.setGroup 5
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_64_gatehouse_3
+ObjectTemplate.setSpawnId 18
+ObjectTemplate.setGroup 5
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_64_gatehouse_4
+ObjectTemplate.setSpawnId 19
+ObjectTemplate.setGroup 5
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_64_gatehouse_5
+ObjectTemplate.setSpawnId 20
+ObjectTemplate.setGroup 5
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_64_cementfactory_2
+ObjectTemplate.setSpawnId 21
+ObjectTemplate.setGroup 6
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_64_cementfactory_4
+ObjectTemplate.setSpawnId 22
+ObjectTemplate.setGroup 6
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_64_cementfactory_5
+ObjectTemplate.setSpawnId 23
+ObjectTemplate.setGroup 6
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_64_factory_1
+ObjectTemplate.setSpawnId 24
+ObjectTemplate.setGroup 7
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_64_factory_2
+ObjectTemplate.setSpawnId 25
+ObjectTemplate.setGroup 7
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_64_factory_3
+ObjectTemplate.setSpawnId 26
+ObjectTemplate.setGroup 7
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_64_factory_4
+ObjectTemplate.setSpawnId 27
+ObjectTemplate.setGroup 7
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_64_factory_5
+ObjectTemplate.setSpawnId 28
+ObjectTemplate.setGroup 7
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_64_warehouse_1
+ObjectTemplate.setSpawnId 29
+ObjectTemplate.setGroup 8
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_64_warehouse_2
+ObjectTemplate.setSpawnId 30
+ObjectTemplate.setGroup 8
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_64_warehouse_3
+ObjectTemplate.setSpawnId 31
+ObjectTemplate.setGroup 8
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_64_warehouse_4
+ObjectTemplate.setSpawnId 32
+ObjectTemplate.setGroup 8
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_64_warehouse_5
+ObjectTemplate.setSpawnId 33
+ObjectTemplate.setGroup 8
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_64_gasstation_6
+ObjectTemplate.setSpawnId 34
+ObjectTemplate.setGroup 12
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_64_gasstation_7
+ObjectTemplate.setSpawnId 35
+ObjectTemplate.setGroup 12
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_64_gasstation_8
+ObjectTemplate.setSpawnId 36
+ObjectTemplate.setGroup 12
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_64_gasstation_9
+ObjectTemplate.setSpawnId 37
+ObjectTemplate.setGroup 13
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_64_gasstation_10
+ObjectTemplate.setSpawnId 38
+ObjectTemplate.setGroup 13
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_64_gasstation_11
+ObjectTemplate.setSpawnId 39
+ObjectTemplate.setGroup 13
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_64_suburb_1
+ObjectTemplate.setSpawnId 40
+ObjectTemplate.setGroup 9
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_64_suburb_2
+ObjectTemplate.setSpawnId 41
+ObjectTemplate.setGroup 9
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_64_suburb_3
+ObjectTemplate.setSpawnId 42
+ObjectTemplate.setGroup 9
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_64_suburb_5
+ObjectTemplate.setSpawnId 43
+ObjectTemplate.setGroup 9
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_64_gasstation_11_0
+ObjectTemplate.setSpawnId 44
+ObjectTemplate.setGroup 12
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_64_gasstation_12
+ObjectTemplate.setSpawnId 45
+ObjectTemplate.setGroup 13
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_64_factory_6
+ObjectTemplate.setSpawnId 46
+ObjectTemplate.setGroup 7
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_64_gatehouse_5_0
+ObjectTemplate.setSpawnId 47
+ObjectTemplate.setGroup 5
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_64_hotel_5
+ObjectTemplate.setSpawnId 48
+ObjectTemplate.setGroup 2
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0

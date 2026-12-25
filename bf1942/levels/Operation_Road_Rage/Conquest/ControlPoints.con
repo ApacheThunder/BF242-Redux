@@ -1,0 +1,40 @@
+Object.create cp_64p_rr_farmhouse
+Object.absolutePosition 887.848/57.109/1847.83
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_gasstation
+Object.absolutePosition 895.014/51/1423.03
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_junkyard
+Object.absolutePosition 1110.28/48.782/1258.6
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_mall
+Object.absolutePosition 837.873/47.928/834.247
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_overpass
+rem Object.absolutePosition 991.893/60.813/1055.94
+Object.absolutePosition 991.893/70.813/1055.94
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_southernoildepot
+Object.absolutePosition 1062.05/48.782/277.947
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_truckstop
+Object.absolutePosition 1115.24/48.782/653.911
+Object.rotation 0.0/0.0/0.0

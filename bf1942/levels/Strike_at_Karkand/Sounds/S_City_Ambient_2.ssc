@@ -1,0 +1,17 @@
+newPatch
+load @ROOT/Sound/@RTD/LevelAmbients/Karkand/city_ambient.wav
+loop
+stereo
+volume 1
+minDistance 80
+priority -10
+
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 85
+	param 100
+	param 1
+	param -1
+endEffect

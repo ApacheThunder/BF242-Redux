@@ -1,0 +1,968 @@
+sound.reserve2dStereoChans 2/4/4
+sound.relaxHwReservations 0.5/0.5/0
+
+EnvironmentSound.load Sounds/Karkand_Main.ssc
+
+
+ObjectTemplate.create AreaObject S_Harbour_1
+ObjectTemplate.loadSoundScript Sounds/S_Harbour_1.ssc
+ObjectTemplate.triggerRadius 270
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_City_Ambient_1
+ObjectTemplate.loadSoundScript Sounds/S_City_Ambient_1.ssc
+ObjectTemplate.triggerRadius 110
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_City_Ambient_2
+ObjectTemplate.loadSoundScript Sounds/S_City_Ambient_2.ssc
+ObjectTemplate.triggerRadius 100
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_Trees_n_Tall_Grass_1
+ObjectTemplate.loadSoundScript Sounds/S_Trees_n_Tall_Grass_1.ssc
+ObjectTemplate.triggerRadius 40
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_Trees_n_Tall_Grass_2
+ObjectTemplate.loadSoundScript Sounds/S_Trees_n_Tall_Grass_2.ssc
+ObjectTemplate.triggerRadius 17
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_Trees_n_Tall_Grass_3
+ObjectTemplate.loadSoundScript Sounds/S_Trees_n_Tall_Grass_3.ssc
+ObjectTemplate.triggerRadius 12
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_Trees_n_Tall_Grass_4
+ObjectTemplate.loadSoundScript Sounds/S_Trees_n_Tall_Grass_4.ssc
+ObjectTemplate.triggerRadius 9
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_Trees_n_Tall_Grass_5
+ObjectTemplate.loadSoundScript Sounds/S_Trees_n_Tall_Grass_4.ssc
+ObjectTemplate.triggerRadius 9
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_Trees_n_Tall_Grass_6
+ObjectTemplate.loadSoundScript Sounds/S_Trees_n_Tall_Grass_4.ssc
+ObjectTemplate.triggerRadius 9
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_Trees_n_Tall_Grass_7
+ObjectTemplate.loadSoundScript Sounds/S_Trees_n_Tall_Grass_4.ssc
+ObjectTemplate.triggerRadius 9
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_Trees_n_Tall_Grass_9
+ObjectTemplate.loadSoundScript Sounds/S_Trees_n_Tall_Grass_9.ssc
+ObjectTemplate.triggerRadius 7
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_Trees_n_Tall_Grass_10
+ObjectTemplate.loadSoundScript Sounds/S_Trees_n_Tall_Grass_10.ssc
+ObjectTemplate.triggerRadius 5
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_Trees_n_Tall_Grass_11
+ObjectTemplate.loadSoundScript Sounds/S_Trees_n_Tall_Grass_4.ssc
+ObjectTemplate.triggerRadius 9
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_Trees_n_Tall_Grass_12
+ObjectTemplate.loadSoundScript Sounds/S_Trees_n_Tall_Grass_12.ssc
+ObjectTemplate.triggerRadius 4
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_Trees_n_Tall_Grass_13
+ObjectTemplate.loadSoundScript Sounds/S_Trees_n_Tall_Grass_13.ssc
+ObjectTemplate.triggerRadius 6
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_Windy_Outpost_1
+ObjectTemplate.loadSoundScript Sounds/S_Windy_Outpost_1.ssc
+ObjectTemplate.triggerRadius 15
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_Windy_Outpost_2
+ObjectTemplate.loadSoundScript Sounds/S_Windy_Outpost_2.ssc
+ObjectTemplate.triggerRadius 6
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_Hangar_1
+ObjectTemplate.loadSoundScript Sounds/S_Hangar_1
+ObjectTemplate.triggerRadius 19
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_Hangar_2
+ObjectTemplate.loadSoundScript Sounds/S_Hangar_1.ssc
+ObjectTemplate.triggerRadius 19
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_Hangar_3
+ObjectTemplate.loadSoundScript Sounds/S_Hangar_1.ssc
+ObjectTemplate.triggerRadius 19
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_Hangar_4
+ObjectTemplate.loadSoundScript Sounds/S_Hangar_1.ssc
+ObjectTemplate.triggerRadius 19
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_Hangar_5
+ObjectTemplate.loadSoundScript Sounds/S_Hangar_1.ssc
+ObjectTemplate.triggerRadius 19
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_Hangar_6
+ObjectTemplate.loadSoundScript Sounds/S_Hangar_6.ssc
+ObjectTemplate.triggerRadius 16
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_Windy_Outpost_3
+ObjectTemplate.loadSoundScript Sounds/S_Windy_Outpost_3.ssc
+ObjectTemplate.triggerRadius 37
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_Alley_1
+ObjectTemplate.loadSoundScript Sounds/S_Alley_1.ssc
+ObjectTemplate.triggerRadius 4
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_Alley_2
+ObjectTemplate.loadSoundScript Sounds/S_Alley_1.ssc
+ObjectTemplate.triggerRadius 4
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_Alley_3
+ObjectTemplate.loadSoundScript Sounds/S_Alley_1.ssc
+ObjectTemplate.triggerRadius 4
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_Alley_4
+ObjectTemplate.loadSoundScript Sounds/S_Alley_1.ssc
+ObjectTemplate.triggerRadius 4
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_Alley_5
+ObjectTemplate.loadSoundScript Sounds/S_Alley_1.ssc
+ObjectTemplate.triggerRadius 4
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_Alley_6
+ObjectTemplate.loadSoundScript Sounds/S_Alley_1.ssc
+ObjectTemplate.triggerRadius 4
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_Alley_Hatches_1
+ObjectTemplate.loadSoundScript Sounds/S_Alley_Hatches_1.ssc
+ObjectTemplate.triggerRadius 5
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_Square_1
+ObjectTemplate.loadSoundScript Sounds/S_Square_1.ssc
+ObjectTemplate.triggerRadius 9
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_Alley_Med_1
+ObjectTemplate.loadSoundScript Sounds/S_Alley_Med_1.ssc
+ObjectTemplate.triggerRadius 5
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_Alley_Med_2
+ObjectTemplate.loadSoundScript Sounds/S_Alley_Med_1.ssc
+ObjectTemplate.triggerRadius 5
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_Alley_Med_3
+ObjectTemplate.loadSoundScript Sounds/S_Alley_Med_1.ssc
+ObjectTemplate.triggerRadius 5
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_Alley_Med_4
+ObjectTemplate.loadSoundScript Sounds/S_Alley_Med_1.ssc
+ObjectTemplate.triggerRadius 5
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_Alley_Hatches_2
+ObjectTemplate.loadSoundScript Sounds/S_Alley_Hatches_1.ssc
+ObjectTemplate.triggerRadius 4.5
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_Alley_Narrow_1
+ObjectTemplate.loadSoundScript Sounds/S_Alley_Narrow_1.ssc
+ObjectTemplate.triggerRadius 4.5
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_Alley_Narrow_2
+ObjectTemplate.loadSoundScript Sounds/S_Alley_Narrow_1.ssc
+ObjectTemplate.triggerRadius 4.5
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_Trees_n_Tall_Grass_14
+ObjectTemplate.loadSoundScript Sounds/S_Trees_n_Tall_Grass_14.ssc
+ObjectTemplate.triggerRadius 8
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_Trees_n_Tall_Grass_15
+ObjectTemplate.loadSoundScript Sounds/S_Trees_n_Tall_Grass_14.ssc
+ObjectTemplate.triggerRadius 8
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_Empty_Street_1
+ObjectTemplate.loadSoundScript Sounds/S_Empty_Street_1.ssc
+ObjectTemplate.triggerRadius 18
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_Empty_Street_2
+ObjectTemplate.loadSoundScript Sounds/S_Empty_Street_2.ssc
+ObjectTemplate.triggerRadius 11
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_Hangar_7
+ObjectTemplate.loadSoundScript Sounds/S_Hangar_7.ssc
+ObjectTemplate.triggerRadius 18
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_Hangar_8
+ObjectTemplate.loadSoundScript Sounds/S_Hangar_7.ssc
+ObjectTemplate.triggerRadius 18
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_Hangar_9
+ObjectTemplate.loadSoundScript Sounds/S_Hangar_7.ssc
+ObjectTemplate.triggerRadius 18
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_Hangar_10
+ObjectTemplate.loadSoundScript Sounds/S_Hangar_7.ssc
+ObjectTemplate.triggerRadius 18
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_Hangar_11
+ObjectTemplate.loadSoundScript Sounds/S_Hangar_7.ssc
+ObjectTemplate.triggerRadius 18
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_Hangar_12
+ObjectTemplate.loadSoundScript Sounds/S_Hangar_7.ssc
+ObjectTemplate.triggerRadius 18
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_Water_Under_Stone_Bridge_1
+ObjectTemplate.loadSoundScript Sounds/S_Water_Under_Stone_Bridge_1.ssc
+ObjectTemplate.triggerRadius 9
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_Water_Under_Stone_Bridge_2
+ObjectTemplate.loadSoundScript Sounds/S_Water_Under_Stone_Bridge_1.ssc
+ObjectTemplate.triggerRadius 9
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_River_1
+ObjectTemplate.loadSoundScript Sounds/S_River_1.ssc
+ObjectTemplate.triggerRadius 40
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_River_2
+ObjectTemplate.loadSoundScript Sounds/S_River_2.ssc
+ObjectTemplate.triggerRadius 45
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_River_3
+ObjectTemplate.loadSoundScript Sounds/S_River_3.ssc
+ObjectTemplate.triggerRadius 30
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_River_4
+ObjectTemplate.loadSoundScript Sounds/S_River_4.ssc
+ObjectTemplate.triggerRadius 27
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_River_5
+ObjectTemplate.loadSoundScript Sounds/S_River_4.ssc
+ObjectTemplate.triggerRadius 27
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_River_6
+ObjectTemplate.loadSoundScript Sounds/S_River_6.ssc
+ObjectTemplate.triggerRadius 10
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_River_7
+ObjectTemplate.loadSoundScript Sounds/S_River_7.ssc
+ObjectTemplate.triggerRadius 12
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_River_8
+ObjectTemplate.loadSoundScript Sounds/S_River_7.ssc
+ObjectTemplate.triggerRadius 12
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_River_9
+ObjectTemplate.loadSoundScript Sounds/S_River_9.ssc
+ObjectTemplate.triggerRadius 14
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_River_10
+ObjectTemplate.loadSoundScript Sounds/S_River_7.ssc
+ObjectTemplate.triggerRadius 12
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_River_11
+ObjectTemplate.loadSoundScript Sounds/S_River_7.ssc
+ObjectTemplate.triggerRadius 12
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_River_12
+ObjectTemplate.loadSoundScript Sounds/S_River_7.ssc
+ObjectTemplate.triggerRadius 12
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_River_13
+ObjectTemplate.loadSoundScript Sounds/S_River_7.ssc
+ObjectTemplate.triggerRadius 12
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_River_14
+ObjectTemplate.loadSoundScript Sounds/S_River_14.ssc
+ObjectTemplate.triggerRadius 27
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_River_15
+ObjectTemplate.loadSoundScript Sounds/S_River_14.ssc
+ObjectTemplate.triggerRadius 27
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_River_16
+ObjectTemplate.loadSoundScript Sounds/S_River_14.ssc
+ObjectTemplate.triggerRadius 27
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_River_17
+ObjectTemplate.loadSoundScript Sounds/S_River_14.ssc
+ObjectTemplate.triggerRadius 27
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_River_18
+ObjectTemplate.loadSoundScript Sounds/S_River_14.ssc
+ObjectTemplate.triggerRadius 27
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_River_19
+ObjectTemplate.loadSoundScript Sounds/S_River_19.ssc
+ObjectTemplate.triggerRadius 70
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_River_21
+ObjectTemplate.loadSoundScript Sounds/S_River_21.ssc
+ObjectTemplate.triggerRadius 90
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_River_22
+ObjectTemplate.loadSoundScript Sounds/S_River_21.ssc
+ObjectTemplate.triggerRadius 90
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_River_23
+ObjectTemplate.loadSoundScript Sounds/S_River_23.ssc
+ObjectTemplate.triggerRadius 150
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+ObjectTemplate.create AreaObject S_Gas_Station_1
+ObjectTemplate.loadSoundScript Sounds/S_Gas_Station_1.ssc
+ObjectTemplate.triggerRadius 14
+ObjectTemplate.saveInSeparateFile 1
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+
+Object.create s_gas_station_1
+Object.absolutePosition 378.915/160.702/219.926
+
+Object.create s_river_23
+Object.absolutePosition 848.584/126.458/400.206
+
+Object.create s_river_22
+Object.absolutePosition 731.031/146.0/417.121
+
+Object.create s_river_21
+Object.absolutePosition 625.591/146.0/469.843
+
+Object.create s_river_19
+Object.absolutePosition 521.321/146.0/521.346
+
+Object.create s_river_18
+Object.absolutePosition 444.81/146.0/604.304
+
+Object.create s_river_17
+Object.absolutePosition 441.04/146.0/646.104
+
+Object.create s_river_16
+Object.absolutePosition 437.697/146.0/675.478
+
+Object.create s_river_15
+Object.absolutePosition 436.83/146.0/700.317
+
+Object.create s_river_14
+Object.absolutePosition 437.911/146.0/726.484
+
+Object.create s_river_13
+Object.absolutePosition 454.476/146.0/746.995
+
+Object.create s_river_12
+Object.absolutePosition 423.046/146.0/748.78
+
+Object.create s_river_11
+Object.absolutePosition 460.344/149.996/761.092
+
+Object.create s_river_10
+Object.absolutePosition 418.274/146.0/763.168
+
+Object.create s_river_9
+Object.absolutePosition 455.037/149.996/811.226
+
+Object.create s_river_8
+Object.absolutePosition 460.25/149.996/793.452
+
+Object.create s_river_7
+Object.absolutePosition 418.698/145.238/795.909
+
+Object.create s_river_6
+Object.absolutePosition 424.14/145.238/809.14
+
+Object.create s_river_5
+Object.absolutePosition 438.386/149.799/834.336
+
+Object.create s_river_4
+Object.absolutePosition 439.333/149.799/860.115
+
+Object.create s_river_3
+Object.absolutePosition 452.899/149.799/900.249
+
+Object.create s_river_2
+Object.absolutePosition 453.827/149.799/984.51
+
+Object.create s_river_1
+Object.absolutePosition 459.406/135.747/938.284
+
+Object.create s_water_under_stone_bridge_2
+Object.absolutePosition 460.655/140.399/777.659
+
+Object.create s_water_under_stone_bridge_1
+Object.absolutePosition 418.209/140.434/779.888
+
+Object.create s_hangar_12
+Object.absolutePosition 619.544/151.783/808.579
+
+Object.create s_hangar_11
+Object.absolutePosition 638.418/151.661/809.582
+
+Object.create s_hangar_10
+Object.absolutePosition 652.907/151.109/808.951
+
+Object.create s_hangar_9
+Object.absolutePosition 391.714/147.071/894.126
+
+Object.create s_hangar_8
+Object.absolutePosition 392.151/146.84/907.246
+
+Object.create s_hangar_7
+Object.absolutePosition 391.848/146.597/923.656
+
+Object.create s_empty_street_2
+Object.absolutePosition 312.384/158.752/823.076
+
+Object.create s_empty_street_1
+Object.absolutePosition 311.395/155.8/805.901
+
+Object.create s_trees_n_tall_grass_15
+Object.absolutePosition 233.009/167.299/740.545
+
+Object.create s_trees_n_tall_grass_14
+Object.absolutePosition 155.703/173.136/695.897
+
+Object.create s_alley_narrow_2
+Object.absolutePosition 365.455/155.8/492.559
+
+Object.create s_alley_narrow_1
+Object.absolutePosition 366.178/155.8/538.9
+
+Object.create s_alley_hatches_2
+Object.absolutePosition 366.232/155.8/560.967
+
+Object.create s_alley_med_4
+Object.absolutePosition 340.542/149.799/702.05
+
+Object.create s_alley_med_3
+Object.absolutePosition 317.996/150.983/743.205
+
+Object.create s_alley_med_2
+Object.absolutePosition 324.001/151.003/743.119
+
+Object.create s_alley_med_1
+Object.absolutePosition 288.622/156.855/526.881
+
+Object.create s_square_1
+Object.absolutePosition 324.116/155.8/483.046
+
+Object.create s_alley_hatches_1
+Object.absolutePosition 287.492/155.8/509.203
+
+Object.create s_alley_6
+Object.absolutePosition 335.063/155.8/512.809
+
+Object.create s_alley_5
+Object.absolutePosition 324.408/155.8/513.058
+
+Object.create s_alley_4
+Object.absolutePosition 329.827/155.8/510.904
+
+Object.create s_alley_3
+Object.absolutePosition 329.971/155.8/503.458
+
+Object.create s_alley_2
+Object.absolutePosition 331.822/155.8/498.417
+
+Object.create s_alley_1
+Object.absolutePosition 332.213/155.8/492.672
+
+Object.create s_windy_outpost_3
+Object.absolutePosition 697.217/209.789/812.393
+
+Object.create s_hangar_6
+Object.absolutePosition 629.19/158.072/703.475
+
+Object.create s_hangar_5
+Object.absolutePosition 607.136/152.696/709.873
+
+Object.create s_hangar_4
+Object.absolutePosition 618.987/152.696/712.483
+
+Object.create s_hangar_3
+Object.absolutePosition 618.921/152.696/723.716
+
+Object.create s_hangar_2
+Object.absolutePosition 618.867/152.696/734.072
+
+Object.create s_hangar_1
+Object.absolutePosition 618.651/152.696/746.059
+
+Object.create s_windy_outpost_2
+Object.absolutePosition 511.597/188.465/669.26
+
+Object.create s_windy_outpost_1
+Object.absolutePosition 807.375/187.574/660.157
+
+Object.create s_trees_n_tall_grass_13
+Object.absolutePosition 230.885/165.934/714.323
+
+Object.create s_trees_n_tall_grass_12
+Object.absolutePosition 359.6/155.8/458.503
+
+Object.create s_trees_n_tall_grass_11
+Object.absolutePosition 285.387/158.155/799.267
+
+Object.create s_trees_n_tall_grass_10
+Object.absolutePosition 255.197/161.797/800.31
+
+Object.create s_trees_n_tall_grass_9
+Object.absolutePosition 248.951/164.72/767.0
+
+Object.create s_trees_n_tall_grass_7
+Object.absolutePosition 196.598/167.033/746.14
+
+Object.create s_trees_n_tall_grass_6
+Object.absolutePosition 182.788/171.407/666.029
+
+Object.create s_trees_n_tall_grass_5
+Object.absolutePosition 155.532/165.097/599.309
+
+Object.create s_trees_n_tall_grass_4
+Object.absolutePosition 187.045/161.797/576.94
+
+Object.create s_trees_n_tall_grass_3
+Object.absolutePosition 252.602/155.8/499.576
+
+Object.create s_trees_n_tall_grass_2
+Object.absolutePosition 248.061/153.902/513.47
+
+Object.create s_trees_n_tall_grass_1
+Object.absolutePosition 271.698/163.399/366.522
+
+Object.create s_city_ambient_2
+Object.absolutePosition 306.202/159.188/691.067
+
+Object.create s_city_ambient_1
+Object.absolutePosition 295.004/155.8/556.962
+
+Object.create s_harbour_1
+Object.absolutePosition 668.737/152.696/681.31

@@ -1,0 +1,17 @@
+newPatch
+load @ROOT/Sound/@RTD/LevelAmbients/Karkand/by_the_trees.wav
+loop
+stereo
+volume 1
+minDistance 2
+priority -10
+
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 3
+	param 6
+	param 1
+	param -1
+endEffect

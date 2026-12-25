@@ -1,0 +1,190 @@
+rem **** Traffic signs and destructible Fuel Tank thingy. ***
+
+if v_arg1 == host
+
+Object.create fence_corrugated_partsSpawner
+Object.absolutePosition 1171.0/50.018/1268.86
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_partsSpawner
+Object.absolutePosition 1157.85/49.996/1234.0
+Object.rotation 180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_partsSpawner
+Object.absolutePosition 1029.14/50.134/336.986
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_partsSpawner
+Object.absolutePosition 1054.88/50.008/1272.02
+Object.rotation 180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_partsSpawner
+Object.absolutePosition 1109.99/49.974/1288.79
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_partsSpawner
+Object.absolutePosition 1045.17/50.042/1331.99
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fueltankwagonSpawner
+Object.absolutePosition 1113.12/49.507/662.293
+Object.rotation -84.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fueltankwagonSpawner
+Object.absolutePosition 1133.63/49.491/1240.64
+Object.rotation 23.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create sign_streetcrossing_destSpawner
+Object.absolutePosition 1214.13/54.201/1001.75
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create sign_streetcrossing_destSpawner
+Object.absolutePosition 953.15/49.329/797.406
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highway_exitSpawner
+Object.absolutePosition 1003.58/48.24/1656.0
+Object.rotation 180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highway_exitSpawner
+Object.absolutePosition 1110.0/51.777/1769.65
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highway_exitSpawner
+Object.absolutePosition 904.0/51.955/1757.35
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highway_exitSpawner
+Object.absolutePosition 979.658/48.446/1597.0
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highway_exitSpawner
+Object.absolutePosition 976.484/51.618/1282.0
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highway_exitSpawner
+Object.absolutePosition 1009.54/51.237/828.0
+Object.rotation 180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_highway_exitSpawner
+Object.absolutePosition 1004.0/50.551/528.0
+Object.rotation 180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_sign_01Spawner
+Object.absolutePosition 1032.82/50.214/1345.92
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_sign_01Spawner
+Object.absolutePosition 1034.43/50.331/1260.83
+Object.rotation 86.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_sign_01Spawner
+Object.absolutePosition 1244.47/51.029/1082.67
+Object.rotation -85.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_sign_01Spawner
+Object.absolutePosition 1244.53/51.761/1064.31
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_sign_01Spawner
+Object.absolutePosition 1254.28/51.791/1049.19
+Object.rotation -180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_sign_01Spawner
+Object.absolutePosition 1335.85/50.372/1063.97
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_sign_01Spawner
+Object.absolutePosition 953.264/49.145/786.888
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create sign_yieldright_destSpawner
+Object.absolutePosition 970.132/52.344/874.177
+Object.rotation -13.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create sign_yieldright_destSpawner
+Object.absolutePosition 798.402/52.473/1074.77
+Object.rotation 70.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create sign_yieldright_destSpawner
+Object.absolutePosition 1015.24/52.402/1241.18
+Object.rotation 171.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create sign_yieldright_destSpawner
+Object.absolutePosition 1197.23/52.113/1042.1
+Object.rotation -109.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create sign_yieldright_destSpawner
+Object.absolutePosition 1248.98/55.827/894.868
+Object.rotation -106.1/15.7/26.3
+rem
+rem ***  ***
+rem
+Object.create sign_parking_destSpawner
+Object.absolutePosition 1239.87/54.257/985.946
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create sign_parking_destSpawner
+Object.absolutePosition 1239.91/54.256/995.962
+Object.rotation 90.0/0.0/0.0
+
+else
+endIf

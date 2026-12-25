@@ -1,0 +1,17 @@
+newPatch
+load @ROOT/Sound/@RTD/LevelAmbients/Karkand/alley_medium_2.wav
+loop
+stereo
+volume 1
+minDistance 3
+priority -10
+
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 4
+	param 5
+	param 1
+	param -1
+endEffect

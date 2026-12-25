@@ -1,0 +1,229 @@
+ObjectTemplate.create SpawnPoint CP_64p_RR_truckstop_3
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 1
+ObjectTemplate.setSpawnId 1
+
+ObjectTemplate.create SpawnPoint CP_64p_RR_truckstop_4
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 1
+ObjectTemplate.setSpawnId 2
+
+ObjectTemplate.create SpawnPoint CP_64p_RR_truckstop_1
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 1
+ObjectTemplate.setSpawnId 3
+
+ObjectTemplate.create SpawnPoint CP_64p_RR_truckstop_2
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 1
+ObjectTemplate.setSpawnId 4
+
+ObjectTemplate.create SpawnPoint CP_64p_RR_Mall_0
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 2
+ObjectTemplate.setSpawnId 5
+
+ObjectTemplate.create SpawnPoint CP_64p_RR_Mall_0_0
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 2
+ObjectTemplate.setSpawnId 6
+
+ObjectTemplate.create SpawnPoint CP_64p_RR_Mall_1
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 2
+ObjectTemplate.setSpawnId 7
+
+ObjectTemplate.create SpawnPoint CP_64p_RR_Mall_2
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 2
+ObjectTemplate.setSpawnId 8
+
+ObjectTemplate.create SpawnPoint CP_64p_RR_Mall_3
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 2
+ObjectTemplate.setSpawnId 9
+
+ObjectTemplate.create SpawnPoint CP_64p_RR_Mall_4
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 2
+ObjectTemplate.setSpawnId 10
+
+ObjectTemplate.create SpawnPoint CP_64p_RR_Overpass_3_0
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 3
+ObjectTemplate.setSpawnId 11
+
+ObjectTemplate.create SpawnPoint CP_64p_RR_Overpass_4_0
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 3
+ObjectTemplate.setSpawnId 12
+
+ObjectTemplate.create SpawnPoint CP_64p_RR_Overpass_1_0
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 3
+ObjectTemplate.setSpawnId 13
+
+ObjectTemplate.create SpawnPoint CP_64p_RR_Overpass_2_0
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 3
+ObjectTemplate.setSpawnId 14
+
+ObjectTemplate.create SpawnPoint CP_64p_RR_Overpass_10
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 3
+ObjectTemplate.setSpawnId 15
+
+ObjectTemplate.create SpawnPoint CP_64p_RR_Overpass_11
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 3
+ObjectTemplate.setSpawnId 16
+
+ObjectTemplate.create SpawnPoint CP_64p_RR_Overpass_7_0
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 3
+ObjectTemplate.setSpawnId 17
+
+ObjectTemplate.create SpawnPoint CP_64p_RR_Overpass_8_0
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 3
+ObjectTemplate.setSpawnId 18
+
+ObjectTemplate.create SpawnPoint CP_64p_RR_Overpass_9_0
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 3
+ObjectTemplate.setSpawnId 19
+
+ObjectTemplate.create SpawnPoint CP_64p_RR_Junkyard_0
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 4
+ObjectTemplate.setSpawnId 20
+
+ObjectTemplate.create SpawnPoint CP_64p_RR_Junkyard_0_0
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 4
+ObjectTemplate.setSpawnId 21
+
+ObjectTemplate.create SpawnPoint CP_64p_RR_Junkyard_1
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 4
+ObjectTemplate.setSpawnId 22
+
+ObjectTemplate.create SpawnPoint CP_64p_RR_Junkyard_2
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 4
+ObjectTemplate.setSpawnId 23
+
+ObjectTemplate.create SpawnPoint CP_64p_RR_GasStation_0
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 5
+ObjectTemplate.setSpawnId 24
+
+ObjectTemplate.create SpawnPoint CP_64p_RR_GasStation_0_0
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 5
+ObjectTemplate.setSpawnId 25
+
+ObjectTemplate.create SpawnPoint CP_64p_RR_GasStation_1
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 5
+ObjectTemplate.setSpawnId 26
+
+ObjectTemplate.create SpawnPoint CP_64p_RR_GasStation_2
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 5
+ObjectTemplate.setSpawnId 27
+
+ObjectTemplate.create SpawnPoint CP_64p_RR_FarmHouse_0
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 6
+ObjectTemplate.setSpawnId 28
+
+ObjectTemplate.create SpawnPoint CP_64p_RR_FarmHouse_7
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 6
+ObjectTemplate.setSpawnId 29
+
+ObjectTemplate.create SpawnPoint CP_64p_RR_FarmHouse_8
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 6
+ObjectTemplate.setSpawnId 30
+
+ObjectTemplate.create SpawnPoint CP_64p_RR_FarmHouse_0_0
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 6
+ObjectTemplate.setSpawnId 31
+
+ObjectTemplate.create SpawnPoint CP_64p_RR_FarmHouse_5
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 6
+ObjectTemplate.setSpawnId 31
+
+ObjectTemplate.create SpawnPoint CP_64p_RR_FarmHouse_6
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 6
+ObjectTemplate.setSpawnId 32
+
+ObjectTemplate.create SpawnPoint CP_64p_RR_FarmHouse_7_0
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 6
+ObjectTemplate.setSpawnId 33
+
+ObjectTemplate.create SpawnPoint CP_64p_RR_FarmHouse_8_0
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 6
+ObjectTemplate.setSpawnId 34
+
+ObjectTemplate.create SpawnPoint CP_64p_RR_FarmHouse_9
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 6
+ObjectTemplate.setSpawnId 35
+
+ObjectTemplate.create SpawnPoint CP_64p_RR_SouthernOilDepot_0_2
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 7
+ObjectTemplate.setSpawnId 36
+
+ObjectTemplate.create SpawnPoint CP_64p_RR_SouthernOilDepot_6_0
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 7
+ObjectTemplate.setSpawnId 37
+
+ObjectTemplate.create SpawnPoint CP_64p_RR_SouthernOilDepot_7_0
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 7
+ObjectTemplate.setSpawnId 38
+
+ObjectTemplate.create SpawnPoint CP_64p_RR_SouthernOilDepot_8_0
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 7
+ObjectTemplate.setSpawnId 39
+
+ObjectTemplate.create SpawnPoint CP_64p_RR_SouthernOilDepot_5_0
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 7
+ObjectTemplate.setSpawnId 40
+
+ObjectTemplate.create SpawnPoint CP_64p_RR_SouthernOilDepot_0_3
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 7
+ObjectTemplate.setSpawnId 41
+
+ObjectTemplate.create SpawnPoint CP_64p_RR_SouthernOilDepot_1
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 7
+ObjectTemplate.setSpawnId 42
+
+ObjectTemplate.create SpawnPoint CP_64p_RR_truckstop_5_0
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 1
+ObjectTemplate.setSpawnId 43
+
+ObjectTemplate.create SpawnPoint CP_64p_RR_Junkyard_5
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 4
+ObjectTemplate.setSpawnId 44
+
+ObjectTemplate.create SpawnPoint CP_64p_RR_GasStation_5_0
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 5
+ObjectTemplate.setSpawnId 45

@@ -1,0 +1,288 @@
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_gasstation_1
+Object.absolutePosition 351.044/161.298/245.983
+Object.rotation 117.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_gasstation_2
+Object.absolutePosition 333.0/161.298/196.0
+Object.rotation 52.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_gasstation_3
+Object.absolutePosition 390.237/161.298/229.13
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_gasstation_4
+Object.absolutePosition 351.841/161.298/192.487
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_hotel_1
+Object.absolutePosition 322.201/155.901/538.381
+Object.rotation -104.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_hotel_2
+Object.absolutePosition 289.132/155.9/508.81
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_hotel_3
+Object.absolutePosition 322.661/155.901/512.623
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_hotel_4
+Object.absolutePosition 322.646/155.901/512.593
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_square_1
+Object.absolutePosition 267.045/155.9/635.388
+Object.rotation 178.663/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_square_2
+Object.absolutePosition 305.967/155.9/618.989
+Object.rotation -88.901/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_square_3
+Object.absolutePosition 260.936/155.9/594.85
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_square_4
+Object.absolutePosition 264.136/155.9/616.546
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_trainaccident_2
+Object.absolutePosition 390.007/149.896/797.918
+Object.rotation -180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_trainaccident_3
+Object.absolutePosition 365.928/149.799/821.503
+Object.rotation 180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_trainaccident_4
+Object.absolutePosition 350.425/149.899/752.567
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_trainaccident_5
+Object.absolutePosition 392.438/149.899/748.872
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_gatehouse_1
+Object.absolutePosition 502.506/155.997/800.467
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_gatehouse_3
+Object.absolutePosition 561.947/155.997/795.354
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_gatehouse_4
+Object.absolutePosition 505.987/149.996/753.044
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_gatehouse_5
+Object.absolutePosition 495.342/149.996/762.747
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_cementfactory_2
+Object.absolutePosition 524.324/149.996/696.576
+Object.rotation -180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_cementfactory_4
+Object.absolutePosition 495.947/149.996/699.962
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_cementfactory_5
+Object.absolutePosition 522.146/149.996/670.871
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_factory_1
+Object.absolutePosition 725.449/152.696/706.756
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_factory_2
+Object.absolutePosition 728.815/152.696/660.816
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_factory_3
+Object.absolutePosition 675.969/152.696/640.307
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_factory_4
+Object.absolutePosition 678.744/152.696/690.324
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_factory_5
+Object.absolutePosition 698.74/152.696/642.638
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_warehouse_1
+Object.absolutePosition 617.55/152.802/727.368
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_warehouse_2
+Object.absolutePosition 638.526/152.696/786.864
+Object.rotation -180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_warehouse_3
+Object.absolutePosition 633.035/153.863/751.183
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_warehouse_4
+Object.absolutePosition 605.391/160.865/758.648
+Object.rotation -180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_warehouse_5
+Object.absolutePosition 603.745/159.204/723.491
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_gasstation_6
+Object.absolutePosition 340.127/162.497/397.845
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_gasstation_7
+Object.absolutePosition 351.932/162.497/380.148
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_gasstation_8
+Object.absolutePosition 361.843/162.497/398.461
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_gasstation_9
+Object.absolutePosition 275.981/163.399/369.142
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_gasstation_10
+Object.absolutePosition 258.467/163.399/372.415
+Object.rotation 43.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_gasstation_11
+Object.absolutePosition 259.132/163.399/352.625
+Object.rotation 100.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_suburb_1
+Object.absolutePosition 196.074/168.42/748.867
+Object.rotation -180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_suburb_2
+Object.absolutePosition 156.985/173.699/683.518
+Object.rotation 39.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_suburb_3
+Object.absolutePosition 228.69/167.299/733.082
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_suburb_5
+Object.absolutePosition 172.287/168.699/735.194
+Object.rotation -180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_gasstation_11_0
+Object.absolutePosition 280.309/163.413/340.068
+Object.rotation 58.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_gasstation_12
+Object.absolutePosition 376.603/163.769/379.037
+Object.rotation -28.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_factory_6
+Object.absolutePosition 738.726/152.696/672.735
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_gatehouse_5_0
+Object.absolutePosition 537.624/155.997/826.604
+Object.rotation -180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_64_hotel_5
+Object.absolutePosition 289.229/155.9/526.727
+Object.rotation 90.0/0.0/0.0

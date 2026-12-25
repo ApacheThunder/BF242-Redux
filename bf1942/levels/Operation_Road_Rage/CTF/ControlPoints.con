@@ -1,0 +1,40 @@
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_farmhouse
+Object.absolutePosition 1222.73/56.8436/856.936
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_mall
+Object.absolutePosition 837.873/47.928/834.247
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_southernoildepot
+Object.absolutePosition 1062.05/48.7/277.947
+rem
+rem ***  ***
+rem
+Object.create cp_64p_rr_truckstop
+Object.absolutePosition 1115.24/48.782/653.911
+rem
+rem *** CTF Flags/Bases  ***
+rem
+Object.create MECFlag_CTF
+Object.absolutePosition 1062.05/48.7/277.947
+rem
+rem ***  ***
+rem
+Object.create MECBase_CTF
+Object.absolutePosition 1062.05/48.7/277.947
+rem
+rem ***  ***
+rem
+Object.create USBase_CTF
+Object.absolutePosition 1222.73/56.8436/856.936
+rem
+rem ***  ***
+rem
+Object.create USFlag_CTF
+Object.absolutePosition 1222.73/56.8436/856.936

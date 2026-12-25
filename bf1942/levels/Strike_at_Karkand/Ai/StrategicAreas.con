@@ -1,0 +1,101 @@
+aiStrategicArea.create cpname_sk_64_gasstation 331/229 351/249 10
+aiStrategicArea.create cpname_sk_64_hotel 312.6/518 317.6/523 15
+aiStrategicArea.create cpname_sk_64_square 282/600 292/610 15
+aiStrategicArea.create cpname_sk_64_trainaccident 383.6/762.6 389.6/768.6 15
+aiStrategicArea.create cpname_sk_64_gatehouse 516/791 526/801 15
+aiStrategicArea.create cpname_sk_64_cementfactory 532.4/667.4 541.4/676.4 15
+aiStrategicArea.create cpname_sk_64_factory 685/668 695/678 10
+aiStrategicArea.create cpname_sk_64_warehouse 611/738 616/743 15
+aiStrategicArea.create cpname_sk_64_suburb 178/722 188/732 14
+
+
+aiStrategicArea.setActive cpname_sk_64_cementfactory
+AIStrategicArea.addNeighbour cpname_sk_64_trainaccident
+AIStrategicArea.addNeighbour cpname_sk_64_square
+AIStrategicArea.addNeighbour cpname_sk_64_gatehouse
+AIStrategicArea.addNeighbour cpname_sk_64_warehouse
+AIStrategicArea.addNeighbour cpname_sk_64_factory
+aiStrategicArea.addObjectTypeFlag ControlPoint
+AIStrategicArea.setOrderPosition Infantry 548.7392/673.947
+AIStrategicArea.setOrderPosition Tank 538.1975/682.154
+aiStrategicArea.setSide 1
+aiStrategicArea.vehicleSearchRadius 25.4558
+
+aiStrategicArea.setActive cpname_sk_64_factory
+AIStrategicArea.addNeighbour cpname_sk_64_cementfactory
+AIStrategicArea.addNeighbour cpname_sk_64_warehouse
+aiStrategicArea.addObjectTypeFlag ControlPoint
+AIStrategicArea.setOrderPosition Infantry 694.238/673.406
+AIStrategicArea.setOrderPosition Tank 696.396/668.251
+aiStrategicArea.setSide 1
+aiStrategicArea.vehicleSearchRadius 28.2843
+
+aiStrategicArea.setActive cpname_sk_64_gasstation
+AIStrategicArea.addNeighbour cpname_sk_64_suburb
+AIStrategicArea.addNeighbour cpname_sk_64_hotel
+aiStrategicArea.addObjectTypeFlag ControlPoint
+AIStrategicArea.setOrderPosition Infantry 356.131/249.418
+AIStrategicArea.setOrderPosition Tank 358.11/254.507
+aiStrategicArea.setSide 2
+aiStrategicArea.vehicleSearchRadius 28.2843
+
+aiStrategicArea.setActive cpname_sk_64_gatehouse
+AIStrategicArea.addNeighbour cpname_sk_64_trainaccident
+AIStrategicArea.addNeighbour cpname_sk_64_cementfactory
+AIStrategicArea.addNeighbour cpname_sk_64_warehouse
+aiStrategicArea.addObjectTypeFlag ControlPoint
+AIStrategicArea.setOrderPosition Infantry 527.3123/798.41
+AIStrategicArea.setOrderPosition Tank 526.6376/808.816
+aiStrategicArea.setSide 1
+aiStrategicArea.vehicleSearchRadius 28.2843
+
+aiStrategicArea.setActive cpname_sk_64_hotel
+AIStrategicArea.addNeighbour cpname_sk_64_square
+AIStrategicArea.addNeighbour cpname_sk_64_gasstation
+aiStrategicArea.addObjectTypeFlag ControlPoint
+AIStrategicArea.setOrderPosition Infantry 315.284/525.011
+AIStrategicArea.setOrderPosition Tank 307/523.4
+aiStrategicArea.setSide 1
+aiStrategicArea.vehicleSearchRadius 14.1421
+
+aiStrategicArea.setActive cpname_sk_64_square
+AIStrategicArea.addNeighbour cpname_sk_64_suburb
+AIStrategicArea.addNeighbour cpname_sk_64_hotel
+AIStrategicArea.addNeighbour cpname_sk_64_trainaccident
+AIStrategicArea.addNeighbour cpname_sk_64_cementfactory
+aiStrategicArea.addObjectTypeFlag ControlPoint
+AIStrategicArea.setOrderPosition Infantry 287.864/606.5764
+AIStrategicArea.setOrderPosition Tank 283/609
+aiStrategicArea.setSide 1
+aiStrategicArea.vehicleSearchRadius 28.2843
+
+aiStrategicArea.setActive cpname_sk_64_suburb
+AIStrategicArea.addNeighbour cpname_sk_64_square
+AIStrategicArea.addNeighbour cpname_sk_64_trainaccident
+AIStrategicArea.addNeighbour cpname_sk_64_gasstation
+aiStrategicArea.addObjectTypeFlag ControlPoint
+AIStrategicArea.setOrderPosition Infantry 185.899/735.702
+AIStrategicArea.setOrderPosition Tank 189.545/723.691
+aiStrategicArea.setSide 1
+aiStrategicArea.vehicleSearchRadius 28.2843
+
+aiStrategicArea.setActive cpname_sk_64_trainaccident
+AIStrategicArea.addNeighbour cpname_sk_64_suburb
+AIStrategicArea.addNeighbour cpname_sk_64_square
+AIStrategicArea.addNeighbour cpname_sk_64_gatehouse
+AIStrategicArea.addNeighbour cpname_sk_64_cementfactory
+aiStrategicArea.addObjectTypeFlag ControlPoint
+AIStrategicArea.setOrderPosition Infantry 392.527/769.285
+AIStrategicArea.setOrderPosition Tank 388.918/773.416
+aiStrategicArea.setSide 1
+aiStrategicArea.vehicleSearchRadius 16.9706
+
+aiStrategicArea.setActive cpname_sk_64_warehouse
+AIStrategicArea.addNeighbour cpname_sk_64_cementfactory
+AIStrategicArea.addNeighbour cpname_sk_64_gatehouse
+AIStrategicArea.addNeighbour cpname_sk_64_factory
+aiStrategicArea.addObjectTypeFlag ControlPoint
+AIStrategicArea.setOrderPosition Infantry 614.508/739.625
+AIStrategicArea.setOrderPosition Tank 619.927/742.765
+aiStrategicArea.setSide 1
+aiStrategicArea.vehicleSearchRadius 14.1421

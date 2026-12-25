@@ -1,0 +1,151 @@
+Object.create cpname_sk_16_gasstation_apc
+Object.absolutePosition 365.547/161.298/243.396
+Object.rotation 0.0/0.0/0.0
+Object.setTeam 2
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_16_gasstation_jeep
+Object.absolutePosition 378.513/161.298/220.15
+Object.rotation -90.0/0.0/0.0
+Object.setTeam 2
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_16_gasstation_heavytank
+Object.absolutePosition 339.105/161.298/202.872
+Object.rotation 90.0/0.0/0.0
+Object.setTeam 2
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_16_market_ats
+Object.absolutePosition 303.272/149.898/714.969
+Object.rotation -180.0/0.0/0.0
+Object.setOSid 2
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_16_market_heavytank
+Object.absolutePosition 327.451/149.799/723.01
+Object.rotation -90.0/0.0/0.0
+Object.setOSid 2
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_16_gasstation_art
+Object.absolutePosition 370.419/162.502/389.91
+Object.rotation 0.0/0.0/0.0
+Object.setTeam 2
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_16_gasstation_art_0
+Object.absolutePosition 288.494/163.399/365.457
+Object.rotation 0.0/0.0/0.0
+Object.setTeam 2
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_16_market_art
+Object.absolutePosition 382.563/149.799/747.451
+Object.rotation -161.834/0.0/0.0
+Object.setOSid 2
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_16_market_art_0
+Object.absolutePosition 382.454/149.799/721.431
+Object.rotation -161.8/0.0/0.0
+Object.setOSid 2
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_16_square_ats
+Object.absolutePosition 325.732/155.601/608.166
+Object.rotation -155.3/0.0/0.0
+Object.setOSid 4
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_16_market_heavyjeep
+Object.absolutePosition 335.037/149.799/715.797
+Object.rotation -90.0/0.0/0.0
+Object.setOSid 2
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_16_gasstation_uav
+Object.absolutePosition 317.266/161.298/232.496
+Object.rotation -90.0/0.0/0.0
+Object.setTeam 2
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_16_gasstation_radar
+Object.absolutePosition 380.0/162.219/194.0
+Object.rotation 0.0/0.0/0.0
+Object.setTeam 2
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_16_market_uav
+Object.absolutePosition 359.912/149.899/696.464
+Object.rotation 180.0/0.0/0.0
+Object.setOSid 2
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_16_market_radar_0
+Object.absolutePosition 294.058/150.703/686.999
+Object.rotation 0.0/0.0/0.0
+Object.setOSid 2
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_16_gasstation_smg
+Object.absolutePosition 349.666/162.407/253.906
+Object.rotation 0.0/0.0/0.0
+Object.setTeam 2
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_16_gasstation_smg_0
+Object.absolutePosition 338.956/163.606/408.361
+Object.rotation 0.0/0.0/0.0
+Object.setTeam 2
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_16_gasstation_smg_1
+Object.absolutePosition 259.402/164.708/389.275
+Object.rotation 37.666/0.0/0.0
+Object.setTeam 2
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_16_hotel_smg
+Object.absolutePosition 295.118/157.009/505.098
+Object.rotation -180.0/0.0/0.0
+Object.setOSid 1
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_16_square_smg
+Object.absolutePosition 331.507/156.708/608.528
+Object.rotation -173.291/0.0/0.0
+Object.setOSid 4
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_16_market_smg
+Object.absolutePosition 307.573/151.007/728.79
+Object.rotation 180.0/0.0/0.0
+Object.setOSid 2
+rem
+rem ***  ***
+rem
+Object.create cpname_sk_16_gasstation_ats
+Object.absolutePosition 274.398/163.486/383.383
+Object.rotation 48.983/0.0/0.0
+Object.setTeam 2

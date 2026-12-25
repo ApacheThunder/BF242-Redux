@@ -1,0 +1,21 @@
+rem
+rem  *** Setup Commander Assets ***
+rem
+
+ObjectTemplate.active MECFXHowitzerBundle
+rem -------------------------------------
+ObjectTemplate.addTemplate 2a65DummyHowitzer
+ObjectTemplate.setPosition 121.62/3.196/23.67
+ObjectTemplate.setRotation 75.452/0/0
+ObjectTemplate.addTemplate 2a65DummyHowitzer
+ObjectTemplate.setPosition 119.056/3.196/49.77
+ObjectTemplate.setRotation 74.776/0/0
+
+ObjectTemplate.active USCVFXHowitzerBundle
+rem -------------------------------------
+ObjectTemplate.addTemplate M777DummyHowitzer
+ObjectTemplate.setPosition -12.178/-2.693/-39.4099
+ObjectTemplate.setRotation -180/0/0
+ObjectTemplate.addTemplate M777DummyHowitzer
+ObjectTemplate.setPosition -41.1731/-2.693/-39.48
+ObjectTemplate.setRotation -180/0/0

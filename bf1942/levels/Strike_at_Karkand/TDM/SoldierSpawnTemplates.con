@@ -1,0 +1,114 @@
+ObjectTemplate.create SpawnPoint CPNAME_SK_16_hotel_1
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 1
+ObjectTemplate.setSpawnId 1
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_16_hotel_2
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 1
+ObjectTemplate.setSpawnId 2
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_16_hotel_3
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 1
+ObjectTemplate.setSpawnId 3
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_16_hotel_4
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 1
+ObjectTemplate.setSpawnId 4
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_16_market_1
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 2
+ObjectTemplate.setSpawnId 5
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_16_market_2
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 2
+ObjectTemplate.setSpawnId 6
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_16_market_3
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 2
+ObjectTemplate.setSpawnId 7
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_16_market_4
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 2
+ObjectTemplate.setSpawnId 8
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_16_gasstation_6
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 5
+ObjectTemplate.setSpawnId 9
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_16_gasstation_1
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 3
+ObjectTemplate.setSpawnId 10
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_16_gasstation_2
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 3
+ObjectTemplate.setSpawnId 11
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_16_gasstation_3
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 3
+ObjectTemplate.setSpawnId 12
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_16_gasstation_5
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 3
+ObjectTemplate.setSpawnId 13
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_16_gasstation_7
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 5
+ObjectTemplate.setSpawnId 14
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_16_gasstation_8
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 5
+ObjectTemplate.setSpawnId 15
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_16_gasstation_9
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 6
+ObjectTemplate.setSpawnId 16
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_16_gasstation_10
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 6
+ObjectTemplate.setSpawnId 17
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_16_gasstation_11
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 6
+ObjectTemplate.setSpawnId 18
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_16_gasstation_11_0
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 6
+ObjectTemplate.setSpawnId 19
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_16_gasstation_12
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 5
+ObjectTemplate.setSpawnId 20
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_16_square_1
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 4
+ObjectTemplate.setSpawnId 21
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_16_square_2
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 4
+ObjectTemplate.setSpawnId 22
+
+ObjectTemplate.create SpawnPoint CPNAME_SK_16_square_3
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 4
+ObjectTemplate.setSpawnId 23

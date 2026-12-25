@@ -1,0 +1,124 @@
+ObjectTemplate.create SpawnPoint CP_16p_RR_JunctionPark_1_0
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 1
+ObjectTemplate.setSpawnId 1
+
+ObjectTemplate.create SpawnPoint CP_16p_RR_HillCrest_1_0
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 2
+ObjectTemplate.setSpawnId 2
+
+ObjectTemplate.create SpawnPoint CP_16p_RR_OceanFront_1_0
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 3
+ObjectTemplate.setSpawnId 3
+
+ObjectTemplate.create SpawnPoint CP_16p_RR_Mall_1
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 5
+ObjectTemplate.setSpawnId 4
+
+ObjectTemplate.create SpawnPoint CP_16p_RR_Overpass_1
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 4
+ObjectTemplate.setSpawnId 5
+
+ObjectTemplate.create SpawnPoint CP_16p_RR_Overpass_2
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 4
+ObjectTemplate.setSpawnId 6
+
+ObjectTemplate.create SpawnPoint CP_16p_RR_Overpass_3
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 4
+ObjectTemplate.setSpawnId 7
+
+ObjectTemplate.create SpawnPoint CP_16p_RR_Overpass_4
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 4
+ObjectTemplate.setSpawnId 8
+
+ObjectTemplate.create SpawnPoint CP_16p_RR_OceanFront_2_0
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 3
+ObjectTemplate.setSpawnId 9
+
+ObjectTemplate.create SpawnPoint CP_16p_RR_OceanFront_3_0
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 3
+ObjectTemplate.setSpawnId 10
+
+ObjectTemplate.create SpawnPoint CP_16p_RR_OceanFront_4_0
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 3
+ObjectTemplate.setSpawnId 11
+
+ObjectTemplate.create SpawnPoint CP_16p_RR_HillCrest_2_0
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 2
+ObjectTemplate.setSpawnId 12
+
+ObjectTemplate.create SpawnPoint CP_16p_RR_HillCrest_3_0
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 2
+ObjectTemplate.setSpawnId 13
+
+ObjectTemplate.create SpawnPoint CP_16p_RR_HillCrest_4_0
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 2
+ObjectTemplate.setSpawnId 14
+
+ObjectTemplate.create SpawnPoint CP_16p_RR_HillCrest_5_0
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 2
+ObjectTemplate.setSpawnId 15
+
+ObjectTemplate.create SpawnPoint CP_16p_RR_JunctionPark_2_0
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 1
+ObjectTemplate.setSpawnId 16
+
+ObjectTemplate.create SpawnPoint CP_16p_RR_JunctionPark_3_0
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 1
+ObjectTemplate.setSpawnId 17
+
+ObjectTemplate.create SpawnPoint CP_16p_RR_JunctionPark_4_0
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 1
+ObjectTemplate.setSpawnId 18
+
+ObjectTemplate.create SpawnPoint CP_16p_RR_Mall_2
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 5
+ObjectTemplate.setSpawnId 19
+
+ObjectTemplate.create SpawnPoint CP_16p_RR_Mall_3
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 5
+ObjectTemplate.setSpawnId 20
+
+ObjectTemplate.create SpawnPoint CP_16p_RR_Mall_4
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 5
+ObjectTemplate.setSpawnId 21
+
+ObjectTemplate.create SpawnPoint CP_16p_RR_Mall_5
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 5
+ObjectTemplate.setSpawnId 22
+
+ObjectTemplate.create SpawnPoint CP_16p_RR_Overpass_5
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 4
+ObjectTemplate.setSpawnId 23
+
+ObjectTemplate.create SpawnPoint CP_16p_RR_JunctionPark_5_0
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 1
+ObjectTemplate.setSpawnId 24
+
+ObjectTemplate.create SpawnPoint CP_16p_RR_OceanFront_5_0
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 3
+ObjectTemplate.setSpawnId 25
