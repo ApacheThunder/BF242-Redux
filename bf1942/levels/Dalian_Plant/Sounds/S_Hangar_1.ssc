@@ -1,0 +1,17 @@
+newPatch
+load @ROOT/Sound/@RTD/open_hangar.wav
+loop
+minDistance 40
+stereo
+volume 1
+priority -6
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 15
+	param 40
+	param 1
+	param -1	
+endEffect

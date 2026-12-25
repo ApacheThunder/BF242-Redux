@@ -1,0 +1,26 @@
+rem 
+rem **** Initialize Terrain *****
+rem
+GeometryTemplate.create patchTerrain patchGeometry_TDM
+GeometryTemplate.file bf1942\levels\Dalian_Plant\Heightmap
+GeometryTemplate.materialMap bf1942\levels\Dalian_Plant\MaterialMap_TDM
+GeometryTemplate.materialSize 2048
+GeometryTemplate.targetTriCount 16384
+GeometryTemplate.worldSize 4096
+GeometryTemplate.yScale 1.64063
+GeometryTemplate.texBaseName bf1942\levels\Dalian_Plant\Textures\Tx
+GeometryTemplate.texOffsetX 0
+GeometryTemplate.texOffsetY 0
+GeometryTemplate.detailTexName bf1942\levels\Dalian_Plant\Textures\Detail
+GeometryTemplate.waterLevel 141.4
+GeometryTemplate.waveHeight 0.1
+GeometryTemplate.seaFloorLevel 0
+GeometryTemplate.waveScale 0.01
+GeometryTemplate.lodDistance 1256
+
+ObjectTemplate.create SimpleObject terrainObject_TDM
+ObjectTemplate.geometry patchGeometry_TDM
+ObjectTemplate.createNotInGrid 1
+
+Object.create terrainObject_TDM
+Object.setName Terrain

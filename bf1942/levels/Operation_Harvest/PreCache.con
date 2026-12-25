@@ -1,0 +1,166 @@
+Rem
+Rem PreCache Objects
+Rem
+
+Object.active __BF_NONE__
+Object.create barrel_yellow_PCO
+Object.delete
+Object.create xp2_sign_01_PCO
+Object.delete
+Object.create xp2_sign_amish_01_PCO
+Object.delete
+Object.create AK101
+Object.delete
+Object.create AK74M
+Object.delete
+Object.create Ak74MGP30
+Object.delete
+Object.create Ammokit
+Object.delete
+Object.create AmmokitAxis
+Object.delete
+Object.create BinocularsProjectile
+Object.delete
+Object.create BizonSMG
+Object.delete
+Object.create Browninghipo
+Object.delete
+Object.create ExpPackProjectile
+Object.delete
+Object.create chat_eryx
+Object.delete
+Object.create GrenadeAllies
+Object.delete
+Object.create GrenadeAlliesProjectile
+Object.delete
+Object.create Landmine
+Object.delete
+Object.create LandmineProjectile
+Object.delete
+Object.create M16
+Object.delete
+Object.create M16A2
+Object.delete
+Object.create M203
+Object.delete
+Object.create M249
+Object.delete
+Object.create M67_Grenade
+Object.delete
+Object.create M9_beretta
+Object.delete
+Object.create Medikit
+Object.delete
+Object.create MediKitAxis
+Object.delete
+Object.create MedPack
+Object.delete
+Object.create MP5
+Object.delete
+Object.create Remington
+Object.delete
+Object.create RepairPack
+Object.delete
+Object.create RPK
+Object.delete
+Object.create Saiga12k
+Object.delete
+Object.create SmokeGrenade
+Object.delete
+Object.create SmokeGrenadeProjectile
+Object.delete
+Object.create RequestSupplyDrop
+Object.delete
+Object.create RequestSupplyDrop_Axis
+Object.delete
+Object.create usatp_predator
+Object.delete
+Object.create MEC_AT
+Object.delete
+Object.create MEC_Assault
+Object.delete
+Object.create MEC_Engineer
+Object.delete
+Object.create MEC_Medic
+Object.delete
+Object.create MEC_Support
+Object.delete
+Object.create US_AT
+Object.delete
+Object.create Us_Assault
+Object.delete
+Object.create US_Engineer
+Object.delete
+Object.create US_Medic
+Object.delete
+Object.create US_Support
+Object.delete
+Object.create MultiPlayerFreeCamera
+Object.delete
+Object.create SoldierMineTriggerPCO
+Object.delete
+Object.create MECSoldier
+Object.delete
+Object.create USSoldier
+Object.delete
+Object.create AH1
+Object.delete
+Object.create AH-6
+Object.delete
+Object.create MH-500
+Object.delete
+Object.create UAVArtProjectile
+Object.delete
+Object.create z10
+Object.delete
+Object.create Tunguska
+Object.delete
+Object.create BTR60
+Object.delete
+Object.create Jeep_FAAV
+Object.delete
+Object.create Jep_Paratrooper
+Object.delete
+Object.create Lav25
+Object.delete
+Object.create M1A1
+Object.delete
+Object.create M6_Linebacker
+Object.delete
+Object.create T90
+Object.delete
+Object.create aircontroltower_mec
+Object.delete
+Object.create aircontroltower
+Object.delete
+Object.create UAVTrailerShadowPCO
+Object.delete
+Object.create ATS_HJ8
+Object.delete
+Object.create ATS_TOW
+Object.delete
+Object.create MEC_BIPOD
+Object.delete
+Object.create US_BIPOD
+Object.delete
+Object.create USAAS_Stinger
+Object.delete
+Object.create CP_64P_OH_ArmoredConvoy
+Object.delete
+Object.create CP_64P_OH_MECFieldBase
+Object.delete
+Object.create CP_64P_OH_USStrikeOpsBase
+Object.delete
+Object.create CP_64P_OH_LargeProduceFarm
+Object.delete
+Object.create CP_64P_OH_HilltopOverlook
+Object.delete
+Object.create CP_64P_OH_CheckpointBarndoor
+Object.delete
+Object.create CP_64P_OH_MECScoutPost
+Object.delete
+Object.create CP_64P_OH_GrainElevator
+Object.delete
+Object.create CP_64P_OH_DairyFarm
+Object.delete
+Object.active __BF_NONE__

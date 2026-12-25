@@ -1,0 +1,40 @@
+rem *** Setup Commander Artillery Assets ***
+
+ObjectTemplate.active ChinaFXHowitzerBundle
+rem -------------------------------------
+ObjectTemplate.addTemplate 2a65DummyHowitzer
+ObjectTemplate.setPosition 31.8816/-1.39697/168.092
+ObjectTemplate.setRotation 30.101/0/0
+ObjectTemplate.addTemplate 2a65DummyHowitzer
+ObjectTemplate.setPosition 56.1307/-1.39697/154.212
+ObjectTemplate.setRotation 30.565/0/0
+ObjectTemplate.addTemplate 2a65DummyHowitzer
+ObjectTemplate.setPosition 6.64977/7.90201/141.053
+ObjectTemplate.setRotation 29.894/0/0
+
+
+rem *** No visible dummies for this map. The original artillery locations would be too far from the UAV trailer. ***
+rem *** This would result in a very large bounding box size for the UAV Trailer PCO. ***
+rem *** Unconnected Dummies may be placed instead. ***
+beginRem
+ObjectTemplate.active USCVFXHowitzerBundle
+rem -------------------------------------
+ObjectTemplate.addTemplate M777DummyHowitzer
+ObjectTemplate.setPosition 3.98225/0/-135.28
+ObjectTemplate.setRotation 28.598/0/0
+ObjectTemplate.addTemplate M777DummyHowitzer
+ObjectTemplate.setPosition 139.985/-20.379/252.644
+ObjectTemplate.setRotation 21.578/0/0
+endRem
+
+rem
+rem  *** Alternate Vehicles for Vehicle Drops. ***
+rem
+
+beginRem
+ObjectTemplate.active US_VehicleCrateSpawner
+ObjectTemplate.setObjectTemplate 2 Jeep_FAAV
+
+ObjectTemplate.active MEC_VehicleCrateSpawner
+ObjectTemplate.setObjectTemplate 1 Jep_Paratrooper
+endRem

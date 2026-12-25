@@ -1,0 +1,13 @@
+Game.setLocalized 1
+
+Game.setAlliedCampaign "US Rapid Deployment forces are advancing to capture the Dalian Plant nuclear facility and force disruptions to the electrical grid in northern China. Elements of the Second Army of the People’s Republic of China have moved forward to serve as an improvised defensive force. This location is of vital strategic importance to both sides, for a major reduction of the generating capacity of the PLA forces would allow rapid consolidation of US units dispersed throughout this vast region."
+Game.setAlliedSkirmish "US Rapid Deployment forces are advancing to capture the Dalian Plant nuclear facility and force disruptions to the electrical grid in northern China. Elements of the Second Army of the People’s Republic of China have moved forward to serve as an improvised defensive force. This location is of vital strategic importance to both sides, for a major reduction of the generating capacity of the PLA forces would allow rapid consolidation of US units dispersed throughout this vast region."
+
+Game.setAxisCampaign "US Rapid Deployment forces are advancing to capture the Dalian Plant nuclear facility and force disruptions to the electrical grid in northern China. Elements of the Second Army of the People’s Republic of China have moved forward to serve as an improvised defensive force. This location is of vital strategic importance to both sides, for a major reduction of the generating capacity of the PLA forces would allow rapid consolidation of US units dispersed throughout this vast region."
+Game.setAxisSkirmish "US Rapid Deployment forces are advancing to capture the Dalian Plant nuclear facility and force disruptions to the electrical grid in northern China. Elements of the Second Army of the People’s Republic of China have moved forward to serve as an improvised defensive force. This location is of vital strategic importance to both sides, for a major reduction of the generating capacity of the PLA forces would allow rapid consolidation of US units dispersed throughout this vast region."
+
+Game.setMultiplayerBriefingObjectives "US Rapid Deployment forces are advancing to capture the Dalian Plant nuclear facility and force disruptions to the electrical grid in northern China. Elements of the Second Army of the People’s Republic of China have moved forward to serve as an improvised defensive force. This location is of vital strategic importance to both sides, for a major reduction of the generating capacity of the PLA forces would allow rapid consolidation of US units dispersed throughout this vast region."
+Game.setMultiplayerBriefingMapType MULTIPLAYER_MAP_TYPE_HEADON_MAP
+
+Game.setMapId "BF2"
+Game.setServerInfoIcon ../../Menu/Texture/serverInfo.tga

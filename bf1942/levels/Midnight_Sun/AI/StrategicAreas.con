@@ -1,0 +1,122 @@
+if v_arg1 == host
+
+aiStrategicArea.create CP_64p_Ms_PipelineValve 1017.5/731 1037.5/751 60
+aiStrategicArea.create CP_64p_Ms_PumpingStation 1252/867 1272/887 60
+aiStrategicArea.create CP_64p_Ms_SalmonPass 1554.5/1009 1574.5/1029 20
+aiStrategicArea.create CP_64p_Ms_OilPort 751/630.5 771/650.5 60
+aiStrategicArea.create CP_64p_Ms_RadioTower 1056/989 1071/1004 60
+aiStrategicArea.create CP_64p_Ms_RverAirbase 386/699 406/719 20
+aiStrategicArea.create CP_64p_Ms_SandPit 827/950 844/967 60
+aiStrategicArea.create CP_64p_Ms_Valdez 526/870 536/880 60
+
+aiStrategicArea.setActive CP_64p_Ms_OilPort
+aiStrategicArea.addObjectTypeFlag Route
+aiStrategicArea.addObjectTypeFlag ControlPoint
+AIStrategicArea.addNeighbour CP_64p_Ms_RverAirbase
+AIStrategicArea.addNeighbour CP_64p_Ms_Valdez
+AIStrategicArea.addNeighbour CP_64p_Ms_SandPit
+AIStrategicArea.addNeighbour CP_64p_Ms_PipelineValve
+AIStrategicArea.setOrderPosition Infantry 768.897/649.982
+AIStrategicArea.setOrderPosition Tank 784.045/662.494
+AIStrategicArea.setOrderPosition Car 784.045/662.494
+aiStrategicArea.setSide 0
+aiStrategicArea.vehicleSearchRadius 56.5686
+
+aiStrategicArea.setActive CP_64p_Ms_PipelineValve
+aiStrategicArea.addObjectTypeFlag Route
+aiStrategicArea.addObjectTypeFlag ControlPoint
+AIStrategicArea.addNeighbour CP_64p_Ms_Valdez
+AIStrategicArea.addNeighbour CP_64p_Ms_SandPit
+AIStrategicArea.addNeighbour CP_64p_Ms_SalmonPass
+AIStrategicArea.addNeighbour CP_64p_Ms_PumpingStation
+AIStrategicArea.addNeighbour CP_64p_Ms_RadioTower
+AIStrategicArea.addNeighbour CP_64p_Ms_OilPort
+AIStrategicArea.setOrderPosition Infantry 1040.424/751.862
+AIStrategicArea.setOrderPosition Tank 1048.3911/740.165
+AIStrategicArea.setOrderPosition Car 1048.3911/740.165
+aiStrategicArea.setSide 0
+aiStrategicArea.vehicleSearchRadius 56.5685
+
+aiStrategicArea.setActive CP_64p_Ms_PumpingStation
+aiStrategicArea.addObjectTypeFlag Route
+aiStrategicArea.addObjectTypeFlag ControlPoint
+AIStrategicArea.addNeighbour CP_64p_Ms_SandPit
+AIStrategicArea.addNeighbour CP_64p_Ms_SalmonPass
+AIStrategicArea.addNeighbour CP_64p_Ms_PipelineValve
+AIStrategicArea.addNeighbour CP_64p_Ms_RadioTower
+AIStrategicArea.setOrderPosition Infantry 1273.751/888.88
+AIStrategicArea.setOrderPosition Tank 881.079/881.079
+AIStrategicArea.setOrderPosition Car 881.079/881.079
+aiStrategicArea.setSide 0
+aiStrategicArea.vehicleSearchRadius 56.5685
+
+aiStrategicArea.setActive CP_64p_Ms_RadioTower
+aiStrategicArea.addObjectTypeFlag Route
+aiStrategicArea.addObjectTypeFlag ControlPoint
+AIStrategicArea.addNeighbour CP_64p_Ms_SandPit
+AIStrategicArea.addNeighbour CP_64p_Ms_SalmonPass
+AIStrategicArea.addNeighbour CP_64p_Ms_PumpingStation
+AIStrategicArea.addNeighbour CP_64p_Ms_PipelineValve
+AIStrategicArea.setOrderPosition Infantry 1068.7893/1005.3715
+AIStrategicArea.setOrderPosition Tank 1076.3025/1000.1204
+AIStrategicArea.setOrderPosition Car 1076.3025/1000.1204
+aiStrategicArea.setSide 0
+aiStrategicArea.vehicleSearchRadius 42.4264
+
+aiStrategicArea.setActive CP_64p_Ms_RverAirbase
+aiStrategicArea.addObjectTypeFlag Base
+aiStrategicArea.addObjectTypeFlag ControlPoint
+AiStrategicArea.addObjectTypeFlag AirSpawner
+AIStrategicArea.addNeighbour CP_64p_Ms_Valdez
+AIStrategicArea.addNeighbour CP_64p_Ms_OilPort
+AIStrategicArea.addNeighbour CP_64p_Ms_SandPit
+AIStrategicArea.setOrderPosition Infantry 402.376/721.878
+AIStrategicArea.setOrderPosition Tank 410.369/708.184
+AIStrategicArea.setOrderPosition Car 410.369/708.184
+aiStrategicArea.setSide 1
+aiStrategicArea.setTakeable 2 0
+aiStrategicArea.vehicleSearchRadius 56.5685
+
+aiStrategicArea.setActive CP_64p_Ms_SalmonPass
+aiStrategicArea.addObjectTypeFlag Base
+aiStrategicArea.addObjectTypeFlag ControlPoint
+AiStrategicArea.addObjectTypeFlag AirSpawner
+AIStrategicArea.addNeighbour CP_64p_Ms_RadioTower
+AIStrategicArea.addNeighbour CP_64p_Ms_PumpingStation
+AIStrategicArea.addNeighbour CP_64p_Ms_PipelineValve
+AIStrategicArea.setOrderPosition Infantry 1572.661/1031.13904
+AIStrategicArea.setOrderPosition Tank 1590.775/1052.2196
+AIStrategicArea.setOrderPosition Car 1590.775/1052.2196
+aiStrategicArea.setSide 2
+aiStrategicArea.setTakeable 1 0
+aiStrategicArea.vehicleSearchRadius 56.5685
+
+aiStrategicArea.setActive CP_64p_Ms_SandPit
+aiStrategicArea.addObjectTypeFlag Route
+aiStrategicArea.addObjectTypeFlag ControlPoint
+AIStrategicArea.addNeighbour CP_64p_Ms_RverAirbase
+AIStrategicArea.addNeighbour CP_64p_Ms_Valdez
+AIStrategicArea.addNeighbour CP_64p_Ms_OilPort
+AIStrategicArea.addNeighbour CP_64p_Ms_RadioTower
+AIStrategicArea.addNeighbour CP_64p_Ms_PipelineValve
+AIStrategicArea.addNeighbour CP_64p_Ms_PumpingStation
+AIStrategicArea.setOrderPosition Infantry 845.531/966.8509
+AIStrategicArea.setOrderPosition Tank 841.467/980.8256
+AIStrategicArea.setOrderPosition Car 841.467/980.8256
+aiStrategicArea.setSide 0
+aiStrategicArea.vehicleSearchRadius 48.0833
+
+aiStrategicArea.setActive CP_64p_Ms_Valdez
+aiStrategicArea.addObjectTypeFlag Route
+aiStrategicArea.addObjectTypeFlag ControlPoint
+AIStrategicArea.addNeighbour CP_64p_Ms_RverAirbase
+AIStrategicArea.addNeighbour CP_64p_Ms_OilPort
+AIStrategicArea.addNeighbour CP_64p_Ms_SandPit
+AIStrategicArea.addNeighbour CP_64p_Ms_PipelineValve
+AIStrategicArea.setOrderPosition Infantry 535.284/878.55
+AIStrategicArea.setOrderPosition Tank 527.977/881.475
+AIStrategicArea.setOrderPosition Car 527.977/881.475
+aiStrategicArea.setSide 0
+aiStrategicArea.vehicleSearchRadius 28.2843
+
+endIf

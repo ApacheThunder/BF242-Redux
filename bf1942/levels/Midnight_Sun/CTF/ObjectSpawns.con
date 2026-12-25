@@ -1,0 +1,75 @@
+Object.create CP_16p_Ms_SandPit_0_HeavyTank
+Object.absolutePosition 845.604/88.617/999.716
+Object.rotation -177.881/0.000/0.000
+Object.setOSid 3
+
+
+Object.create CP_16p_Ms_SandPit_0_LightJeep
+Object.absolutePosition 845.321/89.179/967.271
+Object.rotation 0.000/0.000/0.000
+Object.setOSid 3
+
+
+Object.create CP_16p_Ms_Village_HeavyTank
+Object.absolutePosition 521.129/81.909/868.27
+Object.rotation -179.752/0.000/0.000
+Object.setOSid 1
+
+
+Object.create CP_16p_Ms_Village_0
+Object.absolutePosition 530.123/81.909/898.057
+Object.rotation 0.000/0.000/0.000
+Object.setOSid 1
+
+
+Object.create CP_16p_Ms_Village_ART
+Object.absolutePosition 516.802/82.041/848.715
+Object.rotation 116.200/2.163/0.000
+Object.setOSid 1
+
+
+Object.create CP_16p_Ms_Village_controlTower
+Object.absolutePosition 539.015/81.909/918.052
+Object.rotation 179.932/0.000/0.000
+Object.setOSid 1
+
+Object.create CP_16p_Ms_Village_CH_US_APC
+Object.absolutePosition 554.739/81.888/856.889
+Object.rotation 90.000/0.000/0.000
+Object.setOSid 1
+
+
+Object.create CP_16p_Ms_SandPit_0_CH_US_APC
+Object.absolutePosition 832.823/88.617/997.793
+Object.rotation -180.000/0.000/0.000
+Object.setOSid 3
+
+
+Object.create CP_16p_Ms_SandPit_0_CH_US_ART
+Object.absolutePosition 865.164/89.179/956.321
+Object.rotation -104.515/0.000/0.000
+Object.setOSid 3
+
+
+Object.create CP_16p_Ms_SandPit_0_CH_US_airControl
+Object.absolutePosition 839.545/89.179/929.458
+Object.rotation 0.000/0.000/0.000
+Object.setOSid 3
+
+
+Object.create CP_16p_Ms_SandPit_0_CH_US_Radar
+Object.absolutePosition 804.821/90.108/950.275
+Object.rotation 0.000/0.000/0.000
+Object.setOSid 3
+
+
+Object.create CP_16p_Ms_Village_ME_US_Scanner
+Object.absolutePosition 497.097/82.839/891.013
+Object.rotation 0.000/0.000/0.000
+Object.setOSid 1
+
+
+Object.create CP_16p_Ms_SandPit_0_ME_US_ATS
+Object.absolutePosition 781.349/89.250/959.683
+Object.rotation -49.400/0.000/0.000
+Object.setOSid 3

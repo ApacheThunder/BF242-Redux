@@ -1,0 +1,17 @@
+newPatch
+load @ROOT/Sound/@RTD/industry_semi_indoor.wav
+loop
+minDistance 10
+stereo
+volume 1
+priority -6
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 20
+	param 1
+	param -1	
+endEffect

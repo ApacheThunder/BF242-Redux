@@ -1,0 +1,203 @@
+ObjectTemplate.create ObjectSpawner CPNAME_DP_16_powerplant_AT
+ObjectTemplate.setObjectTemplate 1 ats_hj8
+ObjectTemplate.setObjectTemplate 2 ats_tow
+ObjectTemplate.MinSpawnDelay 50
+ObjectTemplate.MaxSpawnDelay 70
+ObjectTemplate.SpawnDelayAtStart 0
+
+ObjectTemplate.create ObjectSpawner CPNAME_DP_16_powerplant_AT1
+ObjectTemplate.setObjectTemplate 1 ats_hj8
+ObjectTemplate.setObjectTemplate 2 ats_tow
+ObjectTemplate.MinSpawnDelay 50
+ObjectTemplate.MaxSpawnDelay 70
+ObjectTemplate.SpawnDelayAtStart 0
+
+ObjectTemplate.create ObjectSpawner CPNAME_DP_16_powerplant_HT
+ObjectTemplate.setObjectTemplate 1 tnk_type98
+ObjectTemplate.MinSpawnDelay 45
+ObjectTemplate.MaxSpawnDelay 55
+ObjectTemplate.SpawnDelayAtStart 0
+ObjectTemplate.TimeToLive 45
+ObjectTemplate.Distance 40
+ObjectTemplate.DamageWhenLost 10
+
+ObjectTemplate.create ObjectSpawner CPNAME_DP_16_powerplant_HJ
+ObjectTemplate.setObjectTemplate 1 jep_nanjing
+ObjectTemplate.setObjectTemplate 2 HMMWV
+ObjectTemplate.MinSpawnDelay 40
+ObjectTemplate.MaxSpawnDelay 45
+ObjectTemplate.SpawnDelayAtStart 0
+ObjectTemplate.TimeToLive 45
+ObjectTemplate.Distance 40
+ObjectTemplate.DamageWhenLost 10
+
+ObjectTemplate.create ObjectSpawner CPNAME_DP_16_powerplant_RADAR
+ObjectTemplate.setObjectTemplate 1 mobileradar_ch_dest
+ObjectTemplate.minSpawnDelay 360
+ObjectTemplate.maxSpawnDelay 360
+ObjectTemplate.teamOnVehicle 1
+
+ObjectTemplate.create ObjectSpawner CPNAME_DP_16_powerplant_UAV
+ObjectTemplate.setObjectTemplate 1 aircontroltower_chi
+ObjectTemplate.minSpawnDelay 360
+ObjectTemplate.maxSpawnDelay 360
+ObjectTemplate.teamOnVehicle 1
+
+ObjectTemplate.create ObjectSpawner CPNAME_DP_16_powerplant_ART
+ObjectTemplate.setObjectTemplate 1 ARS_D30
+ObjectTemplate.minSpawnDelay 360
+ObjectTemplate.maxSpawnDelay 360
+ObjectTemplate.teamOnVehicle 1
+
+ObjectTemplate.create ObjectSpawner CPNAME_DP_16_powerplant_ART1
+ObjectTemplate.setObjectTemplate 1 ARS_D30
+ObjectTemplate.minSpawnDelay 360
+ObjectTemplate.maxSpawnDelay 360
+ObjectTemplate.teamOnVehicle 1
+
+ObjectTemplate.create ObjectSpawner CPNAME_DP_16_powerplant_AAS
+ObjectTemplate.setObjectTemplate 1 IGLA_DJIGIT
+ObjectTemplate.setObjectTemplate 2 USAAS_STINGER
+ObjectTemplate.MinSpawnDelay 50
+ObjectTemplate.MaxSpawnDelay 70
+ObjectTemplate.SpawnDelayAtStart 0
+
+ObjectTemplate.create ObjectSpawner CPNAME_DP_16_constructionsite_AT
+ObjectTemplate.setObjectTemplate 1 ats_hj8
+ObjectTemplate.setObjectTemplate 2 ats_tow
+ObjectTemplate.MinSpawnDelay 50
+ObjectTemplate.MaxSpawnDelay 70
+ObjectTemplate.SpawnDelayAtStart 0
+
+ObjectTemplate.create ObjectSpawner CPNAME_DP_16_constructionsite_AT0
+ObjectTemplate.setObjectTemplate 1 ats_tow
+ObjectTemplate.setObjectTemplate 2 ats_tow
+ObjectTemplate.MinSpawnDelay 50
+ObjectTemplate.MaxSpawnDelay 70
+ObjectTemplate.SpawnDelayAtStart 0
+
+ObjectTemplate.create ObjectSpawner CPNAME_DP_16_constructionsite_AA
+ObjectTemplate.setObjectTemplate 1 IGLA_DJIGIT
+ObjectTemplate.setObjectTemplate 2 USAAS_STINGER
+ObjectTemplate.MinSpawnDelay 50
+ObjectTemplate.MaxSpawnDelay 70
+ObjectTemplate.SpawnDelayAtStart 0
+
+ObjectTemplate.create ObjectSpawner CPNAME_DP_16_constructionsite_constructionsiteLJ
+ObjectTemplate.setObjectTemplate 1 JEP_PARATROOPER
+ObjectTemplate.setObjectTemplate 2 JEEP_FAAV
+ObjectTemplate.MinSpawnDelay 30
+ObjectTemplate.MaxSpawnDelay 40
+ObjectTemplate.SpawnDelayAtStart 0
+ObjectTemplate.TimeToLive 45
+ObjectTemplate.Distance 40
+ObjectTemplate.DamageWhenLost 10
+
+ObjectTemplate.create ObjectSpawner CPNAME_DP_16_constructionsite_Radar
+ObjectTemplate.setObjectTemplate 2 mobileradar_us_dest
+ObjectTemplate.minSpawnDelay 360
+ObjectTemplate.maxSpawnDelay 360
+ObjectTemplate.team 1
+ObjectTemplate.teamOnVehicle 1
+
+ObjectTemplate.create ObjectSpawner CPNAME_DP_16_constructionsite_UAV
+ObjectTemplate.setObjectTemplate 2 aircontroltower
+ObjectTemplate.minSpawnDelay 360
+ObjectTemplate.maxSpawnDelay 360
+ObjectTemplate.teamOnVehicle 1
+
+ObjectTemplate.create ObjectSpawner CPNAME_DP_16_constructionsite_ART
+ObjectTemplate.setObjectTemplate 2 USART_LW155
+ObjectTemplate.minSpawnDelay 360
+ObjectTemplate.maxSpawnDelay 360
+ObjectTemplate.teamOnVehicle 1
+
+ObjectTemplate.create ObjectSpawner CPNAME_DP_16_constructionsite_0
+ObjectTemplate.setObjectTemplate 2 USART_LW155
+ObjectTemplate.minSpawnDelay 360
+ObjectTemplate.maxSpawnDelay 360
+ObjectTemplate.teamOnVehicle 1
+
+ObjectTemplate.create ObjectSpawner CPNAME_DP_16_constructionsite_HT
+ObjectTemplate.setObjectTemplate 2 M1A1
+ObjectTemplate.MinSpawnDelay 45
+ObjectTemplate.MaxSpawnDelay 55
+ObjectTemplate.SpawnDelayAtStart 0
+ObjectTemplate.TimeToLive 45
+ObjectTemplate.Distance 40
+ObjectTemplate.DamageWhenLost 10
+
+ObjectTemplate.create ObjectSpawner CPNAME_DP_16_reactors_LJ
+ObjectTemplate.setObjectTemplate 1 jep_nanjing
+ObjectTemplate.setObjectTemplate 2 HMMWV
+ObjectTemplate.MinSpawnDelay 40
+ObjectTemplate.MaxSpawnDelay 45
+ObjectTemplate.SpawnDelayAtStart 0
+ObjectTemplate.TimeToLive 45
+ObjectTemplate.Distance 40
+ObjectTemplate.DamageWhenLost 10
+
+ObjectTemplate.create ObjectSpawner CPNAME_DP_16_reactors_AT
+ObjectTemplate.setObjectTemplate 1 ats_hj8
+ObjectTemplate.setObjectTemplate 2 ats_tow
+ObjectTemplate.MinSpawnDelay 50
+ObjectTemplate.MaxSpawnDelay 70
+ObjectTemplate.SpawnDelayAtStart 0
+
+ObjectTemplate.create ObjectSpawner CPNAME_DP_16_reactors_AttakHeli
+ObjectTemplate.setObjectTemplate 1 z10
+ObjectTemplate.setObjectTemplate 2 AH1
+ObjectTemplate.MinSpawnDelay 50
+ObjectTemplate.MaxSpawnDelay 60
+ObjectTemplate.SpawnDelayAtStart 0
+ObjectTemplate.TimeToLive 45
+ObjectTemplate.Distance 40
+ObjectTemplate.DamageWhenLost 10
+
+ObjectTemplate.create ObjectSpawner CPNAME_DP_16_reactors_AAS
+ObjectTemplate.setObjectTemplate 1 IGLA_DJIGIT
+ObjectTemplate.setObjectTemplate 2 USAAS_STINGER
+ObjectTemplate.MinSpawnDelay 50
+ObjectTemplate.MaxSpawnDelay 70
+ObjectTemplate.SpawnDelayAtStart 0
+
+ObjectTemplate.create ObjectSpawner CPNAME_DP_16_mainentrance_LJ
+ObjectTemplate.setObjectTemplate 1 JEP_PARATROOPER
+ObjectTemplate.setObjectTemplate 2 JEEP_FAAV
+ObjectTemplate.MinSpawnDelay 30
+ObjectTemplate.MaxSpawnDelay 40
+ObjectTemplate.SpawnDelayAtStart 0
+ObjectTemplate.TimeToLive 45
+ObjectTemplate.Distance 40
+ObjectTemplate.DamageWhenLost 10
+
+ObjectTemplate.create ObjectSpawner CPNAME_DP_16_mainentrance_AAV
+ObjectTemplate.setObjectTemplate 1 aav_type95
+ObjectTemplate.setObjectTemplate 2 M6_Linebacker
+ObjectTemplate.MinSpawnDelay 50
+ObjectTemplate.MaxSpawnDelay 55
+ObjectTemplate.SpawnDelayAtStart 0
+ObjectTemplate.TimeToLive 45
+ObjectTemplate.Distance 40
+ObjectTemplate.DamageWhenLost 10
+
+ObjectTemplate.create ObjectSpawner CPNAME_DP_16_mainentrance_at
+ObjectTemplate.setObjectTemplate 1 ats_hj8
+ObjectTemplate.setObjectTemplate 2 ats_tow
+ObjectTemplate.MinSpawnDelay 50
+ObjectTemplate.MaxSpawnDelay 70
+ObjectTemplate.SpawnDelayAtStart 0
+
+ObjectTemplate.create ObjectSpawner CPNAME_DP_16_mainentrance_SMG
+ObjectTemplate.setObjectTemplate 1 CH_BIPOD
+ObjectTemplate.setObjectTemplate 2 US_BIPOD
+ObjectTemplate.MinSpawnDelay 30
+ObjectTemplate.MaxSpawnDelay 40
+ObjectTemplate.SpawnDelayAtStart 0
+
+ObjectTemplate.create ObjectSpawner CPNAME_DP_16_mainentrance_1_0
+ObjectTemplate.setObjectTemplate 1 CH_BIPOD
+ObjectTemplate.setObjectTemplate 2 US_BIPOD
+ObjectTemplate.MinSpawnDelay 30
+ObjectTemplate.MaxSpawnDelay 40
+ObjectTemplate.SpawnDelayAtStart 0

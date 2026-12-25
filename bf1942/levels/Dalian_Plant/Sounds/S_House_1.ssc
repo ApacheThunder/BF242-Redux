@@ -1,0 +1,17 @@
+newPatch
+load @ROOT/Sound/@RTD/construction_house.wav
+loop
+minDistance 10
+stereo
+volume 
+priority -6
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 20
+	param 1
+	param -1	
+endEffect

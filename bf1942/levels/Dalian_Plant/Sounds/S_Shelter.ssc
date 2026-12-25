@@ -1,0 +1,17 @@
+newPatch
+load @ROOT/Sound/@RTD/wooden_shelter.wav
+loop
+stereo
+minDistance 10
+volume 1
+priority -6
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 20
+	param 1
+	param -1	
+endEffect

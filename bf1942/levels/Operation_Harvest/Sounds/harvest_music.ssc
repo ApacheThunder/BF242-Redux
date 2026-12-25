@@ -1,0 +1,18 @@
+newPatch
+load @ROOT/Sound/@RTD/LevelAmbients/harvest_music.wav
+loop
+minDistance 40
+volume 0.5
+stereo
+dopplerOff
+priority -11
+
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 25
+	param 40
+	param 1
+	param -1	
+endEffect

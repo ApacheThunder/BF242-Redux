@@ -1,0 +1,26 @@
+TextureManager.mipmaps 0
+
+GeometryTemplate.create StandardMesh SkyBox
+GeometryTemplate.file skydome
+
+Sky.initSky
+
+console.useRelativePaths 0
+
+include Objects/Effects/LensFlares/Lenz.inc
+
+ObjectTemplate.setFlareFadeAll 0.1
+ObjectTemplate.setCoronaFadeAll 0.3
+
+Object.create TSun
+Object.setOcclusionQuadWidthHeight 5 5
+Object.setName sun
+
+console.useRelativePaths 1
+
+Sky.setSun sun
+sky.setRotAngle -120
+sky.sunLightDirectionVec -0.527187/0.368036/0.765913
+sky.changeOfsSkyHeight 0
+
+TextureManager.mipmaps 1

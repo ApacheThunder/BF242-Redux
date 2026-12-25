@@ -1,0 +1,30 @@
+rem
+rem ***  ***
+rem
+Object.create cp_16p_oh_checkpointbarndoor
+Object.absolutePosition 887.52/31.895/955.778
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_16p_usforwardpost
+Object.absolutePosition 1204.05/29.81/1103.87
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_16p_oh_grainelevator
+Object.absolutePosition 1410.9/25.87/1221.39
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_16p_oh_mecfieldbase
+Object.absolutePosition 1496.08/28.864/1459.68
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_16p_oh_dairyfarm
+Object.absolutePosition 1207.99/26.064/1334.71
+Object.rotation 0.0/0.0/0.0

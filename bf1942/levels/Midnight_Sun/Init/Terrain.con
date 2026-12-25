@@ -1,0 +1,27 @@
+rem 
+rem **** Initialize Terrain *****
+rem
+GeometryTemplate.create patchTerrain patchGeometry
+GeometryTemplate.file bf1942\levels\Midnight_Sun\Heightmap
+GeometryTemplate.materialMap bf1942\levels\Midnight_Sun\Materialmap
+GeometryTemplate.materialSize 2048
+GeometryTemplate.targetTriCount 16384
+GeometryTemplate.worldSize 4096
+GeometryTemplate.yScale 1.5625
+GeometryTemplate.texBaseName bf1942\levels\Midnight_Sun\Textures\Tx
+GeometryTemplate.texOffsetX 0
+GeometryTemplate.texOffsetY 0
+GeometryTemplate.detailTexName bf1942\levels\Midnight_Sun\Textures\Detail
+GeometryTemplate.waterLevel 77
+GeometryTemplate.waveHeight 0
+GeometryTemplate.seaFloorLevel 0
+GeometryTemplate.waveScale 0.01
+GeometryTemplate.lodDistance 2048
+
+
+ObjectTemplate.create SimpleObject terrainObject
+ObjectTemplate.geometry patchGeometry
+ObjectTemplate.createNotInGrid 1
+
+Object.create terrainObject
+Object.setName track

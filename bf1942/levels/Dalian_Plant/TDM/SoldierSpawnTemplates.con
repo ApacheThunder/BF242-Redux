@@ -1,0 +1,119 @@
+ObjectTemplate.create SpawnPoint CPNAME_DP_16_powerplant_1
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 1
+ObjectTemplate.setSpawnId 1
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_16_powerplant_2
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 1
+ObjectTemplate.setSpawnId 2
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_16_powerplant_3
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 1
+ObjectTemplate.setSpawnId 3
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_16_powerplant_4
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 1
+ObjectTemplate.setSpawnId 4
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_16_powerplant_5
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 1
+ObjectTemplate.setSpawnId 5
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_16_powerplant_6
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 1
+ObjectTemplate.setSpawnId 6
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_16_powerplant_7
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 1
+ObjectTemplate.setSpawnId 7
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_16_constructionsite_1
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 2
+ObjectTemplate.setSpawnId 8
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_16_constructionsite_2
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 2
+ObjectTemplate.setSpawnId 9
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_16_constructionsite_3
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 2
+ObjectTemplate.setSpawnId 10
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_16_constructionsite_4
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 2
+ObjectTemplate.setSpawnId 11
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_16_constructionsite_6
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 2
+ObjectTemplate.setSpawnId 12
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_16_constructionsite_5
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 2
+ObjectTemplate.setSpawnId 13
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_16_reactors_2
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 3
+ObjectTemplate.setSpawnId 14
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_16_reactors_4
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 3
+ObjectTemplate.setSpawnId 15
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_16_reactors_6
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 3
+ObjectTemplate.setSpawnId 16
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_16_reactors_60
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 3
+ObjectTemplate.setSpawnId 17
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_16_reactors_7
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 3
+ObjectTemplate.setSpawnId 18
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_16_mainentrance_0
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 4
+ObjectTemplate.setSpawnId 19
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_16_mainentrance_7
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 4
+ObjectTemplate.setSpawnId 20
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_16_mainentrance_0_0
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 4
+ObjectTemplate.setSpawnId 21
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_16_mainentrance_10
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 4
+ObjectTemplate.setSpawnId 22
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_16_mainentrance_1
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 4
+ObjectTemplate.setSpawnId 23
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_16_mainentrance_2
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 4
+ObjectTemplate.setSpawnId 24

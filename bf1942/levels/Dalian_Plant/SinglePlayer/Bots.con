@@ -1,0 +1,6 @@
+console.useRelativePaths 0
+
+run bf1942/game/common/AmericanNames
+run bf1942/game/common/GermanNames
+
+console.useRelativePaths 1

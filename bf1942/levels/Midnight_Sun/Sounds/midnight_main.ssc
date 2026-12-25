@@ -1,0 +1,18 @@
+newPatch
+load @ROOT/Sound/@RTD/LevelAmbients/midnight_main.wav
+loop
+minDistance 60
+volume 0.5
+stereo
+dopplerOff
+priority -15
+
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 80
+	param 90
+	param 1
+	param -1	
+endEffect

@@ -1,0 +1,186 @@
+Object.create cpname_dp_16_powerplant_at
+Object.absolutePosition 930.255/155.204/778.993
+Object.rotation -24.492/0.0/0.0
+Object.setOSid 1
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_16_powerplant_at1
+Object.absolutePosition 910.862/153.2/789.087
+Object.rotation 0.0/0.0/0.0
+Object.setOSid 1
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_16_powerplant_ht
+Object.absolutePosition 915.898/153.2/770.302
+Object.rotation 0.0/0.0/0.0
+Object.setOSid 1
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_16_powerplant_hj
+Object.absolutePosition 917.242/153.2/743.186
+Object.rotation 0.0/0.0/0.0
+Object.setOSid 1
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_16_powerplant_radar
+Object.absolutePosition 874.788/154.169/707.218
+Object.rotation 90.0/0.0/0.0
+Object.setOSid 1
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_16_powerplant_uav
+Object.absolutePosition 890.603/153.2/741.397
+Object.rotation 180.0/0.0/0.0
+Object.setOSid 1
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_16_powerplant_art
+Object.absolutePosition 914.303/153.2/696.265
+Object.rotation 0.0/0.0/0.0
+Object.setOSid 1
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_16_powerplant_art1
+Object.absolutePosition 900.703/153.2/702.38
+Object.rotation 0.0/0.0/0.0
+Object.setOSid 1
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_16_powerplant_aas
+Object.absolutePosition 931.723/168.241/743.426
+Object.rotation 0.0/0.0/0.0
+Object.setOSid 1
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_16_constructionsite_at
+Object.absolutePosition 866.254/160.923/968.734
+Object.rotation 175.71/0.0/0.0
+Object.setOSid 2
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_16_constructionsite_at0
+Object.absolutePosition 845.556/164.3/954.477
+Object.rotation 132.098/-0.515/-0.158259
+Object.setOSid 2
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_16_constructionsite_aa
+Object.absolutePosition 840.595/164.18/966.987
+Object.rotation 0.0/0.0/0.0
+Object.setOSid 2
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_16_constructionsite_constructionsitelj
+Object.absolutePosition 883.993/153.181/975.063
+Object.rotation 180.0/0.0/0.0
+Object.setOSid 2
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_16_constructionsite_radar
+Object.absolutePosition 874.507/165.184/977.338
+Object.rotation -51.111/0.0/0.0
+Object.setOSid 2
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_16_constructionsite_uav
+Object.absolutePosition 828.901/153.181/995.066
+Object.rotation 0.0/0.0/0.0
+Object.setOSid 2
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_16_constructionsite_art
+Object.absolutePosition 829.492/153.2/1035.77
+Object.rotation 180.0/0.0/0.0
+Object.setOSid 2
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_16_constructionsite_0
+Object.absolutePosition 815.74/153.2/1037.85
+Object.rotation 180.0/-1.7/-5.19999
+Object.setOSid 2
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_16_constructionsite_ht
+Object.absolutePosition 844.844/153.181/990.184
+Object.rotation 151.768/0.0/0.0
+Object.setOSid 2
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_16_reactors_lj
+Object.absolutePosition 1117.5/153.181/958.481
+Object.rotation -125.228/0.0/0.0
+Object.setOSid 3
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_16_reactors_at
+Object.absolutePosition 1096.81/153.181/969.902
+Object.rotation -122.657/0.0/0.0
+Object.setOSid 3
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_16_reactors_attakheli
+Object.absolutePosition 1139.09/153.2/928.994
+Object.rotation -32.0/0.0/0.0
+Object.setOSid 3
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_16_reactors_aas
+Object.absolutePosition 1148.45/146.996/1011.6
+Object.rotation -158.794/0.0/0.0
+Object.setOSid 3
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_16_mainentrance_lj
+Object.absolutePosition 771.958/153.296/799.534
+Object.rotation 90.0/0.0/0.0
+Object.setOSid 4
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_16_mainentrance_aav
+Object.absolutePosition 774.773/153.296/777.715
+Object.rotation 90.0/0.0/0.0
+Object.setOSid 4
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_16_mainentrance_at
+Object.absolutePosition 804.949/153.296/807.957
+Object.rotation 72.885/0.0/0.0
+Object.setOSid 4
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_16_mainentrance_smg
+Object.absolutePosition 807.674/154.405/824.149
+Object.rotation 90.019/0.0/0.0
+Object.setOSid 4
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_16_mainentrance_1_0
+Object.absolutePosition 807.681/154.405/805.913
+Object.rotation 96.913/0.0/0.0
+Object.setOSid 4

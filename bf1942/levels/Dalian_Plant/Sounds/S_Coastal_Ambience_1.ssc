@@ -1,0 +1,19 @@
+newPatch
+load @ROOT/Sound/@RTD/LevelAmbients/dalian_plant_coastal_ambience.wav
+loop
+minDistance 20
+volume 1
+stereo
+dopplerOff
+priority -6
+
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 20
+	param 1
+	param -1	
+endEffect

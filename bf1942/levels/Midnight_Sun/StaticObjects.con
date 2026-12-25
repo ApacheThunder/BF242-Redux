@@ -1,0 +1,6233 @@
+Object.create air_repairstation_bf2
+Object.absolutePosition 259.234/105.744/665.246
+Object.rotation 162.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create air_repairstation_bf2
+Object.absolutePosition 1656.01/119.538/1080.59
+Object.rotation -50.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create ambstat_stoplight_warning
+Object.absolutePosition 887.13/89.309/863.796
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create ambstat_stoplight_warning
+Object.absolutePosition 887.13/89.309/863.143
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create barracksngl_01_bf2
+Object.absolutePosition 1538.03/117.692/981.828
+Object.rotation 37.3/-0.5/-0.199792
+rem
+rem ***  ***
+rem
+Object.create barracksngl_01_bf2
+Object.absolutePosition 1061.7/94.59/724.455
+Object.rotation -54.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create barracksngl_01_bf2
+Object.absolutePosition 1552.46/117.692/1005.32
+Object.rotation 37.3/-0.5/-0.199792
+rem
+rem ***  ***
+rem
+Object.create barracksngl_01_bf2
+Object.absolutePosition 1084.95/107.023/1048.93
+Object.rotation -153.5/3.00002/-0.400074
+rem
+rem ***  ***
+rem
+Object.create barracksngl_01_bf2
+Object.absolutePosition 1594.4/117.692/1081.03
+Object.rotation 130.1/0.30002/0.600031
+rem
+rem ***  ***
+rem
+Object.create barracksngl_01_bf2
+Object.absolutePosition 931.265/86.881/744.533
+Object.rotation -172.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create barracksngl_01_bf2
+Object.absolutePosition 1024.49/94.584/708.99
+Object.rotation 30.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create barrel_green_bf2
+Object.absolutePosition 816.56/89.715/916.029
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create barrel_green_bf2
+Object.absolutePosition 792.915/85.978/847.034
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create barrel_green_bf2
+Object.absolutePosition 1274.8/96.3/892.593
+Object.rotation 90.0/0.0/-180.0
+rem
+rem ***  ***
+rem
+Object.create barrel_green_bf2
+Object.absolutePosition 1273.84/96.087/892.593
+Object.rotation -30.8/3.50922e-007/-90.0
+rem
+rem ***  ***
+rem
+Object.create barrel_green_bf2
+Object.absolutePosition 1270.43/96.318/890.075
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create barrel_green_bf2
+Object.absolutePosition 817.19/89.474/915.767
+Object.rotation -50.0/-2.0774e-006/90.0
+rem
+rem ***  ***
+rem
+Object.create basebarracks_bf2
+Object.absolutePosition 395.452/104.018/714.292
+Object.rotation 73.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create basebarracks_bf2
+Object.absolutePosition 409.523/104.018/728.706
+Object.rotation 163.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create basebarracks_bf2
+Object.absolutePosition 275.646/98.939/586.954
+Object.rotation -17.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cable12m_bf2
+Object.absolutePosition 929.48/89.132/751.481
+Object.rotation -102.9/3.40001/11.3
+rem
+rem ***  ***
+rem
+Object.create cable12m_bf2
+Object.absolutePosition 1022.67/97.064/780.45
+Object.rotation -70.6/-2.59509e-007/7.10001
+rem
+rem ***  ***
+rem
+Object.create cable16m_bf2
+Object.absolutePosition 887.37/89.753/863.848
+Object.rotation -55.9/0.0/-0.500068
+rem
+rem ***  ***
+rem
+Object.create cable16m_bf2
+Object.absolutePosition 1296.37/101.134/940.324
+Object.rotation -104.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cable20m_bf2
+Object.absolutePosition 898.788/90.298/759.395
+Object.rotation -14.0/4.1/1.19992
+rem
+rem ***  ***
+rem
+Object.create cable20m_bf2
+Object.absolutePosition 1529.92/120.993/1005.77
+Object.rotation 111.6/1.4/0.0
+rem
+rem ***  ***
+rem
+Object.create cable20m_bf2
+Object.absolutePosition 1268.31/101.231/936.451
+Object.rotation -50.9/4.00001/0.199792
+rem
+rem ***  ***
+rem
+Object.create cable20m_bf2
+Object.absolutePosition 1308.85/100.067/932.592
+Object.rotation -180.0/-0.4/5.99999
+rem
+rem ***  ***
+rem
+Object.create cable20m_bf2
+Object.absolutePosition 918.345/90.421/759.522
+Object.rotation 10.7/-2.7/-0.799908
+rem
+rem ***  ***
+rem
+Object.create cable20m_bf2
+Object.absolutePosition 1034.72/97.077/787.088
+Object.rotation -8.69999/-0.7/-4.50002
+rem
+rem ***  ***
+rem
+Object.create cable20m_bf2
+Object.absolutePosition 526.971/88.883/907.063
+Object.rotation -0.199792/1.1/-11.5
+rem
+rem ***  ***
+rem
+Object.create cable20m_bf2
+Object.absolutePosition 1284.58/101.152/946.184
+Object.rotation -13.5/5.40001/-0.700254
+rem
+rem ***  ***
+rem
+Object.create cable20m_bf2
+Object.absolutePosition 1538.1/120.965/1023.95
+Object.rotation 113.6/1.39999/0.199792
+rem
+rem ***  ***
+rem
+Object.create cable20m_bf2
+Object.absolutePosition 570.876/86.909/907.081
+Object.rotation -180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cable24m_bf2
+Object.absolutePosition 548.875/87.037/907.075
+Object.rotation 180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cable24m_bf2
+Object.absolutePosition 1400.74/119.132/1233.73
+Object.rotation 167.3/-4.0/-2.00008
+rem
+rem ***  ***
+rem
+Object.create cable30m_bf2
+Object.absolutePosition 824.196/94.187/914.676
+Object.rotation 180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cable40m_bf2
+Object.absolutePosition 880.469/93.924/935.265
+Object.rotation 92.8/0.400003/0.0
+rem
+rem ***  ***
+rem
+Object.create cable40m_bf2
+Object.absolutePosition 859.316/94.062/915.198
+Object.rotation 180.0/0.0/0.400074
+rem
+rem ***  ***
+rem
+Object.create cable40mtwo_bf2
+Object.absolutePosition 600.039/88.48/901.671
+Object.rotation -164.0/-2.0/-4.40002
+rem
+rem ***  ***
+rem
+Object.create cable60m_bf2
+Object.absolutePosition 1324.04/114.876/1169.13
+Object.rotation -47.1/-1.0/3.50001
+rem
+rem ***  ***
+rem
+Object.create cable60m_bf2
+Object.absolutePosition 1366.71/117.577/1211.3
+Object.rotation -42.5/5.4/1.80005
+rem
+rem ***  ***
+rem
+Object.create cable60m_bf2
+Object.absolutePosition 1226.64/105.662/1101.96
+Object.rotation -34.0/-1.0/2.49998
+rem
+rem ***  ***
+rem
+Object.create cable60m_bf2
+Object.absolutePosition 1073.07/91.237/932.454
+Object.rotation -40.1/-3.712e-007/5.1
+rem
+rem ***  ***
+rem
+Object.create cable60m_bf2
+Object.absolutePosition 1277.51/110.052/1132.91
+Object.rotation -29.5/0.0/5.9
+rem
+rem ***  ***
+rem
+Object.create cable60m_bf2
+Object.absolutePosition 1186.67/103.508/1059.47
+Object.rotation -59.6/-1.7/1.69996
+rem
+rem ***  ***
+rem
+Object.create cable60m_bf2
+Object.absolutePosition 1570.47/118.646/1277.87
+Object.rotation 138.7/0.0/0.600031
+rem
+rem ***  ***
+rem
+Object.create cable60m_bf2
+Object.absolutePosition 1614.36/119.792/1318.84
+Object.rotation 136.2/0.0/-2.80002
+rem
+rem ***  ***
+rem
+Object.create cable60m_bf2
+Object.absolutePosition 1160.35/101.293/1005.87
+Object.rotation -69.0/-1.5/2.49998
+rem
+rem ***  ***
+rem
+Object.create cable60m_bf2
+Object.absolutePosition 969.985/86.488/872.47
+Object.rotation -24.1/2.10002/-0.699975
+rem
+rem ***  ***
+rem
+Object.create cable60m_bf2
+Object.absolutePosition 912.815/88.373/858.544
+Object.rotation -2.40004/2.2/-2.80002
+rem
+rem ***  ***
+rem
+Object.create cable60m_bf2
+Object.absolutePosition 861.988/89.949/868.685
+Object.rotation -3.40001/2.2/-0.400074
+rem
+rem ***  ***
+rem
+Object.create cable60m_bf2
+Object.absolutePosition 802.19/90.188/863.571
+Object.rotation -5.4/2.10001/0.0
+rem
+rem ***  ***
+rem
+Object.create cable60m_bf2
+Object.absolutePosition 1023.63/87.374/898.887
+Object.rotation -29.0/0.0/2.39996
+rem
+rem ***  ***
+rem
+Object.create cable60m_bf2
+Object.absolutePosition 1123.07/96.927/964.602
+Object.rotation -26.8/-5.4/5.99999
+rem
+rem ***  ***
+rem
+Object.create cable60m_bf2
+Object.absolutePosition 1518.19/119.178/1253.55
+Object.rotation 172.3/0.0/0.400074
+rem
+rem ***  ***
+rem
+Object.create cable60m_bf2
+Object.absolutePosition 568.38/86.889/851.616
+Object.rotation -7.90001/2.1/0.199792
+rem
+rem ***  ***
+rem
+Object.create cablepole_bf2
+Object.absolutePosition 516.963/86.744/906.774
+Object.rotation -47.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cablepole_bf2
+Object.absolutePosition 619.585/85.845/896.266
+Object.rotation 180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cement_factory_bf2
+Object.absolutePosition 762.997/102.95/653.998
+Object.rotation 45.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create chimney_01_bf2
+Object.absolutePosition 800.305/117.796/708.426
+Object.rotation -135.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create civiliancar2wreck_bf2
+Object.absolutePosition 1274.73/95.026/973.669
+Object.rotation -169.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create civiliancar2wreck_bf2
+Object.absolutePosition 1068.08/86.057/926.97
+Object.rotation -0.300014/-2.6/5.00002
+rem
+rem ***  ***
+rem
+Object.create civiliancar2wreck_bf2
+Object.absolutePosition 597.419/82.754/907.309
+Object.rotation 55.1/2.40004/91.0
+rem
+rem ***  ***
+rem
+Object.create civiliancar2wreck_bf2
+Object.absolutePosition 1022.55/93.566/718.551
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create civiliancar2wreck_bf2
+Object.absolutePosition 527.705/82.747/915.927
+Object.rotation 24.9/2.6/89.7
+rem
+rem ***  ***
+rem
+Object.create civiliancar2wreck_bf2
+Object.absolutePosition 813.174/85.943/852.222
+Object.rotation 55.1/2.40004/91.0
+rem
+rem ***  ***
+rem
+Object.create axis_concreteblock_airstrip_long_endstr_bf2
+Object.absolutePosition 326.263/102.3/660.731
+Object.rotation 72.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create allied_concreteblock_airstrip_long_endstr_bf2
+Object.absolutePosition 1620.1/116.15/1058.42
+Object.rotation -140.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create allied_concreteblock_helipad_bf2
+Object.absolutePosition 1644.56/116.15/1130.08
+Object.rotation 129.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create allied_concreteblock_helipad_bf2
+Object.absolutePosition 1628.21/116.15/1109.86
+Object.rotation 129.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create allied_concreteblock_helipad_bf2
+Object.absolutePosition 1611.86/116.15/1089.65
+Object.rotation 129.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create axis_concreteblock_helipad_bf2
+Object.absolutePosition 253.34/97.2/596.726
+Object.rotation -17.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create axis_concreteblock_helipad_bf2
+Object.absolutePosition 272.581/97.2/603.161
+Object.rotation -17.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create axis_concreteblock_helipad_bf2
+Object.absolutePosition 292.4/97.2/609.772
+Object.rotation -17.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create container_cl_red_trash_bf2
+Object.absolutePosition 818.213/90.128/920.7
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create container_cl_red_trash_bf2
+Object.absolutePosition 810.363/90.128/955.556
+Object.rotation 26.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create container_cl_red_trash_bf2
+Object.absolutePosition 825.481/86.234/825.779
+Object.rotation -178.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create container_cl_red_trash_bf2
+Object.absolutePosition 827.049/90.128/952.508
+Object.rotation -88.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create container_dr_red_bf2
+Object.absolutePosition 1050.59/101.387/987.845
+Object.rotation -124.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create container_dr_red_bf2
+Object.absolutePosition 823.019/90.185/957.998
+Object.rotation -101.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create container_op_red_bf2
+Object.absolutePosition 820.785/90.128/953.287
+Object.rotation -60.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create container_op_red_bf2
+Object.absolutePosition 1050.34/101.218/982.637
+Object.rotation -82.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create dock90deginner_bf2
+Object.absolutePosition 784.594/80.413/712.255
+Object.rotation 45.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create dock90degouter_bf2
+Object.absolutePosition 683.52/81.576/594.119
+Object.rotation -50.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create dock90degouter_bf2
+Object.absolutePosition 454.672/81.576/469.426
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create dock90degouter_bf2
+Object.absolutePosition 811.012/81.576/705.574
+Object.rotation 135.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create dock90degouter_bf2
+Object.absolutePosition 797.327/81.576/719.259
+Object.rotation 45.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create dock90degouter_bf2
+Object.absolutePosition 676.481/81.576/623.913
+Object.rotation -45.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create dock90degouter_bf2
+Object.absolutePosition 771.873/81.576/719.259
+Object.rotation 45.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create dock90degouter_bf2
+Object.absolutePosition 454.678/81.576/484.331
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create dock_ramp_bf2
+Object.absolutePosition 690.905/82.745/641.192
+Object.rotation 45.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create dock_ramp_bf2
+Object.absolutePosition 733.332/82.745/683.618
+Object.rotation 45.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create dock_straight_30m_bf2
+Object.absolutePosition 754.544/82.745/704.831
+Object.rotation 45.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create dock_straight_30m_bf2
+Object.absolutePosition 690.91/82.745/606.585
+Object.rotation -45.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create dock_straight_30m_bf2
+Object.absolutePosition 507.127/82.745/467.375
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create dock_straight_30m_bf2
+Object.absolutePosition 477.127/82.745/486.375
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create dock_straight_30m_bf2
+Object.absolutePosition 477.128/82.745/467.375
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create dock_straight_30m_bf2
+Object.absolutePosition 507.127/82.745/486.375
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create dock_straight_30m_bf2
+Object.absolutePosition 712.118/82.745/662.405
+Object.rotation 45.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_3x12m_bf2
+Object.absolutePosition 867.475/90.584/963.613
+Object.rotation -0.999951/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_3x12m_bf2
+Object.absolutePosition 1029.01/101.673/993.478
+Object.rotation -133.0/4.19999/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_3x12m_bf2
+Object.absolutePosition 848.098/90.584/943.309
+Object.rotation -150.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_3x12m_bf2
+Object.absolutePosition 812.82/90.584/946.415
+Object.rotation -180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_3x12m_broken_parts_bf2
+Object.absolutePosition 1040.67/101.416/981.334
+Object.rotation -135.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_3x12m_broken_parts_bf2
+Object.absolutePosition 864.093/90.326/940.161
+Object.rotation -179.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_3x12m_broken_parts_bf2
+Object.absolutePosition 829.646/90.326/946.205
+Object.rotation -179.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_3x12m_corner_01_bf2
+Object.absolutePosition 801.028/90.584/952.143
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_3x24m_bf2
+Object.absolutePosition 875.276/90.584/951.975
+Object.rotation 80.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_3x24m_bf2
+Object.absolutePosition 1058.4/101.595/980.64
+Object.rotation 135.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_3x24m_broken_bf2
+Object.absolutePosition 830.776/90.584/946.285
+Object.rotation -179.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_3x24m_broken_bf2
+Object.absolutePosition 865.222/90.584/940.241
+Object.rotation -179.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_3x24m_broken_bf2
+Object.absolutePosition 1041.53/101.674/980.596
+Object.rotation -135.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_3x24m_corner_01_bf2
+Object.absolutePosition 806.434/90.095/958.717
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create fence_corrugated_pole_3m_bf2
+Object.absolutePosition 812.765/90.598/964.067
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create gatehouse_bf2
+Object.absolutePosition 822.889/84.279/678.986
+Object.rotation 45.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create gatehouse_bf2
+Object.absolutePosition 290.655/103.894/692.787
+Object.rotation 162.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create gatehouse_bf2
+Object.absolutePosition 224.187/103.894/599.926
+Object.rotation 162.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create gatehouse_bf2
+Object.absolutePosition 1530.47/117.687/989.079
+Object.rotation 39.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create gatehouse_bf2
+Object.absolutePosition 808.753/84.279/693.122
+Object.rotation -135.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow2_xp2
+Object.absolutePosition 855.296/91.632/961.399
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow2_xp2
+Object.absolutePosition 822.785/92.167/900.138
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow2_xp2
+Object.absolutePosition 779.537/92.12/887.85
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow2_xp2
+Object.absolutePosition 857.271/92.125/917.727
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow2_xp2
+Object.absolutePosition 851.443/91.921/923.619
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow2_xp2
+Object.absolutePosition 550.994/87.931/899.872
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow2_xp2
+Object.absolutePosition 553.659/87.931/899.872
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow2_xp2
+Object.absolutePosition 683.767/84.787/620.969
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow2_xp2
+Object.absolutePosition 276.273/99.957/589.189
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow2_xp2
+Object.absolutePosition 273.159/99.957/588.193
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow2_xp2
+Object.absolutePosition 784.184/92.097/949.846
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow2_xp2
+Object.absolutePosition 851.31/93.093/967.884
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow2_xp2
+Object.absolutePosition 504.655/84.464/902.734
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow2_xp2
+Object.absolutePosition 516.951/84.251/873.47
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow2_xp2
+Object.absolutePosition 829.537/92.125/928.032
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow2_xp2
+Object.absolutePosition 640.466/84.2/896.666
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow2_xp2
+Object.absolutePosition 516.951/84.251/870.329
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow2_xp2
+Object.absolutePosition 820.871/91.927/891.155
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow3_xp2
+Object.absolutePosition 578.997/86.034/873.784
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow3_xp2
+Object.absolutePosition 839.051/94.363/913.186
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow3_xp2
+Object.absolutePosition 594.45/86.034/873.809
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow3_xp2
+Object.absolutePosition 809.388/94.426/912.683
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow3_xp2
+Object.absolutePosition 1273.74/101.415/945.517
+Object.rotation -42.6/-0.9/-4.69999
+rem
+rem ***  ***
+rem
+Object.create glow3_xp2
+Object.absolutePosition 831.328/89.413/832.475
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow3_xp2
+Object.absolutePosition 879.474/94.282/913.181
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow3_xp2
+Object.absolutePosition 846.813/89.413/832.52
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow3_xp2
+Object.absolutePosition 1524.41/121.128/997.261
+Object.rotation -56.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow3_xp2
+Object.absolutePosition 798.134/89.56/830.955
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow3_xp2
+Object.absolutePosition 1044.44/96.56/790.111
+Object.rotation -12.7/-5.1/-3.79999
+rem
+rem ***  ***
+rem
+Object.create glow3_xp2
+Object.absolutePosition 1540.31/121.135/1033.92
+Object.rotation -56.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow3_xp2
+Object.absolutePosition 798.134/89.56/821.646
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow3_xp2
+Object.absolutePosition 832.108/90.464/864.968
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow3_xp2
+Object.absolutePosition 542.838/84.587/877.763
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow3_xp2
+Object.absolutePosition 882.813/89.992/858.881
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow3_xp2
+Object.absolutePosition 941.993/87.036/861.583
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow3_xp2
+Object.absolutePosition 998.124/86.355/882.851
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow3_xp2
+Object.absolutePosition 693.379/89.498/647.356
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow3_xp2
+Object.absolutePosition 728.265/89.499/682.193
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow3_xp2
+Object.absolutePosition 735.782/89.488/689.702
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow3_xp2
+Object.absolutePosition 822.54/85.976/684.089
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow3_xp2
+Object.absolutePosition 813.93/86.059/692.86
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow3_xp2
+Object.absolutePosition 1237.36/101.907/893.466
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow3_xp2
+Object.absolutePosition 1023.91/97.93/787.296
+Object.rotation -38.3/0.0/-4.20002
+rem
+rem ***  ***
+rem
+Object.create glow3_xp2
+Object.absolutePosition 772.48/90.535/858.738
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow3_xp2
+Object.absolutePosition 598.216/87.264/854.228
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow3_xp2
+Object.absolutePosition 228.914/105.594/597.802
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow3_xp2
+Object.absolutePosition 293.269/105.596/697.264
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow3_xp2
+Object.absolutePosition 1097.54/94.084/950.611
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow3_xp2
+Object.absolutePosition 295.35/105.596/690.728
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow3_xp2
+Object.absolutePosition 226.781/105.594/604.363
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow3_xp2
+Object.absolutePosition 539.036/87.099/845.527
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow3_xp2
+Object.absolutePosition 888.392/90.211/758.966
+Object.rotation -18.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow3_xp2
+Object.absolutePosition 536.878/87.143/908.73
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow3_xp2
+Object.absolutePosition 560.866/87.143/908.73
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow3_xp2
+Object.absolutePosition 1294.03/101.146/950.036
+Object.rotation -18.0/0.300017/3.59995
+rem
+rem ***  ***
+rem
+Object.create glow3_xp2
+Object.absolutePosition 883.486/94.252/955.288
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow3_xp2
+Object.absolutePosition 580.892/87.143/909.117
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow3_xp2
+Object.absolutePosition 1532.28/121.16/1015.63
+Object.rotation -56.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow3_xp2
+Object.absolutePosition 1051.26/88.843/912.001
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow3_xp2
+Object.absolutePosition 1148.62/100.296/979.055
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow3_xp2
+Object.absolutePosition 701.923/87.569/618.952
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow3_xp2
+Object.absolutePosition 685.883/89.436/639.841
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow3_xp2
+Object.absolutePosition 1232.34/101.907/889.598
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow3_xp2
+Object.absolutePosition 697.445/87.569/623.424
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow3_xp2
+Object.absolutePosition 891.743/89.937/868.412
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow3_xp2
+Object.absolutePosition 1280.85/114.179/873.051
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow3_xp2
+Object.absolutePosition 1294.13/114.179/881.002
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow3_xp2
+Object.absolutePosition 928.531/90.604/759.131
+Object.rotation 6.39997/-6.9/0.0
+rem
+rem ***  ***
+rem
+Object.create glow3_xp2
+Object.absolutePosition 1300.21/101.449/931.992
+Object.rotation -56.2/1.99998/4.50002
+rem
+rem ***  ***
+rem
+Object.create glow3_xp2
+Object.absolutePosition 1529.95/118.76/989.511
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow3_xp2
+Object.absolutePosition 1637.02/121.501/1338.45
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow3_xp2
+Object.absolutePosition 1593.97/118.555/1296.54
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow3_xp2
+Object.absolutePosition 1548.1/119.594/1256.12
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow3_xp2
+Object.absolutePosition 1169.83/102.842/1034.89
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow3_xp2
+Object.absolutePosition 1488.42/119.623/1247.51
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow3_xp2
+Object.absolutePosition 1412.89/119.492/1237.89
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow3_xp2
+Object.absolutePosition 1388.22/118.738/1232.93
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow3_xp2
+Object.absolutePosition 1343.06/116.942/1191.58
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow3_xp2
+Object.absolutePosition 1304.41/113.363/1145.73
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow3_xp2
+Object.absolutePosition 1251.99/107.2/1116.74
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow3_xp2
+Object.absolutePosition 1203.17/104.642/1084.02
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow3_xp2
+Object.absolutePosition 908.179/90.656/763.314
+Object.rotation -18.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow_red_xp2
+Object.absolutePosition 449.235/85.04/463.535
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow_red_xp2
+Object.absolutePosition 448.786/85.04/489.768
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow_red_xp2
+Object.absolutePosition 797.001/85.04/727.273
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow_red_xp2
+Object.absolutePosition 771.554/85.04/727.273
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow_red_xp2
+Object.absolutePosition 794.325/146.286/702.59
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow_red_xp2
+Object.absolutePosition 819.014/85.04/705.889
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow_red_xp2
+Object.absolutePosition 797.344/146.286/702.594
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow_red_xp2
+Object.absolutePosition 668.472/85.04/623.593
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow_red_xp2
+Object.absolutePosition 797.344/146.286/705.598
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create glow_red_xp2
+Object.absolutePosition 794.325/146.286/705.598
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create ladder_10m_noholders_bf2
+Object.absolutePosition 1315.62/97.923/909.949
+Object.rotation -112.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create ladder_10m_noholders_bf2
+Object.absolutePosition 1245.68/97.503/872.253
+Object.rotation -124.4/0.0/0.100871
+rem
+rem ***  ***
+rem
+Object.create ladder_10m_noholders_bf2
+Object.absolutePosition 1047.97/97.82/750.234
+Object.rotation -13.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create ladder_10m_noholders_bf2
+Object.absolutePosition 1043.85/96.108/755.756
+Object.rotation 166.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create ladder_20m_platform_bf2
+Object.absolutePosition 916.021/84.755/714.876
+Object.rotation -27.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create ladder_20m_platform_bf2
+Object.absolutePosition 1019.07/96.474/748.818
+Object.rotation 166.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create ladder_20m_platform_bf2
+Object.absolutePosition 1270.14/96.6/888.727
+Object.rotation 148.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create ladder_20m_platform_bf2
+Object.absolutePosition 911.824/84.755/717.975
+Object.rotation 152.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create ladder_20m_platform_bf2
+Object.absolutePosition 1274.51/96.6/885.911
+Object.rotation -31.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create ladder_20m_platform_bf2
+Object.absolutePosition 1426.11/109.999/882.939
+Object.rotation 33.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create ladder_20m_platform_bf2
+Object.absolutePosition 1308.37/105.042/858.889
+Object.rotation -65.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create ladder_20m_platform_bf2
+Object.absolutePosition 1022.42/96.474/744.814
+Object.rotation -13.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create ladder_2m_bf2
+Object.absolutePosition 1046.12/100.716/751.322
+Object.rotation 76.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create ladder_2m_bf2
+Object.absolutePosition 1273.7/106.056/887.951
+Object.rotation -31.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create ladder_2m_bf2
+Object.absolutePosition 1022.27/105.944/747.02
+Object.rotation -13.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create ladder_7m_bf2
+Object.absolutePosition 1215.13/100.328/881.27
+Object.rotation 143.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create ladder_7m_bf2
+Object.absolutePosition 587.745/89.742/932.214
+Object.rotation 179.899/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create ladder_7m_bf2
+Object.absolutePosition 607.932/84.614/949.505
+Object.rotation -89.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create ladder_7m_bf2
+Object.absolutePosition 537.617/85.304/853.197
+Object.rotation 0.900051/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create ladder_7m_bf2
+Object.absolutePosition 499.168/84.902/935.384
+Object.rotation 90.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create ladder_7m_bf2
+Object.absolutePosition 799.888/92.477/934.297
+Object.rotation 91.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create ladder_7m_bf2
+Object.absolutePosition 798.283/86.769/816.002
+Object.rotation -93.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create lamp_post_bf2
+Object.absolutePosition 1149.7/97.834/977.82
+Object.rotation -131.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create lamp_post_bf2
+Object.absolutePosition 839.281/91.942/915.005
+Object.rotation 96.5/-0.2/-2.19998
+rem
+rem ***  ***
+rem
+Object.create lamp_post_bf2
+Object.absolutePosition 1488.41/117.136/1249.26
+Object.rotation 88.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create lamp_post_bf2
+Object.absolutePosition 1412.39/117.091/1236.16
+Object.rotation -75.1/-0.7/-1.90002
+rem
+rem ***  ***
+rem
+Object.create lamp_post_bf2
+Object.absolutePosition 1274.74/99.066/943.883
+Object.rotation -125.8/-2.7/-3.69999
+rem
+rem ***  ***
+rem
+Object.create lamp_post_bf2
+Object.absolutePosition 809.238/91.942/914.402
+Object.rotation 84.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create lamp_post_bf2
+Object.absolutePosition 928.171/88.051/757.539
+Object.rotation -76.6/1.20002/2.69994
+rem
+rem ***  ***
+rem
+Object.create lamp_post_bf2
+Object.absolutePosition 997.464/83.878/884.459
+Object.rotation 66.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create lamp_post_bf2
+Object.absolutePosition 908.624/88.315/761.441
+Object.rotation -101.9/2.10001/-4.09997
+rem
+rem ***  ***
+rem
+Object.create lamp_post_bf2
+Object.absolutePosition 1044.49/94.076/788.375
+Object.rotation -96.1/-2.3/0.500068
+rem
+rem ***  ***
+rem
+Object.create lamp_post_bf2
+Object.absolutePosition 1024.81/95.608/785.573
+Object.rotation -121.4/-2.1/-4.59998
+rem
+rem ***  ***
+rem
+Object.create lamp_post_bf2
+Object.absolutePosition 1096.12/91.614/951.582
+Object.rotation 34.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create lamp_post_bf2
+Object.absolutePosition 1592.78/116.069/1297.84
+Object.rotation 48.7/0.999994/0.0
+rem
+rem ***  ***
+rem
+Object.create lamp_post_bf2
+Object.absolutePosition 1294.4/98.85/948.075
+Object.rotation -100.9/0.800019/-5.4
+rem
+rem ***  ***
+rem
+Object.create lamp_post_bf2
+Object.absolutePosition 1303.55/110.86/1147.23
+Object.rotation 62.3/1.8/0.899834
+rem
+rem ***  ***
+rem
+Object.create lamp_post_bf2
+Object.absolutePosition 879.378/91.732/914.816
+Object.rotation 87.0/0.400008/2.09994
+rem
+rem ***  ***
+rem
+Object.create lamp_post_bf2
+Object.absolutePosition 560.859/84.672/907.0
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create lamp_post_bf2
+Object.absolutePosition 580.871/84.672/907.373
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create lamp_post_bf2
+Object.absolutePosition 1251.51/104.734/1118.42
+Object.rotation 73.1/-0.8/-0.200769
+rem
+rem ***  ***
+rem
+Object.create lamp_post_bf2
+Object.absolutePosition 1201.85/102.173/1085.17
+Object.rotation 41.9/0.400015/-0.500068
+rem
+rem ***  ***
+rem
+Object.create lamp_post_bf2
+Object.absolutePosition 889.095/87.845/757.264
+Object.rotation -110.6/1.30001/-2.80002
+rem
+rem ***  ***
+rem
+Object.create lamp_post_bf2
+Object.absolutePosition 536.885/84.672/907.037
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create lamp_post_bf2
+Object.absolutePosition 1171.18/100.358/1033.79
+Object.rotation -141.9/-0.6/0.0
+rem
+rem ***  ***
+rem
+Object.create lamp_post_bf2
+Object.absolutePosition 891.877/87.47/870.141
+Object.rotation 93.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create lamp_post_bf2
+Object.absolutePosition 1541.92/118.712/1033.27
+Object.rotation -156.7/1.20001/-0.399585
+rem
+rem ***  ***
+rem
+Object.create lamp_post_bf2
+Object.absolutePosition 1344.62/114.462/1190.83
+Object.rotation -157.5/-2.0/0.400074
+rem
+rem ***  ***
+rem
+Object.create lamp_post_bf2
+Object.absolutePosition 1635.88/119.014/1339.82
+Object.rotation 46.3/-2.8/0.0
+rem
+rem ***  ***
+rem
+Object.create lamp_post_bf2
+Object.absolutePosition 1547.89/116.756/1257.84
+Object.rotation 82.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create lamp_post_bf2
+Object.absolutePosition 1526.03/118.723/996.612
+Object.rotation -156.7/1.20001/-0.399585
+rem
+rem ***  ***
+rem
+Object.create lamp_post_bf2
+Object.absolutePosition 1533.9/118.723/1014.98
+Object.rotation -156.7/1.20001/-0.399585
+rem
+rem ***  ***
+rem
+Object.create lamp_post_bf2
+Object.absolutePosition 598.069/84.723/855.876
+Object.rotation 86.7/0.400009/2.19998
+rem
+rem ***  ***
+rem
+Object.create lamp_post_bf2
+Object.absolutePosition 538.697/84.562/847.113
+Object.rotation 77.7/0.0/2.10003
+rem
+rem ***  ***
+rem
+Object.create lamp_post_bf2
+Object.absolutePosition 1298.63/98.914/932.444
+Object.rotation 20.6/3.10001/2.59993
+rem
+rem ***  ***
+rem
+Object.create lamp_post_bf2
+Object.absolutePosition 1050.02/86.367/913.25
+Object.rotation 45.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create lamp_post_bf2
+Object.absolutePosition 772.312/87.997/860.373
+Object.rotation 84.7/0.499989/2.09994
+rem
+rem ***  ***
+rem
+Object.create lamp_post_bf2
+Object.absolutePosition 882.756/87.591/857.035
+Object.rotation -92.2/-2.8/-2.19998
+rem
+rem ***  ***
+rem
+Object.create lamp_post_bf2
+Object.absolutePosition 832.016/87.92/866.612
+Object.rotation 86.7/0.400009/2.19998
+rem
+rem ***  ***
+rem
+Object.create lamp_post_bf2
+Object.absolutePosition 1388.87/116.301/1231.27
+Object.rotation -113.8/-1.7/-1.10003
+rem
+rem ***  ***
+rem
+Object.create lamp_post_bf2
+Object.absolutePosition 942.701/84.641/859.912
+Object.rotation -114.1/-0.7/-2.10003
+rem
+rem ***  ***
+rem
+Object.create lamp_post_bf2
+Object.absolutePosition 881.826/91.717/955.291
+Object.rotation -0.199792/0.0/1.80005
+rem
+rem ***  ***
+rem
+Object.create lrgstrgbuilding_02_bf2
+Object.absolutePosition 1228.61/101.759/895.015
+Object.rotation -37.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create lrgstrgbuilding_02_bf2
+Object.absolutePosition 697.045/87.464/614.617
+Object.rotation -135.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create mi_antenna_bf2
+Object.absolutePosition 1583.22/132.762/1064.0
+Object.rotation -1.39998/0.800014/-2.39996
+rem
+rem ***  ***
+rem
+Object.create mi_antenna_bf2
+Object.absolutePosition 425.617/118.968/733.415
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create mi_hangar_us_bf2
+Object.absolutePosition 241.677/107.193/633.633
+Object.rotation 72.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create mi_hangar_us_bf2
+Object.absolutePosition 1676.52/120.987/1126.77
+Object.rotation -140.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create mi_sandbags_circle_half_bf2
+Object.absolutePosition 1596.79/116.555/1070.14
+Object.rotation -90.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create mi_sandbags_circle_half_bf2
+Object.absolutePosition 1046.0/97.893/701.0
+Object.rotation -17.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create mi_sandbags_circle_half_bf2
+Object.absolutePosition 518.621/82.529/848.01
+Object.rotation 116.2/0.0/1.10003
+rem
+rem ***  ***
+rem
+Object.create mi_sandbags_circle_half_bf2
+Object.absolutePosition 429.558/102.761/695.529
+Object.rotation 76.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create mi_sandbags_circle_half_bf2
+Object.absolutePosition 647.0/87.24/867.0
+Object.rotation 115.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create mi_sandbags_circle_half_bf2
+Object.absolutePosition 1313.36/96.175/920.564
+Object.rotation -119.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create mi_sandbags_circle_half_bf2
+Object.absolutePosition 813.0/83.373/705.0
+Object.rotation 45.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create mi_sandbags_circle_half_bf2
+Object.absolutePosition 1045.0/100.814/952.0
+Object.rotation 146.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create mi_sandbags_circle_half_bf2
+Object.absolutePosition 994.446/103.013/686.958
+Object.rotation -27.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create mi_sandbags_circle_half_bf2
+Object.absolutePosition 1061.0/108.81/1034.0
+Object.rotation 162.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create mi_sandbags_circle_half_bf2
+Object.absolutePosition 435.354/103.204/756.913
+Object.rotation 43.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create mi_sandbags_circle_half_bf2
+Object.absolutePosition 818.684/89.736/982.986
+Object.rotation 135.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create mi_sandbags_circle_half_bf2
+Object.absolutePosition 1277.0/98.824/935.0
+Object.rotation 15.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create mi_sandbags_circle_half_bf2
+Object.absolutePosition 1499.54/116.433/994.626
+Object.rotation -136.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create mi_sandbags_circle_half_bf2
+Object.absolutePosition 862.907/89.192/1005.15
+Object.rotation -177.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create mi_sandbags_circle_half_bf2
+Object.absolutePosition 784.0/82.985/710.0
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create military_container_bf2
+Object.absolutePosition 1069.0/101.569/1008.0
+Object.rotation 24.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create military_container_bf2
+Object.absolutePosition 728.409/84.003/642.95
+Object.rotation -43.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create military_container_bf2
+Object.absolutePosition 730.505/84.003/641.024
+Object.rotation -45.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create military_container_bf2
+Object.absolutePosition 766.0/84.003/707.0
+Object.rotation -45.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create military_container_bf2
+Object.absolutePosition 773.0/84.003/707.0
+Object.rotation 154.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create military_container_bf2
+Object.absolutePosition 767.0/84.116/717.0
+Object.rotation 144.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create military_container_bf2
+Object.absolutePosition 728.523/86.598/643.065
+Object.rotation -46.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create military_container_bf2
+Object.absolutePosition 702.569/84.003/640.74
+Object.rotation -99.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create military_container_bf2
+Object.absolutePosition 702.052/84.115/651.729
+Object.rotation 128.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create military_container_bf2
+Object.absolutePosition 1062.93/101.554/1012.99
+Object.rotation -29.2/0.899994/2.90003
+rem
+rem ***  ***
+rem
+Object.create mine_entrance_bf2
+Object.absolutePosition 1439.6/113.82/903.679
+Object.rotation -56.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create nc_pinebig03_bf2
+Object.absolutePosition 1101.03/124.493/1100.14
+Object.rotation 137.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create nc_pinebig03_bf2
+Object.absolutePosition 604.094/103.451/398.134
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create nc_pinebig03_bf2
+Object.absolutePosition 302.356/94.425/563.388
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create nc_pinebig03_bf2
+Object.absolutePosition 819.982/97.793/655.815
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create nc_pinebig03_bf2
+Object.absolutePosition 654.473/104.459/388.517
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create nc_pinebig03_bf2
+Object.absolutePosition 1223.06/103.492/907.98
+Object.rotation 0.0/-0.5/0.400074
+rem
+rem ***  ***
+rem
+Object.create nc_pinebig03_bf2
+Object.absolutePosition 903.382/96.033/744.702
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create nc_pinebig03_bf2
+Object.absolutePosition 277.396/92.835/549.124
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create nc_pinebig03_bf2
+Object.absolutePosition 824.477/118.714/1039.72
+Object.rotation 137.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create nc_pinebig03_bf2
+Object.absolutePosition 725.03/104.751/431.899
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create nc_pinebig03_bf2
+Object.absolutePosition 591.547/92.375/527.251
+Object.rotation 180.0/0.0/-2.39996
+rem
+rem ***  ***
+rem
+Object.create nc_pinebig03_bf2
+Object.absolutePosition 1358.03/121.262/1198.23
+Object.rotation 121.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create nc_pinebig03_bf2
+Object.absolutePosition 1149.42/114.107/753.386
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create nc_pinebig03_bf2
+Object.absolutePosition 435.835/98.766/858.855
+Object.rotation -92.7/-5.4/0.0
+rem
+rem ***  ***
+rem
+Object.create nc_pinebig03_bf2
+Object.absolutePosition 1100.31/89.78/840.729
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create nc_pinebig03_bf2
+Object.absolutePosition 966.335/97.006/895.834
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create nc_pinebig03_bf2
+Object.absolutePosition 1385.12/113.02/941.351
+Object.rotation -170.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create nc_pinebig03_bf2
+Object.absolutePosition 677.381/104.844/364.121
+Object.rotation 180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create nc_pinebig03_bf2
+Object.absolutePosition 1202.19/106.118/1064.78
+Object.rotation -148.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create nc_pinebig03_bf2
+Object.absolutePosition 970.453/90.914/877.437
+Object.rotation 121.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create nc_pinebig03_bf2
+Object.absolutePosition 964.886/90.21/850.119
+Object.rotation 121.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create nc_pinebig03_bf2
+Object.absolutePosition 1442.98/102.631/1059.74
+Object.rotation -171.4/0.0/-3.00003
+rem
+rem ***  ***
+rem
+Object.create nc_pinebig03_bf2
+Object.absolutePosition 732.785/93.774/838.206
+Object.rotation 121.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create nc_pinebig03_bf2
+Object.absolutePosition 925.363/96.891/909.611
+Object.rotation 121.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create nc_pinebig03_bf2
+Object.absolutePosition 1120.52/112.921/1045.96
+Object.rotation 137.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create nc_pinebig03_bf2
+Object.absolutePosition 198.094/111.326/604.987
+Object.rotation -170.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create nc_pinebig03_bf2
+Object.absolutePosition 250.086/115.843/744.725
+Object.rotation -170.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create nc_pinebig03_bf2
+Object.absolutePosition 208.261/131.061/727.446
+Object.rotation -170.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create nc_pinebig03_bf2
+Object.absolutePosition 1013.97/97.122/802.601
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create nc_pinebig03_bf2
+Object.absolutePosition 959.753/96.272/720.413
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create nc_pinebig03_bf2
+Object.absolutePosition 770.356/96.762/820.677
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create nc_pinebig03_bf2
+Object.absolutePosition 1101.53/94.857/934.215
+Object.rotation 121.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create nc_pinebig03_bf2
+Object.absolutePosition 530.483/94.784/986.301
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create nc_pinebig03_bf2
+Object.absolutePosition 1025.38/109.823/1000.7
+Object.rotation 137.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create nc_pinebig03_bf2
+Object.absolutePosition 741.382/93.619/796.702
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create nc_pinebig03_bf2
+Object.absolutePosition 1248.55/146.875/1171.83
+Object.rotation 121.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create nc_pinebig03_bf2
+Object.absolutePosition 1256.38/110.988/1098.7
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create nc_pinebig03_bf2
+Object.absolutePosition 309.594/109.116/727.53
+Object.rotation 80.4/-4.53872e-007/5.30001
+rem
+rem ***  ***
+rem
+Object.create nc_pinebig03_bf2
+Object.absolutePosition 1341.4/101.822/1005.07
+Object.rotation -17.9/1.30001/2.70009
+rem
+rem ***  ***
+rem
+Object.create nc_pinebig03_bf2
+Object.absolutePosition 1574.9/124.204/1131.27
+Object.rotation -170.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create nc_pinebig03_bf2
+Object.absolutePosition 1176.83/104.508/1031.56
+Object.rotation 121.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create nc_pinebig03_bf2
+Object.absolutePosition 1446.16/123.596/967.472
+Object.rotation -170.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create nc_pinebig03_bf2
+Object.absolutePosition 1174.34/92.899/873.135
+Object.rotation -77.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create nc_pinebig03_bf2
+Object.absolutePosition 921.145/113.709/987.07
+Object.rotation 137.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create nc_pinebig03_bf2
+Object.absolutePosition 568.222/101.366/443.911
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create nc_pinebig03_bf2
+Object.absolutePosition 903.344/91.079/853.457
+Object.rotation 121.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create nc_pinebig03_bf2
+Object.absolutePosition 554.995/85.492/679.901
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create nc_pinebig03_bf2
+Object.absolutePosition 1395.43/89.448/1105.16
+Object.rotation -171.4/0.0/-3.00003
+rem
+rem ***  ***
+rem
+Object.create nc_pinebig03_bf2
+Object.absolutePosition 505.865/91.446/964.38
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create nc_pinebig03_bf2
+Object.absolutePosition 640.387/92.248/839.257
+Object.rotation -148.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create nc_pinebig03_bf2
+Object.absolutePosition 655.496/94.095/876.722
+Object.rotation 119.7/1.60001/1.90002
+rem
+rem ***  ***
+rem
+Object.create nc_pinebig03_bf2
+Object.absolutePosition 1037.01/129.048/1071.46
+Object.rotation 137.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create oilcistern_02_bf2
+Object.absolutePosition 1293.35/105.491/867.464
+Object.rotation 12.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create oilcistern_02_bf2
+Object.absolutePosition 697.819/105.876/504.123
+Object.rotation 80.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create oilcistern_02_bf2
+Object.absolutePosition 637.012/104.974/437.896
+Object.rotation 74.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create oilcistern_02_bf2
+Object.absolutePosition 676.513/105.67/459.946
+Object.rotation -77.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create pipestack_01_bf2
+Object.absolutePosition 1268.8/96.418/885.329
+Object.rotation 58.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create pipestack_01_bf2
+Object.absolutePosition 1053.94/93.548/723.632
+Object.rotation 40.0/0.300009/-1.10003
+rem
+rem ***  ***
+rem
+Object.create pipestack_01_bf2
+Object.absolutePosition 1042.98/96.729/748.952
+Object.rotation 40.0/0.300009/-1.10003
+rem
+rem ***  ***
+rem
+Object.create pipestack_01_bf2
+Object.absolutePosition 1040.01/96.546/754.006
+Object.rotation -41.9/0.0/0.999951
+rem
+rem ***  ***
+rem
+Object.create pipestack_01_bf2
+Object.absolutePosition 1276.26/96.404/889.45
+Object.rotation 58.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create pipestack_01_bf2
+Object.absolutePosition 1264.17/97.624/916.658
+Object.rotation 58.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create pipestack_01_bf2
+Object.absolutePosition 928.724/85.814/737.058
+Object.rotation -52.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create pipestack_01_bf2
+Object.absolutePosition 1052.97/93.549/721.581
+Object.rotation 40.0/0.300009/-1.10003
+rem
+rem ***  ***
+rem
+Object.create pipestack_01_bf2
+Object.absolutePosition 924.862/85.814/739.092
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create pipestack_01_bf2
+Object.absolutePosition 743.526/83.323/644.652
+Object.rotation -45.0/-1.48846e-007/0.999951
+rem
+rem ***  ***
+rem
+Object.create pipestack_01_bf2
+Object.absolutePosition 733.203/83.328/637.206
+Object.rotation -36.5/-0.1/0.999951
+rem
+rem ***  ***
+rem
+Object.create pipestack_01_bf2
+Object.absolutePosition 732.48/83.355/640.129
+Object.rotation -45.0/-1.48846e-007/0.999951
+rem
+rem ***  ***
+rem
+Object.create pipestack_01_bf2
+Object.absolutePosition 723.228/83.467/669.907
+Object.rotation -35.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create pipestack_01_bf2
+Object.absolutePosition 723.803/83.469/674.258
+Object.rotation -48.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create pipestack_01_bf2
+Object.absolutePosition 1261.98/97.624/916.358
+Object.rotation 58.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create pipestack_01_bf2
+Object.absolutePosition 1022.02/96.826/748.129
+Object.rotation -75.3/1.09998/-0.999951
+rem
+rem ***  ***
+rem
+Object.create storage_shed_bf2
+Object.absolutePosition 1575.15/119.623/959.389
+Object.rotation -140.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create storage_shed_bf2
+Object.absolutePosition 1525.18/119.623/937.653
+Object.rotation -50.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create storage_shed_bf2
+Object.absolutePosition 839.48/92.243/1002.22
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create storage_shed_bf2
+Object.absolutePosition 320.537/105.829/693.957
+Object.rotation -18.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create storage_shed_bf2
+Object.absolutePosition 367.791/105.829/715.075
+Object.rotation 73.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create storage_shed_bf2
+Object.absolutePosition 1043.64/103.894/1006.64
+Object.rotation 45.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create storage_shed_bf2
+Object.absolutePosition 1259.82/99.687/919.524
+Object.rotation 63.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create truck1wreck_bf2
+Object.absolutePosition 1245.22/98.294/1002.23
+Object.rotation -44.0/-7.02205e-007/9.9
+rem
+rem ***  ***
+rem
+Object.create truck1wreck_bf2
+Object.absolutePosition 528.681/82.114/918.796
+Object.rotation -68.8/-17.1/-159.8
+rem
+rem ***  ***
+rem
+Object.create truck1wreck_bf2
+Object.absolutePosition 842.131/84.377/711.585
+Object.rotation -17.0/-1.0/-0.900051
+rem
+rem ***  ***
+rem
+Object.create truck1wreck_bf2
+Object.absolutePosition 693.478/87.42/854.034
+Object.rotation -115.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create wirefence_24m_bf2
+Object.absolutePosition 1688.26/117.47/1138.48
+Object.rotation -141.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create wirefence_24m_bf2
+Object.absolutePosition 1554.92/117.448/945.234
+Object.rotation -51.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create wirefence_24m_bf2
+Object.absolutePosition 443.443/103.453/704.26
+Object.rotation -107.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create wirefence_24m_bf2
+Object.absolutePosition 1510.87/117.396/957.753
+Object.rotation 39.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create wirefence_end_bf2
+Object.absolutePosition 420.363/103.453/677.936
+Object.rotation -17.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create wirefence_end_bf2
+Object.absolutePosition 1538.88/117.247/934.996
+Object.rotation 39.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create wirefence_l2_bf2
+Object.absolutePosition 445.152/82.643/688.906
+Object.rotation -17.6/1.89999/5.9
+rem
+rem ***  ***
+rem
+Object.create woodencrate_group2_bf2
+Object.absolutePosition 567.294/82.424/879.241
+Object.rotation -54.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create woodencrate_group2_bf2
+Object.absolutePosition 786.835/89.69/936.715
+Object.rotation -54.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create woodencrate_group2_bf2
+Object.absolutePosition 834.873/89.7/921.232
+Object.rotation -54.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create woodencrate_group2_bf2
+Object.absolutePosition 870.271/89.7/952.633
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create woodencrate_group2_bf2
+Object.absolutePosition 828.765/85.806/830.61
+Object.rotation -54.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create woodencrate_group2_bf2
+Object.absolutePosition 837.508/89.7/965.698
+Object.rotation -54.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create woodencrate_group2_bf2
+Object.absolutePosition 537.226/82.6/877.866
+Object.rotation -54.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create woodencrate_group2_bf2
+Object.absolutePosition 863.682/89.7/944.323
+Object.rotation -54.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create woodencrate_group2_bf2
+Object.absolutePosition 1274.65/97.611/919.75
+Object.rotation -54.4/0.0/2.80002
+rem
+rem ***  ***
+rem
+Object.create woodencrate_group2_bf2
+Object.absolutePosition 801.868/85.806/835.96
+Object.rotation -54.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create woodencrate_group2_bf2
+Object.absolutePosition 576.485/82.431/885.75
+Object.rotation -54.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create woodencrate_group2_bf2
+Object.absolutePosition 1314.7/96.172/934.667
+Object.rotation -54.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create woodencrate_group2_bf2
+Object.absolutePosition 843.088/89.7/917.469
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create woodencrate_group3_bf2
+Object.absolutePosition 837.453/89.701/917.233
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create woodencrate_group3_bf2
+Object.absolutePosition 567.185/82.431/886.188
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create woodencrate_group4_bf2
+Object.absolutePosition 869.88/90.201/956.766
+Object.rotation -26.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create woodencrate_group4_bf2
+Object.absolutePosition 558.084/82.932/864.222
+Object.rotation -26.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create woodencrate_group4_bf2
+Object.absolutePosition 307.755/103.225/701.034
+Object.rotation 63.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create woodencrate_group4_bf2
+Object.absolutePosition 842.869/90.201/948.639
+Object.rotation -90.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create woodencrate_group4_bf2
+Object.absolutePosition 324.947/103.225/708.695
+Object.rotation -81.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create woodencrate_group4_bf2
+Object.absolutePosition 309.747/103.225/699.026
+Object.rotation -26.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_abandoned_house_01_bf2
+Object.absolutePosition 617.803/84.346/597.193
+Object.rotation 146.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_abandoned_house_01_bf2
+Object.absolutePosition 1090.56/101.995/995.927
+Object.rotation 114.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_abandoned_house_01_bf2
+Object.absolutePosition 1022.19/94.61/774.388
+Object.rotation 163.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_abandoned_house_01_bf2
+Object.absolutePosition 1412.86/79.451/1152.05
+Object.rotation 30.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_abandoned_house_01_bf2
+Object.absolutePosition 440.12/79.457/631.787
+Object.rotation -82.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_abandoned_house_01_bf2
+Object.absolutePosition 673.734/79.782/929.864
+Object.rotation -55.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_abandoned_house_01_bf2
+Object.absolutePosition 590.152/80.498/690.908
+Object.rotation -118.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_abandoned_house_01_bf2
+Object.absolutePosition 598.557/80.406/817.041
+Object.rotation 30.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_abandoned_house_01_bf2
+Object.absolutePosition 1318.18/97.377/929.798
+Object.rotation 95.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_abandoned_house_01_bf2
+Object.absolutePosition 674.615/94.85/541.131
+Object.rotation -45.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_abandoned_house_01_bf2
+Object.absolutePosition 869.082/90.914/946.189
+Object.rotation -179.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_alaskabridge_01_bf2
+Object.absolutePosition 683.41/79.262/850.493
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_alaskabridge_01_bf2
+Object.absolutePosition 1450.98/108.574/1241.87
+Object.rotation 0.199792/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_alaskan_sign_04_bf2
+Object.absolutePosition 1220.0/100.747/1100.0
+Object.rotation -31.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_alaskan_sign_04_bf2
+Object.absolutePosition 932.697/87.647/777.272
+Object.rotation -8.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_alaskasign03_bf2
+Object.absolutePosition 1277.84/106.24/1131.34
+Object.rotation 40.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_alaskasign03_bf2
+Object.absolutePosition 1019.86/82.953/893.163
+Object.rotation 55.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_alaskasign03_bf2
+Object.absolutePosition 742.928/86.688/858.159
+Object.rotation 88.2/2.2/-0.100871
+rem
+rem ***  ***
+rem
+Object.create xp2_cafe_01_bf2
+Object.absolutePosition 509.965/84.631/895.525
+Object.rotation -180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_cafe_01_bf2
+Object.absolutePosition 848.086/91.807/956.07
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_checkvalve_01_bf2
+Object.absolutePosition 1272.46/102.392/887.362
+Object.rotation 148.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_checkvalve_01_bf2
+Object.absolutePosition 1426.55/115.851/885.397
+Object.rotation -146.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_checkvalve_01_bf2
+Object.absolutePosition 914.102/90.547/716.448
+Object.rotation 152.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_checkvalve_01_bf2
+Object.absolutePosition 1020.89/102.275/746.801
+Object.rotation 166.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_checkvalve_02_bf2
+Object.absolutePosition 1045.92/100.307/752.989
+Object.rotation 166.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_checkvalve_02_bf2
+Object.absolutePosition 627.514/90.136/559.02
+Object.rotation 40.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_checkvalve_tee_bf2
+Object.absolutePosition 1245.23/99.985/870.073
+Object.rotation -34.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_checkvalve_tee_bf2
+Object.absolutePosition 1231.39/99.726/860.322
+Object.rotation 140.8/0.199992/-1.59998
+rem
+rem ***  ***
+rem
+Object.create xp2_checkvalve_tee_bf2
+Object.absolutePosition 1314.86/100.375/907.869
+Object.rotation -22.9/-0.2/1.59998
+rem
+rem ***  ***
+rem
+Object.create xp2_checkvalve_tee_bf2
+Object.absolutePosition 719.038/96.529/520.351
+Object.rotation -55.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_checkvalve_tee_bf2
+Object.absolutePosition 455.058/84.208/477.311
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_checkvalve_tee_bf2
+Object.absolutePosition 733.448/96.529/541.165
+Object.rotation -55.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_church_01_bf2
+Object.absolutePosition 642.989/93.743/934.663
+Object.rotation 180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_communicationtower_01_bf2
+Object.absolutePosition 1082.0/119.616/1034.0
+Object.rotation 142.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_communicationtower_01_bf2
+Object.absolutePosition 221.998/118.968/606.884
+Object.rotation 52.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_communicationtower_01_bf2
+Object.absolutePosition 1045.31/128.625/1043.75
+Object.rotation 29.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_communicationtower_01_bf2
+Object.absolutePosition 1662.28/128.018/1138.41
+Object.rotation -177.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_countryhouse_01_bf2
+Object.absolutePosition 510.56/86.551/872.002
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_countryhouse_01_bf2
+Object.absolutePosition 634.223/86.404/889.447
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_countryhouse_01_bf2
+Object.absolutePosition 851.983/93.788/895.768
+Object.rotation -0.900051/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_coveredbridge_01_bf2
+Object.absolutePosition 669.658/80.994/1013.38
+Object.rotation 166.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 627.948/84.661/915.101
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 840.326/89.702/884.737
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_01_bf2
+Object.absolutePosition 867.268/89.702/887.788
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_02_bf2
+Object.absolutePosition 840.198/89.702/896.714
+Object.rotation -180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_02_bf2
+Object.absolutePosition 864.326/89.702/884.737
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_02_bf2
+Object.absolutePosition 852.326/89.702/884.737
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_02_bf2
+Object.absolutePosition 837.267/89.702/887.668
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_farm_fence_02_bf2
+Object.absolutePosition 867.268/89.702/899.646
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_gas_station_02_bf2
+Object.absolutePosition 586.741/87.905/873.277
+Object.rotation 180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_gas_station_02_bf2
+Object.absolutePosition 839.0/91.28/833.0
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_gasstation_cistern_bf2
+Object.absolutePosition 579.741/86.344/896.013
+Object.rotation -25.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_gasstation_cistern_bf2
+Object.absolutePosition 859.769/89.719/823.496
+Object.rotation -25.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_gasstation_cistern_bf2
+Object.absolutePosition 1219.79/101.354/875.196
+Object.rotation 49.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_gasstation_cistern_bf2
+Object.absolutePosition 1216.32/101.432/879.505
+Object.rotation 49.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_gasstation_cistern_bf2
+Object.absolutePosition 852.912/89.719/820.258
+Object.rotation -25.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_gasstation_sign_bf2
+Object.absolutePosition 576.622/85.46/855.637
+Object.rotation -180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_gasstation_sign_bf2
+Object.absolutePosition 855.545/88.582/854.884
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_house_highway_01_bf2
+Object.absolutePosition 782.323/91.893/948.431
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_house_highway_01_bf2
+Object.absolutePosition 855.855/91.902/919.583
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_house_highway_01_bf2
+Object.absolutePosition 816.465/91.902/895.195
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_house_highway_01_bf2
+Object.absolutePosition 827.67/91.902/926.611
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_house_highway_01_bf2
+Object.absolutePosition 781.396/91.9/889.284
+Object.rotation -180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_metalbridge_bf2
+Object.absolutePosition 892.14/88.744/793.27
+Object.rotation 173.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_metalbridge_bf2
+Object.absolutePosition 1221.66/97.934/1016.04
+Object.rotation -54.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_metalbridge_bf2
+Object.absolutePosition 1263.51/97.934/986.18
+Object.rotation 125.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_metalbridge_ramp_bf2
+Object.absolutePosition 1221.66/97.932/1016.04
+Object.rotation -54.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_metalbridge_ramp_bf2
+Object.absolutePosition 1263.51/97.932/986.18
+Object.rotation 125.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_metalbridge_ramp_bf2
+Object.absolutePosition 892.14/88.742/793.27
+Object.rotation 173.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_metalbridge_ramp_bf2
+Object.absolutePosition 889.016/88.742/818.213
+Object.rotation -6.49999/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_metalbridgesupport_bf2
+Object.absolutePosition 1242.55/97.938/1001.29
+Object.rotation 125.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_ms_farmfence_bf2
+Object.absolutePosition 639.934/84.36/932.95
+Object.rotation 180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_ms_guardrail_01_bf2
+Object.absolutePosition 856.505/84.998/746.653
+Object.rotation 179.899/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_ms_guardrail_02_bf2
+Object.absolutePosition 960.535/88.582/784.389
+Object.rotation 180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_ms_guardrail_03_bf2
+Object.absolutePosition 1100.28/88.391/935.938
+Object.rotation 180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_ms_guardrail_04_bf2
+Object.absolutePosition 1149.14/94.243/988.08
+Object.rotation -55.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_ms_guardrail_05_bf2
+Object.absolutePosition 1211.01/91.002/932.419
+Object.rotation 180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_ms_guardrail_06_bf2
+Object.absolutePosition 1329.35/110.446/1162.69
+Object.rotation 180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oilsilo_01_bf2
+Object.absolutePosition 581.115/89.266/555.271
+Object.rotation -145.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oilsilo_01_bf2
+Object.absolutePosition 574.829/91.857/516.942
+Object.rotation 160.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oilsilo_01_bf2
+Object.absolutePosition 584.968/91.872/493.116
+Object.rotation -80.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oilsilo_01_bf2
+Object.absolutePosition 655.606/99.648/536.002
+Object.rotation -180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oilsilo_01_bf2
+Object.absolutePosition 1323.34/102.227/888.081
+Object.rotation -91.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oilsilo_01_bf2
+Object.absolutePosition 627.183/96.189/502.089
+Object.rotation -163.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oilsilo_01_bf2
+Object.absolutePosition 682.638/99.525/569.709
+Object.rotation -180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oilsilo_01_bf2
+Object.absolutePosition 607.037/89.266/578.655
+Object.rotation -164.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oilsilo_01_bf2
+Object.absolutePosition 1257.73/102.227/851.7
+Object.rotation -1.59998/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_oiltruck_02_cab_bf2
+Object.absolutePosition 1197.51/94.698/1023.94
+Object.rotation 169.8/7.79999/6.99998
+rem
+rem ***  ***
+rem
+Object.create xp2_oiltruck_02_cab_bf2
+Object.absolutePosition 882.828/90.589/921.603
+Object.rotation 20.4/2.80001/95.8
+rem
+rem ***  ***
+rem
+Object.create xp2_oiltruck_02_cab_bf2
+Object.absolutePosition 805.978/86.534/849.586
+Object.rotation -10.2/1.42377e-006/96.8
+rem
+rem ***  ***
+rem
+Object.create xp2_oiltruck_02_tank_bf2
+Object.absolutePosition 1196.83/94.825/1026.69
+Object.rotation 150.9/5.19998/3.89998
+rem
+rem ***  ***
+rem
+Object.create xp2_oiltruck_02_tank_bf2
+Object.absolutePosition 884.059/89.179/919.466
+Object.rotation -28.7/-3.9/2.00008
+rem
+rem ***  ***
+rem
+Object.create xp2_oiltruck_02_tank_bf2
+Object.absolutePosition 808.196/85.284/848.428
+Object.rotation -60.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 881.191/93.586/736.195
+Object.rotation 67.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 876.243/90.204/775.383
+Object.rotation 52.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 766.289/96.425/808.83
+Object.rotation -18.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 340.24/112.184/746.039
+Object.rotation -124.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 367.652/109.064/764.019
+Object.rotation 27.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 669.466/100.613/590.956
+Object.rotation 127.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1001.3/120.505/986.201
+Object.rotation 56.5/-1.8/-4.99999
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 752.71/107.128/464.184
+Object.rotation -142.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 517.579/102.841/293.135
+Object.rotation -142.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 505.892/103.14/269.018
+Object.rotation 127.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1198.99/113.909/794.919
+Object.rotation 122.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 632.347/109.491/354.118
+Object.rotation 127.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 654.017/108.906/360.446
+Object.rotation 127.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 616.226/109.418/349.272
+Object.rotation 127.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1155.55/120.194/1084.49
+Object.rotation 133.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 940.76/120.02/979.746
+Object.rotation 17.1/-4.6/-2.70001
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 911.804/97.04/887.31
+Object.rotation -154.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 572.092/91.629/804.654
+Object.rotation -154.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 608.224/94.556/829.403
+Object.rotation -171.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 487.222/95.873/867.611
+Object.rotation -83.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 480.831/95.328/884.917
+Object.rotation 178.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 647.402/97.596/979.227
+Object.rotation -161.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 874.765/97.066/718.557
+Object.rotation -18.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 742.85/91.864/933.355
+Object.rotation 178.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 779.865/107.893/1019.54
+Object.rotation 178.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 808.815/116.415/1028.82
+Object.rotation 178.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 880.083/116.652/1033.35
+Object.rotation -151.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 861.701/119.936/1042.2
+Object.rotation 178.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 842.794/120.886/1047.93
+Object.rotation 178.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 892.65/112.975/1002.94
+Object.rotation -155.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 748.957/97.102/871.808
+Object.rotation 178.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1229.28/109.627/826.209
+Object.rotation -19.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 861.583/95.174/707.449
+Object.rotation 88.1/-6.8/2.6
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 779.856/98.024/924.984
+Object.rotation 178.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 743.789/104.001/452.683
+Object.rotation 127.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 360.331/112.318/745.47
+Object.rotation -154.0/-4.3/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 855.407/100.876/877.315
+Object.rotation 5.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 426.412/108.232/823.261
+Object.rotation -154.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 397.246/109.113/816.934
+Object.rotation -43.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 621.37/99.472/815.99
+Object.rotation -154.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 792.0/106.333/985.0
+Object.rotation 23.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 476.887/112.87/987.481
+Object.rotation -18.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 901.181/99.485/920.655
+Object.rotation 78.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 474.239/108.78/761.488
+Object.rotation -154.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 553.769/99.056/811.663
+Object.rotation -154.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 552.714/94.104/989.857
+Object.rotation 142.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 666.843/100.502/893.967
+Object.rotation -154.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 489.741/107.552/994.195
+Object.rotation -18.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1120.45/107.01/763.398
+Object.rotation -147.8/2.7488e-007/-7.79999
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1136.32/107.543/770.789
+Object.rotation 122.2/-7.8/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1132.51/116.333/730.681
+Object.rotation 122.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1182.62/112.522/790.199
+Object.rotation 122.2/-7.8/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 716.229/107.648/1053.82
+Object.rotation 74.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1612.07/118.091/1350.65
+Object.rotation -152.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1576.75/115.858/1334.21
+Object.rotation -152.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1666.71/135.663/1433.22
+Object.rotation -152.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 707.248/114.241/1075.69
+Object.rotation -105.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 599.0/93.573/975.0
+Object.rotation -62.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1256.0/149.384/1194.0
+Object.rotation 50.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1656.55/139.12/1621.49
+Object.rotation -152.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1653.2/138.079/1602.58
+Object.rotation -152.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1662.14/139.279/1510.1
+Object.rotation -152.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1432.23/126.797/998.063
+Object.rotation 33.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1470.85/116.063/1078.6
+Object.rotation 33.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1512.87/120.296/1103.47
+Object.rotation 33.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1502.56/115.878/1169.31
+Object.rotation -56.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1529.51/119.59/1184.45
+Object.rotation 123.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1491.78/116.211/1139.01
+Object.rotation -146.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1492.91/117.26/1155.67
+Object.rotation 123.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1477.47/116.972/1123.81
+Object.rotation 33.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1420.41/103.946/1041.73
+Object.rotation 123.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1441.03/109.784/1106.77
+Object.rotation 123.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1435.02/105.026/1091.35
+Object.rotation 123.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 965.58/98.617/766.766
+Object.rotation 93.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1051.57/87.683/817.745
+Object.rotation 116.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1280.0/146.316/1200.0
+Object.rotation -9.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 475.459/92.241/930.569
+Object.rotation -18.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 917.212/96.013/842.904
+Object.rotation 93.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 288.72/93.707/556.738
+Object.rotation 127.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1390.73/140.369/1261.4
+Object.rotation -152.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 962.292/102.934/673.843
+Object.rotation -102.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 727.181/87.235/956.306
+Object.rotation -120.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1204.16/98.618/915.725
+Object.rotation 50.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1115.45/116.116/722.531
+Object.rotation -22.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1091.64/94.317/828.991
+Object.rotation 116.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1078.19/91.636/819.227
+Object.rotation -113.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 469.958/101.804/958.833
+Object.rotation -18.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1292.35/152.776/1212.95
+Object.rotation -62.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 524.049/94.104/972.236
+Object.rotation 52.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 424.775/112.598/919.865
+Object.rotation -18.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 761.492/95.726/838.675
+Object.rotation 178.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1173.99/109.246/776.618
+Object.rotation 10.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1032.28/110.876/692.535
+Object.rotation -160.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1097.66/113.026/738.623
+Object.rotation -119.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1194.31/120.635/769.955
+Object.rotation -108.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 450.499/100.37/923.6
+Object.rotation 26.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 636.748/99.231/824.9
+Object.rotation -154.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 834.801/101.117/877.887
+Object.rotation 38.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1081.0/106.561/736.0
+Object.rotation 122.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 917.465/117.513/1007.82
+Object.rotation 110.3/3.00001/-4.40002
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1118.18/96.325/809.194
+Object.rotation 122.2/-7.8/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1122.99/89.298/856.07
+Object.rotation 163.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1141.65/98.547/829.948
+Object.rotation 170.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 655.784/97.375/960.764
+Object.rotation -100.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 629.932/100.965/971.606
+Object.rotation -17.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1220.74/153.775/1182.46
+Object.rotation 120.4/4.40001/-0.399585
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1243.66/124.382/1139.1
+Object.rotation 70.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1297.51/131.073/804.408
+Object.rotation -155.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1300.62/121.762/1157.12
+Object.rotation 168.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1222.09/142.14/1153.25
+Object.rotation -42.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1218.1/113.237/1113.51
+Object.rotation -159.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1013.45/106.956/942.592
+Object.rotation -174.3/4.99999/1.69996
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 957.152/114.18/960.088
+Object.rotation 89.4/1.2/-5.19999
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1005.34/125.122/1015.57
+Object.rotation 56.5/-1.8/-4.99999
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1231.79/113.152/1078.45
+Object.rotation 23.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1501.61/117.652/1219.37
+Object.rotation -53.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 580.992/91.776/686.33
+Object.rotation 127.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1173.43/101.182/849.076
+Object.rotation 173.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 984.205/103.394/759.5
+Object.rotation 67.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1070.0/122.833/1079.0
+Object.rotation 166.4/5.30001/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 990.721/129.797/1003.59
+Object.rotation -96.7/-5.5/5.29998
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1168.99/105.976/1003.42
+Object.rotation -81.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1149.81/107.257/779.53
+Object.rotation -57.8/7.79999/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1106.74/111.989/998.705
+Object.rotation -117.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 952.384/98.574/711.798
+Object.rotation 67.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 561.615/91.754/670.129
+Object.rotation -142.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 940.076/102.617/699.418
+Object.rotation 147.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1300.95/113.564/996.733
+Object.rotation 123.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 818.229/98.334/876.961
+Object.rotation 96.1/0.0/-6.60001
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 537.384/99.013/796.828
+Object.rotation -91.2/0.0999938/0.0989117
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 795.438/93.671/876.155
+Object.rotation 178.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1162.15/101.758/987.357
+Object.rotation -70.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1201.71/102.659/897.467
+Object.rotation -42.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1115.0/124.126/1086.0
+Object.rotation -79.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1234.41/105.767/927.149
+Object.rotation 71.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1084.69/120.896/1065.58
+Object.rotation -117.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1284.64/105.587/990.672
+Object.rotation -106.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1131.2/92.689/874.297
+Object.rotation 67.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1189.3/107.156/856.88
+Object.rotation 139.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 945.405/106.441/681.598
+Object.rotation -161.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1133.4/131.679/1092.77
+Object.rotation -79.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 996.186/101.683/933.573
+Object.rotation -38.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 438.851/105.061/807.565
+Object.rotation -154.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 771.606/107.748/565.113
+Object.rotation 127.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1193.17/102.654/1006.8
+Object.rotation -14.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1033.82/96.483/915.304
+Object.rotation -38.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 987.19/98.121/918.563
+Object.rotation -123.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 949.878/97.974/885.254
+Object.rotation -30.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1540.96/125.559/1222.52
+Object.rotation -152.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 933.526/93.754/884.369
+Object.rotation -128.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 1049.58/126.808/1065.97
+Object.rotation -95.5/-4.1/5.30001
+rem
+rem ***  ***
+rem
+Object.create xp2_pinetreecluster_01_bf2
+Object.absolutePosition 875.76/98.407/885.583
+Object.rotation -12.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 677.702/106.942/514.489
+Object.rotation 40.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 660.182/102.944/529.19
+Object.rotation 40.0/5.63383e-007/20.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 690.484/96.055/483.775
+Object.rotation 119.8/-1.2/0.199792
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 610.285/93.684/573.362
+Object.rotation 40.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 1187.31/101.743/826.744
+Object.rotation 143.5/0.0999845/-4.69999
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 1223.38/103.595/870.435
+Object.rotation 52.1/-0.2/-1.69996
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 1225.65/103.034/855.712
+Object.rotation 142.1/0.199992/-1.59998
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 1276.22/95.63/858.44
+Object.rotation -15.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 1245.37/103.561/870.118
+Object.rotation 145.6/0.300002/-1.59998
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 1264.76/103.959/882.717
+Object.rotation 148.7/0.099994/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 1285.86/103.95/894.533
+Object.rotation 152.7/0.099994/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 1033.54/103.844/749.984
+Object.rotation 166.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 1276.88/95.63/855.689
+Object.rotation -15.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 1319.72/103.917/896.168
+Object.rotation -112.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 785.83/98.277/606.769
+Object.rotation 132.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 725.595/100.058/529.722
+Object.rotation 124.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 661.951/102.945/531.298
+Object.rotation 40.0/5.63383e-007/20.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 1312.59/95.63/882.698
+Object.rotation 138.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 1307.68/103.938/904.758
+Object.rotation 157.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 1206.4/102.721/841.046
+Object.rotation 143.0/0.0999938/0.0989117
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 650.114/93.421/528.746
+Object.rotation 130.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 1401.53/115.848/898.308
+Object.rotation -161.7/2.69999/-6.49999
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 679.471/106.942/516.598
+Object.rotation 40.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 1330.86/104.991/910.016
+Object.rotation 177.7/1.3/-5.1
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 634.81/90.738/510.508
+Object.rotation 130.0/4.83316e-007/-12.2
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 468.122/87.741/477.249
+Object.rotation -180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 677.163/93.258/563.57
+Object.rotation 130.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 662.521/93.258/546.12
+Object.rotation 130.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 1167.65/100.496/812.223
+Object.rotation 143.5/0.0999994/-1.19992
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 645.728/93.684/543.621
+Object.rotation 40.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 492.511/87.741/477.249
+Object.rotation -180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 628.141/93.684/558.378
+Object.rotation 40.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 592.142/84.893/493.854
+Object.rotation -9.9/-5.7/23.3
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 563.729/94.578/485.347
+Object.rotation 158.8/0.800014/-5.30001
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 1147.45/100.885/798.679
+Object.rotation 148.6/-0.4/2.90003
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 614.706/90.194/498.239
+Object.rotation -14.0/-0.2/3.6
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 1313.71/95.63/881.43
+Object.rotation 138.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 516.763/88.9/477.249
+Object.rotation -180.0/0.0/-5.6
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 540.817/91.806/479.196
+Object.rotation 170.8/-2.8/-7.89998
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 580.428/85.309/502.254
+Object.rotation 62.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 1126.7/101.461/785.767
+Object.rotation 147.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 658.445/96.049/448.644
+Object.rotation 151.3/0.199983/0.400074
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 1105.35/101.461/774.055
+Object.rotation 154.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 688.622/96.01/484.842
+Object.rotation 119.8/-1.2/0.199792
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 1082.74/101.774/765.024
+Object.rotation 161.7/0.0/1.49998
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 593.082/83.357/567.832
+Object.rotation 142.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 769.525/99.19/588.769
+Object.rotation 131.5/-1.59101e-007/4.19997
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 1059.62/102.996/757.365
+Object.rotation 161.7/0.0/4.19997
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 1378.55/112.593/905.709
+Object.rotation -163.3/2.60002/-9.00001
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 1007.22/103.441/743.485
+Object.rotation 166.1/-0.7/-1.80005
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 983.845/100.481/737.471
+Object.rotation 165.2/-0.7/-11.8
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 1354.99/108.347/909.839
+Object.rotation -176.8/0.0/-10.9
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 802.611/98.277/624.391
+Object.rotation 134.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 710.849/98.096/510.678
+Object.rotation -49.4/-1.0/9.70002
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 1422.96/117.338/887.874
+Object.rotation 33.9/-1.86693e-005/-180.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 754.201/100.069/570.088
+Object.rotation 127.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 960.599/95.898/731.506
+Object.rotation 166.2/-0.5/-9.9
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 819.975/98.277/641.527
+Object.rotation 136.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 1252.75/103.598/860.32
+Object.rotation -127.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 937.161/92.964/725.541
+Object.rotation 165.3/0.0/-4.10002
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 837.68/98.277/658.271
+Object.rotation 136.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 740.005/100.058/550.536
+Object.rotation 124.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 855.43/97.815/674.994
+Object.rotation 136.7/0.0/2.30002
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 914.685/92.107/716.761
+Object.rotation 152.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 893.305/93.283/705.074
+Object.rotation 150.0/-0.4/5.30001
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 873.59/95.893/691.168
+Object.rotation 139.8/-0.4/6.99998
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_bf2
+Object.absolutePosition 577.248/84.284/538.282
+Object.rotation -80.6/0.0/-7.90001
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_support_bf2
+Object.absolutePosition 746.475/96.485/559.971
+Object.rotation 124.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_support_bf2
+Object.absolutePosition 948.368/89.962/728.487
+Object.rotation 165.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_support_bf2
+Object.absolutePosition 863.814/93.764/682.812
+Object.rotation 136.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_support_bf2
+Object.absolutePosition 777.183/94.662/597.469
+Object.rotation 131.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_support_bf2
+Object.absolutePosition 846.006/94.693/666.083
+Object.rotation 136.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_support_bf2
+Object.absolutePosition 971.761/94.01/734.266
+Object.rotation 165.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_support_bf2
+Object.absolutePosition 828.26/94.693/649.465
+Object.rotation 136.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_support_bf2
+Object.absolutePosition 761.231/96.283/579.234
+Object.rotation 127.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_support_bf2
+Object.absolutePosition 882.315/90.911/698.399
+Object.rotation 138.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_support_bf2
+Object.absolutePosition 1366.44/106.581/909.258
+Object.rotation -176.4/0.599993/2.49998
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_support_bf2
+Object.absolutePosition 903.153/88.327/710.772
+Object.rotation 149.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_support_bf2
+Object.absolutePosition 1389.36/111.025/902.575
+Object.rotation -162.9/3.1/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_support_bf2
+Object.absolutePosition 994.868/99.28/740.401
+Object.rotation 165.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_support_bf2
+Object.absolutePosition 1296.17/99.844/899.962
+Object.rotation 150.8/0.099994/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_support_bf2
+Object.absolutePosition 1070.54/98.426/760.977
+Object.rotation 161.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_support_bf2
+Object.absolutePosition 1093.67/97.769/768.679
+Object.rotation 161.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_support_bf2
+Object.absolutePosition 1115.77/97.769/779.01
+Object.rotation 152.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_support_bf2
+Object.absolutePosition 1136.46/97.769/791.93
+Object.rotation 145.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_support_bf2
+Object.absolutePosition 793.687/94.693/615.262
+Object.rotation 132.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_support_bf2
+Object.absolutePosition 528.452/85.944/477.146
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_support_bf2
+Object.absolutePosition 1157.28/96.497/804.676
+Object.rotation 141.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_support_bf2
+Object.absolutePosition 552.027/89.647/481.119
+Object.rotation 170.9/0.800002/0.200769
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_support_bf2
+Object.absolutePosition 810.619/94.693/632.531
+Object.rotation 134.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_support_bf2
+Object.absolutePosition 1176.95/97.092/819.139
+Object.rotation 142.2/0.099994/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_support_bf2
+Object.absolutePosition 504.041/84.191/477.241
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_support_bf2
+Object.absolutePosition 1342.36/102.035/910.552
+Object.rotation 177.7/1.1/2.90003
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_support_bf2
+Object.absolutePosition 1412.56/113.26/894.777
+Object.rotation -158.7/3.10001/2.49998
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_support_bf2
+Object.absolutePosition 479.653/84.191/477.241
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_support_bf2
+Object.absolutePosition 1196.72/98.537/833.739
+Object.rotation 142.3/0.499992/-3.50001
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_support_bf2
+Object.absolutePosition 1215.92/98.851/848.147
+Object.rotation 140.8/0.199999/-1.20008
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_support_bf2
+Object.absolutePosition 1235.15/99.534/863.148
+Object.rotation 144.3/0.299998/-1.19992
+rem
+rem ***  ***
+rem
+Object.create xp2_pipeline_01_support_bf2
+Object.absolutePosition 924.921/88.327/722.065
+Object.rotation 158.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_policestation_01_bf2
+Object.absolutePosition 546.0/86.128/861.0
+Object.rotation -180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_policestation_01_bf2
+Object.absolutePosition 807.697/93.322/926.345
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rock10m_bf2
+Object.absolutePosition 567.466/77.772/781.278
+Object.rotation 129.5/-9.4/90.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rock10m_bf2
+Object.absolutePosition 893.632/89.218/971.159
+Object.rotation -167.4/-0.900009/94.1
+rem
+rem ***  ***
+rem
+Object.create xp2_rock10m_bf2
+Object.absolutePosition 1115.91/88.007/946.273
+Object.rotation 92.3/0.199987/-0.199792
+rem
+rem ***  ***
+rem
+Object.create xp2_rock10m_bf2
+Object.absolutePosition 516.639/85.758/791.535
+Object.rotation 105.8/18.4/97.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rock10m_bf2
+Object.absolutePosition 473.001/83.321/705.673
+Object.rotation 151.9/-8.70002/141.5
+rem
+rem ***  ***
+rem
+Object.create xp2_rock10m_bf2
+Object.absolutePosition 331.855/101.001/623.234
+Object.rotation 151.7/-40.2/90.4
+rem
+rem ***  ***
+rem
+Object.create xp2_rock10m_bf2
+Object.absolutePosition 593.946/76.707/683.361
+Object.rotation -27.9/-24.9/89.7
+rem
+rem ***  ***
+rem
+Object.create xp2_rock10m_bf2
+Object.absolutePosition 1472.38/104.705/1041.79
+Object.rotation 179.944/76.6/153.8
+rem
+rem ***  ***
+rem
+Object.create xp2_rock10m_bf2
+Object.absolutePosition 610.293/76.295/700.134
+Object.rotation 151.7/-40.2/90.4
+rem
+rem ***  ***
+rem
+Object.create xp2_rock10m_bf2
+Object.absolutePosition 544.16/77.918/670.806
+Object.rotation 151.7/-40.2/90.4
+rem
+rem ***  ***
+rem
+Object.create xp2_rock10m_bf2
+Object.absolutePosition 851.923/77.475/750.819
+Object.rotation 19.8/1.4/86.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rock10m_bf2
+Object.absolutePosition 812.292/76.064/761.927
+Object.rotation -42.7/-2.8/23.3
+rem
+rem ***  ***
+rem
+Object.create xp2_rock10m_bf2
+Object.absolutePosition 895.392/85.445/747.202
+Object.rotation -27.9/-24.9/89.7
+rem
+rem ***  ***
+rem
+Object.create xp2_rock10m_bf2
+Object.absolutePosition 872.398/88.714/985.845
+Object.rotation 0.0/0.0/85.8
+rem
+rem ***  ***
+rem
+Object.create xp2_rock10m_bf2
+Object.absolutePosition 871.067/90.412/1012.95
+Object.rotation -167.4/-0.900009/94.1
+rem
+rem ***  ***
+rem
+Object.create xp2_rock10m_bf2
+Object.absolutePosition 700.51/83.898/1010.86
+Object.rotation -120.6/-3.60004/92.1
+rem
+rem ***  ***
+rem
+Object.create xp2_rock10m_bf2
+Object.absolutePosition 634.387/84.392/989.574
+Object.rotation -120.6/-3.60004/92.1
+rem
+rem ***  ***
+rem
+Object.create xp2_rock10m_bf2
+Object.absolutePosition 717.87/77.622/950.912
+Object.rotation -120.6/-3.60004/92.1
+rem
+rem ***  ***
+rem
+Object.create xp2_rock10m_bf2
+Object.absolutePosition 472.461/80.986/674.219
+Object.rotation 175.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rock10m_bf2
+Object.absolutePosition 470.579/79.728/669.418
+Object.rotation 174.9/-1.86693e-005/-180.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rock10m_bf2
+Object.absolutePosition 390.471/86.916/628.386
+Object.rotation 151.7/-40.2/90.4
+rem
+rem ***  ***
+rem
+Object.create xp2_rock20m_bf2
+Object.absolutePosition 885.695/78.455/790.067
+Object.rotation -98.6/-2.71323e-006/36.6
+rem
+rem ***  ***
+rem
+Object.create xp2_rock20m_bf2
+Object.absolutePosition 948.315/86.111/766.257
+Object.rotation -15.2/-3.80001/104.6
+rem
+rem ***  ***
+rem
+Object.create xp2_rock20m_bf2
+Object.absolutePosition 555.559/76.237/759.295
+Object.rotation 6.99995/-21.3/71.3
+rem
+rem ***  ***
+rem
+Object.create xp2_rock20m_bf2
+Object.absolutePosition 487.537/77.502/699.504
+Object.rotation 117.4/-38.3/130.5
+rem
+rem ***  ***
+rem
+Object.create xp2_rock20m_bf2
+Object.absolutePosition 435.943/80.005/641.932
+Object.rotation 117.4/-38.3/130.5
+rem
+rem ***  ***
+rem
+Object.create xp2_rock25m_bf2
+Object.absolutePosition 1052.95/81.235/894.919
+Object.rotation -35.1/-63.8/95.9
+rem
+rem ***  ***
+rem
+Object.create xp2_rock25m_bf2
+Object.absolutePosition 1267.28/93.762/962.641
+Object.rotation -176.5/13.2/-97.7
+rem
+rem ***  ***
+rem
+Object.create xp2_rock25m_bf2
+Object.absolutePosition 876.777/97.02/1006.64
+Object.rotation 65.8/29.0/-90.1
+rem
+rem ***  ***
+rem
+Object.create xp2_rock25m_bf2
+Object.absolutePosition 1186.89/94.873/804.009
+Object.rotation -41.6/31.9/-110.6
+rem
+rem ***  ***
+rem
+Object.create xp2_rock25m_bf2
+Object.absolutePosition 1066.46/98.349/974.638
+Object.rotation -50.8/35.0/-90.2
+rem
+rem ***  ***
+rem
+Object.create xp2_rock25m_bf2
+Object.absolutePosition 1119.03/102.98/992.632
+Object.rotation -51.0/39.2/-91.3
+rem
+rem ***  ***
+rem
+Object.create xp2_rock25m_bf2
+Object.absolutePosition 1290.64/103.252/1121.56
+Object.rotation -9.09995/66.0/-62.5
+rem
+rem ***  ***
+rem
+Object.create xp2_rock25m_bf2
+Object.absolutePosition 1118.04/97.562/981.866
+Object.rotation 139.4/28.4/-86.9
+rem
+rem ***  ***
+rem
+Object.create xp2_rock25m_bf2
+Object.absolutePosition 1474.89/107.452/1036.47
+Object.rotation -152.1/26.2/-88.7
+rem
+rem ***  ***
+rem
+Object.create xp2_rock25m_bf2
+Object.absolutePosition 1245.97/91.961/938.219
+Object.rotation 170.6/13.2/-97.7
+rem
+rem ***  ***
+rem
+Object.create xp2_rock25m_bf2
+Object.absolutePosition 1351.13/104.966/956.374
+Object.rotation 58.5/8.29999/-84.7
+rem
+rem ***  ***
+rem
+Object.create xp2_rock25m_bf2
+Object.absolutePosition 1060.81/95.002/959.336
+Object.rotation 106.5/54.2/75.7
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_1_bf2
+Object.absolutePosition 1396.49/120.076/1255.67
+Object.rotation -84.1/-45.8/14.7
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_1_bf2
+Object.absolutePosition 702.12/99.633/351.376
+Object.rotation -169.5/12.4/3.19996
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_1_bf2
+Object.absolutePosition 1458.65/85.209/1152.38
+Object.rotation -84.1/-45.8/14.7
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_1_bf2
+Object.absolutePosition 734.639/95.703/417.731
+Object.rotation -110.4/3.69999/-33.6
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_1_bf2
+Object.absolutePosition 1339.77/99.948/958.955
+Object.rotation -20.0/5.70001/3.70005
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_1_bf2
+Object.absolutePosition 537.327/82.369/779.43
+Object.rotation 179.0/7.39999/-0.699975
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_1_bf2
+Object.absolutePosition 753.738/81.945/797.243
+Object.rotation 69.6/-3.7/-12.3
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_1_bf2
+Object.absolutePosition 1370.11/107.457/1207.65
+Object.rotation -84.1/-45.8/14.7
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_1_bf2
+Object.absolutePosition 908.279/79.701/787.678
+Object.rotation -145.5/-2.7/-44.8
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_1_bf2
+Object.absolutePosition 1201.53/100.275/1100.61
+Object.rotation -91.4/0.0/1.99998
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_1_bf2
+Object.absolutePosition 1632.63/118.392/1012.65
+Object.rotation -20.0/5.70001/3.70005
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_1_bf2
+Object.absolutePosition 1399.13/84.975/1076.71
+Object.rotation 0.0/19.5/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_1_bf2
+Object.absolutePosition 652.101/76.276/814.87
+Object.rotation -91.7/23.4/14.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_1_bf2
+Object.absolutePosition 1000.74/80.925/819.41
+Object.rotation 0.0/38.6/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_1_bf2
+Object.absolutePosition 782.21/86.291/970.47
+Object.rotation 13.1/-12.3/-175.9
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_1_bf2
+Object.absolutePosition 817.054/89.254/994.587
+Object.rotation 69.6/-3.7/-12.3
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_1_bf2
+Object.absolutePosition 1094.82/91.293/967.055
+Object.rotation -20.0/5.70001/3.70005
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_1_bf2
+Object.absolutePosition 1111.8/97.694/1042.15
+Object.rotation 162.7/-71.6/11.6999
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_bf2
+Object.absolutePosition 1179.4/97.326/1035.09
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 868.632/89.841/991.973
+Object.rotation 44.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 1491.84/114.961/1252.2
+Object.rotation -99.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 892.871/88.256/738.112
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 1167.73/98.367/1053.47
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 1268.61/103.383/1107.43
+Object.rotation -124.6/35.5/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 748.417/98.589/435.942
+Object.rotation -111.4/-1.6/13.4
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 830.414/78.188/766.774
+Object.rotation -95.0/8.50002/1.59998
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 905.665/86.7/744.194
+Object.rotation 38.8/-7.1/4.99999
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 899.541/84.357/783.747
+Object.rotation 95.5/27.5/22.6
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 1141.82/99.203/1016.73
+Object.rotation -35.2/-49.8/-10.5
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 1271.54/94.194/969.283
+Object.rotation -74.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 617.971/88.039/535.356
+Object.rotation -67.9/-10.5/8.60001
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 733.848/86.17/796.592
+Object.rotation -111.4/-1.6/13.4
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 1228.65/92.481/934.477
+Object.rotation -111.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 982.715/82.154/882.568
+Object.rotation -111.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 843.611/82.485/693.832
+Object.rotation 85.0/-8.5/-1.6001
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 822.537/80.277/720.129
+Object.rotation -95.0/8.50002/1.59998
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 683.395/96.718/487.512
+Object.rotation -122.5/1.09999/13.5
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 557.591/83.889/468.35
+Object.rotation -111.4/-1.6/13.4
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 663.391/85.654/614.53
+Object.rotation -177.3/-12.3/7.50002
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 573.021/94.055/435.441
+Object.rotation -21.0/-13.4/-1.59998
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 598.553/81.443/903.436
+Object.rotation -31.1/0.799996/13.4
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 754.306/85.121/949.093
+Object.rotation 124.9/-5.5/-6.69999
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 755.442/93.681/593.852
+Object.rotation -177.3/-12.3/7.50002
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 1110.18/81.006/842.522
+Object.rotation -64.1/-18.0/10.6
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 637.091/84.132/995.452
+Object.rotation 67.9/-12.3/-7.50002
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 1164.98/92.989/817.587
+Object.rotation -124.8/-11.1/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 1161.5/95.129/800.315
+Object.rotation 155.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 1218.97/94.783/850.989
+Object.rotation 155.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 1439.95/109.779/929.394
+Object.rotation -124.6/35.5/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 1481.39/97.749/1174.91
+Object.rotation 145.5/-4.9/-0.799908
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 678.931/78.109/909.355
+Object.rotation 48.4/17.2/-12.6
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 712.932/78.034/877.62
+Object.rotation 67.9/-12.3/-7.50002
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 709.496/78.465/809.329
+Object.rotation -112.1/12.3/7.50002
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 1225.32/92.311/916.646
+Object.rotation -124.6/35.5/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 245.532/97.228/581.54
+Object.rotation -111.4/-1.6/13.4
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 514.27/78.671/743.336
+Object.rotation -161.4/9.40001/22.9
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 287.633/96.958/575.762
+Object.rotation 177.5/12.2/5.79998
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 1003.78/93.571/708.231
+Object.rotation 145.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 1389.99/105.743/948.188
+Object.rotation -35.2/-49.8/-10.5
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 321.151/98.383/602.407
+Object.rotation 139.9/13.2/-2.79995
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 492.657/76.385/703.523
+Object.rotation -72.8/-61.7/19.5
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 1042.5/92.809/772.37
+Object.rotation 145.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 490.717/81.842/708.473
+Object.rotation 139.9/13.2/-2.79995
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 850.871/84.436/812.112
+Object.rotation 44.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 1286.03/95.369/982.087
+Object.rotation 155.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 493.894/76.777/707.279
+Object.rotation 9.29999/-44.9/-50.8
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_medium_02_bf2
+Object.absolutePosition 1127.12/94.667/981.185
+Object.rotation -35.2/-49.8/-10.5
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_small_bf2
+Object.absolutePosition 335.839/102.689/627.543
+Object.rotation -4.99995/-6.2/1.29996
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_small_bf2
+Object.absolutePosition 313.244/102.639/640.422
+Object.rotation -129.9/4.59999/4.30002
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_small_bf2
+Object.absolutePosition 1118.48/90.078/949.084
+Object.rotation -18.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_small_bf2
+Object.absolutePosition 371.107/92.724/643.4
+Object.rotation -4.99995/-6.2/1.29996
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_small_bf2
+Object.absolutePosition 958.554/88.258/757.822
+Object.rotation -129.0/4.8/6.70002
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_small_bf2
+Object.absolutePosition 703.61/84.35/1012.88
+Object.rotation -93.8/13.4/-7.80001
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_small_bf2
+Object.absolutePosition 651.548/85.311/947.669
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_small_bf2
+Object.absolutePosition 996.819/92.134/780.195
+Object.rotation -1.29996/-0.8/4.40002
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_small_bf2
+Object.absolutePosition 1195.74/93.67/1022.86
+Object.rotation -40.5/-1.0/7.40001
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_small_bf2
+Object.absolutePosition 1086.4/85.728/928.876
+Object.rotation -30.0/-0.1/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_small_bf2
+Object.absolutePosition 669.566/79.772/919.621
+Object.rotation 3.10003/6.70001/-12.9
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_small_bf2
+Object.absolutePosition 854.197/77.766/765.359
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_small_bf2
+Object.absolutePosition 1190.27/98.079/1055.95
+Object.rotation -47.9/0.0/6.70002
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_small_bf2
+Object.absolutePosition 588.479/78.429/698.058
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_small_bf2
+Object.absolutePosition 629.877/78.293/786.111
+Object.rotation 91.4/0.700022/-8.20002
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_small_bf2
+Object.absolutePosition 608.972/77.959/693.233
+Object.rotation 0.0/-26.2/-14.4
+rem
+rem ***  ***
+rem
+Object.create xp2_rockpile_small_bf2
+Object.absolutePosition 1104.84/83.017/826.062
+Object.rotation 158.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_service_station_bf2
+Object.absolutePosition 790.072/88.938/830.78
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_sign_01_bf2
+Object.absolutePosition 532.446/83.114/907.055
+Object.rotation 173.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_sign_01_bf2
+Object.absolutePosition 890.178/86.391/770.053
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_sign_01_bf2
+Object.absolutePosition 1148.96/86.049/852.582
+Object.rotation 130.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_sign_01_bf2
+Object.absolutePosition 1408.9/83.238/1098.81
+Object.rotation 144.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_sign_01_bf2
+Object.absolutePosition 1184.73/98.876/1048.94
+Object.rotation 128.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_sign_01_bf2
+Object.absolutePosition 758.202/86.48/861.1
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_sign_01_bf2
+Object.absolutePosition 769.237/90.432/913.287
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_sign_01_bf2
+Object.absolutePosition 356.906/98.783/788.554
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 1304.58/99.508/974.682
+Object.rotation 136.3/3.00001/-2.19998
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 1595.97/119.192/1122.95
+Object.rotation -98.6/1.6/-0.699975
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 615.366/85.283/911.889
+Object.rotation -148.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 760.625/99.209/482.108
+Object.rotation -157.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 767.592/99.209/477.627
+Object.rotation 12.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 751.316/99.254/502.725
+Object.rotation -67.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 1436.13/114.7/958.011
+Object.rotation 25.3/-0.3/1.69996
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 599.243/99.209/450.171
+Object.rotation 112.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 609.631/85.293/922.627
+Object.rotation -32.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 1011.14/96.639/768.86
+Object.rotation 166.5/3.69999/-0.400074
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 1062.95/83.034/824.809
+Object.rotation -3.30002/1.99998/-3.10003
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 1364.94/104.497/919.798
+Object.rotation 95.9/0.900003/5.09997
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 1204.56/99.223/877.186
+Object.rotation -157.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 730.579/88.941/861.178
+Object.rotation 91.4/1.29999/-1.80005
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 1566.26/119.192/1051.3
+Object.rotation 165.0/3.7/-0.199792
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 1552.84/119.192/1036.97
+Object.rotation -105.0/0.19998/3.69999
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 1517.89/117.939/1023.38
+Object.rotation 165.0/3.7/-0.199792
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 1482.16/119.429/964.302
+Object.rotation 144.5/-0.8/-1.80005
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 1485.36/121.672/1013.58
+Object.rotation 165.0/3.7/-0.199792
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 596.754/88.769/515.913
+Object.rotation -157.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 683.618/96.286/588.458
+Object.rotation -157.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 682.15/86.012/590.581
+Object.rotation -157.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 1492.32/108.334/1204.42
+Object.rotation -178.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 518.597/81.615/747.357
+Object.rotation -145.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 801.637/94.469/613.993
+Object.rotation -157.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 1003.73/105.924/686.669
+Object.rotation 100.5/0.400001/2.59993
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 941.054/90.069/763.041
+Object.rotation -151.7/3.00002/2.09994
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 834.838/81.246/798.555
+Object.rotation -173.3/-0.6/2.49998
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 1073.49/90.53/792.077
+Object.rotation -140.0/2.50003/2.70001
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 481.115/85.117/942.774
+Object.rotation 3.50001/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 511.526/104.186/1015.84
+Object.rotation 89.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 512.329/84.838/855.697
+Object.rotation 66.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 904.603/88.522/754.38
+Object.rotation -87.6/-0.6/3.6
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 763.131/90.202/824.2
+Object.rotation -173.3/-0.6/2.49998
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 207.057/125.259/717.114
+Object.rotation 50.5/-0.8/1.19992
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 263.368/115.025/760.224
+Object.rotation 57.3/-1.1/1.29996
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 198.298/110.124/592.282
+Object.rotation -103.0/1.49998/-0.800153
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 512.08/92.408/801.669
+Object.rotation -111.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 660.641/87.172/919.803
+Object.rotation -147.9/-1.6/1.99998
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 742.091/95.853/901.355
+Object.rotation -14.4/-4.9/5.70001
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 657.117/88.535/974.375
+Object.rotation 148.9/2.79998/7.90001
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 738.579/91.974/980.54
+Object.rotation -10.2/5.1/-5.4
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 1332.07/95.594/1018.77
+Object.rotation 136.3/3.00001/-2.19998
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 726.439/81.87/933.097
+Object.rotation -35.3/-1.3/-2.30002
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 527.864/83.745/769.999
+Object.rotation 78.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 1072.43/109.338/1046.91
+Object.rotation 32.1/1.60002/-2.00008
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 1650.31/130.093/1007.52
+Object.rotation -98.6/1.6/-0.699975
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 1635.92/123.511/1186.92
+Object.rotation 88.6/-1.7/0.500068
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 611.956/87.365/1009.48
+Object.rotation 145.3/0.899994/1.19992
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 544.389/85.104/962.742
+Object.rotation -145.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 555.182/86.165/977.338
+Object.rotation 34.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 627.934/87.332/919.327
+Object.rotation -26.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 646.293/87.362/996.37
+Object.rotation 24.0/3.60001/3.70005
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 1030.55/96.124/937.488
+Object.rotation 37.3/-0.4/0.0989117
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 883.517/92.09/687.535
+Object.rotation -157.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 1200.7/95.75/829.677
+Object.rotation -157.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 981.028/112.018/983.226
+Object.rotation -168.9/15.2/4.69999
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 1088.09/96.7/758.365
+Object.rotation -157.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 1156.08/98.201/810.212
+Object.rotation -157.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 727.333/88.342/997.962
+Object.rotation -98.8/2.29999/-2.69994
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 376.977/99.535/795.135
+Object.rotation -151.3/4.09998/2.10003
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 1099.32/86.015/821.109
+Object.rotation 132.6/-3.6/0.300014
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 1264.35/97.924/956.676
+Object.rotation 80.2/-0.2/-3.69999
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 780.786/98.027/988.158
+Object.rotation 23.8/-0.1/3.69999
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 793.238/103.453/1013.8
+Object.rotation 23.8/-0.1/3.69999
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 1074.03/91.075/943.929
+Object.rotation 85.3/1.09998/-2.39996
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 1108.33/93.787/963.824
+Object.rotation 62.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 1033.09/86.265/908.878
+Object.rotation -10.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 1655.01/130.313/1393.09
+Object.rotation -178.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 619.176/85.616/860.68
+Object.rotation -176.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 408.481/101.033/834.959
+Object.rotation -72.5/-2.3/-0.999951
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 702.096/100.351/1056.56
+Object.rotation 23.8/-0.1/3.69999
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 811.964/88.768/810.535
+Object.rotation 106.1/2.39998/0.999951
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 797.865/82.091/794.687
+Object.rotation 78.5/2.60002/-0.199792
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 767.339/90.284/962.455
+Object.rotation 20.8/-2.5/5.20003
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 1414.88/92.567/1051.98
+Object.rotation 136.3/3.00001/-2.19998
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 1134.44/102.241/1018.29
+Object.rotation 102.2/2.10001/-1.80005
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 1116.13/106.097/1003.86
+Object.rotation 91.8/1.70001/-2.19998
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 1089.94/103.334/987.777
+Object.rotation 91.8/1.70001/-2.19998
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 1098.08/103.655/1007.08
+Object.rotation -10.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 1049.17/103.76/958.97
+Object.rotation -10.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 926.917/88.231/779.351
+Object.rotation -173.3/-0.6/2.49998
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 1491.62/109.65/1050.26
+Object.rotation 136.3/3.00001/-2.19998
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 1068.58/95.381/767.225
+Object.rotation 40.0/-2.5/4.30002
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 831.118/84.072/729.577
+Object.rotation -173.3/-0.6/2.49998
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 606.526/80.861/696.374
+Object.rotation -61.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 1589.04/108.432/1330.85
+Object.rotation -53.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 574.696/83.039/673.493
+Object.rotation -111.4/-6.02774e-007/5.1
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 1676.17/128.893/1446.48
+Object.rotation -53.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 438.014/105.773/749.489
+Object.rotation -111.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 400.298/105.509/665.528
+Object.rotation 57.3/-1.1/1.29996
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 1220.9/94.359/933.079
+Object.rotation 146.0/3.29999/-1.69996
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 736.065/89.263/828.043
+Object.rotation 32.1/1.60002/-2.00008
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 1458.2/97.233/1143.52
+Object.rotation 136.3/3.00001/-2.19998
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 1403.88/112.149/891.517
+Object.rotation 25.3/-0.3/1.69996
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 1343.0/101.592/949.699
+Object.rotation 74.5/-0.5/-3.69999
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 876.593/88.926/826.387
+Object.rotation -156.6/-1.3/-1.90002
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 838.228/93.131/902.007
+Object.rotation 153.3/4.80001/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 873.082/93.112/901.127
+Object.rotation 75.6/0.0/-4.90001
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 1491.8/117.776/1232.36
+Object.rotation -53.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 1259.92/114.055/1137.24
+Object.rotation 32.4/2.10001/-1.19992
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 961.098/96.145/699.08
+Object.rotation 3.90003/-3.7/-0.700254
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 711.511/86.03/595.751
+Object.rotation -61.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 914.869/102.471/963.579
+Object.rotation 69.0/0.900014/1.69996
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 1280.06/106.279/1113.26
+Object.rotation -135.6/2.3/2.89996
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 580.96/85.666/902.434
+Object.rotation 167.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 1257.11/98.125/959.998
+Object.rotation 71.5/-0.7/-3.6
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 1028.51/93.832/806.625
+Object.rotation -74.6/-1.4/3.40001
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 1422.46/80.917/1157.38
+Object.rotation -139.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 772.103/89.623/869.689
+Object.rotation -14.4/-4.9/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 583.005/85.3/1002.0
+Object.rotation 34.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 889.041/92.906/975.474
+Object.rotation 129.6/1.89999/1.90002
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 1031.99/98.892/739.311
+Object.rotation 29.4/-3.0/-2.19998
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 623.821/81.766/783.01
+Object.rotation -35.4/2.4/-0.799663
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 660.017/87.634/938.279
+Object.rotation 32.1/1.60002/-2.00008
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 714.21/81.181/962.377
+Object.rotation 160.7/0.600001/2.6
+rem
+rem ***  ***
+rem
+Object.create xp2_sprucetree_cluster01_bf2
+Object.absolutePosition 1589.25/127.663/1157.53
+Object.rotation 51.5/-1.0/1.40012
+rem
+rem ***  ***
+rem
+Object.create xp2_stripmall_office_bf2
+Object.absolutePosition 597.068/82.038/939.412
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_stripmall_section02_bf2
+Object.absolutePosition 533.202/81.911/938.488
+Object.rotation -180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_stripmall_steakhouse_bf2
+Object.absolutePosition 549.859/81.715/890.683
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_trafficlight_01_bf2
+Object.absolutePosition 887.126/89.419/863.483
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_wirefence_01_bf2
+Object.absolutePosition 1599.57/113.053/1048.05
+Object.rotation -180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_wirefence_02_bf2
+Object.absolutePosition 1599.57/113.037/1048.08
+Object.rotation -180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_wirefence_03_bf2
+Object.absolutePosition 389.782/99.052/669.24
+Object.rotation -146.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_wirefence_04_bf2
+Object.absolutePosition 370.132/99.041/718.918
+Object.rotation -146.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create xp2_wirefence_05_bf2
+Object.absolutePosition 234.286/99.039/649.518
+Object.rotation -146.8/0.0/0.0
+rem
+rem *** BF242 has other means of resupply. Remmed this out ***
+rem
+beginRem
+Object.create MedicAmmobox
+Object.absolutePosition 819.916/89.3053/950.258
+Object.rotation 24.3077/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create MedicAmmobox
+Object.absolutePosition 838.682/85.1835/830.636
+Object.rotation 179.259/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create MedicAmmobox
+Object.absolutePosition 1665.24/115.925/1130.62
+Object.rotation 24.3077/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create MedicAmmobox
+Object.absolutePosition 1086.19/105.206/1045.68
+Object.rotation 24.3077/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create MedicAmmobox
+Object.absolutePosition 1049.11/100.378/979.844
+Object.rotation 24.3077/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create MedicAmmobox
+Object.absolutePosition 590.954/89.1044/932.476
+Object.rotation 179.259/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create MedicAmmobox
+Object.absolutePosition 279.524/96.9633/590.97
+Object.rotation -13.0769/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create MedicAmmobox
+Object.absolutePosition 330.046/102.184/685.582
+Object.rotation -13.0769/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create MedicAmmobox
+Object.absolutePosition 454.938/82.7919/476.768
+Object.rotation 54.1977/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create MedicAmmobox
+Object.absolutePosition 515.632/82.0952/865.122
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create MedicAmmobox
+Object.absolutePosition 592.808/78.7595/693.076
+Object.rotation 54.1977/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create MedicAmmobox
+Object.absolutePosition 1057.77/93.146/724.113
+Object.rotation -32.6069/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create MedicAmmobox
+Object.absolutePosition 768.25/87.999/682.983
+Object.rotation 45.7978/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create MedicAmmobox
+Object.absolutePosition 689.46/82.6448/628.313
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create MedicAmmobox
+Object.absolutePosition 1263.36/107.587/854.836
+Object.rotation -32.6069/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create MedicAmmobox
+Object.absolutePosition 1529.2/116.363/990.718
+Object.rotation -46.7091/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create MedicAmmobox
+Object.absolutePosition 1443.52/109.953/911.4
+Object.rotation 36.5059/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create MedicAmmobox
+Object.absolutePosition 1314.54/95.6268/929.104
+Object.rotation 98.9596/0.0/0.0
+endRem

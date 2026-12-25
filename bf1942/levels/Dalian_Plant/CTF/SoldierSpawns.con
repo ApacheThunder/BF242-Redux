@@ -1,0 +1,144 @@
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_16_powerplant_1
+Object.absolutePosition 901.0/154.953/774.0
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_16_powerplant_2
+Object.absolutePosition 971.389/153.633/765.815
+Object.rotation -179.461/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_16_powerplant_3
+Object.absolutePosition 931.0/153.2/734.0
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_16_powerplant_4
+Object.absolutePosition 877.197/154.35/760.733
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_16_powerplant_5
+Object.absolutePosition 971.91/154.735/747.33
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_16_powerplant_6
+Object.absolutePosition 959.0/153.181/767.0
+Object.rotation 135.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_16_powerplant_7
+Object.absolutePosition 980.0/153.181/779.0
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_16_constructionsite_1
+Object.absolutePosition 838.0/153.421/971.881
+Object.rotation 180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_16_constructionsite_2
+Object.absolutePosition 878.521/153.181/982.011
+Object.rotation 90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_16_constructionsite_3
+Object.absolutePosition 874.814/157.675/976.603
+Object.rotation 180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_16_constructionsite_4
+Object.absolutePosition 845.0/153.35/958.0
+Object.rotation 180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_16_constructionsite_6
+Object.absolutePosition 843.0/153.401/946.0
+Object.rotation 180.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_16_constructionsite_5
+Object.absolutePosition 848.296/153.18/931.567
+Object.rotation -158.357/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_16_reactors_2
+Object.absolutePosition 1097.0/153.2/1001.0
+Object.rotation -113.214/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_16_reactors_4
+Object.absolutePosition 1092.0/153.2/993.0
+Object.rotation 60.138/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_16_reactors_6
+Object.absolutePosition 1115.0/154.045/965.0
+Object.rotation 53.126/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_16_reactors_60
+Object.absolutePosition 1121.0/153.181/924.0
+Object.rotation -31.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_16_reactors_7
+Object.absolutePosition 1102.81/154.114/970.49
+Object.rotation 152.358/0.0729996/0.366908
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_16_mainentrance_0
+Object.absolutePosition 768.433/153.775/786.656
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_16_mainentrance_7
+Object.absolutePosition 795.0/153.296/769.0
+Object.rotation -90.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_16_mainentrance_0_0
+Object.absolutePosition 763.0/153.302/792.0
+Object.rotation 0.11535/0.0219982/-2.58005
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_16_mainentrance_10
+Object.absolutePosition 800.464/154.034/841.569
+Object.rotation -90.0/0.199985/-0.300014
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_16_mainentrance_1
+Object.absolutePosition 805.417/154.094/777.889
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_16_mainentrance_2
+Object.absolutePosition 791.472/153.296/754.007
+Object.rotation 0.803082/0.0/0.0

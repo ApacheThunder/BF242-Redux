@@ -1,0 +1,121 @@
+rem
+rem *** Compiled Road Meshes (Generated in 3DS Max using line tool)***
+rem *** Geometry Templates ***
+rem
+
+GeometryTemplate.create StandardMesh Harvest_DirtRoad_m1
+GeometryTemplate.file Roads/Compiled/Harvest/Harvest_DirtRoad_m1
+GeometryTemplate.alphaLodDistance 2048
+
+GeometryTemplate.create StandardMesh Harvest_DirtRoadNarrow_m1
+GeometryTemplate.file Roads/Compiled/Harvest/Harvest_DirtRoadNarrow_m1
+GeometryTemplate.alphaLodDistance 2048
+
+GeometryTemplate.create StandardMesh Harvest_Intersections_m1
+GeometryTemplate.file Roads/Compiled/Harvest/Harvest_Intersections_m1
+
+GeometryTemplate.create StandardMesh Harvest_Streets_01_m1
+GeometryTemplate.file Roads/Compiled/Harvest/Harvest_Streets_01_m1
+
+GeometryTemplate.create StandardMesh Harvest_Streets_02_m1
+GeometryTemplate.file Roads/Compiled/Harvest/Harvest_Streets_02_m1
+
+GeometryTemplate.create StandardMesh Harvest_Streets_03_m1
+GeometryTemplate.file Roads/Compiled/Harvest/Harvest_Streets_03_m1
+
+GeometryTemplate.create StandardMesh Harvest_Streets_04_m1
+GeometryTemplate.file Roads/Compiled/Harvest/Harvest_Streets_04_m1
+
+GeometryTemplate.create StandardMesh Harvest_Streets_05_m1
+GeometryTemplate.file Roads/Compiled/Harvest/Harvest_Streets_05_m1
+
+rem
+rem *** Road Templates ***
+rem
+
+ObjectTemplate.create SimpleObject Harvest_DirtRoad
+ObjectTemplate.setGeometry Harvest_DirtRoad_m1
+ObjectTemplate.createNotInGrid 0
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject Harvest_DirtRoadNarrow
+ObjectTemplate.setGeometry Harvest_DirtRoadNarrow_m1
+ObjectTemplate.createNotInGrid 0
+ObjectTemplate.cullRadiusScale 5
+
+
+ObjectTemplate.create SimpleObject Harvest_Intersections
+ObjectTemplate.setGeometry Harvest_Intersections_m1
+ObjectTemplate.createNotInGrid 0
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject Harvest_Streets_01
+ObjectTemplate.setGeometry Harvest_Streets_01_m1
+ObjectTemplate.createNotInGrid 0
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject Harvest_Streets_02
+ObjectTemplate.setGeometry Harvest_Streets_02_m1
+ObjectTemplate.createNotInGrid 0
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject Harvest_Streets_03
+ObjectTemplate.setGeometry Harvest_Streets_03_m1
+ObjectTemplate.createNotInGrid 0
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject Harvest_Streets_04
+ObjectTemplate.setGeometry Harvest_Streets_04_m1
+ObjectTemplate.createNotInGrid 0
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject Harvest_Streets_05
+ObjectTemplate.setGeometry Harvest_Streets_05_m1
+ObjectTemplate.createNotInGrid 0
+ObjectTemplate.cullRadiusScale 5
+
+
+rem
+rem *** Road Placements ***
+rem
+
+
+Object.create Harvest_DirtRoad
+Object.absolutePosition 0/0.008/0
+Object.setName DirtRoads
+Object.isInGrid 1
+
+Object.create Harvest_DirtRoadNarrow
+Object.absolutePosition 0/0.008/0
+Object.setName DirtRoadsNarrow
+Object.isInGrid 1
+
+Object.create Harvest_Intersections
+Object.absolutePosition 0/0.008/0
+Object.setName Intersections
+Object.isInGrid 1
+
+Object.create Harvest_Streets_01
+Object.absolutePosition 0/0.008/0
+Object.setName Tarmac_Oman_01
+Object.isInGrid 1
+
+Object.create Harvest_Streets_02
+Object.absolutePosition 0/0.008/0
+Object.setName Tarmac_Oman_02
+Object.isInGrid 1
+
+Object.create Harvest_Streets_03
+Object.absolutePosition 0/0.008/0
+Object.setName Tarmac_Oman_03
+Object.isInGrid 1
+
+Object.create Harvest_Streets_04
+Object.absolutePosition 0/0.008/0
+Object.setName Tarmac_Oman_04
+Object.isInGrid 1
+
+Object.create Harvest_Streets_05
+Object.absolutePosition 0/0.008/0
+Object.setName Tarmac_Oman_05
+Object.isInGrid 1

@@ -1,0 +1,17 @@
+newPatch
+load @ROOT/Sound/@RTD/harbour_ambient.wav
+loop
+stereo
+minDistance 50
+volume 1
+priority -5
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 20
+	param 40
+	param 1
+	param -1	
+endEffect

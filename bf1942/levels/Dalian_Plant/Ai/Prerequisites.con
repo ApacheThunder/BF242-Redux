@@ -1,0 +1,15 @@
+if v_arg1 == host
+
+rem * Assault *
+aiStrategy.createPrerequisite assaultPrereq
+aiStrategy.addCondition trueCond    10.0
+
+rem * Beach Defence *
+aiStrategy.createPrerequisite beachDefencePrereq
+aiStrategy.addCondition min5CPCond  10.0
+
+rem * Repulse *
+aiStrategy.createPrerequisite repulsePrereq
+aiStrategy.addCondition minTwoEnemyCPCond  5.0
+
+endIf

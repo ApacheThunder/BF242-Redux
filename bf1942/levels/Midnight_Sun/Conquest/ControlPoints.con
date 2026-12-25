@@ -1,0 +1,48 @@
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_oilport
+Object.absolutePosition 771.092/82.703/650.588
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_pipelinevalve
+Object.absolutePosition 1037.55/95.959/751.185
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_pumpingstation
+Object.absolutePosition 1272.38/110.843/887.389
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_radiotower
+Object.absolutePosition 1071.0/100.269/1003.99
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_rverairbase
+Object.absolutePosition 405.97/102.203/718.783
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_salmonpass
+Object.absolutePosition 1574.58/115.997/1029.34
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_sandpit
+Object.absolutePosition 844.059/89.179/967.164
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_valdez
+Object.absolutePosition 535.958/82.061/880.47
+Object.rotation 0.0/0.0/0.0

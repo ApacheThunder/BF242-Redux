@@ -1,0 +1,64 @@
+ObjectTemplate.create SpawnPoint CP_16p_Ms_SandPit_0_1_0
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 3
+ObjectTemplate.setSpawnId 1
+
+ObjectTemplate.create SpawnPoint CP_16p_Ms_SandPit_0_2_0
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 3
+ObjectTemplate.setSpawnId 2
+
+ObjectTemplate.create SpawnPoint CP_16p_Ms_SandPit_0_3_0
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 3
+ObjectTemplate.setSpawnId 3
+
+ObjectTemplate.create SpawnPoint CP_16p_Ms_SandPit_0_4_0
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 3
+ObjectTemplate.setSpawnId 4
+
+ObjectTemplate.create SpawnPoint CP_16p_Ms_SandPit_0_5
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 3
+ObjectTemplate.setSpawnId 7
+
+ObjectTemplate.create SpawnPoint CP_16p_Ms_Village_1
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 1
+ObjectTemplate.setSpawnId 14
+
+ObjectTemplate.create SpawnPoint CP_16p_Ms_Village_2
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 1
+ObjectTemplate.setSpawnId 15
+
+ObjectTemplate.create SpawnPoint CP_16p_Ms_Village_3
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 1
+ObjectTemplate.setSpawnId 16
+
+ObjectTemplate.create SpawnPoint CP_16p_Ms_Village_4
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 1
+ObjectTemplate.setSpawnId 17
+
+ObjectTemplate.create SpawnPoint CP_16p_Ms_Village_5
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 1
+ObjectTemplate.setSpawnId 18
+
+ObjectTemplate.create SpawnPoint CP_16p_Ms_Village_6
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 1
+ObjectTemplate.setSpawnId 19
+
+ObjectTemplate.create SpawnPoint CP_16p_Ms_SandPit_0_6
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 3
+ObjectTemplate.setSpawnId 24
+
+ObjectTemplate.create SpawnPoint CP_16p_Ms_SandPit_0_7
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 3
+ObjectTemplate.setSpawnId 25

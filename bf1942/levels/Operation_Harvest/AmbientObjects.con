@@ -1,0 +1,130 @@
+sound.reserve2dStereoChans 2/4/4
+sound.relaxHwReservations 0.5/0.5/0
+
+EnvironmentSound.load Sounds/harvest_main.ssc
+
+
+ObjectTemplate.create AreaObject S_Ambientmusic_1
+ObjectTemplate.loadSoundScript Sounds/harvest_music.ssc
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.triggerRadius 40
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 1/1
+ObjectTemplate.addLinePoint 1/-1
+ObjectTemplate.addLinePoint -1/-1
+ObjectTemplate.addLinePoint -1/1
+
+
+ObjectTemplate.create AreaObject S_Ambientmusic_2
+ObjectTemplate.loadSoundScript Sounds/harvest_music.ssc
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.triggerRadius 40
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 1/1
+ObjectTemplate.addLinePoint 1/-1
+ObjectTemplate.addLinePoint -1/-1
+ObjectTemplate.addLinePoint -1/1
+
+
+ObjectTemplate.create AreaObject S_Ambientmusic_3
+ObjectTemplate.loadSoundScript Sounds/harvest_music.ssc
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.triggerRadius 40
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 1/1
+ObjectTemplate.addLinePoint 1/-1
+ObjectTemplate.addLinePoint -1/-1
+ObjectTemplate.addLinePoint -1/1
+
+
+ObjectTemplate.create AreaObject S_Ambientmusic_4
+ObjectTemplate.loadSoundScript Sounds/harvest_music.ssc
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.triggerRadius 40
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 1/1
+ObjectTemplate.addLinePoint 1/-1
+ObjectTemplate.addLinePoint -1/-1
+ObjectTemplate.addLinePoint -1/1
+
+
+ObjectTemplate.create AreaObject S_Ambientmusic_5
+ObjectTemplate.loadSoundScript Sounds/harvest_music.ssc
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.triggerRadius 40
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 1/1
+ObjectTemplate.addLinePoint 1/-1
+ObjectTemplate.addLinePoint -1/-1
+ObjectTemplate.addLinePoint -1/1
+
+
+ObjectTemplate.create AreaObject S_Ambientmusic_6
+ObjectTemplate.loadSoundScript Sounds/harvest_music.ssc
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.triggerRadius 40
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 1/1
+ObjectTemplate.addLinePoint 1/-1
+ObjectTemplate.addLinePoint -1/-1
+ObjectTemplate.addLinePoint -1/1
+
+
+ObjectTemplate.create AreaObject S_Ambientmusic_7
+ObjectTemplate.loadSoundScript Sounds/harvest_music.ssc
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.triggerRadius 40
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 1/1
+ObjectTemplate.addLinePoint 1/-1
+ObjectTemplate.addLinePoint -1/-1
+ObjectTemplate.addLinePoint -1/1
+
+
+ObjectTemplate.create AreaObject S_Ambientmusic_8
+ObjectTemplate.loadSoundScript Sounds/harvest_music.ssc
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.triggerRadius 40
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 1/1
+ObjectTemplate.addLinePoint 1/-1
+ObjectTemplate.addLinePoint -1/-1
+ObjectTemplate.addLinePoint -1/1
+
+
+ObjectTemplate.create AreaObject S_Ambientmusic_9
+ObjectTemplate.loadSoundScript Sounds/harvest_music.ssc
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.triggerRadius 40
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 1/1
+ObjectTemplate.addLinePoint 1/-1
+ObjectTemplate.addLinePoint -1/-1
+ObjectTemplate.addLinePoint -1/1
+
+Object.create s_ambientmusic_1
+Object.absolutePosition 1424.67/25.87/1194.24
+
+Object.create s_ambientmusic_2
+Object.absolutePosition 1649.7/25.643/1198.83
+
+Object.create s_ambientmusic_3
+Object.absolutePosition 1243.7/29.81/1097.99
+
+Object.create s_ambientmusic_4
+Object.absolutePosition 1114.25/25.501/1064.05
+
+Object.create s_ambientmusic_5
+Object.absolutePosition 1030.01/25.635/956.494
+
+Object.create s_ambientmusic_6
+Object.absolutePosition 896.452/27.325/1069.19
+
+Object.create s_ambientmusic_7
+Object.absolutePosition 850.554/35.048/965.117
+
+Object.create s_ambientmusic_8
+Object.absolutePosition 804.365/34.153/723.345
+
+Object.create s_ambientmusic_9
+Object.absolutePosition 637.069/34.625/961.017

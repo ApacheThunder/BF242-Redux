@@ -1,0 +1,28 @@
+rem
+rem *** CTF Flags/Bases  ***
+rem
+
+Object.create CHFlag_CTF
+Object.absolutePosition 535.963/81.909/880.472
+
+Object.create CHBase_CTF
+Object.absolutePosition 535.963/81.909/880.472
+
+Object.create USBase_CTF
+Object.absolutePosition 835.304/89.179/967.273
+
+Object.create USFlag_CTF
+Object.absolutePosition 835.304/89.179/967.273
+
+
+rem
+rem *** Invisible Uncaps ***
+rem
+
+Object.create CP_16p_Ms_SandPit_0
+Object.absolutePosition 835.304/89.179/967.273
+Object.rotation 0/0/0
+
+Object.create CP_16p_Ms_Village
+Object.absolutePosition 535.963/81.909/880.472
+Object.rotation 0/0/0

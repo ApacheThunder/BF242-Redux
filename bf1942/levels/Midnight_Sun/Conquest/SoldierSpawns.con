@@ -1,0 +1,450 @@
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_valdez_14
+Object.absolutePosition 676.677/77.929/934.776
+Object.rotation 104.615/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_valdez_13
+Object.absolutePosition 679.11/77.962/927.632
+Object.rotation 93.589/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_valdez_12
+Object.absolutePosition 597.206/78.463/811.18
+Object.rotation 159.51/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_valdez_11
+Object.absolutePosition 603.586/78.858/811.546
+Object.rotation 163.369/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_valdez_10
+Object.absolutePosition 629.339/77.391/793.825
+Object.rotation -106.209/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_valdez_9
+Object.absolutePosition 567.027/81.909/881.799
+Object.rotation 124.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_valdez_5
+Object.absolutePosition 495.971/81.787/929.141
+Object.rotation 108.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_valdez_3
+Object.absolutePosition 526.764/81.881/922.986
+Object.rotation -155.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_valdez_2
+Object.absolutePosition 519.977/81.909/890.807
+Object.rotation 19.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_valdez_1
+Object.absolutePosition 543.027/82.091/906.0
+Object.rotation 70.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_valdez_0_2
+Object.absolutePosition 545.98/81.909/876.585
+Object.rotation 127.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_valdez_0_1
+Object.absolutePosition 576.58/81.909/902.193
+Object.rotation -70.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_valdez_0_0
+Object.absolutePosition 496.71/81.909/902.8
+Object.rotation 70.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_valdez_0
+Object.absolutePosition 538.85/81.909/894.845
+Object.rotation -22.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_sandpit_6_0
+Object.absolutePosition 812.175/89.179/961.936
+Object.rotation 82.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_sandpit_5_0
+Object.absolutePosition 853.366/88.617/998.903
+Object.rotation -163.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_sandpit_4_0
+Object.absolutePosition 829.367/88.617/996.396
+Object.rotation 153.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_sandpit_3_0
+Object.absolutePosition 836.941/89.179/959.976
+Object.rotation 50.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_sandpit_2_0
+Object.absolutePosition 876.236/89.672/982.652
+Object.rotation -119.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_sandpit_1_0
+Object.absolutePosition 856.615/89.179/959.576
+Object.rotation -10.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_salmonpass_15
+Object.absolutePosition 1542.54/115.997/982.414
+Object.rotation 34.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_salmonpass_14
+Object.absolutePosition 1560.06/115.997/954.042
+Object.rotation 10.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_salmonpass_12
+Object.absolutePosition 1655.39/115.997/1076.31
+Object.rotation -119.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_salmonpass_11
+Object.absolutePosition 1654.45/115.997/1141.04
+Object.rotation -144.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_salmonpass_10
+Object.absolutePosition 1601.44/115.997/1080.1
+Object.rotation 120.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_salmonpass_9
+Object.absolutePosition 1679.68/115.997/1114.15
+Object.rotation -126.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_salmonpass_8
+Object.absolutePosition 1662.43/115.997/1126.77
+Object.rotation -138.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_salmonpass_7
+Object.absolutePosition 1577.89/115.997/970.15
+Object.rotation -87.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_salmonpass_6
+Object.absolutePosition 1535.77/115.997/934.072
+Object.rotation 4.69999/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_salmonpass_5
+Object.absolutePosition 1551.51/115.997/1011.03
+Object.rotation 133.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_salmonpass_3
+Object.absolutePosition 1619.47/115.997/1098.93
+Object.rotation 2.30002/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_salmonpass_2
+Object.absolutePosition 1660.39/115.997/1089.18
+Object.rotation -145.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_salmonpass_1
+Object.absolutePosition 1633.75/115.997/1121.76
+Object.rotation -176.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_salmonpass_0_0
+Object.absolutePosition 1521.23/115.997/952.267
+Object.rotation 35.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_salmonpass_0
+Object.absolutePosition 1566.41/115.997/1026.2
+Object.rotation 85.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_rverairbase_13
+Object.absolutePosition 433.641/77.759/631.787
+Object.rotation 140.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_rverairbase_12
+Object.absolutePosition 286.977/97.125/613.842
+Object.rotation 161.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_rverairbase_11
+Object.absolutePosition 439.74/77.726/627.641
+Object.rotation 85.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_rverairbase_10
+Object.absolutePosition 443.356/77.772/636.541
+Object.rotation 66.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_rverairbase_9
+Object.absolutePosition 245.305/102.203/646.762
+Object.rotation 65.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_rverairbase_8
+Object.absolutePosition 328.172/102.203/707.703
+Object.rotation -106.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_rverairbase_7
+Object.absolutePosition 378.673/102.203/713.586
+Object.rotation -105.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_rverairbase_6
+Object.absolutePosition 355.367/102.203/703.924
+Object.rotation -145.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_rverairbase_12_0
+Object.absolutePosition 469.287/80.507/660.825
+Object.rotation -176.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_rverairbase_0_2
+Object.absolutePosition 325.456/102.203/693.397
+Object.rotation 81.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_rverairbase_0_1
+Object.absolutePosition 266.036/102.208/629.515
+Object.rotation 122.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_rverairbase_0_0
+Object.absolutePosition 237.016/102.203/624.99
+Object.rotation 78.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_rverairbase_0
+Object.absolutePosition 260.646/97.125/603.188
+Object.rotation 153.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_radiotower_7
+Object.absolutePosition 1067.63/100.331/1014.37
+Object.rotation 162.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_radiotower_6
+Object.absolutePosition 1036.75/100.269/1000.22
+Object.rotation 84.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_radiotower_2
+Object.absolutePosition 1036.0/100.269/989.992
+Object.rotation 66.1/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_radiotower_1
+Object.absolutePosition 1053.0/100.269/979.992
+Object.rotation 8.09999/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_radiotower_0_1
+Object.absolutePosition 1096.0/100.269/1003.99
+Object.rotation -65.7/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_radiotower_0_0
+Object.absolutePosition 1061.0/108.292/1038.99
+Object.rotation 171.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_radiotower_0
+Object.absolutePosition 1056.0/100.272/1014.99
+Object.rotation 156.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_pumpingstation_8
+Object.absolutePosition 1246.9/95.63/853.853
+Object.rotation 37.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_pumpingstation_7
+Object.absolutePosition 1275.98/97.296/921.924
+Object.rotation 179.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_pumpingstation_6
+Object.absolutePosition 1297.0/95.63/900.994
+Object.rotation -118.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_pumpingstation_5
+Object.absolutePosition 1243.0/96.997/907.994
+Object.rotation 106.6/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_pumpingstation_4
+Object.absolutePosition 1260.0/96.997/922.994
+Object.rotation 136.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_pumpingstation_3
+Object.absolutePosition 1278.0/95.63/863.994
+Object.rotation -7.00001/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_pumpingstation_2
+Object.absolutePosition 1232.0/96.997/886.994
+Object.rotation 107.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_pumpingstation_1
+Object.absolutePosition 1302.0/95.63/881.994
+Object.rotation -81.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_pipelinevalve_7
+Object.absolutePosition 1075.67/93.114/736.071
+Object.rotation -68.4/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_pipelinevalve_6
+Object.absolutePosition 1039.08/92.867/774.193
+Object.rotation -176.2/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_pipelinevalve_2
+Object.absolutePosition 1041.0/97.437/698.97
+Object.rotation 7.19999/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_pipelinevalve_1
+Object.absolutePosition 1043.78/96.205/751.671
+Object.rotation -52.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_pipelinevalve_0_1
+Object.absolutePosition 1056.26/92.864/719.915
+Object.rotation -63.8/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_pipelinevalve_0_0
+Object.absolutePosition 1018.0/92.859/711.97
+Object.rotation 15.3/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_pipelinevalve_0
+Object.absolutePosition 1020.33/92.859/769.685
+Object.rotation 172.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_oilport_6
+Object.absolutePosition 818.008/82.703/674.994
+Object.rotation -49.5/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_oilport_5
+Object.absolutePosition 755.178/82.703/651.157
+Object.rotation 92.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_oilport_4
+Object.absolutePosition 776.962/82.703/677.9
+Object.rotation -167.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_oilport_1
+Object.absolutePosition 730.008/82.703/636.994
+Object.rotation 175.9/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_oilport_0
+Object.absolutePosition 784.722/82.703/640.777
+Object.rotation -54.3/0.0/0.0

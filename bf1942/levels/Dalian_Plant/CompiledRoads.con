@@ -1,0 +1,147 @@
+rem
+rem *** Compiled Road Meshes (Generated in 3DS Max using line tool)***
+rem *** Geometry Templates ***
+rem
+
+GeometryTemplate.create StandardMesh DirtRoad_Dalian_01_m1
+GeometryTemplate.file Roads/Compiled/Dalian/DirtRoad_Dalian_01_m1
+GeometryTemplate.alphaLodDistance 2048
+
+GeometryTemplate.create StandardMesh DirtRoad_Dalian_02_m1
+GeometryTemplate.file Roads/Compiled/Dalian/DirtRoad_Dalian_02_m1
+GeometryTemplate.alphaLodDistance 2048
+
+GeometryTemplate.create StandardMesh DirtRoad_Dalian_03_m1
+GeometryTemplate.file Roads/Compiled/Dalian/DirtRoad_Dalian_03_m1
+GeometryTemplate.alphaLodDistance 2048
+
+GeometryTemplate.create StandardMesh DirtRoad_Dalian_04_m1
+GeometryTemplate.file Roads/Compiled/Dalian/DirtRoad_Dalian_04_m1
+GeometryTemplate.alphaLodDistance 2048
+
+GeometryTemplate.create StandardMesh DirtRoad_Dalian_05_m1
+GeometryTemplate.file Roads/Compiled/Dalian/DirtRoad_Dalian_05_m1
+GeometryTemplate.alphaLodDistance 2048
+
+GeometryTemplate.create StandardMesh Dalian_Highway_m1
+GeometryTemplate.file Roads/Compiled/Dalian/Highway_m1
+
+GeometryTemplate.create StandardMesh Dalian_Paved1Lane_01_m1
+GeometryTemplate.file Roads/Compiled/Dalian/Paved1Lane_01_m1
+
+GeometryTemplate.create StandardMesh Dalian_Paved1Lane_02_m1
+GeometryTemplate.file Roads/Compiled/Dalian/Paved1Lane_02_m1
+
+GeometryTemplate.create StandardMesh Dalian_Paved1Lane_03_m1
+GeometryTemplate.file Roads/Compiled/Dalian/Paved1Lane_03_m1
+
+GeometryTemplate.create StandardMesh Dalian_Paved1Lane_04_m1
+GeometryTemplate.file Roads/Compiled/Dalian/Paved1Lane_04_m1
+
+rem
+rem *** Road Templates ***
+rem
+
+ObjectTemplate.create SimpleObject DirtRoad_Dalian_01
+ObjectTemplate.setGeometry DirtRoad_Dalian_01_m1
+ObjectTemplate.createNotInGrid 0
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject DirtRoad_Dalian_02
+ObjectTemplate.setGeometry DirtRoad_Dalian_02_m1
+ObjectTemplate.createNotInGrid 0
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject DirtRoad_Dalian_03
+ObjectTemplate.setGeometry DirtRoad_Dalian_03_m1
+ObjectTemplate.createNotInGrid 0
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject DirtRoad_Dalian_04
+ObjectTemplate.setGeometry DirtRoad_Dalian_04_m1
+ObjectTemplate.createNotInGrid 0
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject DirtRoad_Dalian_05
+ObjectTemplate.setGeometry DirtRoad_Dalian_05_m1
+ObjectTemplate.createNotInGrid 0
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject Dalian_Highway
+ObjectTemplate.setGeometry Dalian_Highway_m1
+ObjectTemplate.createNotInGrid 0
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject Dalian_Paved1Lane_01
+ObjectTemplate.setGeometry Dalian_Paved1Lane_01_m1
+ObjectTemplate.createNotInGrid 0
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject Dalian_Paved1Lane_02
+ObjectTemplate.setGeometry Dalian_Paved1Lane_02_m1
+ObjectTemplate.createNotInGrid 0
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject Dalian_Paved1Lane_03
+ObjectTemplate.setGeometry Dalian_Paved1Lane_03_m1
+ObjectTemplate.createNotInGrid 0
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject Dalian_Paved1Lane_04
+ObjectTemplate.setGeometry Dalian_Paved1Lane_04_m1
+ObjectTemplate.createNotInGrid 0
+ObjectTemplate.cullRadiusScale 5
+
+rem
+rem *** Road Placements ***
+rem
+
+Object.create DirtRoad_Dalian_01
+Object.absolutePosition 0/0.02/0
+Object.setName DirtRoad_01
+Object.isInGrid 1
+
+Object.create DirtRoad_Dalian_02
+Object.absolutePosition 0/0.02/0
+Object.setName DirtRoad_02
+Object.isInGrid 1
+
+Object.create DirtRoad_Dalian_03
+Object.absolutePosition 0/0.02/0
+Object.setName DirtRoad_03
+Object.isInGrid 1
+
+Object.create DirtRoad_Dalian_04
+Object.absolutePosition 0/0.02/0
+Object.setName DirtRoad_04
+Object.isInGrid 1
+
+Object.create DirtRoad_Dalian_05
+Object.absolutePosition 0/0.02/0
+Object.setName DirtRoad_05
+Object.isInGrid 1
+
+Object.create Dalian_Highway
+Object.absolutePosition 0/-0.2/0
+Object.setName Highway
+Object.isInGrid 1
+
+Object.create Dalian_Paved1Lane_01
+Object.absolutePosition 0/-0.2/0
+Object.setName Paved1Lane_01
+Object.isInGrid 1
+
+Object.create Dalian_Paved1Lane_02
+Object.absolutePosition 0/-0.2/0
+Object.setName Paved1Lane_02
+Object.isInGrid 1
+
+Object.create Dalian_Paved1Lane_03
+Object.absolutePosition 0/-0.2/0
+Object.setName Paved1Lane_03
+Object.isInGrid 1
+
+Object.create Dalian_Paved1Lane_04
+Object.absolutePosition 0/-0.2/0
+Object.setName Paved1Lane_04
+Object.isInGrid 1

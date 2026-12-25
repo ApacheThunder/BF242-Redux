@@ -1,0 +1,448 @@
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_reactors_shooper
+Object.absolutePosition 1139.09/153.2/928.994
+Object.rotation -32.0/0.0/0.0
+Object.setOSid 1
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_reactors_jeep
+Object.absolutePosition 1188.0/147.092/975.0
+Object.rotation -111.163/0.0/0.0
+Object.setOSid 1
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_uscarrier_shopper
+Object.absolutePosition 1810.56/162.074/1029.04
+Object.rotation -50.0/0.0/0.0
+Object.setOSid 5
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_southdocks_jeep
+Object.absolutePosition 1273.09/147.099/800.44
+Object.rotation -158.483/0.0/0.0
+Object.setOSid 7
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_northdocks_aa
+Object.absolutePosition 1093.1/144.487/1194.93
+Object.rotation 128.268/0.0/0.0
+Object.setOSid 6
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_reactors_at
+Object.absolutePosition 1096.8/153.181/969.805
+Object.rotation -118.796/0.0/0.0
+Object.setOSid 1
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_mainentrance_heavytank
+Object.absolutePosition 774.0/153.296/777.0
+Object.rotation 90.0/0.0/0.0
+Object.setOSid 8
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_mainentrance_at
+Object.absolutePosition 804.992/153.296/807.986
+Object.rotation 72.885/0.0/0.0
+Object.setOSid 8
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_uscarrier_trshooper
+Object.absolutePosition 1809.0/163.534/987.0
+Object.rotation -60.0/0.0/0.0
+Object.setOSid 5
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_uscarrier_tshooper
+Object.absolutePosition 1822.0/163.591/1006.0
+Object.rotation -50.0/0.0/0.0
+Object.setOSid 5
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_uscarrier_boat1
+Object.absolutePosition 1810.72/141.4/988.31
+Object.rotation -174.433/0.0/0.0
+Object.setOSid 5
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_uscarrier_boat2
+Object.absolutePosition 1789.98/141.4/989.12
+Object.rotation -178.139/0.0/0.0
+Object.setOSid 5
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_southdocks_lightjeep
+Object.absolutePosition 1285.0/147.735/760.0
+Object.rotation -12.5/0.0/0.0
+Object.setOSid 7
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_airfield_lightjeep
+Object.absolutePosition 291.0/185.017/755.0
+Object.rotation -180.0/0.0/0.0
+Object.setOSid 2
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_uscarrier_mobileradar_us_dest
+Object.absolutePosition 1808.0/171.478/1093.0
+Object.rotation 0.0/0.0/0.0
+Object.setOSid 5
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_airfield_0_0
+Object.absolutePosition 390.551/184.096/673.424
+Object.rotation 35.507/0.0/0.0
+Object.setOSid 2
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_airfield_attakheli
+Object.absolutePosition 206.364/184.146/891.633
+Object.rotation 150.0/0.0/0.0
+Object.setOSid 2
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_airfield_heavytank
+Object.absolutePosition 420.0/184.096/649.0
+Object.rotation 37.105/0.0/0.0
+Object.setOSid 2
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_airfield_1
+Object.absolutePosition 292.093/184.096/690.859
+Object.rotation 59.394/0.0/0.0
+Object.setOSid 2
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_airfield_fighter
+Object.absolutePosition 230.596/186.243/905.238
+Object.rotation 152.108/0.0/0.0
+Object.setOSid 2
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_uscarrier_aircontroltower
+Object.absolutePosition 1811.25/162.074/1162.99
+Object.rotation -90.7/0.0/0.0
+Object.setOSid 5
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_airfield_art
+Object.absolutePosition 416.881/191.998/756.95
+Object.rotation 89.288/0.0/0.0
+Object.setOSid 2
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_airfield_0_1
+Object.absolutePosition 453.0/182.699/749.0
+Object.rotation 89.495/0.0/0.0
+Object.setOSid 2
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_airfield_0_2
+Object.absolutePosition 453.399/182.699/721.062
+Object.rotation 89.959/0.0/0.0
+Object.setOSid 2
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_airfield_transheli
+Object.absolutePosition 385.85/184.096/707.929
+Object.rotation 80.848/0.0/0.0
+Object.setOSid 2
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_uscarrier_art
+Object.absolutePosition 1821.0/149.797/586.0
+Object.rotation -70.095/0.0/0.0
+Object.setOSid 5
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_uscarrier_0_2
+Object.absolutePosition 1839.07/149.797/575.599
+Object.rotation -69.427/0.0/0.0
+Object.setOSid 5
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_uscarrier_1
+Object.absolutePosition 1819.0/149.797/567.0
+Object.rotation -72.932/0.0/0.0
+Object.setOSid 5
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_mainentrance_attakheli
+Object.absolutePosition 774.249/153.097/839.502
+Object.rotation 133.1/0.700013/0.0
+Object.setOSid 8
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_warehouse_apc
+Object.absolutePosition 812.973/153.2/1099.68
+Object.rotation -10.625/0.0/0.0
+Object.setOSid 3
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_warehouse_lightjeep
+Object.absolutePosition 859.879/153.809/1097.89
+Object.rotation -86.756/0.0/0.0
+Object.setOSid 3
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_maintenancebuilding_apc
+Object.absolutePosition 988.238/153.833/666.128
+Object.rotation 0.0/0.0/0.0
+Object.setOSid 4
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_southdocks_heavytank
+Object.absolutePosition 1282.0/147.099/802.0
+Object.rotation -156.672/0.0/0.0
+Object.setOSid 7
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_northdocks_apc
+Object.absolutePosition 1100.91/144.394/1214.35
+Object.rotation -89.453/0.0/0.0
+Object.setOSid 6
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_airfield_ch_us_smg
+Object.absolutePosition 445.244/189.239/710.147
+Object.rotation 1.91602/0.0/0.0
+Object.setOSid 2
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_airfield_ch_us_smg_0
+Object.absolutePosition 418.147/189.275/717.29
+Object.rotation 18.083/0.398016/1.98199
+Object.setOSid 2
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_uscarrier_defence_back
+Object.absolutePosition 1798.4/159.805/971.0
+Object.rotation -90.0/0.0/0.0
+Object.setOSid 5
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_uscarrier_defence_front
+Object.absolutePosition 1811.12/168.686/1129.93
+Object.rotation 90.0/0.0/0.0
+Object.setOSid 5
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_uscarrier_ch_us_vtol
+Object.absolutePosition 1790.52/164.191/996.628
+Object.rotation 0.0/0.0/0.0
+Object.setOSid 5
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_uscarrier_ch_us_vtol_0
+Object.absolutePosition 1776.83/162.074/1047.71
+Object.rotation -89.259/0.0/0.0
+Object.setOSid 5
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_mainentrance_ch_us_smg
+Object.absolutePosition 807.674/154.405/824.149
+Object.rotation 90.0/0.0/0.0
+Object.setOSid 8
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_mainentrance_ch_us_smg_0
+Object.absolutePosition 807.671/154.405/806.0
+Object.rotation 90.0/0.0/0.0
+Object.setOSid 8
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_mainentrance_ch_us_smg_1
+Object.absolutePosition 758.207/154.786/810.003
+Object.rotation -90.0/0.800005/-0.100871
+Object.setOSid 8
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_warehouse_ch_us_smg
+Object.absolutePosition 834.404/154.309/1048.44
+Object.rotation -180.0/0.0/0.0
+Object.setOSid 3
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_warehouse_ch_us_smg_0
+Object.absolutePosition 824.824/154.29/1124.1
+Object.rotation 90.0/0.0/0.0
+Object.setOSid 3
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_uscarrier_aas
+Object.absolutePosition 1828.0/149.797/574.0
+Object.rotation -67.931/0.0/0.0
+Object.setOSid 5
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_uscarrier_ch_us_spdboat
+Object.absolutePosition 1769.0/141.4/562.0
+Object.rotation -90.0/0.0/0.0
+Object.setOSid 5
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_airfield_as
+Object.absolutePosition 397.301/184.096/658.398
+Object.rotation 55.95/0.0/0.0
+Object.setOSid 2
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_airfield_as2
+Object.absolutePosition 380.757/184.096/688.301
+Object.rotation 55.95/0.0/0.0
+Object.setOSid 2
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_airfield_as3
+Object.absolutePosition 365.0/184.096/720.0
+Object.rotation 91.501/0.0/0.0
+Object.setOSid 2
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_airfield_as4
+Object.absolutePosition 229.184/184.096/850.438
+Object.rotation 80.451/0.0/0.0
+Object.setOSid 2
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_airfield_as5
+Object.absolutePosition 235.643/184.096/865.834
+Object.rotation 111.542/0.0/0.0
+Object.setOSid 2
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_airfield_ch_us_lightjeep
+Object.absolutePosition 224.043/184.096/863.905
+Object.rotation 122.8/0.0/0.0
+Object.setOSid 2
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_northdocks_ch_us_lightjeep
+Object.absolutePosition 1067.39/144.394/1225.9
+Object.rotation 180.0/0.0/0.0
+Object.setOSid 6
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_northdocks_ch_us_lightjeep_0
+Object.absolutePosition 1104.8/144.394/1201.99
+Object.rotation -90.0/0.0/0.0
+Object.setOSid 6
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_warehouse_ch_us_lightjeep
+Object.absolutePosition 869.193/153.181/1069.18
+Object.rotation -90.0/0.0/0.0
+Object.setOSid 3
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_reactors_ch_us_lightjeep
+Object.absolutePosition 1110.0/153.116/1000.0
+Object.rotation 180.0/0.0/0.0
+Object.setOSid 1
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_maintenancebuilding_ch_us_lightjeep
+Object.absolutePosition 1004.0/154.249/627.0
+Object.rotation -136.078/0.0/0.0
+Object.setOSid 4
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_mainentrance_ch_us_lightjeep
+Object.absolutePosition 774.0/153.296/769.0
+Object.rotation 90.687/0.0/0.0
+Object.setOSid 8
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_maintenancebuilding_ch_us_aas
+Object.absolutePosition 998.954/153.296/564.979
+Object.rotation 52.073/0.0/0.0
+Object.setOSid 4
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_mainentrance_ch_us_aas
+Object.absolutePosition 772.375/153.097/884.843
+Object.rotation 90.0/0.0/0.0
+Object.setOSid 8
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_southdocks_ch_us_aas
+Object.absolutePosition 1269.49/153.296/837.416
+Object.rotation 40.073/0.0/0.0
+Object.setOSid 7
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_airfield_ch_us_apc
+Object.absolutePosition 395.127/184.096/670.811
+Object.rotation 39.963/0.0/0.0
+Object.setOSid 2
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_reactors_ch_us_heavytank
+Object.absolutePosition 1173.0/146.974/988.0
+Object.rotation -137.618/0.0/0.0
+Object.setOSid 1

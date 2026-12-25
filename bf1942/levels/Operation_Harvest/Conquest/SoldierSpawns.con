@@ -1,0 +1,462 @@
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_mecfieldbase_9
+Object.absolutePosition 1259.26/30.545/1587.73
+Object.rotation 177.478/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_mecfieldbase_10
+Object.absolutePosition 1248.76/36.505/1701.95
+Object.rotation -175.352/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_mecfieldbase_1
+Object.absolutePosition 1212.5/30.406/1573.5
+Object.rotation 139.241/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_mecfieldbase_2
+Object.absolutePosition 1267.34/36.505/1705.65
+Object.rotation 167.401/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_mecfieldbase_3
+Object.absolutePosition 1260.01/31.102/1605.51
+Object.rotation -154.449/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_mecfieldbase_4
+Object.absolutePosition 1280.34/36.505/1707.91
+Object.rotation -177.843/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_mecfieldbase_5
+Object.absolutePosition 1233.76/36.505/1698.53
+Object.rotation 173.77/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_mecfieldbase_6
+Object.absolutePosition 1224.34/30.459/1570.35
+Object.rotation -178.101/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_mecfieldbase_7
+Object.absolutePosition 1252.01/30.356/1576.13
+Object.rotation -175.664/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_mecfieldbase_8
+Object.absolutePosition 1226.59/30.48/1607.05
+Object.rotation 165.165/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_usstrikeopsbase_9
+Object.absolutePosition 552.338/29.517/560.156
+Object.rotation 38.38/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_usstrikeopsbase_10
+Object.absolutePosition 638.336/34.584/483.538
+Object.rotation -16.739/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_usstrikeopsbase_1
+Object.absolutePosition 615.726/34.584/456.683
+Object.rotation -32.599/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_usstrikeopsbase_2
+Object.absolutePosition 636.894/34.584/476.442
+Object.rotation -16.385/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_usstrikeopsbase_3
+Object.absolutePosition 561.307/29.904/558.251
+Object.rotation 66.216/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_usstrikeopsbase_4
+Object.absolutePosition 620.787/34.584/467.239
+Object.rotation -96.358/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_usstrikeopsbase_5
+Object.absolutePosition 570.762/30.521/548.823
+Object.rotation 6.06799/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_usstrikeopsbase_6
+Object.absolutePosition 600.662/31.429/544.481
+Object.rotation -131.643/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_usstrikeopsbase_7
+Object.absolutePosition 532.936/30.305/536.55
+Object.rotation 57.315/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_usstrikeopsbase_8
+Object.absolutePosition 583.904/31.291/544.88
+Object.rotation -155.609/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_usstrikeopsbase_0
+Object.absolutePosition 579.392/31.122/525.484
+Object.rotation 71.968/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_usstrikeopsbase_0_0
+Object.absolutePosition 566.094/31.078/528.883
+Object.rotation 44.234/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_largeproducefarm_5
+Object.absolutePosition 791.004/34.267/749.574
+Object.rotation -147.308/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_largeproducefarm_6
+Object.absolutePosition 774.266/34.426/707.061
+Object.rotation 0.742041/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_largeproducefarm_1
+Object.absolutePosition 794.535/34.266/698.04
+Object.rotation 7.21899/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_largeproducefarm_2
+Object.absolutePosition 765.849/34.194/709.433
+Object.rotation -36.301/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_largeproducefarm_3
+Object.absolutePosition 745.083/33.283/713.97
+Object.rotation 69.225/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_largeproducefarm_4
+Object.absolutePosition 763.574/33.328/763.631
+Object.rotation -123.237/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_armoredconvoy_1
+Object.absolutePosition 1374.87/51.25/517.512
+Object.rotation -41.307/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_armoredconvoy_2
+Object.absolutePosition 1371.8/51.275/551.058
+Object.rotation -44.72/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_armoredconvoy_4
+Object.absolutePosition 1335.33/54.833/532.558
+Object.rotation 51.524/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_armoredconvoy_5
+Object.absolutePosition 1358.74/51.275/516.731
+Object.rotation 23.555/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_armoredconvoy_6
+Object.absolutePosition 1391.48/54.042/535.279
+Object.rotation -37.051/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_armoredconvoy_7
+Object.absolutePosition 1350.56/51.073/565.958
+Object.rotation 142.026/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_armoredconvoy_8
+Object.absolutePosition 1369.86/51.275/535.016
+Object.rotation -20.751/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_armoredconvoy_10
+Object.absolutePosition 1354.13/51.097/547.06
+Object.rotation -8.623/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_hilltopoverlook_1
+Object.absolutePosition 1169.17/52.75/749.371
+Object.rotation 8.25799/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_hilltopoverlook_2
+Object.absolutePosition 1142.68/52.75/761.521
+Object.rotation 101.186/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_hilltopoverlook_3
+Object.absolutePosition 1170.82/52.485/768.488
+Object.rotation -26.26/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_hilltopoverlook_4
+Object.absolutePosition 1189.92/52.75/747.547
+Object.rotation -15.646/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_hilltopoverlook_5
+Object.absolutePosition 1159.63/53.198/713.772
+Object.rotation -29.617/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_hilltopoverlook_6
+Object.absolutePosition 1146.89/52.75/744.56
+Object.rotation -24.997/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_hilltopoverlook_7
+Object.absolutePosition 1189.89/52.75/739.157
+Object.rotation -60.101/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_checkpointbarndoor_0
+Object.absolutePosition 871.623/29.961/936.94
+Object.rotation 25.899/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_checkpointbarndoor_0_0
+Object.absolutePosition 888.23/31.907/958.817
+Object.rotation 133.376/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_checkpointbarndoor_0_1
+Object.absolutePosition 858.875/36.586/962.874
+Object.rotation 98.905/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_checkpointbarndoor_0_2
+Object.absolutePosition 861.775/36.673/973.743
+Object.rotation 96.952/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_checkpointbarndoor_0_3
+Object.absolutePosition 894.95/34.921/979.493
+Object.rotation 142.137/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_checkpointbarndoor_0_4
+Object.absolutePosition 832.877/34.899/968.059
+Object.rotation -135.761/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_checkpointbarndoor_0_5
+Object.absolutePosition 887.55/34.908/980.355
+Object.rotation 103.345/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_checkpointbarndoor_0_6
+Object.absolutePosition 896.878/29.0/931.834
+Object.rotation 75.066/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_mecscoutpost_0
+Object.absolutePosition 1219.64/29.81/1092.81
+Object.rotation -56.637/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_mecscoutpost_0_0
+Object.absolutePosition 1217.67/29.613/1121.97
+Object.rotation -75.463/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_mecscoutpost_0_1
+Object.absolutePosition 1173.12/25.575/1100.67
+Object.rotation -64.255/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_mecscoutpost_0_2
+Object.absolutePosition 1211.99/30.767/1076.11
+Object.rotation 3.44702/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_mecscoutpost_2
+Object.absolutePosition 1222.35/29.81/1096.23
+Object.rotation 16.392/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_mecscoutpost_3
+Object.absolutePosition 1201.91/30.577/1080.1
+Object.rotation 34.645/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_mecscoutpost_1
+Object.absolutePosition 1199.82/29.81/1099.41
+Object.rotation -50.789/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_grainelevator_2
+Object.absolutePosition 1389.36/25.774/1246.58
+Object.rotation -159.973/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_grainelevator_3
+Object.absolutePosition 1440.93/25.87/1212.06
+Object.rotation -160.411/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_grainelevator_1
+Object.absolutePosition 1378.96/25.92/1212.21
+Object.rotation 49.041/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_grainelevator_0
+Object.absolutePosition 1422.56/25.87/1215.9
+Object.rotation -109.582/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_grainelevator_0_0
+Object.absolutePosition 1406.79/26.453/1229.29
+Object.rotation -141.393/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_grainelevator_0_1
+Object.absolutePosition 1429.88/25.87/1225.88
+Object.rotation -124.207/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_grainelevator_0_2
+Object.absolutePosition 1395.77/25.684/1240.88
+Object.rotation -167.519/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_grainelevator_0_3
+Object.absolutePosition 1403.26/26.332/1190.92
+Object.rotation 7.83599/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_dairyfarm_5
+Object.absolutePosition 1267.99/26.889/1381.58
+Object.rotation -172.81/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_dairyfarm_6
+Object.absolutePosition 1183.65/26.211/1337.24
+Object.rotation 90.482/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_dairyfarm_1
+Object.absolutePosition 1209.01/26.754/1301.58
+Object.rotation -15.724/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_dairyfarm_2
+Object.absolutePosition 1211.31/26.075/1345.09
+Object.rotation 162.528/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_dairyfarm_3
+Object.absolutePosition 1228.28/26.142/1326.84
+Object.rotation -66.632/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_dairyfarm_4
+Object.absolutePosition 1254.3/26.012/1382.74
+Object.rotation -160.365/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_dairyfarm_0
+Object.absolutePosition 1174.71/26.212/1300.11
+Object.rotation -5.22401/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_checkpointbarndoor_9_0
+Object.absolutePosition 849.2/31.249/948.998
+Object.rotation 113.293/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_mecscoutpost_8
+Object.absolutePosition 1194.99/30.569/1084.26
+Object.rotation 15.161/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_dairyfarm_8
+Object.absolutePosition 1163.6/26.21/1298.8
+Object.rotation 53.04/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_dairyfarm_9
+Object.absolutePosition 1232.75/25.982/1330.06
+Object.rotation 23.444/0.0/0.0

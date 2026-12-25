@@ -1,0 +1,15 @@
+if v_arg1 == host
+
+rem * Assault *
+aiStrategy.createConstantCondition trueCond Crisp Equal Friendly UnitConstant 1
+aiStrategy.setConditionStrength Required
+
+rem * beachDefencePrereq * 
+aiStrategy.createConstantCondition min5CPCond Crisp EqualGreater Friendly ControlPoint 6
+aiStrategy.setConditionStrength Required
+
+rem * repulsePrereq *
+aiStrategy.createConstantCondition minTwoEnemyCPCond Crisp EqualGreater Enemy ControlPoint 3
+aiStrategy.setConditionStrength Required
+
+endIf

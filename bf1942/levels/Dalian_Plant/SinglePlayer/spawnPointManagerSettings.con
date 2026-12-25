@@ -1,0 +1,39 @@
+spawnPointManager.group 1
+spawnPointManager.groupTeam 0
+
+rem China Base
+spawnPointManager.group 2
+spawnPointManager.groupTeam 1
+
+spawnPointManager.group 3
+spawnPointManager.groupTeam 0
+
+spawnPointManager.group 4
+spawnPointManager.groupTeam 0
+
+rem US Base
+spawnPointManager.group 5
+spawnPointManager.groupTeam 2
+spawnPointManager.onlyforHuman 1
+
+spawnPointManager.group 6
+spawnPointManager.groupTeam 0
+
+spawnPointManager.group 7
+spawnPointManager.groupTeam 2
+
+spawnPointManager.group 8
+spawnPointManager.groupTeam 0
+
+rem *** Alternate Spawn Selections for Bases ***
+
+spawnPointManager.group 9
+spawnPointManager.groupTeam 1
+
+spawnPointManager.group 10
+spawnPointManager.groupTeam 2
+spawnPointManager.onlyforHuman 1
+
+spawnPointManager.group 11
+spawnPointManager.groupTeam 2
+spawnPointManager.onlyforAi 1

@@ -1,0 +1,284 @@
+ObjectTemplate.create SpawnPoint CPNAME_DP_64_reactors_1
+ObjectTemplate.setGroup 1
+ObjectTemplate.setSpawnId 1
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_64_northdocks_1
+ObjectTemplate.setOnlyForHuman 1
+ObjectTemplate.setGroup 6
+ObjectTemplate.setSpawnId 2
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_64_uscarrier_2
+ObjectTemplate.setAIEnterOnSpawn 1
+ObjectTemplate.setGroup 11
+ObjectTemplate.setSpawnId 3
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_64_reactors_2
+ObjectTemplate.setGroup 1
+ObjectTemplate.setSpawnId 4
+ObjectTemplate.setOnlyForHuman 1
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_64_reactors_3
+ObjectTemplate.setGroup 1
+ObjectTemplate.setSpawnId 5
+ObjectTemplate.setOnlyForHuman 1
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_64_reactors_4
+ObjectTemplate.setGroup 1
+ObjectTemplate.setSpawnId 6
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_64_reactors_6
+ObjectTemplate.setGroup 1
+ObjectTemplate.setSpawnId 7
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_64_southdocks_1
+ObjectTemplate.setGroup 7
+ObjectTemplate.setSpawnId 8
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_64_southdocks_2
+ObjectTemplate.setGroup 7
+ObjectTemplate.setSpawnId 9
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_64_southdocks_3
+ObjectTemplate.setGroup 7
+ObjectTemplate.setSpawnId 10
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_64_northdocks_2
+ObjectTemplate.setGroup 6
+ObjectTemplate.setSpawnId 11
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_64_northdocks_3
+ObjectTemplate.setGroup 6
+ObjectTemplate.setSpawnId 12
+ObjectTemplate.setOnlyForHuman 1
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_64_northdocks_4
+ObjectTemplate.setGroup 6
+ObjectTemplate.setSpawnId 13
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_64_northdocks_5
+ObjectTemplate.setGroup 6
+ObjectTemplate.setSpawnId 14
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_64_northdocks_6
+ObjectTemplate.setGroup 6
+ObjectTemplate.setSpawnId 15
+ObjectTemplate.setOnlyForHuman 1
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_64_northdocks_7
+ObjectTemplate.setGroup 6
+ObjectTemplate.setSpawnId 16
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_64_reactors_60
+ObjectTemplate.setGroup 1
+ObjectTemplate.setSpawnId 17
+ObjectTemplate.setAIEnterOnSpawn 1
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_64_reactors_7
+ObjectTemplate.setGroup 1
+ObjectTemplate.setSpawnId 18
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_64_southdocks_4
+ObjectTemplate.setGroup 7
+ObjectTemplate.setSpawnId 19
+ObjectTemplate.setOnlyForHuman 1
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_64_southdocks_5
+ObjectTemplate.setGroup 7
+ObjectTemplate.setSpawnId 20
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_64_southdocks_6
+ObjectTemplate.setGroup 7
+ObjectTemplate.setSpawnId 21
+ObjectTemplate.setOnlyForHuman 1
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_64_mainentrance_1
+ObjectTemplate.setGroup 8
+ObjectTemplate.setSpawnId 22
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_64_mainentrance_2
+ObjectTemplate.setGroup 8
+ObjectTemplate.setSpawnId 23
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_64_mainentrance_3
+ObjectTemplate.setGroup 8
+ObjectTemplate.setSpawnId 24
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_64_mainentrance_4
+ObjectTemplate.setGroup 8
+ObjectTemplate.setSpawnId 25
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_64_mainentrance_6
+ObjectTemplate.setGroup 8
+ObjectTemplate.setSpawnId 26
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_64_mainentrance_7
+ObjectTemplate.setGroup 8
+ObjectTemplate.setSpawnId 27
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_64_uscarrier_6
+ObjectTemplate.setAIEnterOnSpawn 1
+ObjectTemplate.setGroup 11
+ObjectTemplate.setSpawnId 28
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_64_northdocks_8
+ObjectTemplate.setGroup 6
+ObjectTemplate.setSpawnId 29
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_64_mainentrance_7_0
+ObjectTemplate.setGroup 8
+ObjectTemplate.setSpawnId 30
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_64_uscarrier_0
+ObjectTemplate.setAIEnterOnSpawn 1
+ObjectTemplate.setGroup 11
+ObjectTemplate.setSpawnId 31
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_64_uscarrier_0_0
+ObjectTemplate.setGroup 5
+ObjectTemplate.setSpawnId 32
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_64_airfield_2
+ObjectTemplate.setGroup 2
+ObjectTemplate.setSpawnId 32
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_64_airfield_3
+ObjectTemplate.setGroup 2
+ObjectTemplate.setSpawnId 33
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_64_airfield_4
+ObjectTemplate.setGroup 2
+ObjectTemplate.setSpawnId 34
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_64_airfield_5
+ObjectTemplate.setGroup 2
+ObjectTemplate.setSpawnId 35
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_64_airfield_8
+ObjectTemplate.setGroup 2
+ObjectTemplate.setSpawnId 36
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_64_warehouse_1
+ObjectTemplate.setGroup 3
+ObjectTemplate.setSpawnId 37
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_64_warehouse_2
+ObjectTemplate.setGroup 3
+ObjectTemplate.setSpawnId 38
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_64_warehouse_3
+ObjectTemplate.setGroup 3
+ObjectTemplate.setSpawnId 39
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_64_warehouse_4
+ObjectTemplate.setGroup 3
+ObjectTemplate.setSpawnId 40
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_64_warehouse_5
+ObjectTemplate.setGroup 3
+ObjectTemplate.setSpawnId 41
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_64_warehouse_6
+ObjectTemplate.setGroup 3
+ObjectTemplate.setSpawnId 42
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_64_maintenancebuilding_1
+ObjectTemplate.setGroup 4
+ObjectTemplate.setSpawnId 43
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_64_maintenancebuilding_2
+ObjectTemplate.setGroup 4
+ObjectTemplate.setSpawnId 44
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_64_maintenancebuilding_3
+ObjectTemplate.setGroup 4
+ObjectTemplate.setSpawnId 45
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_64_maintenancebuilding_4
+ObjectTemplate.setGroup 4
+ObjectTemplate.setSpawnId 46
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_64_maintenancebuilding_5
+ObjectTemplate.setGroup 4
+ObjectTemplate.setSpawnId 47
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_64_maintenancebuilding_6
+ObjectTemplate.setGroup 4
+ObjectTemplate.setSpawnId 48
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_64_uscarrier_5_0
+ObjectTemplate.setGroup 5
+ObjectTemplate.setSpawnId 49
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_64_uscarrier_6_0
+ObjectTemplate.setAIEnterOnSpawn 1
+ObjectTemplate.setGroup 11
+ObjectTemplate.setSpawnId 50
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_64_airfield_9
+ObjectTemplate.setGroup 2
+ObjectTemplate.setSpawnId 51
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_64_mainentrance_8
+ObjectTemplate.setGroup 8
+ObjectTemplate.setSpawnId 52
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_64_airfield_0
+ObjectTemplate.setGroup 9
+ObjectTemplate.setSpawnId 53
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_64_airfield_6
+ObjectTemplate.setGroup 9
+ObjectTemplate.setSpawnId 54
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_64_airfield_7
+ObjectTemplate.setGroup 9
+ObjectTemplate.setSpawnId 55
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_64_uscarrier_7
+ObjectTemplate.setGroup 10
+ObjectTemplate.setSpawnId 56
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_64_uscarrier_8
+ObjectTemplate.setGroup 10
+ObjectTemplate.setSpawnId 57
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_64_uscarrier_9
+ObjectTemplate.setGroup 10
+ObjectTemplate.setSpawnId 58
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+
+ObjectTemplate.create SpawnPoint CPNAME_DP_64_uscarrier_10
+ObjectTemplate.setGroup 10
+ObjectTemplate.setSpawnId 59
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0

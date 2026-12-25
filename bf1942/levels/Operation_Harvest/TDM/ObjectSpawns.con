@@ -1,0 +1,284 @@
+Object.create cp_16p_oh_dairyfarm_heavytank
+Object.absolutePosition 1166.85/26.21/1306.28
+Object.rotation 56.318/0.0/0.0
+Object.setOSid 1
+rem
+rem ***  ***
+rem
+Object.create cp_16p_oh_dairyfarm_lightjeep
+Object.absolutePosition 1203.87/26.085/1332.84
+Object.rotation 144.088/0.0/0.0
+Object.setOSid 1
+rem
+rem ***  ***
+rem
+Object.create cp_16p_oh_dairyfarm_lightjeep_0
+Object.absolutePosition 1208.83/26.109/1354.55
+Object.rotation 51.529/0.0/0.0
+Object.setOSid 1
+rem
+rem ***  ***
+rem
+Object.create cp_16p_usforwardpost_smg
+Object.absolutePosition 1205.39/30.974/1108.47
+Object.rotation 0.0/0.0/0.0
+Object.setOSid 3
+rem
+rem ***  ***
+rem
+Object.create cp_16p_usforwardpost_0_4
+Object.absolutePosition 1169.54/26.739/1101.46
+Object.rotation -89.794/0.0/0.0
+Object.setOSid 3
+rem
+rem ***  ***
+rem
+Object.create cp_16p_usforwardpost_4_1
+Object.absolutePosition 1226.7/29.81/1093.03
+Object.rotation 90.0/0.0/0.0
+Object.setOSid 3
+rem
+rem ***  ***
+rem
+Object.create cp_16p_usforwardpost_apc
+Object.absolutePosition 1216.32/29.81/1098.49
+Object.rotation 0.0/0.0/0.0
+Object.setOSid 3
+rem
+rem ***  ***
+rem
+Object.create cp_16p_usforwardpost_heavyjeep
+Object.absolutePosition 1223.87/29.982/1124.61
+Object.rotation -91.271/0.0/0.0
+Object.setOSid 3
+rem
+rem ***  ***
+rem
+Object.create cp_16p_usforwardpost_0_5
+Object.absolutePosition 1197.39/30.895/1102.36
+Object.rotation -90.0/0.0/0.0
+Object.setOSid 3
+rem
+rem ***  ***
+rem
+Object.create cp_16p_usforwardpost_lightjeep
+Object.absolutePosition 1074.65/31.207/1241.98
+Object.rotation 27.198/0.0/0.0
+Object.setOSid 3
+rem
+rem ***  ***
+rem
+Object.create cp_16p_usforwardpost_ats
+Object.absolutePosition 1200.6/29.791/1111.23
+Object.rotation -0.0395647/0.0/0.0
+Object.setOSid 3
+rem
+rem ***  ***
+rem
+Object.create cp_16p_oh_grainelevator_heavyjeep
+Object.absolutePosition 1384.63/25.942/1215.03
+Object.rotation 66.915/0.0/0.0
+Object.setOSid 4
+rem
+rem ***  ***
+rem
+Object.create cp_16p_oh_grainelevator_smg
+Object.absolutePosition 1407.7/26.898/1219.2
+Object.rotation -111.222/0.0/0.0
+Object.setOSid 4
+rem
+rem ***  ***
+rem
+Object.create cp_16p_oh_grainelevator_me_us_lightjeep
+Object.absolutePosition 1419.72/25.87/1217.77
+Object.rotation -127.308/0.0/0.0
+Object.setOSid 4
+rem
+rem ***  ***
+rem
+Object.create cp_16p_oh_mecfieldbase_heavyjeep
+Object.absolutePosition 1485.66/29.412/1446.07
+Object.rotation -154.083/0.0/0.0
+Object.setOSid 5
+rem
+rem ***  ***
+rem
+Object.create cp_16p_oh_mecfieldbase_heavytank
+Object.absolutePosition 1493.45/29.766/1437.53
+Object.rotation -121.779/0.0/0.0
+Object.setOSid 5
+rem
+rem ***  ***
+rem
+Object.create cp_16p_oh_mecfieldbase_9
+Object.absolutePosition 1518.16/29.522/1429.08
+Object.rotation -93.281/0.0/0.0
+Object.setOSid 5
+rem
+rem ***  ***
+rem
+Object.create cp_16p_oh_mecfieldbase_0
+Object.absolutePosition 1472.57/27.572/1509.74
+Object.rotation -125.277/0.0/0.0
+Object.setOSid 5
+rem
+rem ***  ***
+rem
+Object.create cp_16p_oh_mecfieldbase_lightjeep
+Object.absolutePosition 1520.96/29.089/1511.37
+Object.rotation 0.0/0.0/0.0
+Object.setOSid 5
+rem
+rem ***  ***
+rem
+Object.create cp_16p_oh_mecfieldbase_10
+Object.absolutePosition 1472.77/27.609/1536.62
+Object.rotation 88.381/0.0/0.0
+Object.setOSid 5
+rem
+rem ***  ***
+rem
+Object.create cp_16p_oh_mecfieldbase_0_0
+Object.absolutePosition 1540.77/27.577/1460.02
+Object.rotation -130.48/0.0/0.0
+Object.setOSid 5
+rem
+rem ***  ***
+rem
+Object.create cp_16p_oh_mecfieldbase_0_1
+Object.absolutePosition 1476.48/28.455/1466.34
+Object.rotation -100.864/0.0/0.0
+Object.setOSid 5
+rem
+rem ***  ***
+rem
+Object.create cp_16p_oh_mecfieldbase_0_2
+Object.absolutePosition 1491.19/27.635/1505.53
+Object.rotation -154.58/0.0/0.0
+Object.setOSid 5
+rem
+rem ***  ***
+rem
+Object.create cp_16p_oh_mecfieldbase_ats
+Object.absolutePosition 1475.13/30.121/1439.04
+Object.rotation -137.429/0.0/0.0
+Object.setOSid 5
+rem
+rem ***  ***
+rem
+Object.create cp_16p_oh_mecfieldbase_ats_0
+Object.absolutePosition 1492.7/27.635/1485.5
+Object.rotation -130.999/0.0/0.0
+Object.setOSid 5
+rem
+rem ***  ***
+rem
+Object.create cp_16p_oh_mecfieldbase_me_us_lightjeep
+Object.absolutePosition 1322.79/25.575/1291.99
+Object.rotation -155.972/0.0/0.0
+Object.setOSid 5
+rem
+rem ***  ***
+rem
+Object.create cp_16p_oh_checkpointbarndoor_lightjeep
+Object.absolutePosition 888.202/29.03/935.203
+Object.rotation 37.081/0.0/0.0
+Object.setOSid 6
+rem
+rem ***  ***
+rem
+Object.create cp_16p_oh_checkpointbarndoor_9
+Object.absolutePosition 866.2/40.698/967.497
+Object.rotation 90.0/0.0/0.0
+Object.setOSid 6
+rem
+rem ***  ***
+rem
+Object.create cp_16p_oh_checkpointbarndoor_ats
+Object.absolutePosition 897.613/34.89/977.345
+Object.rotation 115.676/0.0/0.0
+Object.setOSid 6
+rem
+rem ***  ***
+rem
+Object.create cp_16p_oh_checkpointbarndoor_10
+Object.absolutePosition 826.749/34.9/965.756
+Object.rotation -130.508/0.0/0.0
+Object.setOSid 6
+rem
+rem ***  ***
+rem
+Object.create cp_16p_oh_checkpointbarndoor_0
+Object.absolutePosition 898.715/30.123/932.323
+Object.rotation 90.0/0.0/0.0
+Object.setOSid 6
+rem
+rem ***  ***
+rem
+Object.create cp_16p_oh_checkpointbarndoor_1_1
+Object.absolutePosition 836.707/35.81/965.007
+Object.rotation 180.0/0.0/0.0
+Object.setOSid 6
+rem
+rem ***  ***
+rem
+Object.create cp_16p_oh_checkpointbarndoor_apc
+Object.absolutePosition 853.197/30.997/947.443
+Object.rotation 110.822/0.0/0.0
+Object.setOSid 6
+rem
+rem ***  ***
+rem
+Object.create cp_16p_oh_checkpointbarndoor_smg
+Object.absolutePosition 891.519/32.963/955.401
+Object.rotation 90.0/0.0/0.0
+Object.setOSid 6
+rem
+rem ***  ***
+rem
+Object.create cp_16p_oh_checkpointbarndoor_aav
+Object.absolutePosition 829.906/31.731/940.323
+Object.rotation 89.878/0.0/0.0
+Object.setOSid 6
+rem
+rem ***  ***
+rem
+Object.create cp_16p_oh_checkpointbarndoor_heavytank
+Object.absolutePosition 899.574/28.617/939.544
+Object.rotation 90.329/0.0/0.0
+Object.setOSid 6
+rem
+rem ***  ***
+rem
+Object.create cp_16p_oh_checkpointbarndoor_0_0
+Object.absolutePosition 859.518/28.963/923.818
+Object.rotation 103.949/0.0/0.0
+Object.setOSid 6
+rem
+rem ***  ***
+rem
+Object.create cp_16p_oh_checkpointbarndoor_heavyjeep
+Object.absolutePosition 904.959/33.732/988.416
+Object.rotation 140.409/0.0/0.0
+Object.setOSid 6
+rem
+rem ***  ***
+rem
+Object.create cp_16p_oh_checkpointbarndoor_lightjeep_0
+Object.absolutePosition 782.842/32.666/973.282
+Object.rotation 43.901/0.0/0.0
+Object.setOSid 6
+rem
+rem ***  ***
+rem
+Object.create cp_16p_oh_checkpointbarndoor_0_1
+Object.absolutePosition 792.506/33.263/931.501
+Object.rotation 59.18/0.0/0.0
+Object.setOSid 6
+rem
+rem ***  ***
+rem
+Object.create cp_16p_oh_checkpointbarndoor_1_2
+Object.absolutePosition 818.645/33.204/955.702
+Object.rotation 39.906/0.0/0.0
+Object.setOSid 6

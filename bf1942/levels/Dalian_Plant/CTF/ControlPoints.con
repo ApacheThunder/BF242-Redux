@@ -1,0 +1,46 @@
+rem
+rem *** CTF Flags/Bases  ***
+rem
+Object.create CHFlag_CTF
+Object.absolutePosition 770/153.285/814
+rem
+rem ***  ***
+rem
+Object.create CHBase_CTF
+Object.absolutePosition 770/153.285/814
+rem
+rem ***  ***
+rem
+Object.create USBase_CTF
+Object.absolutePosition 1112/153.17/984
+rem
+rem ***  ***
+rem
+Object.create USFlag_CTF
+Object.absolutePosition 1112/153.17/984
+beginRem
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_16_powerplant
+Object.absolutePosition 931.722/153.181/763.155
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_16_constructionsite
+Object.absolutePosition 872.154/153.17/965.076
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_16_reactors
+Object.absolutePosition 1112.0/153.17/984.0
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_16_mainentrance
+Object.absolutePosition 770.0/153.285/814.0
+Object.rotation 0.0/0.0/0.0
+endRem

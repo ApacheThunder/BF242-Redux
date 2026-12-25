@@ -1,0 +1,54 @@
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_armoredconvoy
+Object.absolutePosition 1374.66/51.275/541.074
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_mecfieldbase
+Object.absolutePosition 1223.33/30.48/1592.41
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_usstrikeopsbase
+Object.absolutePosition 585.459/31.095/536.728
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_largeproducefarm
+Object.absolutePosition 770.434/33.396/727.058
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_hilltopoverlook
+Object.absolutePosition 1159.32/52.75/763.83
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_checkpointbarndoor
+Object.absolutePosition 886.659/31.895/955.654
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_mecscoutpost
+Object.absolutePosition 1204.2/29.81/1104.49
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_grainelevator
+Object.absolutePosition 1410.58/25.87/1221.38
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cp_64p_oh_dairyfarm
+Object.absolutePosition 1207.98/26.063/1334.65
+Object.rotation 0.0/0.0/0.0

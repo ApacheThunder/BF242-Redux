@@ -1,0 +1,152 @@
+Rem
+Rem PreCache Objects
+Rem
+
+Object.active __BF_NONE__
+Object.create AK47
+Object.delete
+Object.create AK47GP25
+Object.delete
+Object.create AK74
+Object.delete
+Object.create Ammokit
+Object.delete
+Object.create AlliesAmmobagProjectile
+Object.delete
+Object.create AmmokitAxis
+Object.delete
+Object.create AxisAmmobagProjectile
+Object.delete
+Object.create AT4
+Object.delete
+Object.create BinocularsProjectile
+Object.delete
+Object.create Browninghipo
+Object.delete
+Object.create ExpPackProjectile
+Object.delete
+Object.create Eryx
+Object.delete
+Object.create GrenadeAllies
+Object.delete
+Object.create GrenadeAlliesProjectile
+Object.delete
+Object.create Landmine
+Object.delete
+Object.create LandmineProjectile
+Object.delete
+Object.create M16
+Object.delete
+Object.create M16A2
+Object.delete
+Object.create M203
+Object.delete
+Object.create M249
+Object.delete
+Object.create M67_Grenade
+Object.delete
+Object.create M9_beretta
+Object.delete
+Object.create MedPack
+Object.delete
+Object.create MP5
+Object.delete
+Object.create Remington
+Object.delete
+Object.create RepairPack
+Object.delete
+Object.create RPK
+Object.delete
+Object.create Saiga12k
+Object.delete
+Object.create SmokeGrenade
+Object.delete
+Object.create SmokeGrenadeProjectile
+Object.delete
+Object.create China_AT
+Object.delete
+Object.create China_Assault
+Object.delete
+Object.create China_Engineer
+Object.delete
+Object.create China_Medic
+Object.delete
+Object.create China_Support
+Object.delete
+Object.create US_AT
+Object.delete
+Object.create Us_Assault
+Object.delete
+Object.create US_Engineer
+Object.delete
+Object.create US_Medic
+Object.delete
+Object.create US_Support
+Object.delete
+Object.create MultiPlayerFreeCamera
+Object.delete
+Object.create SoldierMineTriggerPCO
+Object.delete
+Object.create ChinaSoldier
+Object.delete
+Object.create USSoldier
+Object.delete
+Object.create fence_corrugated_partsPCO
+Object.delete
+Object.create xp2_sign_01_PCO
+Object.delete
+Object.create xp2_alaskan_sign_04_PCO
+Object.delete
+Object.create xp2_alaskasign03_PCO
+Object.delete
+Object.create A10
+Object.delete
+Object.create AH1
+Object.delete
+Object.create AH-6
+Object.delete
+Object.create mi28
+Object.delete
+Object.create SU-37
+Object.delete
+Object.create z10
+Object.delete
+Object.create aav_Type95
+Object.delete
+Object.create BTR60
+Object.delete
+Object.create Jeep_FAAV
+Object.delete
+Object.create Jep_Paratrooper
+Object.delete
+Object.create Lav25
+Object.delete
+Object.create M1A1
+Object.delete
+Object.create M6_Linebacker
+Object.delete
+Object.create tnk_type98
+Object.delete
+Object.create ATS_HJ8
+Object.delete
+Object.create ATS_TOW
+Object.delete
+Object.create USAAS_Stinger
+Object.delete
+Object.create CP_64p_Ms_OilPort
+Object.delete
+Object.create CP_64p_Ms_RadioTower
+Object.delete
+Object.create CP_64p_Ms_RverAirbase
+Object.delete
+Object.create CP_64p_Ms_Valdez
+Object.delete
+Object.create CP_64p_Ms_SandPit
+Object.delete
+Object.create CP_64p_Ms_PipelineValve
+Object.delete
+Object.create CP_64p_Ms_PumpingStation
+Object.delete
+Object.create CP_64p_Ms_SalmonPass
+Object.delete
+Object.active __BF_NONE__

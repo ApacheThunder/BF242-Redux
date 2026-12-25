@@ -1,0 +1,306 @@
+sound.reserve2dStereoChans 2/4/4
+sound.relaxHwReservations 0.5/0.5/0
+
+EnvironmentSound.load Sounds/midnight_music.ssc
+
+
+rem
+rem  *** AreaObject Templates ***
+rem
+ObjectTemplate.create AreaObject S_Ambient_town1
+ObjectTemplate.loadSoundScript Sounds/midnight_main.ssc
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.triggerRadius 90
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+
+ObjectTemplate.create AreaObject S_AmbientDefault_2
+ObjectTemplate.loadSoundScript Sounds/midnight_main.ssc
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.triggerRadius 90
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+
+ObjectTemplate.create AreaObject S_AmbientDefault_3
+ObjectTemplate.loadSoundScript Sounds/midnight_main.ssc
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.triggerRadius 90
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+
+ObjectTemplate.create AreaObject S_AmbientDefault_4
+ObjectTemplate.loadSoundScript Sounds/midnight_main.ssc
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.triggerRadius 90
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+
+ObjectTemplate.create AreaObject S_AmbientDefault_5
+ObjectTemplate.loadSoundScript Sounds/midnight_main.ssc
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.triggerRadius 90
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+
+ObjectTemplate.create AreaObject S_AmbientDefault_6
+ObjectTemplate.loadSoundScript Sounds/midnight_main.ssc
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.triggerRadius 90
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+
+ObjectTemplate.create AreaObject S_AmbientDefault_7
+ObjectTemplate.loadSoundScript Sounds/midnight_main.ssc
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.triggerRadius 90
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+
+ObjectTemplate.create AreaObject S_AmbientDefault_8
+ObjectTemplate.loadSoundScript Sounds/midnight_main.ssc
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.triggerRadius 90
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+
+ObjectTemplate.create AreaObject S_Ambient_water
+ObjectTemplate.loadSoundScript Sounds/midnight_water.ssc
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.triggerRadius 60
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+
+ObjectTemplate.create AreaObject S_Ambient_water2
+ObjectTemplate.loadSoundScript Sounds/midnight_water.ssc
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.triggerRadius 60
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+
+ObjectTemplate.create AreaObject S_AmbientDefault_11
+ObjectTemplate.loadSoundScript Sounds/midnight_water.ssc
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.triggerRadius 60
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+
+ObjectTemplate.create AreaObject S_Ambientwater3
+ObjectTemplate.loadSoundScript Sounds/midnight_water.ssc
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.triggerRadius 60
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+
+ObjectTemplate.create AreaObject S_Ambientwater5
+ObjectTemplate.loadSoundScript Sounds/midnight_water.ssc
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.triggerRadius 60
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+
+ObjectTemplate.create AreaObject S_Ambientwater6
+ObjectTemplate.loadSoundScript Sounds/midnight_water.ssc
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.triggerRadius 60
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+
+ObjectTemplate.create AreaObject S_Ambientwater7
+ObjectTemplate.loadSoundScript Sounds/midnight_water.ssc
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.triggerRadius 60
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+
+ObjectTemplate.create AreaObject S_Ambientwater8
+ObjectTemplate.loadSoundScript Sounds/midnight_water.ssc
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.triggerRadius 60
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+
+ObjectTemplate.create AreaObject S_Ambientwater10
+ObjectTemplate.loadSoundScript Sounds/midnight_water.ssc
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.triggerRadius 60
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+
+ObjectTemplate.create AreaObject S_Ambientwater11
+ObjectTemplate.loadSoundScript Sounds/midnight_water.ssc
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.triggerRadius 60
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+
+ObjectTemplate.create AreaObject S_Ambientwater11_0
+ObjectTemplate.loadSoundScript Sounds/midnight_water.ssc
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.triggerRadius 60
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+
+ObjectTemplate.create AreaObject S_Ambientwater12
+ObjectTemplate.loadSoundScript Sounds/midnight_water.ssc
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.triggerRadius 60
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+
+ObjectTemplate.create AreaObject S_Ambientwater13
+ObjectTemplate.loadSoundScript Sounds/midnight_water.ssc
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.triggerRadius 60
+rem -----------------------------------------
+ObjectTemplate.addLinePoint 0.1/0.1
+ObjectTemplate.addLinePoint 0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/-0.1
+ObjectTemplate.addLinePoint -0.1/0.1
+
+
+
+rem
+rem  *** Area Object Placements ***
+rem
+Object.create s_ambientwater13
+Object.absolutePosition 661.449/75.555/1019.09
+
+Object.create s_ambientwater12
+Object.absolutePosition 691.654/74.911/963.478
+
+Object.create s_ambientwater11_0
+Object.absolutePosition 698.716/75.338/885.115
+
+Object.create s_ambientwater11
+Object.absolutePosition 1380.34/66.067/1137.94
+
+Object.create s_ambientwater10
+Object.absolutePosition 1303.55/65.845/1081.15
+
+Object.create s_ambientwater8
+Object.absolutePosition 1201.61/71.249/976.194
+
+Object.create s_ambientwater7
+Object.absolutePosition 1127.14/71.161/913.047
+
+Object.create s_ambientwater6
+Object.absolutePosition 1052.38/69.449/861.44
+
+Object.create s_ambientwater5
+Object.absolutePosition 972.67/69.133/817.884
+
+Object.create s_ambientwater3
+Object.absolutePosition 906.229/68.763/816.384
+
+Object.create s_ambientdefault_11
+Object.absolutePosition 798.685/76.98/754.751
+
+Object.create s_ambientdefault_8
+Object.absolutePosition 345.453/102.203/690.154
+
+Object.create s_ambientdefault_7
+Object.absolutePosition 779.916/82.703/653.695
+
+Object.create s_ambientdefault_6
+Object.absolutePosition 1037.33/95.781/754.769
+
+Object.create s_ambientdefault_5
+Object.absolutePosition 1283.02/95.776/901.78
+
+Object.create s_ambientdefault_4
+Object.absolutePosition 1581.06/129.584/1017.35
+
+Object.create s_ambientdefault_3
+Object.absolutePosition 1064.97/100.269/998.925
+
+Object.create s_ambientdefault_2
+Object.absolutePosition 802.322/85.284/857.042
+
+Object.create s_ambient_water2
+Object.absolutePosition 724.576/76.881/729.77
+
+Object.create s_ambient_water
+Object.absolutePosition 638.104/70.012/706.29
+
+Object.create s_ambient_town1
+Object.absolutePosition 601.901/81.909/910.852

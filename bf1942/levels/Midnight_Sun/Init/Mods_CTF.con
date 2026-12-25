@@ -1,0 +1,9 @@
+rem
+rem  *** Disable Commander Artillery for this game mode. ***
+rem
+
+ObjectTemplate.active USCVComplex
+ObjectTemplate.removeTemplate 5
+
+ObjectTemplate.active ChinaCVComplex
+ObjectTemplate.removeTemplate 5

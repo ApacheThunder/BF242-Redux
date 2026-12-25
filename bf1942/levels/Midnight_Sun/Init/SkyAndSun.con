@@ -1,0 +1,14 @@
+TextureManager.mipmaps 0
+
+GeometryTemplate.create StandardMesh SkyBox
+GeometryTemplate.file SkyDome
+
+Sky.initSky
+
+rem *** No Clouds since they don't work correctly on dark sky (night maps mostly) ***
+
+sky.setRotAngle 180
+sky.sunLightDirectionVec -0.722505/0.348215/-0.597271
+sky.changeOfsSkyHeight 0
+
+TextureManager.mipmaps 1

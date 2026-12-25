@@ -1,0 +1,18 @@
+newPatch
+
+load @ROOT/Sound/@RTD/windy_outpost_metal.wav
+loop
+minDistance 10
+volume 1
+stereo
+priority -4
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 10
+	param 20
+	param 1
+	param -1	
+endEffect

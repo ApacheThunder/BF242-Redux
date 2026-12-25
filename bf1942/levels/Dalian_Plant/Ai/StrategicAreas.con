@@ -1,0 +1,92 @@
+if v_arg1 == host
+
+aiStrategicArea.create CPNAME_DP_64_southdocks 1247/757.5 1271/781.5 25
+aiStrategicArea.create CPNAME_DP_64_northdocks 1054/1186 1076/1208 25
+aiStrategicArea.create CPNAME_DP_64_airfield 308/647 318/657 5
+aiStrategicArea.create CPNAME_DP_64_mainentrance 750/794 770/814 20
+aiStrategicArea.create CPNAME_DP_64_warehouse 814/1059 834/1079 20
+aiStrategicArea.create CPNAME_DP_64_maintenancebuilding 981/623 991/633 20
+aiStrategicArea.create CPNAME_DP_64_reactors 1102/974 1112/984 15
+rem aiStrategicArea.create CPNAME_DP_64_uscarrier 1793/1117 1813/1137 5
+
+aiStrategicArea.setActive CPNAME_DP_64_airfield
+AIStrategicArea.addNeighbour CPNAME_DP_64_mainentrance
+AIStrategicArea.addNeighbour CPNAME_DP_64_warehouse
+aiStrategicArea.addObjectTypeFlag ControlPoint
+AIStrategicArea.setOrderPosition Infantry -712.703/-364.9
+AIStrategicArea.setOrderPosition Vehicle -701.795/-371.708
+aiStrategicArea.setSide 1
+aiStrategicArea.vehicleSearchRadius 28.2843
+
+aiStrategicArea.setActive CPNAME_DP_64_mainentrance
+AIStrategicArea.addNeighbour CPNAME_DP_64_warehouse
+AIStrategicArea.addNeighbour CPNAME_DP_64_maintenancebuilding
+AIStrategicArea.addNeighbour CPNAME_DP_64_reactors
+AIStrategicArea.addNeighbour CPNAME_DP_64_airfield
+aiStrategicArea.addObjectTypeFlag ControlPoint
+AIStrategicArea.setOrderPosition Infantry -258.713/-214.752
+AIStrategicArea.setOrderPosition Vehicle -240.832/-205.049
+aiStrategicArea.setSide 0
+aiStrategicArea.vehicleSearchRadius 56.5685
+
+aiStrategicArea.setActive CPNAME_DP_64_maintenancebuilding
+AIStrategicArea.addNeighbour CPNAME_DP_64_mainentrance
+AIStrategicArea.addNeighbour CPNAME_DP_64_southdocks
+aiStrategicArea.addObjectTypeFlag ControlPoint
+AIStrategicArea.setOrderPosition Infantry -32.5059/-386.123
+AIStrategicArea.setOrderPosition Vehicle -31.9773/-409.621
+aiStrategicArea.setSide 0
+aiStrategicArea.vehicleSearchRadius 28.2843
+
+aiStrategicArea.setActive CPNAME_DP_64_northdocks
+AIStrategicArea.addNeighbour CPNAME_DP_64_reactors
+AIStrategicArea.addNeighbour CPNAME_DP_64_warehouse
+rem AIStrategicArea.addNeighbour CPNAME_DP_64_uscarrier
+aiStrategicArea.addObjectTypeFlag ControlPoint
+AIStrategicArea.setOrderPosition Infantry 49.5908/171.469
+AIStrategicArea.setOrderPosition Vehicle 23.5385/194.127
+aiStrategicArea.setSide 0
+aiStrategicArea.vehicleSearchRadius 62.2254
+
+aiStrategicArea.setActive CPNAME_DP_64_reactors
+AIStrategicArea.addNeighbour CPNAME_DP_64_mainentrance
+AIStrategicArea.addNeighbour CPNAME_DP_64_northdocks
+AIStrategicArea.addNeighbour CPNAME_DP_64_southdocks
+rem AIStrategicArea.addNeighbour CPNAME_DP_64_uscarrier
+aiStrategicArea.addObjectTypeFlag ControlPoint
+AIStrategicArea.setOrderPosition Infantry 89.6207/-38.4756
+AIStrategicArea.setOrderPosition Vehicle 68.797/-47.7109
+aiStrategicArea.setSide 0
+aiStrategicArea.vehicleSearchRadius 28.2843
+
+aiStrategicArea.setActive CPNAME_DP_64_southdocks
+AIStrategicArea.addNeighbour CPNAME_DP_64_reactors
+AIStrategicArea.addNeighbour CPNAME_DP_64_maintenancebuilding
+rem AIStrategicArea.addNeighbour CPNAME_DP_64_uscarrier
+aiStrategicArea.addObjectTypeFlag ControlPoint
+AIStrategicArea.setOrderPosition Infantry 229.345/-254.985
+AIStrategicArea.setOrderPosition Vehicle 193.294/-245.627
+aiStrategicArea.setSide 2
+aiStrategicArea.vehicleSearchRadius 42.4264
+
+beginRem
+aiStrategicArea.setActive CPNAME_DP_64_uscarrier
+AIStrategicArea.addNeighbour CPNAME_DP_64_southdocks
+AIStrategicArea.addNeighbour CPNAME_DP_64_reactors
+AIStrategicArea.addNeighbour CPNAME_DP_64_northdocks
+aiStrategicArea.addObjectTypeFlag ControlPoint
+AIStrategicArea.setOrderPosition Infantry 738.83/142.857/-411.02
+AIStrategicArea.setOrderPosition Vehicle 727.274/143.118/-420.33
+aiStrategicArea.setSide 0
+aiStrategicArea.vehicleSearchRadius 28.2843
+endRem
+
+aiStrategicArea.setActive CPNAME_DP_64_warehouse
+AIStrategicArea.addNeighbour CPNAME_DP_64_mainentrance
+AIStrategicArea.addNeighbour CPNAME_DP_64_northdocks
+AIStrategicArea.addNeighbour CPNAME_DP_64_airfield
+aiStrategicArea.addObjectTypeFlag ControlPoint
+AIStrategicArea.setOrderPosition Infantry -193.216/49.1891
+AIStrategicArea.setOrderPosition Vehicle -184.627/69.2214
+aiStrategicArea.setSide 0
+aiStrategicArea.vehicleSearchRadius 56.5685

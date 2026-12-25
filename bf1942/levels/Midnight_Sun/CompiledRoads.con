@@ -1,0 +1,100 @@
+rem
+rem *** Compiled Road Meshes (Generated in 3DS Max using spline tool)***
+rem
+
+rem
+rem *** Geometry Templates ***
+rem
+GeometryTemplate.create StandardMesh MS_Streets_01_m1
+GeometryTemplate.file Roads/Compiled/MidnightSun/MS_Streets_01_m1
+
+GeometryTemplate.create StandardMesh MS_Highway_01_m1
+GeometryTemplate.file Roads/Compiled/MidnightSun/MS_Highway_01_m1
+
+GeometryTemplate.create StandardMesh MS_StoneRoads_01_m1
+GeometryTemplate.file Roads/Compiled/MidnightSun/MS_StoneRoads_01_m1
+GeometryTemplate.alphaLodDistance 2048
+
+GeometryTemplate.create StandardMesh MS_StoneRoads_02_m1
+GeometryTemplate.file Roads/Compiled/MidnightSun/MS_StoneRoads_02_m1
+GeometryTemplate.alphaLodDistance 2048
+
+GeometryTemplate.create StandardMesh MS_StoneRoads_03_m1
+GeometryTemplate.file Roads/Compiled/MidnightSun/MS_StoneRoads_03_m1
+GeometryTemplate.alphaLodDistance 2048
+
+GeometryTemplate.create StandardMesh MS_StoneRoads_04_m1
+GeometryTemplate.file Roads/Compiled/MidnightSun/MS_StoneRoads_04_m1
+GeometryTemplate.alphaLodDistance 2048
+
+rem
+rem *** Road Templates ***
+rem
+ObjectTemplate.create SimpleObject MS_Streets_01
+ObjectTemplate.geometry MS_Streets_01_m1
+ObjectTemplate.createNotInGrid 0
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject MS_Highway_01
+ObjectTemplate.geometry MS_Highway_01_m1
+ObjectTemplate.createNotInGrid 0
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject MS_StoneRoads_01
+ObjectTemplate.geometry MS_StoneRoads_01_m1
+ObjectTemplate.createNotInGrid 0
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject MS_StoneRoads_02
+ObjectTemplate.geometry MS_StoneRoads_02_m1
+ObjectTemplate.createNotInGrid 0
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject MS_StoneRoads_03
+ObjectTemplate.geometry MS_StoneRoads_03_m1
+ObjectTemplate.createNotInGrid 0
+ObjectTemplate.cullRadiusScale 5
+
+ObjectTemplate.create SimpleObject MS_StoneRoads_04
+ObjectTemplate.geometry MS_StoneRoads_04_m1
+ObjectTemplate.createNotInGrid 0
+ObjectTemplate.cullRadiusScale 5
+
+
+rem
+rem *** Road Placements ***
+rem
+
+Object.create MS_Streets_01
+Object.absolutePosition 0/-0.15/0
+Object.isInGrid 1
+rem
+rem ***  ***
+rem
+Object.create MS_Highway_01
+Object.absolutePosition 0/-0.05/0
+Object.isInGrid 1
+rem
+rem ***  ***
+rem
+Object.create MS_StoneRoads_01
+Object.absolutePosition 0/-0.45/0
+Object.isInGrid 1
+rem
+rem ***  ***
+rem
+Object.create MS_StoneRoads_02
+Object.absolutePosition 0/-0.45/0
+Object.isInGrid 1
+rem
+rem ***  ***
+rem
+Object.create MS_StoneRoads_03
+Object.absolutePosition 0/-0.45/0
+Object.isInGrid 1
+rem
+rem ***  ***
+rem
+Object.create MS_StoneRoads_04
+Object.absolutePosition 0/0.05/0
+Object.isInGrid 1

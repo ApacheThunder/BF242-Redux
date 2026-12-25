@@ -1,0 +1,349 @@
+Object.create cp_64p_oh_armoredconvoy_me_us_heavytank_1
+Object.absolutePosition 1367.53/51.175/526.339
+Object.rotation -31.0/0.0/0.0
+Object.setOSid 1
+
+Object.create cp_64p_oh_armoredconvoy_me_us_aas_1
+Object.absolutePosition 1338.43/54.835/535.039
+Object.rotation 0.0/0.0/0.0
+Object.setOSid 1
+
+Object.create cp_64p_oh_armoredconvoy_me_us_aas_0
+Object.absolutePosition 1391.33/54.28/539.622
+Object.rotation -36.126/0.0/0.0
+Object.setOSid 1
+
+Object.create cp_64p_oh_armoredconvoy_me_us_heavyjeep
+Object.absolutePosition 1358.02/51.175/524.816
+Object.rotation -9.82799/0.0/0.0
+Object.setOSid 1
+
+Object.create cp_64p_oh_armoredconvoy_me_us_heavytank_0
+Object.absolutePosition 1364.83/51.216/541.314
+Object.rotation -31.0/0.0/0.0
+Object.setOSid 1
+
+Object.create cp_64p_oh_armoredconvoy_me_us_heavytank
+Object.absolutePosition 1363.57/51.275/555.681
+Object.rotation -31.0/0.0/0.0
+Object.setOSid 1
+
+Object.create cp_64p_oh_mecfieldbase_me_us_smg_0
+Object.absolutePosition 1226.07/31.53/1603.08
+Object.rotation -180.0/0.0/0.0
+Object.setOSid 2
+
+Object.create cp_64p_oh_mecfieldbase_me_us_ats
+Object.absolutePosition 1244.55/30.48/1584.03
+Object.rotation -149.625/0.0/0.0
+Object.setOSid 2
+
+Object.create cp_64p_oh_mecfieldbase_me_us_smg
+Object.absolutePosition 1226.45/31.505/1567.5
+Object.rotation 160.92/0.0/0.0
+Object.setOSid 2
+
+Object.create cp_64p_oh_mecfieldbase_me_us_aas
+Object.absolutePosition 1267.87/31.316/1592.71
+Object.rotation -131.322/0.0/0.0
+Object.setOSid 2
+
+Object.create cp_64p_oh_mecfieldbase_13
+Object.absolutePosition 1291.21/36.545/1702.77
+Object.rotation -180.0/0.0/0.0
+Object.setOSid 2
+
+Object.create cp_64p_oh_mecfieldbase_attakheli
+Object.absolutePosition 1240.69/36.589/1700.71
+Object.rotation -180.0/0.0/0.0
+Object.setOSid 2
+
+Object.create cp_64p_oh_mecfieldbase_0_0
+Object.absolutePosition 1310.85/31.198/1602.63
+Object.rotation 180.0/0.0/0.0
+Object.setOSid 2
+
+Object.create cp_64p_oh_mecfieldbase_1_0
+Object.absolutePosition 1332.51/31.537/1620.24
+Object.rotation 180.0/0.0/0.0
+Object.setOSid 2
+
+Object.create cp_64p_oh_mecfieldbase_aas
+Object.absolutePosition 1263.14/36.505/1701.29
+Object.rotation 180.0/0.0/0.0
+Object.setOSid 2
+
+Object.create cp_64p_oh_mecfieldbase_aav
+Object.absolutePosition 1241.71/30.411/1565.33
+Object.rotation -166.769/0.0/0.0
+Object.setOSid 2
+
+Object.create cp_64p_oh_mecfieldbase_art
+Object.absolutePosition 1284.64/30.055/1612.57
+Object.rotation -180.0/0.0/0.0
+Object.setOSid 2
+
+Object.create cp_64p_oh_mecfieldbase_12
+Object.absolutePosition 1179.92/34.73/1604.01
+Object.rotation 135.372/0.0/0.0
+Object.setOSid 2
+
+Object.create cp_64p_oh_mecfieldbase_heavyjeep
+Object.absolutePosition 1212.07/37.42/1648.63
+Object.rotation 0.0/0.0/0.0
+Object.setOSid 2
+
+Object.create cp_64p_oh_mecfieldbase_0
+Object.absolutePosition 1214.82/30.546/1558.17
+Object.rotation -168.959/0.0/0.0
+Object.setOSid 2
+
+Object.create cp_64p_oh_mecfieldbase_11
+Object.absolutePosition 1258.97/29.089/1563.68
+Object.rotation -158.309/0.0/0.0
+Object.setOSid 2
+
+Object.create cp_64p_oh_mecfieldbase_lightjeep
+Object.absolutePosition 1243.19/30.48/1597.67
+Object.rotation -159.132/0.0/0.0
+Object.setOSid 2
+
+Object.create cp_64p_oh_usstrikeopsbase_me_us_attakheli_0
+Object.absolutePosition 647.266/34.749/485.146
+Object.rotation -42.747/0.0/0.0
+Object.setOSid 3
+
+Object.create cp_64p_oh_usstrikeopsbase_me_us_attakheli
+Object.absolutePosition 607.789/34.723/454.126
+Object.rotation -43.085/0.0/0.0
+Object.setOSid 3
+
+Object.create cp_64p_oh_usstrikeopsbase_aas
+Object.absolutePosition 613.67/34.583/470.561
+Object.rotation -44.226/0.0/0.0
+Object.setOSid 3
+
+Object.create cp_64p_oh_usstrikeopsbase_0_3
+Object.absolutePosition 531.128/29.695/488.123
+Object.rotation 33.506/0.0/0.0
+Object.setOSid 3
+
+Object.create cp_64p_oh_usstrikeopsbase_aav
+Object.absolutePosition 560.919/29.73/565.9
+Object.rotation 20.393/0.0/0.0
+Object.setOSid 3
+
+Object.create cp_64p_oh_usstrikeopsbase_0_2
+Object.absolutePosition 593.488/31.179/583.252
+Object.rotation 25.0/0.0/0.0
+Object.setOSid 3
+
+Object.create cp_64p_oh_usstrikeopsbase_12
+Object.absolutePosition 656.996/34.387/571.264
+Object.rotation 25.5/0.0/0.0
+Object.setOSid 3
+
+Object.create cp_64p_oh_usstrikeopsbase_art
+Object.absolutePosition 631.165/34.079/568.789
+Object.rotation 25.0/0.0/0.0
+Object.setOSid 3
+
+Object.create cp_64p_oh_usstrikeopsbase_heavyjeep
+Object.absolutePosition 550.212/31.682/523.841
+Object.rotation 0.0/0.0/0.0
+Object.setOSid 3
+
+Object.create cp_64p_oh_usstrikeopsbase_0_1
+Object.absolutePosition 563.517/30.059/545.637
+Object.rotation 22.401/0.0/0.0
+Object.setOSid 3
+
+Object.create cp_64p_oh_usstrikeopsbase_11
+Object.absolutePosition 592.005/31.53/528.987
+Object.rotation 115.024/0.0/0.0
+Object.setOSid 3
+
+Object.create cp_64p_oh_usstrikeopsbase_lightjeep
+Object.absolutePosition 563.323/31.071/532.807
+Object.rotation 47.98/0.0/0.0
+Object.setOSid 3
+
+Object.create cp_64p_oh_largeproducefarm_aas
+Object.absolutePosition 948.856/32.463/854.757
+Object.rotation 0.0/0.0/0.0
+Object.setOSid 4
+
+Object.create cp_64p_oh_largeproducefarm_0
+Object.absolutePosition 792.085/34.241/744.467
+Object.rotation 179.78/0.0/0.0
+Object.setOSid 4
+
+Object.create cp_64p_oh_largeproducefarm_heavytank
+Object.absolutePosition 749.012/33.396/718.217
+Object.rotation 46.521/0.0/0.0
+Object.setOSid 4
+
+Object.create cp_64p_oh_largeproducefarm_heavyjeep
+Object.absolutePosition 777.236/34.115/713.03
+Object.rotation 1.63793/0.0/0.0
+Object.setOSid 4
+
+Object.create cp_64p_oh_hilltopoverlook_me_us_ats_0
+Object.absolutePosition 1177.6/52.025/767.137
+Object.rotation 80.158/0.0/0.0
+Object.setOSid 5
+
+Object.create cp_64p_oh_hilltopoverlook_me_us_lightjeep
+Object.absolutePosition 1143.99/52.75/750.065
+Object.rotation -52.835/0.0/0.0
+Object.setOSid 5
+
+Object.create cp_64p_oh_hilltopoverlook_me_us_apc
+Object.absolutePosition 1186.93/52.75/743.996
+Object.rotation 0.0/0.0/0.0
+Object.setOSid 5
+
+Object.create cp_64p_oh_hilltopoverlook_me_us_ats
+Object.absolutePosition 1172.64/52.75/742.374
+Object.rotation 144.597/0.0/0.0
+Object.setOSid 5
+
+Object.create cp_64p_oh_hilltopoverlook_me_us_aas
+Object.absolutePosition 1155.58/52.75/752.591
+Object.rotation -42.298/0.0/0.0
+Object.setOSid 5
+
+Object.create cp_64p_oh_hilltopoverlook_me_us_smg
+Object.absolutePosition 1159.91/53.891/771.309
+Object.rotation 0.0/0.0/0.0
+Object.setOSid 5
+
+Object.create cp_64p_oh_checkpointbarndoor_lightjeep
+Object.absolutePosition 887.565/29.043/935.509
+Object.rotation 41.868/0.0/0.0
+Object.setOSid 6
+
+Object.create cp_64p_oh_checkpointbarndoor_smg
+Object.absolutePosition 891.483/32.972/955.378
+Object.rotation 90.0/0.0/0.0
+Object.setOSid 6
+
+Object.create cp_64p_oh_checkpointbarndoor_9
+Object.absolutePosition 866.203/40.698/967.485
+Object.rotation 90.0/0.0/0.0
+Object.setOSid 6
+
+Object.create cp_64p_oh_checkpointbarndoor_ats
+Object.absolutePosition 897.655/34.89/977.346
+Object.rotation 119.807/0.0/0.0
+Object.setOSid 6
+
+Object.create cp_64p_oh_checkpointbarndoor_0_7
+Object.absolutePosition 899.06/30.123/932.43
+Object.rotation 90.0/0.0/0.0
+Object.setOSid 6
+
+Object.create cp_64p_oh_checkpointbarndoor_0_8
+Object.absolutePosition 836.699/35.81/965.048
+Object.rotation -180.0/0.0/0.0
+Object.setOSid 6
+
+Object.create cp_64p_oh_checkpointbarndoor_0_9
+Object.absolutePosition 985.9/31.764/865.762
+Object.rotation 48.64/0.0/0.0
+Object.setOSid 6
+
+Object.create cp_64p_oh_checkpointbarndoor_me_us_apc
+Object.absolutePosition 862.787/30.462/947.962
+Object.rotation 89.388/0.0/0.0
+Object.setOSid 6
+
+Object.create cp_64p_oh_checkpointbarndoor_me_us_aas
+Object.absolutePosition 827.048/34.9/965.97
+Object.rotation -129.949/0.0/0.0
+Object.setOSid 6
+
+Object.create cp_64p_oh_mecscoutpost_ats
+Object.absolutePosition 1200.73/29.791/1111.35
+Object.rotation -107.139/0.0/0.0
+Object.setOSid 7
+
+Object.create cp_64p_oh_mecscoutpost_smg
+Object.absolutePosition 1205.32/30.997/1108.51
+Object.rotation 0.0/0.0/0.0
+Object.setOSid 7
+
+Object.create cp_64p_oh_mecscoutpost_5
+Object.absolutePosition 1169.47/26.704/1101.48
+Object.rotation -89.794/0.0/0.0
+Object.setOSid 7
+
+Object.create cp_64p_oh_mecscoutpost_6
+Object.absolutePosition 1226.64/29.81/1093.38
+Object.rotation 90.0/0.0/0.0
+Object.setOSid 7
+
+Object.create cp_64p_oh_mecscoutpost_apc
+Object.absolutePosition 1215.61/29.81/1100.96
+Object.rotation 0.0/0.0/0.0
+Object.setOSid 7
+
+Object.create cp_64p_oh_mecscoutpost_0_3
+Object.absolutePosition 1197.4/30.864/1102.38
+Object.rotation -90.0/0.0/0.0
+Object.setOSid 7
+
+Object.create cp_64p_oh_grainelevator_me_us_apc
+Object.absolutePosition 1387.5/25.87/1234.18
+Object.rotation -109.075/0.0/0.0
+Object.setOSid 8
+
+Object.create cp_64p_oh_grainelevator_me_us_aas
+Object.absolutePosition 1430.53/25.87/1205.92
+Object.rotation -83.4/0.0/0.0
+Object.setOSid 8
+
+Object.create cp_64p_oh_grainelevator_smg
+Object.absolutePosition 1407.82/26.979/1219.16
+Object.rotation -114.366/0.0/0.0
+Object.setOSid 8
+
+Object.create cp_64p_oh_grainelevator_heavytank
+Object.absolutePosition 1419.03/25.87/1218.24
+Object.rotation -127.851/0.0/0.0
+Object.setOSid 8
+
+Object.create cp_64p_oh_grainelevator_heavyjeep
+Object.absolutePosition 1383.97/25.948/1214.43
+Object.rotation 58.027/0.0/0.0
+Object.setOSid 8
+
+Object.create cp_64p_oh_dairyfarm_heavyjeep
+Object.absolutePosition 1269.3/25.924/1371.86
+Object.rotation -119.411/0.0/0.0
+Object.setOSid 9
+
+Object.create cp_64p_oh_dairyfarm_heavytank
+Object.absolutePosition 1167.45/26.212/1306.5
+Object.rotation 55.748/0.0/0.0
+Object.setOSid 9
+
+Object.create cp_64p_oh_dairyfarm_0_0
+Object.absolutePosition 1218.11/26.126/1322.65
+Object.rotation -35.553/0.0/0.0
+Object.setOSid 9
+
+Object.create cp_64p_oh_dairyfarm_lightjeep
+Object.absolutePosition 1074.79/31.209/1242.13
+Object.rotation 29.945/0.0/0.0
+Object.setOSid 9
+
+Object.create cp_64p_oh_dairyfarm_me_us_ats
+Object.absolutePosition 1210.49/26.063/1338.45
+Object.rotation 142.851/0.0/0.0
+Object.setOSid 9
+
+Object.create cp_64p_oh_dairyfarm_me_us_heavytank
+Object.absolutePosition 1233.96/25.974/1335.51
+Object.rotation -1.82799/0.0/0.0
+Object.setOSid 9

@@ -1,0 +1,55 @@
+if v_arg1 == host
+
+rem ** US **
+aiStrategy.createStrategy assaultEnemyUS
+aiStrategy.Aggression 1
+aiStrategy.NumberOfAttacks 3
+aiStrategy.NumberOfDefences 0
+aiStrategy.setPrerequisite assaultPrereq
+aiStrategy.setStrategicObjectsModifier ControlPoint  1.0 Owned
+aiStrategy.setStrategicObjectsModifier ControlPoint  10.0 Neutral
+aiStrategy.setStrategicObjectsModifier ControlPoint  9.0 Hostile
+
+aiStrategy.setStrategicObjectsModifier ChokePoint  1.0 Owned
+aiStrategy.setStrategicObjectsModifier ChokePoint  10.0 Neutral
+aiStrategy.setStrategicObjectsModifier ChokePoint  10.0 Hostile
+
+aiStrategy.setStrategicObjectsModifier Remote  1.0 Owned
+aiStrategy.setStrategicObjectsModifier Remote  8.0 Neutral
+aiStrategy.setStrategicObjectsModifier Remote  7 Hostile
+
+aiStrategy.setStrategicObjectsModifier Base  1.0 Owned
+aiStrategy.setStrategicObjectsModifier Base  6.0 Neutral
+aiStrategy.setStrategicObjectsModifier Base  5.0 Hostile
+
+aiStrategy.setStrategicObjectsModifier Route  1.0 Owned
+aiStrategy.setStrategicObjectsModifier Route  4.0 Neutral
+aiStrategy.setStrategicObjectsModifier Route  3.0 Hostile
+
+rem ** NVA **
+aiStrategy.createStrategy assaultEnemy
+aiStrategy.Aggression 1
+aiStrategy.NumberOfAttacks 3
+aiStrategy.NumberOfDefences 0
+aiStrategy.setPrerequisite assaultPrereq
+aiStrategy.setStrategicObjectsModifier ControlPoint  0.0 Owned
+aiStrategy.setStrategicObjectsModifier ControlPoint 15.0 Neutral
+aiStrategy.setStrategicObjectsModifier ControlPoint  14.0 Hostile
+
+aiStrategy.setStrategicObjectsModifier Remote  0.0 Owned
+aiStrategy.setStrategicObjectsModifier Remote  15.0 Neutral
+aiStrategy.setStrategicObjectsModifier Remote  8 Hostile
+
+aiStrategy.setStrategicObjectsModifier Flank  0.0 Owned
+aiStrategy.setStrategicObjectsModifier Flank  15.0 Neutral
+aiStrategy.setStrategicObjectsModifier Flank  14.0 Hostile
+
+aiStrategy.setStrategicObjectsModifier Base  0.0 Owned
+aiStrategy.setStrategicObjectsModifier Base  6.0 Neutral
+aiStrategy.setStrategicObjectsModifier Base  5.0 Hostile
+
+aiStrategy.setStrategicObjectsModifier Route  0.0 Owned
+aiStrategy.setStrategicObjectsModifier Route  4.0 Neutral
+aiStrategy.setStrategicObjectsModifier Route  3.0 Hostile
+
+endIf

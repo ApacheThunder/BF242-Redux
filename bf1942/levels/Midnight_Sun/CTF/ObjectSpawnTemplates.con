@@ -1,0 +1,167 @@
+ObjectTemplate.create ObjectSpawner CP_16p_Ms_SandPit_0_HeavyTank
+ObjectTemplate.setObjectTemplate 1 tnk_type98
+ObjectTemplate.setObjectTemplate 2 M1A1
+ObjectTemplate.MinSpawnDelay 45
+ObjectTemplate.MaxSpawnDelay 55
+ObjectTemplate.SpawnDelayAtStart 0
+ObjectTemplate.TimeToLive 45
+ObjectTemplate.Distance 40
+ObjectTemplate.DamageWhenLost 10
+
+ObjectTemplate.create ObjectSpawner CP_16p_Ms_SandPit_0_LightJeep
+ObjectTemplate.setObjectTemplate 1 JEP_PARATROOPER
+ObjectTemplate.setObjectTemplate 2 Jeep_FAAV
+ObjectTemplate.MinSpawnDelay 30
+ObjectTemplate.MaxSpawnDelay 40
+ObjectTemplate.SpawnDelayAtStart 0
+ObjectTemplate.TimeToLive 45
+ObjectTemplate.Distance 40
+ObjectTemplate.DamageWhenLost 10
+
+ObjectTemplate.create ObjectSpawner CP_16p_Ms_Village_HeavyTank
+ObjectTemplate.setObjectTemplate 1 tnk_type98
+ObjectTemplate.setObjectTemplate 2 M1A1
+ObjectTemplate.MinSpawnDelay 45
+ObjectTemplate.MaxSpawnDelay 55
+ObjectTemplate.SpawnDelayAtStart 0
+ObjectTemplate.TimeToLive 45
+ObjectTemplate.Distance 40
+ObjectTemplate.DamageWhenLost 10
+
+ObjectTemplate.create ObjectSpawner CP_16p_Ms_Village_0
+ObjectTemplate.setObjectTemplate 1 JEP_PARATROOPER
+ObjectTemplate.setObjectTemplate 2 Jeep_FAAV
+ObjectTemplate.MinSpawnDelay 30
+ObjectTemplate.MaxSpawnDelay 40
+ObjectTemplate.SpawnDelayAtStart 0
+ObjectTemplate.TimeToLive 45
+ObjectTemplate.Distance 40
+ObjectTemplate.DamageWhenLost 10
+
+ObjectTemplate.create ObjectSpawner CP_16p_Ms_GasStation_0_CH_US_APC
+ObjectTemplate.setObjectTemplate 1 btr80
+ObjectTemplate.setObjectTemplate 2 lav25
+ObjectTemplate.MinSpawnDelay 40
+ObjectTemplate.MaxSpawnDelay 45
+ObjectTemplate.SpawnDelayAtStart 0
+ObjectTemplate.TimeToLive 45
+ObjectTemplate.Distance 40
+ObjectTemplate.DamageWhenLost 10
+
+ObjectTemplate.create ObjectSpawner CP_16p_Ms_Church_0_CH_US_APC
+ObjectTemplate.setObjectTemplate 1 btr80
+ObjectTemplate.setObjectTemplate 2 lav25
+ObjectTemplate.MinSpawnDelay 40
+ObjectTemplate.MaxSpawnDelay 45
+ObjectTemplate.SpawnDelayAtStart 0
+ObjectTemplate.TimeToLive 45
+ObjectTemplate.Distance 40
+ObjectTemplate.DamageWhenLost 10
+
+ObjectTemplate.create ObjectSpawner CP_16p_Ms_Village_CH_US_APC
+ObjectTemplate.setObjectTemplate 1 btr80
+ObjectTemplate.setObjectTemplate 2 lav25
+ObjectTemplate.MinSpawnDelay 40
+ObjectTemplate.MaxSpawnDelay 45
+ObjectTemplate.SpawnDelayAtStart 0
+ObjectTemplate.TimeToLive 45
+ObjectTemplate.Distance 40
+ObjectTemplate.DamageWhenLost 10
+
+ObjectTemplate.create ObjectSpawner CP_16p_Ms_SandPit_0_CH_US_APC
+ObjectTemplate.setObjectTemplate 1 btr80
+ObjectTemplate.setObjectTemplate 2 lav25
+ObjectTemplate.MinSpawnDelay 40
+ObjectTemplate.MaxSpawnDelay 45
+ObjectTemplate.SpawnDelayAtStart 0
+ObjectTemplate.TimeToLive 45
+ObjectTemplate.Distance 40
+ObjectTemplate.DamageWhenLost 10
+
+ObjectTemplate.create ObjectSpawner CP_16p_Ms_GasStation_0_ME_US_LightJeep_0
+ObjectTemplate.setObjectTemplate 1 Jep_Paratrooper
+ObjectTemplate.setObjectTemplate 2 Jeep_FAAV
+ObjectTemplate.MinSpawnDelay 30
+ObjectTemplate.MaxSpawnDelay 40
+ObjectTemplate.SpawnDelayAtStart 0
+ObjectTemplate.TimeToLive 45
+ObjectTemplate.Distance 40
+ObjectTemplate.DamageWhenLost 10
+
+ObjectTemplate.create ObjectSpawner CP_16p_Ms_Church_0_ME_US_LightJeep_0
+ObjectTemplate.setObjectTemplate 1 Jep_Paratrooper
+ObjectTemplate.setObjectTemplate 2 Jeep_FAAV
+ObjectTemplate.MinSpawnDelay 30
+ObjectTemplate.MaxSpawnDelay 40
+ObjectTemplate.SpawnDelayAtStart 0
+ObjectTemplate.TimeToLive 45
+ObjectTemplate.Distance 40
+ObjectTemplate.DamageWhenLost 10
+
+ObjectTemplate.create ObjectSpawner CP_16p_Ms_Church_0_ME_US_ATS
+ObjectTemplate.setObjectTemplate 1 ATS_HJ8
+ObjectTemplate.setObjectTemplate 2 ATS_TOW
+ObjectTemplate.MinSpawnDelay 50
+ObjectTemplate.MaxSpawnDelay 70
+ObjectTemplate.SpawnDelayAtStart 0
+ObjectTemplate.TimeToLive 45
+ObjectTemplate.Distance 40
+ObjectTemplate.DamageWhenLost 10
+
+ObjectTemplate.create ObjectSpawner CP_16p_Ms_SandPit_0_ME_US_ATS
+ObjectTemplate.setObjectTemplate 1 ATS_HJ8
+ObjectTemplate.setObjectTemplate 2 ATS_TOW
+ObjectTemplate.MinSpawnDelay 50
+ObjectTemplate.MaxSpawnDelay 70
+ObjectTemplate.SpawnDelayAtStart 0
+ObjectTemplate.TimeToLive 45
+ObjectTemplate.Distance 40
+ObjectTemplate.DamageWhenLost 10
+
+ObjectTemplate.create ObjectSpawner CP_16p_Ms_GasStation_0_CH_US_LightJeep
+ObjectTemplate.setObjectTemplate 1 xp2_musclecar_01
+ObjectTemplate.setObjectTemplate 2 xp2_musclecar_01
+ObjectTemplate.MinSpawnDelay 30
+ObjectTemplate.MaxSpawnDelay 40
+ObjectTemplate.SpawnDelayAtStart 0
+ObjectTemplate.TimeToLive 45
+ObjectTemplate.Distance 40
+ObjectTemplate.DamageWhenLost 10
+
+ObjectTemplate.create ObjectSpawner CP_16p_Ms_Village_ART
+ObjectTemplate.setObjectTemplate 1 ARS_D30
+ObjectTemplate.minSpawnDelay 360
+ObjectTemplate.maxSpawnDelay 360
+ObjectTemplate.teamOnVehicle 1
+
+ObjectTemplate.create ObjectSpawner CP_16p_Ms_Village_controlTower
+ObjectTemplate.setObjectTemplate 1 aircontroltower_chi
+ObjectTemplate.minSpawnDelay 360
+ObjectTemplate.maxSpawnDelay 360
+ObjectTemplate.teamOnVehicle 1
+ObjectTemplate.spawnOffset 0/1.3/0
+
+ObjectTemplate.create ObjectSpawner CP_16p_Ms_SandPit_0_CH_US_ART
+ObjectTemplate.setObjectTemplate 2 USART_LW155
+ObjectTemplate.minSpawnDelay 360
+ObjectTemplate.maxSpawnDelay 360
+ObjectTemplate.teamOnVehicle 1
+
+ObjectTemplate.create ObjectSpawner CP_16p_Ms_SandPit_0_CH_US_airControl
+ObjectTemplate.setObjectTemplate 2 aircontroltower
+ObjectTemplate.minSpawnDelay 360
+ObjectTemplate.maxSpawnDelay 360
+ObjectTemplate.teamOnVehicle 1
+ObjectTemplate.spawnOffset 0/1.3/0
+
+ObjectTemplate.create ObjectSpawner CP_16p_Ms_SandPit_0_CH_US_Radar
+ObjectTemplate.setObjectTemplate 2 mobileradar_us_dest
+ObjectTemplate.minSpawnDelay 360
+ObjectTemplate.maxSpawnDelay 360
+ObjectTemplate.teamOnVehicle 1
+
+ObjectTemplate.create ObjectSpawner CP_16p_Ms_Village_ME_US_Scanner
+ObjectTemplate.setObjectTemplate 1 mobileradar_ch_dest
+ObjectTemplate.minSpawnDelay 360
+ObjectTemplate.maxSpawnDelay 360
+ObjectTemplate.teamOnVehicle 1

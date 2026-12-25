@@ -1,0 +1,353 @@
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_reactors_1
+Object.absolutePosition 1111.17/153.085/972.395
+Object.rotation 32.358/0.0729996/0.366908
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_northdocks_1
+Object.absolutePosition 1079.7/144.364/1191.62
+Object.rotation -90/0/0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_uscarrier_2
+Object.absolutePosition 1793.57/162.603/1002.2
+Object.rotation -50/0/0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_reactors_2
+Object.absolutePosition 1091.51/153.2/994.321
+Object.rotation 60.138/0/0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_reactors_3
+Object.absolutePosition 1161.02/146.996/994.121
+Object.rotation 40.5/0/0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_reactors_4
+Object.absolutePosition 1115/154.045/965
+Object.rotation 53.126/0/0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_reactors_6
+Object.absolutePosition 1096.6/153.2/1001.54
+Object.rotation -113.214/0/0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_southdocks_1
+Object.absolutePosition 1271.49/147.099/750.002
+Object.rotation 90/0/0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_southdocks_2
+Object.absolutePosition 1253.75/147.213/770.564
+Object.rotation 90/0/0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_southdocks_3
+Object.absolutePosition 1285.96/147.099/742.565
+Object.rotation -90/0/0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_northdocks_2
+Object.absolutePosition 1122.31/145.171/1215.2
+Object.rotation 215.881/0/0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_northdocks_3
+Object.absolutePosition 1063.74/144.441/1228.79
+Object.rotation -180/0/0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_northdocks_4
+Object.absolutePosition 1120.96/144.394/1201.67
+Object.rotation 5/0/0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_northdocks_5
+Object.absolutePosition 1054.92/144.394/1195.8
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_northdocks_6
+Object.absolutePosition 1075.12/144.394/1228.09
+Object.rotation -180/0/0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_northdocks_7
+Object.absolutePosition 1107.3/144.669/1215.83
+Object.rotation -173.37/0/0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_reactors_60
+Object.absolutePosition 1199.57/147.049/971.754
+Object.rotation 30/0/0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_reactors_7
+Object.absolutePosition 1120.31/153.181/923.68
+Object.rotation -31.4/0/0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_southdocks_4
+Object.absolutePosition 1287.02/147.099/816.438
+Object.rotation 90/0/0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_southdocks_5
+Object.absolutePosition 1262.23/147.099/809.754
+Object.rotation -90/0/0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_southdocks_6
+Object.absolutePosition 1284.88/147.105/806.992
+Object.rotation -90/0/0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_mainentrance_1
+Object.absolutePosition 759.322/153.162/837.053
+Object.rotation 180/0/0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_mainentrance_2
+Object.absolutePosition 780.352/153.307/755.477
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_mainentrance_3
+Object.absolutePosition 797.09/153.581/780.139
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_mainentrance_4
+Object.absolutePosition 799.103/153.556/833.357
+Object.rotation 1.80494/-0.322/0.179137
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_mainentrance_6
+Object.absolutePosition 768.433/153.775/786.656
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_mainentrance_7
+Object.absolutePosition 765.365/153.289/797.68
+Object.rotation 0.11535/0.0219982/-2.58005
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_uscarrier_6
+Object.absolutePosition 1803.97/162.588/985.826
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_northdocks_8
+Object.absolutePosition 1054.85/144.468/1226.75
+Object.rotation -176/0/0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_mainentrance_7_0
+Object.absolutePosition 800.511/153.197/847.243
+Object.rotation -90/0/0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_uscarrier_0
+Object.absolutePosition 1806.73/162.438/1029.22
+Object.rotation -90/0/0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_uscarrier_0_0
+Object.absolutePosition 1815/162.074/1054
+Object.rotation 180/0/0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_airfield_2
+Object.absolutePosition 360.586/184.096/700.094
+Object.rotation 60/0/0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_airfield_0
+Object.absolutePosition 216.99/184.096/882.383
+Object.rotation -30.004/0/0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_airfield_3
+Object.absolutePosition 369.94/184.096/675.855
+Object.rotation 60/0/0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_airfield_4
+Object.absolutePosition 453.667/184.83/705.714
+Object.rotation -170.888/0/0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_airfield_5
+Object.absolutePosition 414.386/184.903/709.008
+Object.rotation -155.239/0/0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_airfield_6
+Object.absolutePosition 255.845/184.327/905.411
+Object.rotation 156.44/0/0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_airfield_7
+Object.absolutePosition 227.179/184.788/900.468
+Object.rotation 140/0/0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_airfield_8
+Object.absolutePosition 416.414/184.096/630.463
+Object.rotation 34.724/0/0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_warehouse_1
+Object.absolutePosition 872.936/153.266/1084.73
+Object.rotation -180/0/0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_warehouse_2
+Object.absolutePosition 833.244/153.384/1074.79
+Object.rotation 3.022/0/0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_warehouse_3
+Object.absolutePosition 823.62/153.543/1052.03
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_warehouse_4
+Object.absolutePosition 809.315/153.543/1075.82
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_warehouse_5
+Object.absolutePosition 795.041/153.43/1100.92
+Object.rotation 90/0/0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_warehouse_6
+Object.absolutePosition 855/153.181/1106
+Object.rotation -90/0/0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_maintenancebuilding_1
+Object.absolutePosition 990.314/153.387/652.466
+Object.rotation 116.593/0/0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_maintenancebuilding_2
+Object.absolutePosition 999.611/153.798/620.06
+Object.rotation -3.82899/0/0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_maintenancebuilding_3
+Object.absolutePosition 974/154.296/657
+Object.rotation -180/0/0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_maintenancebuilding_4
+Object.absolutePosition 974.047/153.936/678.181
+Object.rotation 180/0/0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_maintenancebuilding_5
+Object.absolutePosition 1008/155.296/619.416
+Object.rotation 180/0/0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_maintenancebuilding_6
+Object.absolutePosition 985.439/153.953/624.983
+Object.rotation 140/0/0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_uscarrier_5_0
+Object.absolutePosition 1817.72/162.066/1037.1
+Object.rotation 180/0/0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_uscarrier_6_0
+Object.absolutePosition 1822.59/162.601/1010.12
+Object.rotation -2.21001/0/0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_airfield_9
+Object.absolutePosition 400.957/184.096/636.216
+Object.rotation -14.8/0/0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_mainentrance_8
+Object.absolutePosition 794.406/153.296/766.721
+Object.rotation -90/0/0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_uscarrier_7
+Object.absolutePosition 1810.98/144.76/994.532
+Object.rotation -180/0/0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_uscarrier_8
+Object.absolutePosition 1790.11/144.322/995.263
+Object.rotation -180/0/0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_uscarrier_9
+Object.absolutePosition 1789.61/144.379/997.422
+Object.rotation 90/0/0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_uscarrier_10
+Object.absolutePosition 1789.78/144.409/1000.79
+Object.rotation 152.127/0/0

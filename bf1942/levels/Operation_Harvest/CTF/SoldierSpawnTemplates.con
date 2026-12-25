@@ -1,0 +1,179 @@
+ObjectTemplate.create SpawnPoint CP_16P_OH_CheckpointBarndoor_7_0
+ObjectTemplate.setSpawnId 1
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 6
+
+ObjectTemplate.create SpawnPoint CP_16P_OH_CheckpointBarndoor_8_0
+ObjectTemplate.setSpawnId 2
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 6
+
+ObjectTemplate.create SpawnPoint CP_16P_OH_CheckpointBarndoor_1_0
+ObjectTemplate.setSpawnId 3
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 6
+
+ObjectTemplate.create SpawnPoint CP_16P_OH_CheckpointBarndoor_2_0
+ObjectTemplate.setSpawnId 4
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 6
+
+ObjectTemplate.create SpawnPoint CP_16P_OH_CheckpointBarndoor_3_0
+ObjectTemplate.setSpawnId 5
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 6
+
+ObjectTemplate.create SpawnPoint CP_16P_OH_CheckpointBarndoor_4_0
+ObjectTemplate.setSpawnId 6
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 6
+
+ObjectTemplate.create SpawnPoint CP_16P_OH_CheckpointBarndoor_5_0
+ObjectTemplate.setSpawnId 7
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 6
+
+ObjectTemplate.create SpawnPoint CP_16P_OH_CheckpointBarndoor_6_0
+ObjectTemplate.setSpawnId 8
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 6
+
+ObjectTemplate.create SpawnPoint CP_16P_USForwardPost_0_1
+ObjectTemplate.setSpawnId 9
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 3
+
+ObjectTemplate.create SpawnPoint CP_16P_USForwardPost_0_2
+ObjectTemplate.setSpawnId 10
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 3
+
+ObjectTemplate.create SpawnPoint CP_16P_USForwardPost_4_0
+ObjectTemplate.setSpawnId 11
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 3
+
+ObjectTemplate.create SpawnPoint CP_16P_USForwardPost_5_0
+ObjectTemplate.setSpawnId 12
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 3
+
+ObjectTemplate.create SpawnPoint CP_16P_USForwardPost_1_1
+ObjectTemplate.setSpawnId 13
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 3
+
+ObjectTemplate.create SpawnPoint CP_16P_USForwardPost_0_3
+ObjectTemplate.setSpawnId 14
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 3
+
+ObjectTemplate.create SpawnPoint CP_16P_USForwardPost_3_0
+ObjectTemplate.setSpawnId 15
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 3
+
+ObjectTemplate.create SpawnPoint CP_16P_OH_GrainElevator_0_6
+ObjectTemplate.setSpawnId 16
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 4
+
+ObjectTemplate.create SpawnPoint CP_16P_OH_GrainElevator_0_7
+ObjectTemplate.setSpawnId 17
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 4
+
+ObjectTemplate.create SpawnPoint CP_16P_OH_GrainElevator_1
+ObjectTemplate.setSpawnId 18
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 4
+
+ObjectTemplate.create SpawnPoint CP_16P_OH_MECFieldBase_7_0
+ObjectTemplate.setSpawnId 19
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 5
+
+ObjectTemplate.create SpawnPoint CP_16P_OH_MECFieldBase_8_0
+ObjectTemplate.setSpawnId 20
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 5
+
+ObjectTemplate.create SpawnPoint CP_16P_OH_MECFieldBase_1_0
+ObjectTemplate.setSpawnId 21
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 5
+
+ObjectTemplate.create SpawnPoint CP_16P_OH_MECFieldBase_2_0
+ObjectTemplate.setSpawnId 22
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 5
+
+ObjectTemplate.create SpawnPoint CP_16P_OH_MECFieldBase_3_0
+ObjectTemplate.setSpawnId 23
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 5
+
+ObjectTemplate.create SpawnPoint CP_16P_OH_MECFieldBase_4_0
+ObjectTemplate.setSpawnId 24
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 5
+
+ObjectTemplate.create SpawnPoint CP_16P_OH_MECFieldBase_5_0
+ObjectTemplate.setSpawnId 25
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 5
+
+ObjectTemplate.create SpawnPoint CP_16P_OH_MECFieldBase_6_0
+ObjectTemplate.setSpawnId 26
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 5
+
+ObjectTemplate.create SpawnPoint CP_16P_OH_GrainElevator_2
+ObjectTemplate.setSpawnId 27
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 4
+
+ObjectTemplate.create SpawnPoint CP_16P_OH_GrainElevator_3
+ObjectTemplate.setSpawnId 28
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 4
+
+ObjectTemplate.create SpawnPoint CP_16P_OH_GrainElevator_4
+ObjectTemplate.setSpawnId 29
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 4
+
+ObjectTemplate.create SpawnPoint CP_16P_OH_GrainElevator_5
+ObjectTemplate.setSpawnId 30
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 4
+
+ObjectTemplate.create SpawnPoint CP_16P_OH_DairyFarm_0_5
+ObjectTemplate.setSpawnId 31
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 1
+
+ObjectTemplate.create SpawnPoint CP_16P_OH_DairyFarm_0_6
+ObjectTemplate.setSpawnId 32
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 1
+
+ObjectTemplate.create SpawnPoint CP_16P_OH_DairyFarm_1
+ObjectTemplate.setSpawnId 33
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 1
+
+ObjectTemplate.create SpawnPoint CP_16P_OH_DairyFarm_2
+ObjectTemplate.setSpawnId 34
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 1
+
+ObjectTemplate.create SpawnPoint CP_16P_OH_DairyFarm_3
+ObjectTemplate.setSpawnId 35
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 1
+
+ObjectTemplate.create SpawnPoint CP_16P_OH_DairyFarm_4
+ObjectTemplate.setSpawnId 36
+ObjectTemplate.setSpawnPositionOffset 0/1.25/0
+ObjectTemplate.setGroup 1

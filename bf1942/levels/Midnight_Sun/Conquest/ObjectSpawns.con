@@ -1,0 +1,462 @@
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_oilport_aas
+Object.absolutePosition 784.008/82.816/709.994
+Object.rotation 0.0/0.0/0.0
+Object.setOSid 1
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_oilport_ats
+Object.absolutePosition 813.008/82.816/704.994
+Object.rotation 40.0/0.0/0.0
+Object.setOSid 1
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_oilport_ch_us_heavytank
+Object.absolutePosition 740.389/82.703/631.011
+Object.rotation 132.444/0.0/0.0
+Object.setOSid 1
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_oilport_ch_us_spdboat
+Object.absolutePosition 686.361/77.0/658.691
+Object.rotation -38.552/0.0/0.0
+Object.setOSid 1
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_oilport_heavyjeep
+Object.absolutePosition 780.394/82.757/644.677
+Object.rotation 45.0/0.0/0.0
+Object.setOSid 1
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_oilport_spdboat_0
+Object.absolutePosition 716.906/77.0/689.831
+Object.rotation -45.0/0.0/0.0
+Object.setOSid 1
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_pipelinevalve_aas
+Object.absolutePosition 1046.0/97.306/700.97
+Object.rotation -17.0/0.0/0.0
+Object.setOSid 6
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_pipelinevalve_ats
+Object.absolutePosition 994.331/102.562/687.262
+Object.rotation -27.315/0.0/0.0
+Object.setOSid 6
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_pipelinevalve_heavyjeep
+Object.absolutePosition 1055.42/92.908/727.053
+Object.rotation -31.547/0.0/0.0
+Object.setOSid 6
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_pipelinevalve_me_us_heavytank
+Object.absolutePosition 1028.9/92.908/715.582
+Object.rotation -0.0197823/0.0/0.0
+Object.setOSid 6
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_pumpingstation_2_0
+Object.absolutePosition 1315.74/95.618/922.007
+Object.rotation -121.491/0.0/0.0
+Object.setOSid 7
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_pumpingstation_aav
+Object.absolutePosition 1267.36/96.998/919.784
+Object.rotation 153.448/0.0/0.0
+Object.setOSid 7
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_pumpingstation_ats
+Object.absolutePosition 1276.7/98.267/935.008
+Object.rotation 15.0/0.0/0.0
+Object.setOSid 7
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_pumpingstation_lightjeep
+Object.absolutePosition 1248.36/96.997/908.834
+Object.rotation 153.9/0.0/0.0
+Object.setOSid 7
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_radiotower_aas
+Object.absolutePosition 1061.0/108.252/1033.99
+Object.rotation 162.073/0.0/0.0
+Object.setOSid 2
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_radiotower_ats
+Object.absolutePosition 1044.77/100.87/951.92
+Object.rotation 146.4/0.0/0.0
+Object.setOSid 2
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_radiotower_ch_us_heavytank
+Object.absolutePosition 1042.17/100.269/999.31
+Object.rotation 135.88/0.0/0.0
+Object.setOSid 2
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_radiotower_lightjeep
+Object.absolutePosition 1050.25/100.269/1007.15
+Object.rotation 128.924/0.0/0.0
+Object.setOSid 2
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_rverairbase_0_3
+Object.absolutePosition 351.572/102.203/708.434
+Object.rotation -107.095/0.0/0.0
+Object.setOSid 3
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_rverairbase_0_4
+Object.absolutePosition 326.905/102.343/689.133
+Object.rotation 71.75/0.0/0.0
+Object.setOSid 3
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_rverairbase_1_0
+Object.absolutePosition 285.89/97.125/588.515
+Object.rotation 73.833/0.0/0.0
+Object.setOSid 3
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_rverairbase_1_2
+Object.absolutePosition 429.574/102.203/695.519
+Object.rotation 76.933/0.0/0.0
+Object.setOSid 3
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_rverairbase_1
+Object.absolutePosition 426.335/103.175/720.6
+Object.rotation -72.998/0.0/0.0
+Object.setOSid 3
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_rverairbase_aav
+Object.absolutePosition 362.938/102.203/709.855
+Object.rotation 163.2/0.0/0.0
+Object.setOSid 3
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_rverairbase_apc
+Object.absolutePosition 322.613/102.203/700.725
+Object.rotation 71.726/0.0/0.0
+Object.setOSid 3
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_rverairbase_art
+Object.absolutePosition 222.548/102.203/585.276
+Object.rotation 78.46/0.0/0.0
+Object.setOSid 3
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_rverairbase_ats
+Object.absolutePosition 435.434/102.649/756.907
+Object.rotation 43.8/0.0/0.0
+Object.setOSid 3
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_rverairbase_attakheli
+Object.absolutePosition 252.356/97.125/596.716
+Object.rotation 162.3/0.0/0.0
+Object.setOSid 3
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_rverairbase_ch_us_ats
+Object.absolutePosition 337.823/102.595/624.889
+Object.rotation 78.687/2.72399/0.0
+Object.setOSid 3
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_rverairbase_ch_us_lightjeep
+Object.absolutePosition 447.856/77.628/631.347
+Object.rotation 55.706/0.0/0.0
+Object.setOSid 3
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_rverairbase_ch_us_spdboat
+Object.absolutePosition 467.665/77.0/628.869
+Object.rotation 95.507/0.0/0.0
+Object.setOSid 3
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_rverairbase_fighter
+Object.absolutePosition 245.938/102.203/634.918
+Object.rotation 72.3/0.0/0.0
+Object.setOSid 3
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_rverairbase_heavyjeep
+Object.absolutePosition 263.05/102.203/658.693
+Object.rotation 72.3/0.0/0.0
+Object.setOSid 3
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_rverairbase_heavytank
+Object.absolutePosition 373.138/102.203/713.601
+Object.rotation 163.2/0.0/0.0
+Object.setOSid 3
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_rverairbase_scoutheli
+Object.absolutePosition 292.416/97.125/609.762
+Object.rotation 162.3/0.0/0.0
+Object.setOSid 3
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_rverairbase_spdboat
+Object.absolutePosition 454.453/77.0/619.77
+Object.rotation 88.435/0.0/0.0
+Object.setOSid 3
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_salmonpass_0_1
+Object.absolutePosition 1579.44/115.997/1039.85
+Object.rotation -143.069/0.0/0.0
+Object.setOSid 8
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_salmonpass_0_2
+Object.absolutePosition 1499.25/115.875/994.508
+Object.rotation -136.339/0.0/0.0
+Object.setOSid 8
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_salmonpass_1_0
+Object.absolutePosition 1505.79/116.912/969.143
+Object.rotation 66.612/0.0/0.0
+Object.setOSid 8
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_salmonpass_1_1
+Object.absolutePosition 1384.37/77.0/1117.0
+Object.rotation -108.827/0.0/0.0
+Object.setOSid 8
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_salmonpass_3_0
+Object.absolutePosition 1576.74/115.997/965.627
+Object.rotation -55.272/0.0/0.0
+Object.setOSid 8
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_salmonpass_8_0
+Object.absolutePosition 1569.74/115.997/957.024
+Object.rotation -50.948/0.0/0.0
+Object.setOSid 8
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_salmonpass_aas
+Object.absolutePosition 1596.79/115.997/1070.13
+Object.rotation -90.729/0.0/0.0
+Object.setOSid 8
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_salmonpass_aav
+Object.absolutePosition 1524.95/115.997/945.179
+Object.rotation 40.743/0.0/0.0
+Object.setOSid 8
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_salmonpass_apc
+Object.absolutePosition 1564.3/115.997/1022.47
+Object.rotation 132.106/0.0/0.0
+Object.setOSid 8
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_salmonpass_art
+Object.absolutePosition 1657.54/115.997/1150.38
+Object.rotation -114.471/0.0/0.0
+Object.setOSid 8
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_salmonpass_attakheli
+Object.absolutePosition 1644.19/115.997/1130.21
+Object.rotation -51.035/0.0/0.0
+Object.setOSid 8
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_salmonpass_fighter
+Object.absolutePosition 1675.14/115.997/1123.25
+Object.rotation -140.4/0.0/0.0
+Object.setOSid 8
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_salmonpass_heavyjeep
+Object.absolutePosition 1532.82/115.997/937.211
+Object.rotation 39.699/0.0/0.0
+Object.setOSid 8
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_salmonpass_heavytank
+Object.absolutePosition 1557.86/115.997/1013.56
+Object.rotation 123.944/0.0/0.0
+Object.setOSid 8
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_salmonpass_lightjeep
+Object.absolutePosition 1649.84/115.997/1074.77
+Object.rotation -140.221/0.0/0.0
+Object.setOSid 8
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_salmonpass_scoutheli
+Object.absolutePosition 1611.55/115.997/1089.85
+Object.rotation -51.035/0.0/0.0
+Object.setOSid 8
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_salmonpass_spdboat
+Object.absolutePosition 1390.4/77.0/1143.7
+Object.rotation -120.5/0.0/0.0
+Object.setOSid 8
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_sandpit_aas
+Object.absolutePosition 862.863/88.636/1005.22
+Object.rotation -177.411/0.0/0.0
+Object.setOSid 5
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_sandpit_ats
+Object.absolutePosition 818.699/89.179/982.968
+Object.rotation 137.558/0.0/0.0
+Object.setOSid 5
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_sandpit_ch_us_lightjeep
+Object.absolutePosition 854.0/85.284/826.0
+Object.rotation 0.0/0.0/0.0
+Object.setOSid 5
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_sandpit_heavyjeep
+Object.absolutePosition 845.033/88.617/998.611
+Object.rotation -177.209/0.0/0.0
+Object.setOSid 5
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_sandpit_me_us_ats
+Object.absolutePosition 781.322/89.25/959.653
+Object.rotation -48.8/0.0/0.0
+Object.setOSid 5
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_sandpit_me_us_heavytank
+Object.absolutePosition 833.659/88.617/998.423
+Object.rotation -180.0/0.0/0.0
+Object.setOSid 5
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_valdez_0_3
+Object.absolutePosition 687.79/77.0/934.216
+Object.rotation 141.498/0.0/0.0
+Object.setOSid 4
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_valdez_6
+Object.absolutePosition 516.805/82.052/848.714
+Object.rotation 116.24/2.08099/0.102792
+Object.setOSid 4
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_valdez_aav
+Object.absolutePosition 554.649/81.908/857.335
+Object.rotation 90.775/0.0/0.0
+Object.setOSid 4
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_valdez_ats
+Object.absolutePosition 647.027/86.682/867.0
+Object.rotation 115.0/0.0/0.0
+Object.setOSid 4
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_valdez_ch_us_spdboat_0
+Object.absolutePosition 617.627/77.0/791.468
+Object.rotation -149.527/0.0/0.0
+Object.setOSid 4
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_valdez_ch_us_spdboat
+Object.absolutePosition 610.797/77.0/793.739
+Object.rotation -149.289/0.0/0.0
+Object.setOSid 4
+rem
+rem ***  ***
+rem
+Object.create cp_64p_ms_valdez_lightjeep
+Object.absolutePosition 513.714/81.909/883.118
+Object.rotation 91.783/0.0/0.0
+Object.setOSid 4

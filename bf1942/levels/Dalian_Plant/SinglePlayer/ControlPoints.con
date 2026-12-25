@@ -1,0 +1,48 @@
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_reactors
+Object.absolutePosition 1112.0/153.17/984.0
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_uscarrier
+Object.absolutePosition 1810.0/191.924/1073.71
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_northdocks
+Object.absolutePosition 1076.0/144.384/1208.0
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_southdocks
+Object.absolutePosition 1270.81/147.088/781.552
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_mainentrance
+Object.absolutePosition 770.0/153.285/814.0
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_airfield
+Object.absolutePosition 318.0/184.086/657.0
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_warehouse
+Object.absolutePosition 833.748/153.181/1078.74
+Object.rotation 0.0/0.0/0.0
+rem
+rem ***  ***
+rem
+Object.create cpname_dp_64_maintenancebuilding
+Object.absolutePosition 991.385/153.296/632.906
+Object.rotation 0.0/0.0/0.0

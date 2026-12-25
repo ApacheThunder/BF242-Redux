@@ -1,0 +1,19 @@
+rem *** Setup Commander Artillery Assets ***
+
+ObjectTemplate.active ChinaFXHowitzerBundle
+rem -------------------------------------
+ObjectTemplate.addTemplate 2a65DummyHowitzer
+ObjectTemplate.setPosition 85.5108/-20.151/-199.169
+ObjectTemplate.setRotation -136.665/2.08099/0.102792
+ObjectTemplate.addTemplate 2a65DummyHowitzer
+ObjectTemplate.setPosition -79.7892/0/159.527
+ObjectTemplate.setRotation -174.445/0/0
+
+ObjectTemplate.active USCVFXHowitzerBundle
+rem -------------------------------------
+ObjectTemplate.addTemplate M777DummyHowitzer
+ObjectTemplate.setPosition 3.98225/0/-135.28
+ObjectTemplate.setRotation 28.598/0/0
+ObjectTemplate.addTemplate M777DummyHowitzer
+ObjectTemplate.setPosition 139.985/-20.379/252.644
+ObjectTemplate.setRotation 21.578/0/0

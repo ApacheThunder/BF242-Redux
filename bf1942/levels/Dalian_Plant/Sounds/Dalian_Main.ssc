@@ -1,0 +1,7 @@
+newPatch
+load @ROOT/Sound/@RTD/LevelAmbients/Dalian_Plant_Global_Ambience.wav
+loop
+stereo
+minDistance 300000
+volume 1
+priority -10

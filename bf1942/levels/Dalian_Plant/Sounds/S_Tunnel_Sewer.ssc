@@ -1,0 +1,17 @@
+newPatch
+load @ROOT/Sound/@RTD/tunnel_sewer.wav
+loop
+stereo
+volume 1
+minDistance 15
+priority -10
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 7
+	param 15
+	param 1
+	param -1	
+endEffect

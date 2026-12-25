@@ -1,0 +1,558 @@
+sound.reserve2dStereoChans 2/4/4
+sound.relaxHwReservations 0.5/0.5/0
+
+EnvironmentSound.load Sounds/Dalian_Main.ssc
+
+ObjectTemplate.create AreaObject Harbor_waves_1
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.loadSoundScript Sounds/Harbor_waves.ssc
+ObjectTemplate.triggerRadius 20
+ObjectTemplate.addLinePoint 0/0
+ObjectTemplate.addLinePoint -0.149658/0.134521
+ObjectTemplate.addLinePoint -52.0459/0.16333
+ObjectTemplate.addLinePoint -51.7852/48.5846
+ObjectTemplate.addLinePoint -98.2236/48.5011
+ObjectTemplate.addLinePoint -99.4199/45.3799
+ObjectTemplate.addLinePoint -113.748/45.3157
+ObjectTemplate.addLinePoint -113.748/48.4646
+ObjectTemplate.addLinePoint -159.721/48.5564
+ObjectTemplate.addLinePoint -159.811/1.48767
+ObjectTemplate.addLinePoint -178.286/1.50916
+ObjectTemplate.addLinePoint -178.355/48.5432
+ObjectTemplate.addLinePoint -188.856/48.6338
+ObjectTemplate.addLinePoint -192.03/51.6487
+ObjectTemplate.addLinePoint -191.936/104.029
+ObjectTemplate.addLinePoint -194.072/105.828
+ObjectTemplate.addLinePoint -194.191/120.133
+ObjectTemplate.addLinePoint -191.933/120.036
+ObjectTemplate.addLinePoint -191.963/249.211
+ObjectTemplate.addLinePoint -191.933/120.036
+ObjectTemplate.addLinePoint -194.191/120.133
+ObjectTemplate.addLinePoint -194.072/105.828
+ObjectTemplate.addLinePoint -191.936/104.029
+ObjectTemplate.addLinePoint -192.03/51.6487
+ObjectTemplate.addLinePoint -188.856/48.6338
+ObjectTemplate.addLinePoint -178.355/48.5432
+ObjectTemplate.addLinePoint -178.286/1.50916
+ObjectTemplate.addLinePoint -159.811/1.48767
+ObjectTemplate.addLinePoint -159.721/48.5564
+ObjectTemplate.addLinePoint -113.748/48.4646
+ObjectTemplate.addLinePoint -113.748/45.3157
+ObjectTemplate.addLinePoint -99.4199/45.3799
+ObjectTemplate.addLinePoint -98.2236/48.5011
+ObjectTemplate.addLinePoint -51.7852/48.5846
+ObjectTemplate.addLinePoint -52.0459/0.16333
+ObjectTemplate.addLinePoint -0.149658/0.134521
+ObjectTemplate.addLinePoint 0/0
+
+ObjectTemplate.create AreaObject Harbor_waves_2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.loadSoundScript Sounds/Harbor_waves.ssc
+ObjectTemplate.triggerRadius 20
+ObjectTemplate.addLinePoint 0/0
+ObjectTemplate.addLinePoint 64.4323/-0.133667
+ObjectTemplate.addLinePoint 64.2958/-3.20142
+ObjectTemplate.addLinePoint 78.834/-3.14343
+ObjectTemplate.addLinePoint 80.403/-0.114502
+ObjectTemplate.addLinePoint 139.425/0.0373535
+ObjectTemplate.addLinePoint 142.503/2.8999
+ObjectTemplate.addLinePoint 142.543/27.9022
+ObjectTemplate.addLinePoint 145.685/27.7689
+ObjectTemplate.addLinePoint 145.623/42.1552
+ObjectTemplate.addLinePoint 142.612/45.2671
+ObjectTemplate.addLinePoint 142.667/125.432
+ObjectTemplate.addLinePoint 145.731/125.675
+ObjectTemplate.addLinePoint 145.779/140.15
+ObjectTemplate.addLinePoint 142.657/143.448
+ObjectTemplate.addLinePoint 142.712/199.285
+ObjectTemplate.addLinePoint 142.657/143.448
+ObjectTemplate.addLinePoint 145.779/140.15
+ObjectTemplate.addLinePoint 145.731/125.675
+ObjectTemplate.addLinePoint 142.667/125.432
+ObjectTemplate.addLinePoint 142.612/45.2671
+ObjectTemplate.addLinePoint 145.623/42.1552
+ObjectTemplate.addLinePoint 145.685/27.7689
+ObjectTemplate.addLinePoint 142.543/27.9022
+ObjectTemplate.addLinePoint 142.503/2.8999
+ObjectTemplate.addLinePoint 139.425/0.0373535
+ObjectTemplate.addLinePoint 80.403/-0.114502
+ObjectTemplate.addLinePoint 78.834/-3.14343
+ObjectTemplate.addLinePoint 64.2958/-3.20142
+ObjectTemplate.addLinePoint 64.4323/-0.133667
+ObjectTemplate.addLinePoint 0/0
+
+ObjectTemplate.create AreaObject S_Coastal_Ambience_1
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.loadSoundScript Sounds/S_Coastal_Ambience_1.ssc
+ObjectTemplate.triggerRadius 20
+ObjectTemplate.addLinePoint 0/0
+ObjectTemplate.addLinePoint -0.149658/0.134521
+ObjectTemplate.addLinePoint -52.0459/0.16333
+ObjectTemplate.addLinePoint -51.7852/48.5846
+ObjectTemplate.addLinePoint -98.2236/48.5011
+ObjectTemplate.addLinePoint -99.4199/45.3799
+ObjectTemplate.addLinePoint -113.748/45.3157
+ObjectTemplate.addLinePoint -113.748/48.4646
+ObjectTemplate.addLinePoint -159.721/48.5564
+ObjectTemplate.addLinePoint -159.811/1.48767
+ObjectTemplate.addLinePoint -178.286/1.50916
+ObjectTemplate.addLinePoint -178.355/48.5432
+ObjectTemplate.addLinePoint -188.856/48.6338
+ObjectTemplate.addLinePoint -192.03/51.6487
+ObjectTemplate.addLinePoint -191.936/104.029
+ObjectTemplate.addLinePoint -194.072/105.828
+ObjectTemplate.addLinePoint -194.191/120.133
+ObjectTemplate.addLinePoint -191.933/120.036
+ObjectTemplate.addLinePoint -191.963/249.211
+ObjectTemplate.addLinePoint -191.933/120.036
+ObjectTemplate.addLinePoint -194.191/120.133
+ObjectTemplate.addLinePoint -194.072/105.828
+ObjectTemplate.addLinePoint -191.936/104.029
+ObjectTemplate.addLinePoint -192.03/51.6487
+ObjectTemplate.addLinePoint -188.856/48.6338
+ObjectTemplate.addLinePoint -178.355/48.5432
+ObjectTemplate.addLinePoint -178.286/1.50916
+ObjectTemplate.addLinePoint -159.811/1.48767
+ObjectTemplate.addLinePoint -159.721/48.5564
+ObjectTemplate.addLinePoint -113.748/48.4646
+ObjectTemplate.addLinePoint -113.748/45.3157
+ObjectTemplate.addLinePoint -99.4199/45.3799
+ObjectTemplate.addLinePoint -98.2236/48.5011
+ObjectTemplate.addLinePoint -51.7852/48.5846
+ObjectTemplate.addLinePoint -52.0459/0.16333
+ObjectTemplate.addLinePoint -0.149658/0.134521
+ObjectTemplate.addLinePoint 0/0
+
+ObjectTemplate.create AreaObject S_Forest_1
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.loadSoundScript Sounds/S_Forest_1.ssc
+ObjectTemplate.triggerRadius 50
+ObjectTemplate.addLinePoint 0/0
+ObjectTemplate.addLinePoint 0/1
+ObjectTemplate.addLinePoint 1/0
+ObjectTemplate.addLinePoint 0/0
+
+ObjectTemplate.create AreaObject S_Forest_2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.loadSoundScript Sounds/S_Forest_2.ssc
+ObjectTemplate.triggerRadius 50
+ObjectTemplate.addLinePoint 0/0
+ObjectTemplate.addLinePoint 0/1
+ObjectTemplate.addLinePoint 1/0
+ObjectTemplate.addLinePoint 0/0
+
+ObjectTemplate.create AreaObject S_Forest_3
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.loadSoundScript Sounds/S_Forest_3.ssc
+ObjectTemplate.triggerRadius 50
+ObjectTemplate.addLinePoint 0/0
+ObjectTemplate.addLinePoint 0/1
+ObjectTemplate.addLinePoint 1/0
+ObjectTemplate.addLinePoint 0/0
+
+ObjectTemplate.create AreaObject S_Hangar_1
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.triggerRadius 40
+objectTemplate.loadSoundScript Sounds/S_Hangar_1.ssc
+ObjectTemplate.addLinePoint 0/0
+ObjectTemplate.addLinePoint 0/0.1
+ObjectTemplate.addLinePoint 0.1/0
+ObjectTemplate.addLinePoint 0/0
+
+
+ObjectTemplate.create AreaObject S_Hangar_2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.triggerRadius 40
+objectTemplate.loadSoundScript Sounds/S_Hangar_2.ssc
+ObjectTemplate.addLinePoint 0/0
+ObjectTemplate.addLinePoint 0/0.1
+ObjectTemplate.addLinePoint 0.1/0
+ObjectTemplate.addLinePoint 0/0
+
+
+ObjectTemplate.create AreaObject S_Hangar_3
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.triggerRadius 40
+objectTemplate.loadSoundScript Sounds/S_Hangar_2.ssc
+ObjectTemplate.addLinePoint 0/0
+ObjectTemplate.addLinePoint 0/0.1
+ObjectTemplate.addLinePoint 0.1/0
+ObjectTemplate.addLinePoint 0/0
+
+
+ObjectTemplate.create AreaObject S_Hangar_4
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.triggerRadius 40
+objectTemplate.loadSoundScript Sounds/S_Hangar_2.ssc
+ObjectTemplate.addLinePoint 0/0
+ObjectTemplate.addLinePoint 0/0.1
+ObjectTemplate.addLinePoint 0.1/0
+ObjectTemplate.addLinePoint 0/0
+
+
+ObjectTemplate.create AreaObject S_Hangar_5
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.triggerRadius 20
+objectTemplate.loadSoundScript Sounds/S_Hangar_2.ssc
+ObjectTemplate.addLinePoint 0/0
+ObjectTemplate.addLinePoint 0/0.1
+ObjectTemplate.addLinePoint 0.1/0
+ObjectTemplate.addLinePoint 0/0
+
+ObjectTemplate.create AreaObject S_Harbour_Ambient_1
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.triggerRadius 40
+objectTemplate.loadSoundScript Sounds/S_Harbour_Ambient.ssc
+ObjectTemplate.addLinePoint 0/0
+ObjectTemplate.addLinePoint 0/2
+ObjectTemplate.addLinePoint 2/0
+ObjectTemplate.addLinePoint 0/0
+
+
+ObjectTemplate.create AreaObject S_Harbour_Ambient_2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.triggerRadius 40
+objectTemplate.loadSoundScript Sounds/S_Harbour_Ambient.ssc
+ObjectTemplate.addLinePoint 0/0
+ObjectTemplate.addLinePoint 0/2
+ObjectTemplate.addLinePoint 2/0
+ObjectTemplate.addLinePoint 0/0
+
+ObjectTemplate.create AreaObject S_House_1
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.triggerRadius 30
+objectTemplate.loadSoundScript Sounds/S_House_1.ssc
+ObjectTemplate.addLinePoint 0/0
+ObjectTemplate.addLinePoint 0/0.1
+ObjectTemplate.addLinePoint 0.1/0
+ObjectTemplate.addLinePoint 0/0
+
+
+ObjectTemplate.create AreaObject S_House_2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.triggerRadius 30
+objectTemplate.loadSoundScript Sounds/S_House_1.ssc
+ObjectTemplate.addLinePoint 0/0
+ObjectTemplate.addLinePoint 0/0.1
+ObjectTemplate.addLinePoint 0.1/0
+ObjectTemplate.addLinePoint 0/0
+
+
+ObjectTemplate.create AreaObject S_House_3
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.triggerRadius 30
+objectTemplate.loadSoundScript Sounds/S_House_1.ssc
+ObjectTemplate.addLinePoint 0/0
+ObjectTemplate.addLinePoint 0/0.1
+ObjectTemplate.addLinePoint 0.1/0
+ObjectTemplate.addLinePoint 0/0
+
+
+ObjectTemplate.create AreaObject S_House_4
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.triggerRadius 30
+objectTemplate.loadSoundScript Sounds/S_House_1.ssc
+ObjectTemplate.addLinePoint 0/0
+ObjectTemplate.addLinePoint 0/0.1
+ObjectTemplate.addLinePoint 0.1/0
+ObjectTemplate.addLinePoint 0/0
+
+ObjectTemplate.create AreaObject S_House_Top_1
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.triggerRadius 20
+objectTemplate.loadSoundScript Sounds/S_House_Top_1.ssc
+ObjectTemplate.addLinePoint 0/0
+ObjectTemplate.addLinePoint 0/0.1
+ObjectTemplate.addLinePoint 0.1/0
+ObjectTemplate.addLinePoint 0/0
+
+ObjectTemplate.create AreaObject S_Industry_Semi_Interior_1
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.triggerRadius 20
+objectTemplate.loadSoundScript Sounds/S_Industry_Semi_Interior_1.ssc
+ObjectTemplate.addLinePoint 0/0
+ObjectTemplate.addLinePoint 0/0.1
+ObjectTemplate.addLinePoint 0.1/0
+ObjectTemplate.addLinePoint 0/0
+
+
+ObjectTemplate.create AreaObject S_Industry_Semi_Interior_2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.triggerRadius 20
+objectTemplate.loadSoundScript Sounds/S_Industry_Semi_Interior_1.ssc
+ObjectTemplate.addLinePoint 0/0
+ObjectTemplate.addLinePoint 0/0.1
+ObjectTemplate.addLinePoint 0.1/0
+ObjectTemplate.addLinePoint 0/0
+
+ObjectTemplate.create AreaObject S_Inside_01
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.triggerRadius 10
+objectTemplate.loadSoundScript Sounds/S_Inside_01.ssc
+ObjectTemplate.addLinePoint 0/0
+ObjectTemplate.addLinePoint 0/1
+ObjectTemplate.addLinePoint 1/0
+ObjectTemplate.addLinePoint 0/0
+
+ObjectTemplate.create AreaObject S_Inside_02
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.triggerRadius 10
+objectTemplate.loadSoundScript Sounds/S_Inside_02.ssc
+ObjectTemplate.addLinePoint 0/0
+ObjectTemplate.addLinePoint 0/1
+ObjectTemplate.addLinePoint 1/0
+ObjectTemplate.addLinePoint 0/0
+
+ObjectTemplate.create AreaObject S_Open_Sea_2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.triggerRadius 100
+objectTemplate.loadSoundScript Sounds/S_Open_sea_2.ssc
+ObjectTemplate.addLinePoint 0/0
+ObjectTemplate.addLinePoint 0/10
+ObjectTemplate.addLinePoint 10/0
+ObjectTemplate.addLinePoint 0/0
+
+ObjectTemplate.create AreaObject S_Open_Sea_3
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.triggerRadius 150
+objectTemplate.loadSoundScript Sounds/S_Open_sea_3.ssc
+ObjectTemplate.addLinePoint 0/0
+ObjectTemplate.addLinePoint 0/100
+ObjectTemplate.addLinePoint 100/0
+ObjectTemplate.addLinePoint 0/0
+
+ObjectTemplate.create AreaObject S_Open_sea_4
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.triggerRadius 100
+objectTemplate.loadSoundScript Sounds/S_Open_sea_2.ssc
+ObjectTemplate.addLinePoint 0/0
+ObjectTemplate.addLinePoint 0/10
+ObjectTemplate.addLinePoint 10/0
+ObjectTemplate.addLinePoint 0/0
+
+ObjectTemplate.create AreaObject S_Pipe_Base_1
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.triggerRadius 40
+objectTemplate.loadSoundScript Sounds/S_Pipe_Base.ssc
+ObjectTemplate.addLinePoint 0/0
+ObjectTemplate.addLinePoint 0/5
+ObjectTemplate.addLinePoint 5/0
+ObjectTemplate.addLinePoint 0/0
+
+ObjectTemplate.create AreaObject S_Pipe_Base_2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.triggerRadius 40
+objectTemplate.loadSoundScript Sounds/S_Pipe_Base.ssc
+ObjectTemplate.addLinePoint 0/0
+ObjectTemplate.addLinePoint 0/5
+ObjectTemplate.addLinePoint 5/0
+ObjectTemplate.addLinePoint 0/0
+
+ObjectTemplate.create AreaObject S_Shelter_1
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.triggerRadius 20
+objectTemplate.loadSoundScript Sounds/S_Shelter.ssc
+ObjectTemplate.addLinePoint 0/0
+ObjectTemplate.addLinePoint 0/0.1
+ObjectTemplate.addLinePoint 0.1/0
+ObjectTemplate.addLinePoint 0/0
+
+
+ObjectTemplate.create AreaObject S_Shelter_2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.triggerRadius 20
+objectTemplate.loadSoundScript Sounds/S_Shelter.ssc
+ObjectTemplate.addLinePoint 0/0
+ObjectTemplate.addLinePoint 0/0.1
+ObjectTemplate.addLinePoint 0.1/0
+ObjectTemplate.addLinePoint 0/0
+
+ObjectTemplate.create AreaObject S_Tunnel_Sewer_1
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.triggerRadius 15
+objectTemplate.loadSoundScript Sounds/S_Tunnel_Sewer.ssc
+ObjectTemplate.addLinePoint 0/0
+ObjectTemplate.addLinePoint 0/1
+ObjectTemplate.addLinePoint 1/0
+ObjectTemplate.addLinePoint 0/0
+
+
+ObjectTemplate.create AreaObject S_Tunnel_Sewer_2
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.triggerRadius 15
+objectTemplate.loadSoundScript Sounds/S_Tunnel_Sewer.ssc
+ObjectTemplate.addLinePoint 0/0
+ObjectTemplate.addLinePoint 0/1
+ObjectTemplate.addLinePoint 1/0
+ObjectTemplate.addLinePoint 0/0
+
+
+ObjectTemplate.create AreaObject S_Tunnel_Sewer_3
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.triggerRadius 15
+objectTemplate.loadSoundScript Sounds/S_Tunnel_Sewer.ssc
+ObjectTemplate.addLinePoint 0/0
+ObjectTemplate.addLinePoint 0/1
+ObjectTemplate.addLinePoint 1/0
+ObjectTemplate.addLinePoint 0/0
+
+
+Object.create s_shelter_1
+Object.absolutePosition 1277.08/155.748/806.731
+
+Object.create s_hangar_5
+Object.absolutePosition 992.45/161.15/632.27
+
+Object.create s_hangar_4
+Object.absolutePosition 992.24/161.15/662.11
+
+Object.create s_hangar_3
+Object.absolutePosition 808.79/160.83/1066.34
+
+Object.create s_hangar_2
+Object.absolutePosition 807.78/159.801/1096.39
+
+Object.create s_hangar_1
+Object.absolutePosition -793.24/184.1/-119.56
+
+Object.create s_coastal_ambience_1
+Object.absolutePosition 1078.94/157.12/892.14
+
+Object.create s_harbour_ambient_2
+Object.absolutePosition 1087.83/152.95/1209.66
+
+Object.create s_harbour_ambient_1
+Object.absolutePosition 1266.03/155.899/780.65
+
+Object.create s_open_sea_4
+Object.absolutePosition 1630.64/146.741/961.43
+
+Object.create s_open_sea_2
+Object.absolutePosition 1694.71/133.85/295.07
+
+Object.create s_tunnel_sewer_2
+Object.absolutePosition 982.276/147.287/989.725
+
+Object.create s_pipe_base_1
+Object.absolutePosition 1007.77/162.057/859.914
+
+Object.create s_pipe_base_2
+Object.absolutePosition 932.304/162.06/933.223
+
+Object.create s_windy_outpost_1
+Object.absolutePosition 935.17/162.08/785.23
+
+Object.create s_windy_outpost_2
+Object.absolutePosition 900.97/162.06/774.5
+
+Object.create s_windy_outpost_3
+Object.absolutePosition 892.52/162.803/866.45
+
+Object.create s_windy_outpost_4
+Object.absolutePosition 831.3/167.16/988.47
+
+Object.create s_windy_outpost_5
+Object.absolutePosition 811.59/162.06/972.47
+
+Object.create s_industry_semi_interior_1
+Object.absolutePosition 964.23/162.06/761.34
+
+Object.create s_industry_semi_interior_2
+Object.absolutePosition 930.14/162.08/742.78
+
+Object.create s_house_1
+Object.absolutePosition 774.43/162.18/786.4
+
+Object.create s_house_2
+Object.absolutePosition 839.454/163.088/941.861
+
+Object.create s_house_3
+Object.absolutePosition 842.57/162.06/963.21
+
+Object.create s_house_4
+Object.absolutePosition 871.01/162.06/973.15
+
+Object.create s_house_top_1
+Object.absolutePosition 774.15/162.18/785.88
+
+Object.create s_inside_01
+Object.absolutePosition 971.74/162.18/746.39
+
+Object.create s_inside_02
+Object.absolutePosition 971.82/162.231/735.16
+
+Object.create s_open_sea_4
+Object.absolutePosition 982.27/146.32/1078.59
+
+Object.create s_forest_1
+Object.absolutePosition 726.88/166.99/950.15
+
+Object.create s_forest_2
+Object.absolutePosition 737.38/165.35/1041.05
+
+Object.create s_forest_3
+Object.absolutePosition 732.76/166.93/1094.9
+
+Object.create s_forest_2
+Object.absolutePosition 622.503/173.368/845.787
+
+Object.create s_forest_2
+Object.absolutePosition 592.739/180.995/801.083
+
+Object.create s_forest_2
+Object.absolutePosition 551.223/187.963/758.309
+
+Object.create s_forest_2
+Object.absolutePosition 505.206/190.106/737.444
+
+Object.create s_tunnel_sewer_3
+Object.absolutePosition 1095.91/146.859/880.449
+Object.Rotation -25/0/0
+
+Object.create s_pipe_base_2
+Object.absolutePosition 962.496/162.06/887.368
+
+Object.create s_open_sea_4
+Object.absolutePosition 989.737/146.491/1310.54
+
+Object.create s_open_sea_4
+Object.absolutePosition 1124.29/146.32/821.339
+
+Object.create s_open_sea_4
+Object.absolutePosition 1243.46/146.31/660.515
+
+Object.create s_open_sea_4
+Object.absolutePosition 1630.96/146.464/846.044
+
+Object.create s_open_sea_4
+Object.absolutePosition 1633.49/147.025/728.08
+
+Object.create s_open_sea_4
+Object.absolutePosition 1598.67/148.556/637.781
+
+Object.create s_open_sea_4
+Object.absolutePosition 1791.19/148.516/696.259
+
+Object.create s_open_sea_4
+Object.absolutePosition 1768.9/146.328/510.6
+
+Object.create s_open_sea_4
+Object.absolutePosition 1637.61/146.506/1081.89
+
+Object.create s_open_sea_4
+Object.absolutePosition 1528.75/149.599/1032.37
+
+Object.create s_open_sea_4
+Object.absolutePosition 1528.58/146.8/905.33
+
+Object.create s_open_sea_4
+Object.absolutePosition 1529.91/146.454/835.275
+
+Object.create s_shelter_1
+Object.absolutePosition 871.157/159.374/1266.84
+
+Object.create s_shelter_1
+Object.absolutePosition 857.064/162.564/1093.29
+
+Object.create s_shelter_1
+Object.absolutePosition 824.072/162.564/713.821

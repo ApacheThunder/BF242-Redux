@@ -1,0 +1,33 @@
+ObjectTemplate.create ControlPoint CP_16p_Ms_Village
+ObjectTemplate.setNetworkableInfo ControlPointInfo
+ObjectTemplate.setControlPointName Village
+ObjectTemplate.team 1
+ObjectTemplate.radius 10
+ObjectTemplate.radiusOffset 0/0/2
+ObjectTemplate.spawnGroupId 1
+ObjectTemplate.objectSpawnerId 1
+ObjectTemplate.areaValueTeam1 0
+ObjectTemplate.areaValueTeam2 0
+ObjectTemplate.timeToGetControl 20
+ObjectTemplate.timeToLoseControl 20
+ObjectTemplate.disableIfEnemyInsideRadius 0
+ObjectTemplate.disableWhenLosingControl 0
+ObjectTemplate.loseControlWhenNotClose 0
+ObjectTemplate.loseControlWhenEnemyClose 0
+ObjectTemplate.unableToChangeTeam 1
+
+ObjectTemplate.create ControlPoint CP_16p_Ms_SandPit_0
+ObjectTemplate.setNetworkableInfo ControlPointInfo
+ObjectTemplate.setControlPointName "Construction Office"
+ObjectTemplate.radius 17
+ObjectTemplate.radiusOffset -4/0/0
+ObjectTemplate.team 2
+ObjectTemplate.spawnGroupId 3
+ObjectTemplate.objectSpawnerId 3
+ObjectTemplate.timeToGetControl 20
+ObjectTemplate.timeToLoseControl 20
+ObjectTemplate.disableIfEnemyInsideRadius 0
+ObjectTemplate.disableWhenLosingControl 0
+ObjectTemplate.loseControlWhenNotClose 0
+ObjectTemplate.loseControlWhenEnemyClose 0
+ObjectTemplate.unableToChangeTeam 1

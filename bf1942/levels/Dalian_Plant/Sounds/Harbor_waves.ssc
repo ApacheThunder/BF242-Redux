@@ -1,0 +1,17 @@
+newPatch
+load @ROOT/Sound/@RTD/Harbor_waves.wav
+loop
+minDistance 8
+volume 1
+dopplerOff
+
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 5
+	param 35
+	param 1
+	param -1	
+endEffect

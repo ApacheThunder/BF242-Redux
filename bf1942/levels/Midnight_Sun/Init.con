@@ -1,0 +1,37 @@
+rem
+rem  *** Midnight Sun ***
+rem  *** Converted from BF2 by Apache Thunder. ***
+rem  *** Converted from DesertCombat for use in new BF242 mod. ***
+rem
+game.setLoadMusicFilename "music/load_CH_music"
+
+ShaderManager.setTextureParam envmap Texture/Levels/MidnightSun/DefaultEnvMap.rcm
+
+textureManager.alternativePath Texture/Levels/MidnightSun
+textureManager.addAlternativePath Texture/Woodland
+
+run InitLogic
+run AmbientObjects
+run CompiledRoads
+
+run Init/Water
+run Init/SkyAndSun
+
+game.setTeamSkin 1 ChinaSoldier
+game.setTeamSkin 2 USSoldier
+
+game.setKit 1 0 China_Assault
+game.setKit 1 1 China_Support
+game.setKit 1 2 China_AT
+game.setKit 1 3 China_Medic
+game.setKit 1 4 China_Engineer
+game.setKit 1 5 China_Sniper
+game.setKit 1 6 China_SpecOps
+
+game.setKit 2 0 US_Assault
+game.setKit 2 1 US_Support
+game.setKit 2 2 US_AT
+game.setKit 2 3 US_Medic
+game.setKit 2 4 US_Engineer
+game.setKit 2 5 US_Sniper
+game.setKit 2 6 US_SpecOps

@@ -1,0 +1,19 @@
+newPatch
+load @ROOT/Sound/@RTD/LevelAmbients/dalian_plant_open_sea.wav
+loop
+minDistance 10
+volume 1
+stereo
+dopplerOff
+priority -6
+
+*** Distance Volume ***
+beginEffect
+	controlDestination Volume
+	controlSource Distance
+	envelope Ramp
+	param 85
+	param 100
+	param 1
+	param -1	
+endEffect
